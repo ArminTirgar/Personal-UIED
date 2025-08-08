@@ -1,0 +1,49 @@
+{
+    "img_shape": [
+        1080,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "i-MSCP",
+            "column_min": 825,
+            "row_min": 363,
+            "column_max": 967,
+            "row_max": 405,
+            "width": 142,
+            "height": 42
+        },
+        {
+            "id": 1,
+            "content": "Server Default Page",
+            "column_min": 775,
+            "row_min": 409,
+            "column_max": 1148,
+            "row_max": 453,
+            "width": 373,
+            "height": 44
+        },
+        {
+            "id": 2,
+            "content": "5 ١ t ٤ ٧ 0 t F o u n d",
+            "column_min": 851,
+            "row_min": 460,
+            "column_max": 1066,
+            "row_max": 484,
+            "width": 215,
+            "height": 24
+        },
+        {
+            "id": 3,
+            "content": "Back",
+            "column_min": 1133,
+            "row_min": 501,
+            "column_max": 1175,
+            "row_max": 517,
+            "width": 42,
+            "height": 16
+        }
+    ]
+}

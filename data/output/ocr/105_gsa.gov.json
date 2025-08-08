@@ -1,0 +1,1129 @@
+{
+    "img_shape": [
+        1577,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "An official website ofthe United States government Hee IOUNou Kon",
+            "column_min": 331,
+            "row_min": 4,
+            "column_max": 733,
+            "row_max": 21,
+            "width": 402,
+            "height": 17
+        },
+        {
+            "id": 1,
+            "content": "Per Dlem Lookup",
+            "column_min": 1203,
+            "row_min": 43,
+            "column_max": 1313,
+            "row_max": 61,
+            "width": 110,
+            "height": 18
+        },
+        {
+            "id": 2,
+            "content": "Search |GSA.g0٧",
+            "column_min": 1353,
+            "row_min": 40,
+            "column_max": 1462,
+            "row_max": 67,
+            "width": 109,
+            "height": 27
+        },
+        {
+            "id": 3,
+            "content": "GSA U S. seneral Services Administration",
+            "column_min": 316,
+            "row_min": 60,
+            "column_max": 762,
+            "row_max": 90,
+            "width": 446,
+            "height": 30
+        },
+        {
+            "id": 4,
+            "content": "Buying & Selling",
+            "column_min": 326,
+            "row_min": 113,
+            "column_max": 448,
+            "row_max": 138,
+            "width": 122,
+            "height": 25
+        },
+        {
+            "id": 5,
+            "content": "Rea Estate",
+            "column_min": 497,
+            "row_min": 117,
+            "column_max": 583,
+            "row_max": 135,
+            "width": 86,
+            "height": 18
+        },
+        {
+            "id": 6,
+            "content": "Policy & Regulatio ns",
+            "column_min": 635,
+            "row_min": 119,
+            "column_max": 785,
+            "row_max": 137,
+            "width": 150,
+            "height": 18
+        },
+        {
+            "id": 7,
+            "content": "Small Business",
+            "column_min": 835,
+            "row_min": 119,
+            "column_max": 947,
+            "row_max": 135,
+            "width": 112,
+            "height": 16
+        },
+        {
+            "id": 8,
+            "content": "Travel",
+            "column_min": 997,
+            "row_min": 117,
+            "column_max": 1045,
+            "row_max": 135,
+            "width": 48,
+            "height": 18
+        },
+        {
+            "id": 9,
+            "content": "Shared Services",
+            "column_min": 1095,
+            "row_min": 117,
+            "column_max": 1209,
+            "row_max": 135,
+            "width": 114,
+            "height": 18
+        },
+        {
+            "id": 10,
+            "content": "Technology",
+            "column_min": 1260,
+            "row_min": 116,
+            "column_max": 1347,
+            "row_max": 137,
+            "width": 87,
+            "height": 21
+        },
+        {
+            "id": 11,
+            "content": "About Us",
+            "column_min": 1397,
+            "row_min": 117,
+            "column_max": 1465,
+            "row_max": 135,
+            "width": 68,
+            "height": 18
+        },
+        {
+            "id": 12,
+            "content": "Homne",
+            "column_min": 313,
+            "row_min": 169,
+            "column_max": 353,
+            "row_max": 185,
+            "width": 40,
+            "height": 16
+        },
+        {
+            "id": 13,
+            "content": "Reference",
+            "column_min": 375,
+            "row_min": 169,
+            "column_max": 445,
+            "row_max": 185,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 14,
+            "content": "Reports",
+            "column_min": 465,
+            "row_min": 167,
+            "column_max": 521,
+            "row_max": 187,
+            "width": 56,
+            "height": 20
+        },
+        {
+            "id": 15,
+            "content": "Budget & Performance",
+            "column_min": 543,
+            "row_min": 168,
+            "column_max": 692,
+            "row_max": 187,
+            "width": 149,
+            "height": 19
+        },
+        {
+            "id": 16,
+            "content": "Budget & Performance",
+            "column_min": 639,
+            "row_min": 231,
+            "column_max": 963,
+            "row_max": 271,
+            "width": 324,
+            "height": 40
+        },
+        {
+            "id": 17,
+            "content": "Budget & Performance",
+            "column_min": 306,
+            "row_min": 268,
+            "column_max": 518,
+            "row_max": 294,
+            "width": 212,
+            "height": 26
+        },
+        {
+            "id": 18,
+            "content": "The links beloware GSAs reference resource for reports covering budget, planning, and financial information",
+            "column_min": 641,
+            "row_min": 293,
+            "column_max": 1397,
+            "row_max": 314,
+            "width": 756,
+            "height": 21
+        },
+        {
+            "id": 19,
+            "content": "Overview",
+            "column_min": 319,
+            "row_min": 329,
+            "column_max": 395,
+            "row_max": 345,
+            "width": 76,
+            "height": 16
+        },
+        {
+            "id": 20,
+            "content": "GSA FYZ2-26 Strategic Plan [PDF",
+            "column_min": 681,
+            "row_min": 333,
+            "column_max": 915,
+            "row_max": 353,
+            "width": 234,
+            "height": 20
+        },
+        {
+            "id": 21,
+            "content": "MBJ: Provides the Agencys long-term direction  and  strategles for providing real estate,",
+            "column_min": 932,
+            "row_min": 332,
+            "column_max": 1537,
+            "row_max": 357,
+            "width": 605,
+            "height": 25
+        },
+        {
+            "id": 22,
+            "content": "acquisition, and technology services to the federal government",
+            "column_min": 680,
+            "row_min": 356,
+            "column_max": 1122,
+            "row_max": 382,
+            "width": 442,
+            "height": 26
+        },
+        {
+            "id": 23,
+            "content": "Annual Reports",
+            "column_min": 317,
+            "row_min": 371,
+            "column_max": 431,
+            "row_max": 391,
+            "width": 114,
+            "height": 20
+        },
+        {
+            "id": 24,
+            "content": "Annual Reports Provide informationon GSAs actual performance and progress towards achieving the goals of the Strategic Plan and",
+            "column_min": 680,
+            "row_min": 382,
+            "column_max": 1606,
+            "row_max": 406,
+            "width": 926,
+            "height": 24
+        },
+        {
+            "id": 25,
+            "content": "Administrator s Semiannual",
+            "column_min": 315,
+            "row_min": 415,
+            "column_max": 521,
+            "row_max": 435,
+            "width": 206,
+            "height": 20
+        },
+        {
+            "id": 26,
+            "content": "performance budget",
+            "column_min": 682,
+            "row_min": 411,
+            "column_max": 827,
+            "row_max": 431,
+            "width": 145,
+            "height": 20
+        },
+        {
+            "id": 27,
+            "content": "ement Report Manag",
+            "column_min": 312,
+            "row_min": 438,
+            "column_max": 472,
+            "row_max": 466,
+            "width": 160,
+            "height": 28
+        },
+        {
+            "id": 28,
+            "content": "Budget Requests Congressional justifications to Congress communicating policy proposals and other initiatives of GSA and the",
+            "column_min": 680,
+            "row_min": 434,
+            "column_max": 1570,
+            "row_max": 458,
+            "width": 890,
+            "height": 24
+        },
+        {
+            "id": 29,
+            "content": "Administration, and",
+            "column_min": 681,
+            "row_min": 461,
+            "column_max": 822,
+            "row_max": 481,
+            "width": 141,
+            "height": 20
+        },
+        {
+            "id": 30,
+            "content": "reques",
+            "column_min": 821,
+            "row_min": 465,
+            "column_max": 869,
+            "row_max": 481,
+            "width": 48,
+            "height": 16
+        },
+        {
+            "id": 31,
+            "content": "resources to support those policies",
+            "column_min": 877,
+            "row_min": 461,
+            "column_max": 1121,
+            "row_max": 481,
+            "width": 244,
+            "height": 20
+        },
+        {
+            "id": 32,
+            "content": "Annual Budget Requests",
+            "column_min": 317,
+            "row_min": 483,
+            "column_max": 502,
+            "row_max": 511,
+            "width": 185,
+            "height": 28
+        },
+        {
+            "id": 33,
+            "content": "Enacted Federal Budgets Issued bythe Office of Management and Budget (OMB) the Budget of the United States Government is a",
+            "column_min": 681,
+            "row_min": 485,
+            "column_max": 1588,
+            "row_max": 511,
+            "width": 907,
+            "height": 26
+        },
+        {
+            "id": 34,
+            "content": "collection of documents that contains the budget message of the President, information about the President s budget proposals for a",
+            "column_min": 681,
+            "row_min": 513,
+            "column_max": 1611,
+            "row_max": 533,
+            "width": 930,
+            "height": 20
+        },
+        {
+            "id": 35,
+            "content": "Enacted Federal Budgets",
+            "column_min": 316,
+            "row_min": 528,
+            "column_max": 506,
+            "row_max": 554,
+            "width": 190,
+            "height": 26
+        },
+        {
+            "id": 36,
+            "content": "given fiscal year  and other budg lications that have been issued throughout the fiscal year publ tary ",
+            "column_min": 681,
+            "row_min": 538,
+            "column_max": 1365,
+            "row_max": 559,
+            "width": 684,
+            "height": 21
+        },
+        {
+            "id": 37,
+            "content": "Performance gov E Shows the High Priority Performance Goals with action plans and measures",
+            "column_min": 681,
+            "row_min": 567,
+            "column_max": 1351,
+            "row_max": 585,
+            "width": 670,
+            "height": 18
+        },
+        {
+            "id": 38,
+            "content": "GSA FY 2022-2O26 Strategic Plan",
+            "column_min": 314,
+            "row_min": 571,
+            "column_max": 550,
+            "row_max": 598,
+            "width": 236,
+            "height": 27
+        },
+        {
+            "id": 39,
+            "content": "Inspector General Audits, Investigative Reports, and Hotline to Report Fraud Waste and Abuse The Office of the Inspector General",
+            "column_min": 680,
+            "row_min": 589,
+            "column_max": 1613,
+            "row_max": 610,
+            "width": 933,
+            "height": 21
+        },
+        {
+            "id": 40,
+            "content": "Internal Controls Process for SES and",
+            "column_min": 314,
+            "row_min": 616,
+            "column_max": 588,
+            "row_max": 640,
+            "width": 274,
+            "height": 24
+        },
+        {
+            "id": 41,
+            "content": "is an independent office within GSA that conducts audits and investigations of GSA's internal operations  programs, and external",
+            "column_min": 680,
+            "row_min": 614,
+            "column_max": 1562,
+            "row_max": 638,
+            "width": 882,
+            "height": 24
+        },
+        {
+            "id": 42,
+            "content": "SL Employees",
+            "column_min": 316,
+            "row_min": 644,
+            "column_max": 422,
+            "row_max": 668,
+            "width": 106,
+            "height": 24
+        },
+        {
+            "id": 43,
+            "content": "contractors The OIG promotes conomy efficiency and effectiveness, and prevents and detects fraud  waste and mismanagement in",
+            "column_min": 680,
+            "row_min": 638,
+            "column_max": 1591,
+            "row_max": 662,
+            "width": 911,
+            "height": 24
+        },
+        {
+            "id": 44,
+            "content": "the agencys programs and operations",
+            "column_min": 681,
+            "row_min": 667,
+            "column_max": 949,
+            "row_max": 687,
+            "width": 268,
+            "height": 20
+        },
+        {
+            "id": 45,
+            "content": "Additional Documents",
+            "column_min": 641,
+            "row_min": 707,
+            "column_max": 797,
+            "row_max": 723,
+            "width": 156,
+            "height": 16
+        },
+        {
+            "id": 46,
+            "content": "Administrator's Semi Annual Management Report Presents management s perspective on audit resolution and follow-up activityat",
+            "column_min": 681,
+            "row_min": 743,
+            "column_max": 1609,
+            "row_max": 764,
+            "width": 928,
+            "height": 21
+        },
+        {
+            "id": 47,
+            "content": "6$4.",
+            "column_min": 681,
+            "row_min": 769,
+            "column_max": 711,
+            "row_max": 785,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 48,
+            "content": "Last Reviewed' 2022-05-13",
+            "column_min": 1473,
+            "row_min": 891,
+            "column_max": 1615,
+            "row_max": 907,
+            "width": 142,
+            "height": 16
+        },
+        {
+            "id": 49,
+            "content": "Home",
+            "column_min": 305,
+            "row_min": 947,
+            "column_max": 355,
+            "row_max": 967,
+            "width": 50,
+            "height": 20
+        },
+        {
+            "id": 50,
+            "content": "Governmentwide",
+            "column_min": 530,
+            "row_min": 949,
+            "column_max": 668,
+            "row_max": 967,
+            "width": 138,
+            "height": 18
+        },
+        {
+            "id": 51,
+            "content": "Customer Support",
+            "column_min": 752,
+            "row_min": 946,
+            "column_max": 902,
+            "row_max": 970,
+            "width": 150,
+            "height": 24
+        },
+        {
+            "id": 52,
+            "content": "Reference",
+            "column_min": 973,
+            "row_min": 947,
+            "column_max": 1057,
+            "row_max": 967,
+            "width": 84,
+            "height": 20
+        },
+        {
+            "id": 53,
+            "content": "Website Information",
+            "column_min": 1195,
+            "row_min": 947,
+            "column_max": 1363,
+            "row_max": 967,
+            "width": 168,
+            "height": 20
+        },
+        {
+            "id": 54,
+            "content": "Tools",
+            "column_min": 1418,
+            "row_min": 944,
+            "column_max": 1468,
+            "row_max": 968,
+            "width": 50,
+            "height": 24
+        },
+        {
+            "id": 55,
+            "content": "Initiatives",
+            "column_min": 526,
+            "row_min": 971,
+            "column_max": 614,
+            "row_max": 991,
+            "width": 88,
+            "height": 20
+        },
+        {
+            "id": 56,
+            "content": "Contact Us",
+            "column_min": 753,
+            "row_min": 991,
+            "column_max": 819,
+            "row_max": 1005,
+            "width": 66,
+            "height": 14
+        },
+        {
+            "id": 57,
+            "content": "Agency Financial Report",
+            "column_min": 975,
+            "row_min": 989,
+            "column_max": 1123,
+            "row_max": 1007,
+            "width": 148,
+            "height": 18
+        },
+        {
+            "id": 58,
+            "content": "A-Z Index",
+            "column_min": 1197,
+            "row_min": 989,
+            "column_max": 1257,
+            "row_max": 1005,
+            "width": 60,
+            "height": 16
+        },
+        {
+            "id": 59,
+            "content": "٥B٧y",
+            "column_min": 1421,
+            "row_min": 991,
+            "column_max": 1455,
+            "row_max": 1005,
+            "width": 34,
+            "height": 14
+        },
+        {
+            "id": 60,
+            "content": "Resources for",
+            "column_min": 307,
+            "row_min": 1005,
+            "column_max": 417,
+            "row_max": 1021,
+            "width": 110,
+            "height": 16
+        },
+        {
+            "id": 61,
+            "content": "Centers ٥f ٤xc٤llence",
+            "column_min": 531,
+            "row_min": 1015,
+            "column_max": 663,
+            "row_max": 1029,
+            "width": 132,
+            "height": 14
+        },
+        {
+            "id": 62,
+            "content": "Customer Service Directors",
+            "column_min": 753,
+            "row_min": 1021,
+            "column_max": 921,
+            "row_max": 1037,
+            "width": 168,
+            "height": 16
+        },
+        {
+            "id": 63,
+            "content": "Budgetand Performance",
+            "column_min": 975,
+            "row_min": 1021,
+            "column_max": 1129,
+            "row_max": 1039,
+            "width": 154,
+            "height": 18
+        },
+        {
+            "id": 64,
+            "content": "Accessibility",
+            "column_min": 1197,
+            "row_min": 1021,
+            "column_max": 1275,
+            "row_max": 1037,
+            "width": 78,
+            "height": 16
+        },
+        {
+            "id": 65,
+            "content": "eLibrary",
+            "column_min": 1420,
+            "row_min": 1019,
+            "column_max": 1473,
+            "row_max": 1039,
+            "width": 53,
+            "height": 20
+        },
+        {
+            "id": 66,
+            "content": "Americans with Disabiliti٤5",
+            "column_min": 307,
+            "row_min": 1045,
+            "column_max": 467,
+            "row_max": 1059,
+            "width": 160,
+            "height": 14
+        },
+        {
+            "id": 67,
+            "content": "Cy٤٣5 curlty",
+            "column_min": 531,
+            "row_min": 1049,
+            "column_max": 619,
+            "row_max": 1063,
+            "width": 88,
+            "height": 14
+        },
+        {
+            "id": 68,
+            "content": "Vendor Support Center",
+            "column_min": 751,
+            "row_min": 1055,
+            "column_max": 895,
+            "row_max": 1071,
+            "width": 144,
+            "height": 16
+        },
+        {
+            "id": 69,
+            "content": "Sitemap",
+            "column_min": 1198,
+            "row_min": 1053,
+            "column_max": 1251,
+            "row_max": 1071,
+            "width": 53,
+            "height": 18
+        },
+        {
+            "id": 70,
+            "content": "FBF gOv",
+            "column_min": 1419,
+            "row_min": 1055,
+            "column_max": 1469,
+            "row_max": 1071,
+            "width": 50,
+            "height": 16
+        },
+        {
+            "id": 71,
+            "content": "Citizens and Consumers",
+            "column_min": 307,
+            "row_min": 1077,
+            "column_max": 451,
+            "row_max": 1093,
+            "width": 144,
+            "height": 16
+        },
+        {
+            "id": 72,
+            "content": "Digital Strategy",
+            "column_min": 529,
+            "row_min": 1079,
+            "column_max": 627,
+            "row_max": 1097,
+            "width": 98,
+            "height": 18
+        },
+        {
+            "id": 73,
+            "content": "Order5 Directives",
+            "column_min": 975,
+            "row_min": 1087,
+            "column_max": 1095,
+            "row_max": 1101,
+            "width": 120,
+            "height": 14
+        },
+        {
+            "id": 74,
+            "content": "Website Policies",
+            "column_min": 1197,
+            "row_min": 1087,
+            "column_max": 1299,
+            "row_max": 1101,
+            "width": 102,
+            "height": 14
+        },
+        {
+            "id": 75,
+            "content": "054",
+            "column_min": 1421,
+            "row_min": 1087,
+            "column_max": 1447,
+            "row_max": 1101,
+            "width": 26,
+            "height": 14
+        },
+        {
+            "id": 76,
+            "content": "Advantage",
+            "column_min": 1445,
+            "row_min": 1082,
+            "column_max": 1518,
+            "row_max": 1107,
+            "width": 73,
+            "height": 25
+        },
+        {
+            "id": 77,
+            "content": "Federal Employees",
+            "column_min": 307,
+            "row_min": 1109,
+            "column_max": 425,
+            "row_max": 1125,
+            "width": 118,
+            "height": 16
+        },
+        {
+            "id": 78,
+            "content": "FedRAMP",
+            "column_min": 531,
+            "row_min": 1111,
+            "column_max": 589,
+            "row_max": 1127,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 79,
+            "content": "Organization",
+            "column_min": 750,
+            "row_min": 1098,
+            "column_max": 860,
+            "row_max": 1122,
+            "width": 110,
+            "height": 24
+        },
+        {
+            "id": 80,
+            "content": "ForIns",
+            "column_min": 975,
+            "row_min": 1119,
+            "column_max": 1015,
+            "row_max": 1133,
+            "width": 40,
+            "height": 14
+        },
+        {
+            "id": 81,
+            "content": "GSA Auctions",
+            "column_min": 1421,
+            "row_min": 1119,
+            "column_max": 1503,
+            "row_max": 1133,
+            "width": 82,
+            "height": 14
+        },
+        {
+            "id": 82,
+            "content": "Federal Agencies",
+            "column_min": 307,
+            "row_min": 1141,
+            "column_max": 413,
+            "row_max": 1159,
+            "width": 106,
+            "height": 18
+        },
+        {
+            "id": 83,
+            "content": "SA Open Data",
+            "column_min": 531,
+            "row_min": 1145,
+            "column_max": 625,
+            "row_max": 1161,
+            "width": 94,
+            "height": 16
+        },
+        {
+            "id": 84,
+            "content": "Leadership Directory",
+            "column_min": 751,
+            "row_min": 1140,
+            "column_max": 881,
+            "row_max": 1159,
+            "width": 130,
+            "height": 19
+        },
+        {
+            "id": 85,
+            "content": "Also of Interest",
+            "column_min": 1199,
+            "row_min": 1131,
+            "column_max": 1321,
+            "row_max": 1151,
+            "width": 122,
+            "height": 20
+        },
+        {
+            "id": 86,
+            "content": "Freedor of Information Act",
+            "column_min": 975,
+            "row_min": 1151,
+            "column_max": 1145,
+            "row_max": 1165,
+            "width": 170,
+            "height": 14
+        },
+        {
+            "id": 87,
+            "content": "All 6SA Web Tools",
+            "column_min": 1419,
+            "row_min": 1151,
+            "column_max": 1529,
+            "row_max": 1165,
+            "width": 110,
+            "height": 14
+        },
+        {
+            "id": 88,
+            "content": "GSA Employees",
+            "column_min": 307,
+            "row_min": 1175,
+            "column_max": 405,
+            "row_max": 1191,
+            "width": 98,
+            "height": 16
+        },
+        {
+            "id": 89,
+            "content": "Identity, Credentials a٨1d",
+            "column_min": 529,
+            "row_min": 1177,
+            "column_max": 683,
+            "row_max": 1193,
+            "width": 154,
+            "height": 16
+        },
+        {
+            "id": 90,
+            "content": "Board of Contract Appeals",
+            "column_min": 753,
+            "row_min": 1175,
+            "column_max": 913,
+            "row_max": 1191,
+            "width": 160,
+            "height": 16
+        },
+        {
+            "id": 91,
+            "content": "Requests",
+            "column_min": 975,
+            "row_min": 1175,
+            "column_max": 1035,
+            "row_max": 1189,
+            "width": 60,
+            "height": 14
+        },
+        {
+            "id": 92,
+            "content": "Data gov",
+            "column_min": 1197,
+            "row_min": 1175,
+            "column_max": 1255,
+            "row_max": 1191,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 93,
+            "content": "ACce55 Manag ٤m٤٨t",
+            "column_min": 531,
+            "row_min": 1196,
+            "column_max": 657,
+            "row_max": 1217,
+            "width": 126,
+            "height": 21
+        },
+        {
+            "id": 94,
+            "content": "Native America٨ Trib٤s",
+            "column_min": 307,
+            "row_min": 1207,
+            "column_max": 447,
+            "row_max": 1221,
+            "width": 140,
+            "height": 14
+        },
+        {
+            "id": 95,
+            "content": "Office of Inspector General",
+            "column_min": 753,
+            "row_min": 1207,
+            "column_max": 919,
+            "row_max": 1223,
+            "width": 166,
+            "height": 16
+        },
+        {
+            "id": 96,
+            "content": "No FEAR Act",
+            "column_min": 975,
+            "row_min": 1205,
+            "column_max": 1051,
+            "row_max": 1221,
+            "width": 76,
+            "height": 16
+        },
+        {
+            "id": 97,
+            "content": "USA»g0v",
+            "column_min": 1196,
+            "row_min": 1205,
+            "column_max": 1251,
+            "row_max": 1226,
+            "width": 55,
+            "height": 21
+        },
+        {
+            "id": 98,
+            "content": "Plain Language",
+            "column_min": 531,
+            "row_min": 1230,
+            "column_max": 623,
+            "row_max": 1249,
+            "width": 92,
+            "height": 19
+        },
+        {
+            "id": 99,
+            "content": "Presidential gssi0n1al C٥٥g٢",
+            "column_min": 307,
+            "row_min": 1237,
+            "column_max": 483,
+            "row_max": 1255,
+            "width": 176,
+            "height": 18
+        },
+        {
+            "id": 100,
+            "content": "Staff Directory",
+            "column_min": 751,
+            "row_min": 1239,
+            "column_max": 843,
+            "row_max": 1255,
+            "width": 92,
+            "height": 16
+        },
+        {
+            "id": 101,
+            "content": "Reports",
+            "column_min": 975,
+            "row_min": 1239,
+            "column_max": 1027,
+            "row_max": 1253,
+            "width": 52,
+            "height": 14
+        },
+        {
+            "id": 102,
+            "content": "Whitehouse gov",
+            "column_min": 1197,
+            "row_min": 1239,
+            "column_max": 1297,
+            "row_max": 1257,
+            "width": 100,
+            "height": 18
+        },
+        {
+            "id": 103,
+            "content": "CoInIni5sIOn5 Boards Or Small",
+            "column_min": 307,
+            "row_min": 1261,
+            "column_max": 489,
+            "row_max": 1275,
+            "width": 182,
+            "height": 14
+        },
+        {
+            "id": 104,
+            "content": "Sustainability",
+            "column_min": 531,
+            "row_min": 1263,
+            "column_max": 613,
+            "row_max": 1279,
+            "width": 82,
+            "height": 16
+        },
+        {
+            "id": 105,
+            "content": "Agenc١٤5",
+            "column_min": 307,
+            "row_min": 1285,
+            "column_max": 365,
+            "row_max": 1301,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 106,
+            "content": "Information Quality",
+            "column_min": 529,
+            "row_min": 1295,
+            "column_max": 649,
+            "row_max": 1313,
+            "width": 120,
+            "height": 18
+        },
+        {
+            "id": 107,
+            "content": "Small Businesses",
+            "column_min": 307,
+            "row_min": 1315,
+            "column_max": 411,
+            "row_max": 1331,
+            "width": 104,
+            "height": 16
+        },
+        {
+            "id": 108,
+            "content": "State and Local Governments",
+            "column_min": 307,
+            "row_min": 1347,
+            "column_max": 487,
+            "row_max": 1363,
+            "width": 180,
+            "height": 16
+        },
+        {
+            "id": 109,
+            "content": "GSA",
+            "column_min": 306,
+            "row_min": 1468,
+            "column_max": 376,
+            "row_max": 1508,
+            "width": 70,
+            "height": 40
+        },
+        {
+            "id": 110,
+            "content": "JOIN THE CONVERSATION",
+            "column_min": 1413,
+            "row_min": 1497,
+            "column_max": 1615,
+            "row_max": 1517,
+            "width": 202,
+            "height": 20
+        },
+        {
+            "id": 111,
+            "content": "catal035",
+            "column_min": 972,
+            "row_min": 1050,
+            "column_max": 1032,
+            "row_max": 1074,
+            "width": 60,
+            "height": 24
+        }
+    ]
+}

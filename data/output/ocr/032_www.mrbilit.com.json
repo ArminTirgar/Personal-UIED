@@ -1,0 +1,1459 @@
+{
+    "img_shape": [
+        2281,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "ورود به حساب کاربری",
+            "column_min": 124,
+            "row_min": 22,
+            "column_max": 266,
+            "row_max": 48,
+            "width": 142,
+            "height": 26
+        },
+        {
+            "id": 1,
+            "content": "خرید 9 ح  پیگیری کنسلی",
+            "column_min": 322,
+            "row_min": 22,
+            "column_max": 498,
+            "row_max": 48,
+            "width": 176,
+            "height": 26
+        },
+        {
+            "id": 2,
+            "content": "پشتيبانى ٢٤٨٧",
+            "column_min": 552,
+            "row_min": 22,
+            "column_max": 658,
+            "row_max": 48,
+            "width": 106,
+            "height": 26
+        },
+        {
+            "id": 3,
+            "content": "راهكارهاى سازمانى",
+            "column_min": 742,
+            "row_min": 20,
+            "column_max": 866,
+            "row_max": 48,
+            "width": 124,
+            "height": 28
+        },
+        {
+            "id": 4,
+            "content": "خدمات سفر",
+            "column_min": 1093,
+            "row_min": 25,
+            "column_max": 1173,
+            "row_max": 45,
+            "width": 80,
+            "height": 20
+        },
+        {
+            "id": 5,
+            "content": "مستربلیط",
+            "column_min": 1219,
+            "row_min": 9,
+            "column_max": 1321,
+            "row_max": 45,
+            "width": 102,
+            "height": 36
+        },
+        {
+            "id": 6,
+            "content": "بليط هواييما 9 رؤروهتل",
+            "column_min": 1219,
+            "row_min": 49,
+            "column_max": 1323,
+            "row_max": 65,
+            "width": 104,
+            "height": 16
+        },
+        {
+            "id": 7,
+            "content": "سواری",
+            "column_min": 801,
+            "row_min": 299,
+            "column_max": 841,
+            "row_max": 317,
+            "width": 40,
+            "height": 18
+        },
+        {
+            "id": 8,
+            "content": "اتوپوس",
+            "column_min": 909,
+            "row_min": 299,
+            "column_max": 957,
+            "row_max": 317,
+            "width": 48,
+            "height": 18
+        },
+        {
+            "id": 9,
+            "content": "هتل",
+            "column_min": 1143,
+            "row_min": 299,
+            "column_max": 1171,
+            "row_max": 315,
+            "width": 28,
+            "height": 16
+        },
+        {
+            "id": 10,
+            "content": "هوا اپیما",
+            "column_min": 1240,
+            "row_min": 294,
+            "column_max": 1293,
+            "row_max": 319,
+            "width": 53,
+            "height": 25
+        },
+        {
+            "id": 11,
+            "content": "پرگشت رفت",
+            "column_min": 889,
+            "row_min": 385,
+            "column_max": 975,
+            "row_max": 405,
+            "width": 86,
+            "height": 20
+        },
+        {
+            "id": 12,
+            "content": "یِک طرفه",
+            "column_min": 1020,
+            "row_min": 382,
+            "column_max": 1078,
+            "row_max": 406,
+            "width": 58,
+            "height": 24
+        },
+        {
+            "id": 13,
+            "content": "خارجی",
+            "column_min": 1122,
+            "row_min": 382,
+            "column_max": 1168,
+            "row_max": 406,
+            "width": 46,
+            "height": 24
+        },
+        {
+            "id": 14,
+            "content": "جستجو",
+            "column_min": 215,
+            "row_min": 451,
+            "column_max": 261,
+            "row_max": 469,
+            "width": 46,
+            "height": 18
+        },
+        {
+            "id": 15,
+            "content": "مسافر",
+            "column_min": 467,
+            "row_min": 449,
+            "column_max": 509,
+            "row_max": 467,
+            "width": 42,
+            "height": 18
+        },
+        {
+            "id": 16,
+            "content": "برگشت ) اختیاری (",
+            "column_min": 613,
+            "row_min": 451,
+            "column_max": 715,
+            "row_max": 469,
+            "width": 102,
+            "height": 18
+        },
+        {
+            "id": 17,
+            "content": "مقصد",
+            "column_min": 1013,
+            "row_min": 453,
+            "column_max": 1051,
+            "row_max": 467,
+            "width": 38,
+            "height": 14
+        },
+        {
+            "id": 18,
+            "content": "فرودگان",
+            "column_min": 1050,
+            "row_min": 449,
+            "column_max": 1095,
+            "row_max": 470,
+            "width": 45,
+            "height": 21
+        },
+        {
+            "id": 19,
+            "content": "فرودكان مبدا",
+            "column_min": 1181,
+            "row_min": 451,
+            "column_max": 1255,
+            "row_max": 469,
+            "width": 74,
+            "height": 18
+        },
+        {
+            "id": 20,
+            "content": "مستربلیط سامانه رزرو اینترنتی بلیط سفر و اقامتگاه",
+            "column_min": 475,
+            "row_min": 559,
+            "column_max": 967,
+            "row_max": 599,
+            "width": 492,
+            "height": 40
+        },
+        {
+            "id": 21,
+            "content": "پشتیبان سفر",
+            "column_min": 218,
+            "row_min": 724,
+            "column_max": 300,
+            "row_max": 748,
+            "width": 82,
+            "height": 24
+        },
+        {
+            "id": 22,
+            "content": "در مدیریت هزینه مشاور",
+            "column_min": 493,
+            "row_min": 724,
+            "column_max": 642,
+            "row_max": 747,
+            "width": 149,
+            "height": 23
+        },
+        {
+            "id": 23,
+            "content": "تجربه دلچسب خرید",
+            "column_min": 813,
+            "row_min": 727,
+            "column_max": 939,
+            "row_max": 747,
+            "width": 126,
+            "height": 20
+        },
+        {
+            "id": 24,
+            "content": "موجودی",
+            "column_min": 1173,
+            "row_min": 729,
+            "column_max": 1227,
+            "row_max": 747,
+            "width": 54,
+            "height": 18
+        },
+        {
+            "id": 25,
+            "content": "تايابان سفر كنار شما مستيم ! تصمبم از لحظة",
+            "column_min": 147,
+            "row_min": 768,
+            "column_max": 371,
+            "row_max": 787,
+            "width": 224,
+            "height": 19
+        },
+        {
+            "id": 26,
+            "content": "با ارائه قابليتهاى هوشمند كمك مىكنيم تا سفرى",
+            "column_min": 447,
+            "row_min": 766,
+            "column_max": 687,
+            "row_max": 786,
+            "width": 240,
+            "height": 20
+        },
+        {
+            "id": 27,
+            "content": "خرید آسان استا دغدغه ما در طراحی سادكی",
+            "column_min": 759,
+            "row_min": 769,
+            "column_max": 989,
+            "row_max": 785,
+            "width": 230,
+            "height": 16
+        },
+        {
+            "id": 28,
+            "content": "برای فر با آرانه حداکثری موجودی  بردامة ریزی سفر",
+            "column_min": 1059,
+            "row_min": 769,
+            "column_max": 1307,
+            "row_max": 785,
+            "width": 248,
+            "height": 16
+        },
+        {
+            "id": 29,
+            "content": "به صرفه داشنه باشیدا",
+            "column_min": 515,
+            "row_min": 793,
+            "column_max": 619,
+            "row_max": 809,
+            "width": 104,
+            "height": 16
+        },
+        {
+            "id": 30,
+            "content": "مقصدی ممکن کردۀاپم ! زمان",
+            "column_min": 1107,
+            "row_min": 792,
+            "column_max": 1259,
+            "row_max": 809,
+            "width": 152,
+            "height": 17
+        },
+        {
+            "id": 31,
+            "content": "ساددتر با اپلیکیشن مِستربلیط",
+            "column_min": 641,
+            "row_min": 945,
+            "column_max": 933,
+            "row_max": 985,
+            "width": 292,
+            "height": 40
+        },
+        {
+            "id": 32,
+            "content": "دانلود لینک ارسال",
+            "column_min": 487,
+            "row_min": 1016,
+            "column_max": 591,
+            "row_max": 1038,
+            "width": 104,
+            "height": 22
+        },
+        {
+            "id": 33,
+            "content": "شمارن موبایل",
+            "column_min": 809,
+            "row_min": 1021,
+            "column_max": 889,
+            "row_max": 1039,
+            "width": 80,
+            "height": 18
+        },
+        {
+            "id": 34,
+            "content": " راحتتر برای پرسفرها تخفيفهاى اختصاصى اپليكيشن",
+            "column_min": 518,
+            "row_min": 1068,
+            "column_max": 896,
+            "row_max": 1092,
+            "width": 378,
+            "height": 24
+        },
+        {
+            "id": 35,
+            "content": "يإ براى دانلود اسكن کنید.",
+            "column_min": 196,
+            "row_min": 1107,
+            "column_max": 343,
+            "row_max": 1127,
+            "width": 147,
+            "height": 20
+        },
+        {
+            "id": 36,
+            "content": "امكانات بيشتر براى سفر بهصرفه",
+            "column_min": 703,
+            "row_min": 1111,
+            "column_max": 895,
+            "row_max": 1129,
+            "width": 192,
+            "height": 18
+        },
+        {
+            "id": 37,
+            "content": "مسیر های پر تردد",
+            "column_min": 652,
+            "row_min": 1246,
+            "column_max": 788,
+            "row_max": 1272,
+            "width": 136,
+            "height": 26
+        },
+        {
+            "id": 38,
+            "content": "بلیط لامت لن حرید مستربديه اولين وب سايتى",
+            "column_min": 141,
+            "row_min": 1287,
+            "column_max": 363,
+            "row_max": 1303,
+            "width": 222,
+            "height": 16
+        },
+        {
+            "id": 39,
+            "content": "دوا",
+            "column_min": 366,
+            "row_min": 1288,
+            "column_max": 388,
+            "row_max": 1296,
+            "width": 22,
+            "height": 8
+        },
+        {
+            "id": 40,
+            "content": "ثسا پیشنهان",
+            "column_min": 391,
+            "row_min": 1287,
+            "column_max": 455,
+            "row_max": 1301,
+            "width": 64,
+            "height": 14
+        },
+        {
+            "id": 41,
+            "content": "ارزانترين قيمتهای بلیط جو کذد",
+            "column_min": 477,
+            "row_min": 1285,
+            "column_max": 639,
+            "row_max": 1304,
+            "width": 162,
+            "height": 19
+        },
+        {
+            "id": 42,
+            "content": "تلدت",
+            "column_min": 650,
+            "row_min": 1290,
+            "column_max": 676,
+            "row_max": 1298,
+            "width": 26,
+            "height": 8
+        },
+        {
+            "id": 43,
+            "content": "نتايج مؤرد نیازتان زمام",
+            "column_min": 691,
+            "row_min": 1284,
+            "column_max": 809,
+            "row_max": 1303,
+            "width": 118,
+            "height": 19
+        },
+        {
+            "id": 44,
+            "content": "مستریلیت کئیل",
+            "column_min": 809,
+            "row_min": 1287,
+            "column_max": 893,
+            "row_max": 1301,
+            "width": 84,
+            "height": 14
+        },
+        {
+            "id": 45,
+            "content": "تاریح مشخص",
+            "column_min": 891,
+            "row_min": 1284,
+            "column_max": 975,
+            "row_max": 1303,
+            "width": 84,
+            "height": 19
+        },
+        {
+            "id": 46,
+            "content": "حوردن الامتء",
+            "column_min": 1063,
+            "row_min": 1287,
+            "column_max": 1127,
+            "row_max": 1303,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 47,
+            "content": "راحتی حربد بیط از مستربلیط",
+            "column_min": 1143,
+            "row_min": 1287,
+            "column_max": 1301,
+            "row_max": 1303,
+            "width": 158,
+            "height": 16
+        },
+        {
+            "id": 48,
+            "content": "05ز مستربلیت زبر نظر سازمانعاى مريوطه فعاليت مىكئد ایلیکیشن اندروید مركز تؤسعه تجارت الکترونیک ايئترنتى دارى نماد اعتماد الكترونيك دو ستاره اپن وب سايت حرید ٦ذ5",
+            "column_min": 143,
+            "row_min": 1303,
+            "column_max": 1003,
+            "row_max": 1322,
+            "width": 860,
+            "height": 19
+        },
+        {
+            "id": 49,
+            "content": "المممتا",
+            "column_min": 1006,
+            "row_min": 1308,
+            "column_max": 1028,
+            "row_max": 1316,
+            "width": 22,
+            "height": 8
+        },
+        {
+            "id": 50,
+            "content": "یکجا امکان پذیر کرده بليط اتوبوس",
+            "column_min": 1031,
+            "row_min": 1305,
+            "column_max": 1205,
+            "row_max": 1321,
+            "width": 174,
+            "height": 16
+        },
+        {
+            "id": 51,
+            "content": "هواييماء   بلیط",
+            "column_min": 1247,
+            "row_min": 1305,
+            "column_max": 1317,
+            "row_max": 1321,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 52,
+            "content": "داحلی حود",
+            "column_min": 147,
+            "row_min": 1325,
+            "column_max": 203,
+            "row_max": 1341,
+            "width": 56,
+            "height": 16
+        },
+        {
+            "id": 53,
+            "content": "به راحتى مىتوانيد بليط هواييما",
+            "column_min": 245,
+            "row_min": 1325,
+            "column_max": 399,
+            "row_max": 1341,
+            "width": 154,
+            "height": 16
+        },
+        {
+            "id": 54,
+            "content": "زمان کمترین",
+            "column_min": 407,
+            "row_min": 1321,
+            "column_max": 469,
+            "row_max": 1342,
+            "width": 62,
+            "height": 21
+        },
+        {
+            "id": 55,
+            "content": "جسنجو بس",
+            "column_min": 483,
+            "row_min": 1325,
+            "column_max": 555,
+            "row_max": 1341,
+            "width": 72,
+            "height": 16
+        },
+        {
+            "id": 56,
+            "content": "ارء رتب",
+            "column_min": 558,
+            "row_min": 1328,
+            "column_max": 582,
+            "row_max": 1334,
+            "width": 24,
+            "height": 6
+        },
+        {
+            "id": 57,
+            "content": "سنؤىت قابل انجام",
+            "column_min": 585,
+            "row_min": 1323,
+            "column_max": 675,
+            "row_max": 1339,
+            "width": 90,
+            "height": 16
+        },
+        {
+            "id": 58,
+            "content": "اپن سامانه",
+            "column_min": 689,
+            "row_min": 1325,
+            "column_max": 743,
+            "row_max": 1341,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 59,
+            "content": "بسیاری ازموارد اتری دشوار به نصر میارلامد",
+            "column_min": 755,
+            "row_min": 1325,
+            "column_max": 955,
+            "row_max": 1341,
+            "width": 200,
+            "height": 16
+        },
+        {
+            "id": 60,
+            "content": "حرید بلیط مواپیما",
+            "column_min": 983,
+            "row_min": 1325,
+            "column_max": 1071,
+            "row_max": 1339,
+            "width": 88,
+            "height": 14
+        },
+        {
+            "id": 61,
+            "content": "دانعود ؟ قای  باشد",
+            "column_min": 1072,
+            "row_min": 1320,
+            "column_max": 1173,
+            "row_max": 1342,
+            "width": 101,
+            "height": 22
+        },
+        {
+            "id": 62,
+            "content": "عمره تنيه شدن",
+            "column_min": 1179,
+            "row_min": 1325,
+            "column_max": 1253,
+            "row_max": 1339,
+            "width": 74,
+            "height": 14
+        },
+        {
+            "id": 63,
+            "content": "برای",
+            "column_min": 1281,
+            "row_min": 1325,
+            "column_max": 1303,
+            "row_max": 1341,
+            "width": 22,
+            "height": 16
+        },
+        {
+            "id": 64,
+            "content": "الممت",
+            "column_min": 378,
+            "row_min": 1346,
+            "column_max": 400,
+            "row_max": 1354,
+            "width": 22,
+            "height": 8
+        },
+        {
+            "id": 65,
+            "content": "ملمبا",
+            "column_min": 404,
+            "row_min": 1348,
+            "column_max": 428,
+            "row_max": 1354,
+            "width": 24,
+            "height": 6
+        },
+        {
+            "id": 66,
+            "content": "ارزان ترین قیمت ها اتوبوس سیستمیء قطار",
+            "column_min": 431,
+            "row_min": 1343,
+            "column_max": 649,
+            "row_max": 1359,
+            "width": 218,
+            "height": 16
+        },
+        {
+            "id": 67,
+            "content": "رزرو بليط هوايیما چارتری چند کلیک, قعت احتی",
+            "column_min": 663,
+            "row_min": 1342,
+            "column_max": 914,
+            "row_max": 1359,
+            "width": 251,
+            "height": 17
+        },
+        {
+            "id": 68,
+            "content": "بدممت للمه .",
+            "column_min": 928,
+            "row_min": 1346,
+            "column_max": 976,
+            "row_max": 1354,
+            "width": 48,
+            "height": 8
+        },
+        {
+            "id": 69,
+            "content": "حریداری نمایید",
+            "column_min": 993,
+            "row_min": 1343,
+            "column_max": 1067,
+            "row_max": 1359,
+            "width": 74,
+            "height": 16
+        },
+        {
+            "id": 70,
+            "content": "سایر خدمات",
+            "column_min": 178,
+            "row_min": 1454,
+            "column_max": 262,
+            "row_max": 1478,
+            "width": 84,
+            "height": 24
+        },
+        {
+            "id": 71,
+            "content": "هواپیما خارجی",
+            "column_min": 359,
+            "row_min": 1452,
+            "column_max": 462,
+            "row_max": 1480,
+            "width": 103,
+            "height": 28
+        },
+        {
+            "id": 72,
+            "content": "هواپیما داخلی",
+            "column_min": 1034,
+            "row_min": 1452,
+            "column_max": 1132,
+            "row_max": 1480,
+            "width": 98,
+            "height": 28
+        },
+        {
+            "id": 73,
+            "content": "مستربلیط",
+            "column_min": 1244,
+            "row_min": 1451,
+            "column_max": 1316,
+            "row_max": 1479,
+            "width": 72,
+            "height": 28
+        },
+        {
+            "id": 74,
+            "content": "اجارن خوذرو",
+            "column_min": 201,
+            "row_min": 1495,
+            "column_max": 263,
+            "row_max": 1511,
+            "width": 62,
+            "height": 16
+        },
+        {
+            "id": 75,
+            "content": "بليط هواييما خارجى",
+            "column_min": 363,
+            "row_min": 1495,
+            "column_max": 461,
+            "row_max": 1511,
+            "width": 98,
+            "height": 16
+        },
+        {
+            "id": 76,
+            "content": "بليط اتوبوس تهران امفهان",
+            "column_min": 553,
+            "row_min": 1495,
+            "column_max": 687,
+            "row_max": 1511,
+            "width": 134,
+            "height": 16
+        },
+        {
+            "id": 77,
+            "content": "ملتمتىل",
+            "column_min": 796,
+            "row_min": 1498,
+            "column_max": 826,
+            "row_max": 1506,
+            "width": 30,
+            "height": 8
+        },
+        {
+            "id": 78,
+            "content": "تهران بلیط قطا",
+            "column_min": 827,
+            "row_min": 1495,
+            "column_max": 907,
+            "row_max": 1511,
+            "width": 80,
+            "height": 16
+        },
+        {
+            "id": 79,
+            "content": "بليط هواييما تهران مشهد",
+            "column_min": 1005,
+            "row_min": 1494,
+            "column_max": 1131,
+            "row_max": 1512,
+            "width": 126,
+            "height": 18
+        },
+        {
+            "id": 80,
+            "content": "خريد بليط هواپیها",
+            "column_min": 1222,
+            "row_min": 1494,
+            "column_max": 1313,
+            "row_max": 1512,
+            "width": 91,
+            "height": 18
+        },
+        {
+            "id": 81,
+            "content": "بلیط",
+            "column_min": 237,
+            "row_min": 1519,
+            "column_max": 261,
+            "row_max": 1533,
+            "width": 24,
+            "height": 14
+        },
+        {
+            "id": 82,
+            "content": "بليط هواييما دبى",
+            "column_min": 375,
+            "row_min": 1519,
+            "column_max": 461,
+            "row_max": 1535,
+            "width": 86,
+            "height": 16
+        },
+        {
+            "id": 83,
+            "content": "بليط اتوبوس تهران مسود",
+            "column_min": 560,
+            "row_min": 1517,
+            "column_max": 687,
+            "row_max": 1535,
+            "width": 127,
+            "height": 18
+        },
+        {
+            "id": 84,
+            "content": "تهران بذدرعباس بلیط فطا",
+            "column_min": 776,
+            "row_min": 1517,
+            "column_max": 907,
+            "row_max": 1535,
+            "width": 131,
+            "height": 18
+        },
+        {
+            "id": 85,
+            "content": "بليط هواپيما تهران کیش",
+            "column_min": 1007,
+            "row_min": 1518,
+            "column_max": 1131,
+            "row_max": 1536,
+            "width": 124,
+            "height": 18
+        },
+        {
+            "id": 86,
+            "content": "خريد بليط قطا",
+            "column_min": 1241,
+            "row_min": 1519,
+            "column_max": 1315,
+            "row_max": 1535,
+            "width": 74,
+            "height": 16
+        },
+        {
+            "id": 87,
+            "content": "بین  تهری دربى  ٢",
+            "column_min": 127,
+            "row_min": 1540,
+            "column_max": 260,
+            "row_max": 1559,
+            "width": 133,
+            "height": 19
+        },
+        {
+            "id": 88,
+            "content": "بليط هوايبما استاذبول",
+            "column_min": 353,
+            "row_min": 1543,
+            "column_max": 461,
+            "row_max": 1559,
+            "width": 108,
+            "height": 16
+        },
+        {
+            "id": 89,
+            "content": "بليط اتؤبوس تهران شيراز",
+            "column_min": 565,
+            "row_min": 1543,
+            "column_max": 687,
+            "row_max": 1559,
+            "width": 122,
+            "height": 16
+        },
+        {
+            "id": 90,
+            "content": "تهران تبربز بلیط قطا",
+            "column_min": 803,
+            "row_min": 1543,
+            "column_max": 907,
+            "row_max": 1559,
+            "width": 104,
+            "height": 16
+        },
+        {
+            "id": 91,
+            "content": "بليط هواييما تهران اصفهان",
+            "column_min": 999,
+            "row_min": 1542,
+            "column_max": 1131,
+            "row_max": 1560,
+            "width": 132,
+            "height": 18
+        },
+        {
+            "id": 92,
+            "content": "خريد بليط آتوبوس",
+            "column_min": 1223,
+            "row_min": 1543,
+            "column_max": 1315,
+            "row_max": 1559,
+            "width": 92,
+            "height": 16
+        },
+        {
+            "id": 93,
+            "content": "بليط هوايبما اذتاليا",
+            "column_min": 367,
+            "row_min": 1567,
+            "column_max": 461,
+            "row_max": 1583,
+            "width": 94,
+            "height": 16
+        },
+        {
+            "id": 94,
+            "content": "بليط اتوبوس تهران تبريز",
+            "column_min": 569,
+            "row_min": 1567,
+            "column_max": 687,
+            "row_max": 1583,
+            "width": 118,
+            "height": 16
+        },
+        {
+            "id": 95,
+            "content": "تهران لتديراز بلیط قطا",
+            "column_min": 799,
+            "row_min": 1567,
+            "column_max": 907,
+            "row_max": 1583,
+            "width": 108,
+            "height": 16
+        },
+        {
+            "id": 96,
+            "content": "بليط هواييما تهران نيراز",
+            "column_min": 1009,
+            "row_min": 1566,
+            "column_max": 1131,
+            "row_max": 1584,
+            "width": 122,
+            "height": 18
+        },
+        {
+            "id": 97,
+            "content": "معررات شرايط",
+            "column_min": 1235,
+            "row_min": 1567,
+            "column_max": 1315,
+            "row_max": 1583,
+            "width": 80,
+            "height": 16
+        },
+        {
+            "id": 98,
+            "content": "بليط هواييما بعداد",
+            "column_min": 367,
+            "row_min": 1591,
+            "column_max": 461,
+            "row_max": 1607,
+            "width": 94,
+            "height": 16
+        },
+        {
+            "id": 99,
+            "content": "بليط اتوبوس تهران اهواز",
+            "column_min": 567,
+            "row_min": 1591,
+            "column_max": 687,
+            "row_max": 1607,
+            "width": 120,
+            "height": 16
+        },
+        {
+            "id": 100,
+            "content": "تهران اهواز بليط فطا",
+            "column_min": 801,
+            "row_min": 1591,
+            "column_max": 907,
+            "row_max": 1607,
+            "width": 106,
+            "height": 16
+        },
+        {
+            "id": 101,
+            "content": "بليط ظواييما تهران اظواز",
+            "column_min": 1011,
+            "row_min": 1591,
+            "column_max": 1131,
+            "row_max": 1607,
+            "width": 120,
+            "height": 16
+        },
+        {
+            "id": 102,
+            "content": "وبلان م دد تربليط",
+            "column_min": 1235,
+            "row_min": 1591,
+            "column_max": 1315,
+            "row_max": 1607,
+            "width": 80,
+            "height": 16
+        },
+        {
+            "id": 103,
+            "content": "salamomrbilit com   :ايميل يشتيبانى",
+            "column_min": 827,
+            "row_min": 1733,
+            "column_max": 1055,
+            "row_max": 1753,
+            "width": 228,
+            "height": 20
+        },
+        {
+            "id": 104,
+            "content": "٠٢I-٦lI٦٩ooتلفن يشتيبانى ٢٤ ساعته: ٠",
+            "column_min": 1083,
+            "row_min": 1731,
+            "column_max": 1315,
+            "row_max": 1751,
+            "width": 232,
+            "height": 20
+        },
+        {
+            "id": 105,
+            "content": "راهكارهاى سازمانى",
+            "column_min": 532,
+            "row_min": 1750,
+            "column_max": 668,
+            "row_max": 1776,
+            "width": 136,
+            "height": 26
+        },
+        {
+            "id": 106,
+            "content": "رفاهيات پرسنل سازمانها خدمات اختصاصي مستربليط براى ماموريتهاى كارى",
+            "column_min": 219,
+            "row_min": 1790,
+            "column_max": 668,
+            "row_max": 1814,
+            "width": 449,
+            "height": 24
+        },
+        {
+            "id": 107,
+            "content": "بلیط سواری",
+            "column_min": 863,
+            "row_min": 1805,
+            "column_max": 931,
+            "row_max": 1825,
+            "width": 68,
+            "height": 20
+        },
+        {
+            "id": 108,
+            "content": "بليط اتوبوس",
+            "column_min": 941,
+            "row_min": 1804,
+            "column_max": 1020,
+            "row_max": 1830,
+            "width": 79,
+            "height": 26
+        },
+        {
+            "id": 109,
+            "content": "بلیط قطا سفر بستد",
+            "column_min": 1037,
+            "row_min": 1805,
+            "column_max": 1160,
+            "row_max": 1825,
+            "width": 123,
+            "height": 20
+        },
+        {
+            "id": 110,
+            "content": "رزرو هتل",
+            "column_min": 1173,
+            "row_min": 1809,
+            "column_max": 1229,
+            "row_max": 1827,
+            "width": 56,
+            "height": 18
+        },
+        {
+            "id": 111,
+            "content": "بلیط هواپیما",
+            "column_min": 1237,
+            "row_min": 1804,
+            "column_max": 1316,
+            "row_max": 1829,
+            "width": 79,
+            "height": 25
+        },
+        {
+            "id": 112,
+            "content": "فعال سازی پنل سازمانی",
+            "column_min": 524,
+            "row_min": 1835,
+            "column_max": 658,
+            "row_max": 1859,
+            "width": 134,
+            "height": 24
+        },
+        {
+            "id": 113,
+            "content": "كنسلى بليط پیگیری",
+            "column_min": 979,
+            "row_min": 1864,
+            "column_max": 1098,
+            "row_max": 1888,
+            "width": 119,
+            "height": 24
+        },
+        {
+            "id": 114,
+            "content": "لبخند بزن وسفركن !",
+            "column_min": 909,
+            "row_min": 1929,
+            "column_max": 1039,
+            "row_max": 1949,
+            "width": 130,
+            "height": 20
+        },
+        {
+            "id": 115,
+            "content": "پشتیبانی راهنماپی",
+            "column_min": 1197,
+            "row_min": 1931,
+            "column_max": 1323,
+            "row_max": 1951,
+            "width": 126,
+            "height": 20
+        },
+        {
+            "id": 116,
+            "content": "آسان براى برنامه ريزى سفرهايتان! تنها",
+            "column_min": 149,
+            "row_min": 1975,
+            "column_max": 366,
+            "row_max": 1996,
+            "width": 217,
+            "height": 21
+        },
+        {
+            "id": 117,
+            "content": "رزرو هتل است : راهى سريع",
+            "column_min": 375,
+            "row_min": 1979,
+            "column_max": 527,
+            "row_max": 1997,
+            "width": 152,
+            "height": 18
+        },
+        {
+            "id": 118,
+            "content": "هواپیما چارتری بلبط خريد بليط هواييماء بليط قطاره بليط اتوبوس  آنلاين مستربليط سامانه",
+            "column_min": 537,
+            "row_min": 1973,
+            "column_max": 1039,
+            "row_max": 1999,
+            "width": 502,
+            "height": 26
+        },
+        {
+            "id": 119,
+            "content": "راهکار سازمانی",
+            "column_min": 1087,
+            "row_min": 1977,
+            "column_max": 1171,
+            "row_max": 1995,
+            "width": 84,
+            "height": 18
+        },
+        {
+            "id": 120,
+            "content": "پرسشهاى متداول",
+            "column_min": 1213,
+            "row_min": 1977,
+            "column_max": 1323,
+            "row_max": 1997,
+            "width": 110,
+            "height": 20
+        },
+        {
+            "id": 121,
+            "content": "بى دغدغه آماده سفرخود باشيد",
+            "column_min": 247,
+            "row_min": 2005,
+            "column_max": 429,
+            "row_max": 2025,
+            "width": 182,
+            "height": 20
+        },
+        {
+            "id": 122,
+            "content": "چند كليك مى توائيد بليط خود را به هر مقصدى كه بخواهيد تهيه كردهء صورتحسابتان را",
+            "column_min": 551,
+            "row_min": 2005,
+            "column_max": 1039,
+            "row_max": 2025,
+            "width": 488,
+            "height": 20
+        },
+        {
+            "id": 123,
+            "content": "فرصت های",
+            "column_min": 1109,
+            "row_min": 2009,
+            "column_max": 1171,
+            "row_max": 2027,
+            "width": 62,
+            "height": 18
+        },
+        {
+            "id": 124,
+            "content": "شکایات پیشنهادها",
+            "column_min": 1207,
+            "row_min": 2006,
+            "column_max": 1324,
+            "row_max": 2030,
+            "width": 117,
+            "height": 24
+        },
+        {
+            "id": 125,
+            "content": "درباره ما",
+            "column_min": 1123,
+            "row_min": 2041,
+            "column_max": 1171,
+            "row_max": 2059,
+            "width": 48,
+            "height": 18
+        },
+        {
+            "id": 126,
+            "content": "مقررات سرایط",
+            "column_min": 1231,
+            "row_min": 2043,
+            "column_max": 1323,
+            "row_max": 2059,
+            "width": 92,
+            "height": 16
+        },
+        {
+            "id": 127,
+            "content": "مجله مستربلیط",
+            "column_min": 1230,
+            "row_min": 2072,
+            "column_max": 1323,
+            "row_max": 2093,
+            "width": 93,
+            "height": 21
+        },
+        {
+            "id": 128,
+            "content": "salam@mrbilit  com",
+            "column_min": 295,
+            "row_min": 2189,
+            "column_max": 423,
+            "row_max": 2207,
+            "width": 128,
+            "height": 18
+        },
+        {
+            "id": 129,
+            "content": "الل",
+            "column_min": 1042,
+            "row_min": 2194,
+            "column_max": 1064,
+            "row_max": 2202,
+            "width": 22,
+            "height": 8
+        },
+        {
+            "id": 130,
+            "content": "اصفهان مخفوظ کشت حقوق براى شركت عتيق تمافی",
+            "column_min": 1067,
+            "row_min": 2187,
+            "column_max": 1323,
+            "row_max": 2208,
+            "width": 256,
+            "height": 21
+        },
+        {
+            "id": 131,
+            "content": "قطار",
+            "column_min": 1028,
+            "row_min": 294,
+            "column_max": 1060,
+            "row_max": 315,
+            "width": 32,
+            "height": 21
+        },
+        {
+            "id": 132,
+            "content": "داخلی",
+            "column_min": 1213,
+            "row_min": 380,
+            "column_max": 1256,
+            "row_max": 406,
+            "width": 43,
+            "height": 26
+        },
+        {
+            "id": 133,
+            "content": "مرداد",
+            "column_min": 812,
+            "row_min": 446,
+            "column_max": 854,
+            "row_max": 470,
+            "width": 42,
+            "height": 24
+        },
+        {
+            "id": 134,
+            "content": "كامل",
+            "column_min": 1132,
+            "row_min": 721,
+            "column_max": 1174,
+            "row_max": 746,
+            "width": 42,
+            "height": 25
+        },
+        {
+            "id": 135,
+            "content": "کافی",
+            "column_min": 1034,
+            "row_min": 1282,
+            "column_max": 1064,
+            "row_max": 1303,
+            "width": 30,
+            "height": 21
+        },
+        {
+            "id": 136,
+            "content": "رسبا",
+            "column_min": 982,
+            "row_min": 1288,
+            "column_max": 1008,
+            "row_max": 1300,
+            "width": 26,
+            "height": 12
+        },
+        {
+            "id": 137,
+            "content": "قطار",
+            "column_min": 1218,
+            "row_min": 1301,
+            "column_max": 1247,
+            "row_max": 1320,
+            "width": 29,
+            "height": 19
+        },
+        {
+            "id": 138,
+            "content": "خارجی",
+            "column_min": 209,
+            "row_min": 1321,
+            "column_max": 246,
+            "row_max": 1343,
+            "width": 37,
+            "height": 22
+        },
+        {
+            "id": 139,
+            "content": "حدن",
+            "column_min": 1252,
+            "row_min": 1321,
+            "column_max": 1282,
+            "row_max": 1341,
+            "width": 30,
+            "height": 20
+        },
+        {
+            "id": 140,
+            "content": "قطار",
+            "column_min": 867,
+            "row_min": 1448,
+            "column_max": 909,
+            "row_max": 1476,
+            "width": 42,
+            "height": 28
+        },
+        {
+            "id": 141,
+            "content": "اتوبوس",
+            "column_min": 630,
+            "row_min": 1455,
+            "column_max": 688,
+            "row_max": 1479,
+            "width": 58,
+            "height": 24
+        },
+        {
+            "id": 142,
+            "content": " کشتی",
+            "column_min": 202,
+            "row_min": 1516,
+            "column_max": 237,
+            "row_max": 1535,
+            "width": 35,
+            "height": 19
+        },
+        {
+            "id": 143,
+            "content": "کذبد يرداخت آئلاين",
+            "column_min": 435,
+            "row_min": 2000,
+            "column_max": 553,
+            "row_max": 2026,
+            "width": 118,
+            "height": 26
+        },
+        {
+            "id": 144,
+            "content": "سفلی",
+            "column_min": 1069,
+            "row_min": 2004,
+            "column_max": 1110,
+            "row_max": 2028,
+            "width": 41,
+            "height": 24
+        }
+    ]
+}

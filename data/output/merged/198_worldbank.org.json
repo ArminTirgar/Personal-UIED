@@ -1,0 +1,137 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 23,
+            "width": 26,
+            "position": {
+                "column_min": 386,
+                "row_min": 63,
+                "column_max": 412,
+                "row_max": 86
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 11,
+            "width": 11,
+            "position": {
+                "column_min": 346,
+                "row_min": 158,
+                "column_max": 357,
+                "row_max": 169
+            }
+        },
+        {
+            "id": 2,
+            "class": "Text",
+            "height": 11,
+            "width": 70,
+            "position": {
+                "column_min": 365,
+                "row_min": 99,
+                "column_max": 435,
+                "row_max": 110
+            },
+            "text_content": "Redirect Notice"
+        },
+        {
+            "id": 3,
+            "class": "Text",
+            "height": 8,
+            "width": 154,
+            "position": {
+                "column_min": 323,
+                "row_min": 116,
+                "column_max": 477,
+                "row_max": 124
+            },
+            "text_content": "The link you have followed has requested to redirect you to"
+        },
+        {
+            "id": 4,
+            "class": "Text",
+            "height": 8,
+            "width": 180,
+            "position": {
+                "column_min": 310,
+                "row_min": 126,
+                "column_max": 490,
+                "row_max": 134
+            },
+            "text_content": "https  WW worldbank org en news series the development podcast"
+        },
+        {
+            "id": 5,
+            "class": "Text",
+            "height": 7,
+            "width": 134,
+            "position": {
+                "column_min": 332,
+                "row_min": 140,
+                "column_max": 466,
+                "row_max": 147
+            },
+            "text_content": "If you do not want to continue please close this tab"
+        },
+        {
+            "id": 6,
+            "class": "Text",
+            "height": 7,
+            "width": 32,
+            "position": {
+                "column_min": 361,
+                "row_min": 160,
+                "column_max": 393,
+                "row_max": 167
+            },
+            "text_content": "Proceed to"
+        },
+        {
+            "id": 7,
+            "class": "Text",
+            "height": 11,
+            "width": 62,
+            "position": {
+                "column_min": 392,
+                "row_min": 158,
+                "column_max": 454,
+                "row_max": 169
+            },
+            "text_content": "WWW Worldbankorg"
+        },
+        {
+            "id": 8,
+            "class": "Text",
+            "height": 8,
+            "width": 90,
+            "position": {
+                "column_min": 17,
+                "row_min": 427,
+                "column_max": 107,
+                "row_max": 435
+            },
+            "text_content": "Microsoft Defender Ior Cloud Apps"
+        },
+        {
+            "id": 9,
+            "class": "Text",
+            "height": 7,
+            "width": 40,
+            "position": {
+                "column_min": 118,
+                "row_min": 427,
+                "column_max": 158,
+                "row_max": 434
+            },
+            "text_content": "Terms Privacy"
+        }
+    ],
+    "img_shape": [
+        450,
+        800,
+        3
+    ]
+}

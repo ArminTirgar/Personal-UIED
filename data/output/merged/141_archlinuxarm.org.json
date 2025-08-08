@@ -1,0 +1,138 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 22,
+            "width": 68,
+            "position": {
+                "column_min": 164,
+                "row_min": 0,
+                "column_max": 232,
+                "row_max": 22
+            }
+        },
+        {
+            "id": 1,
+            "class": "Text",
+            "height": 12,
+            "width": 25,
+            "position": {
+                "column_min": 161,
+                "row_min": 29,
+                "column_max": 186,
+                "row_max": 41
+            },
+            "text_content": "Wiki"
+        },
+        {
+            "id": 2,
+            "class": "Text",
+            "height": 8,
+            "width": 374,
+            "position": {
+                "column_min": 161,
+                "row_min": 46,
+                "column_max": 535,
+                "row_max": 54
+            },
+            "text_content": "This is collection of knowledge for Arch Linux ARM For general Arch Linux related topics please see the excellent Arch Wiki."
+        },
+        {
+            "id": 3,
+            "class": "Text",
+            "height": 8,
+            "width": 35,
+            "position": {
+                "column_min": 162,
+                "row_min": 59,
+                "column_max": 197,
+                "row_max": 67
+            },
+            "text_content": "Categories "
+        },
+        {
+            "id": 4,
+            "class": "Text",
+            "height": 9,
+            "width": 194,
+            "position": {
+                "column_min": 178,
+                "row_min": 71,
+                "column_max": 372,
+                "row_max": 80
+            },
+            "text_content": "Developers Resources for building packages on Arch Linux ARM"
+        },
+        {
+            "id": 5,
+            "class": "Text",
+            "height": 8,
+            "width": 172,
+            "position": {
+                "column_min": 178,
+                "row_min": 80,
+                "column_max": 350,
+                "row_max": 88
+            },
+            "text_content": "Platforms Additiona information on supported platforms"
+        },
+        {
+            "id": 6,
+            "class": "Text",
+            "height": 8,
+            "width": 449,
+            "position": {
+                "column_min": 162,
+                "row_min": 92,
+                "column_max": 611,
+                "row_max": 100
+            },
+            "text_content": "To contribute to this wiki see the Contributing page Content is available under the GNU Free Documentation License 13 or later unless otherwise noted"
+        },
+        {
+            "id": 7,
+            "class": "Text",
+            "height": 6,
+            "width": 128,
+            "position": {
+                "column_min": 210,
+                "row_min": 123,
+                "column_max": 338,
+                "row_max": 129
+            },
+            "text_content": "The registered trademark Linux 2 is used pursuant to"
+        },
+        {
+            "id": 8,
+            "class": "Text",
+            "height": 6,
+            "width": 199,
+            "position": {
+                "column_min": 343,
+                "row_min": 123,
+                "column_max": 542,
+                "row_max": 129
+            },
+            "text_content": "sublicense Fromn LMI the exclusive licensee oF Linus Torvalds owner of the mark ٥n"
+        },
+        {
+            "id": 9,
+            "class": "Text",
+            "height": 6,
+            "width": 41,
+            "position": {
+                "column_min": 547,
+                "row_min": 123,
+                "column_max": 588,
+                "row_max": 129
+            },
+            "text_content": "world widد| ٤asi5 "
+        }
+    ],
+    "img_shape": [
+        450,
+        800,
+        3
+    ]
+}

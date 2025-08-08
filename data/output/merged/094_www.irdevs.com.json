@@ -1,0 +1,1041 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 9,
+            "width": 19,
+            "position": {
+                "column_min": 104,
+                "row_min": 19,
+                "column_max": 123,
+                "row_max": 28
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 7,
+            "width": 12,
+            "position": {
+                "column_min": 204,
+                "row_min": 20,
+                "column_max": 216,
+                "row_max": 27
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 10,
+            "width": 21,
+            "position": {
+                "column_min": 55,
+                "row_min": 26,
+                "column_max": 76,
+                "row_max": 36
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 9,
+            "width": 9,
+            "position": {
+                "column_min": 262,
+                "row_min": 60,
+                "column_max": 271,
+                "row_max": 69
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 6,
+            "width": 23,
+            "position": {
+                "column_min": 123,
+                "row_min": 62,
+                "column_max": 146,
+                "row_max": 68
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 21,
+            "width": 60,
+            "position": {
+                "column_min": 35,
+                "row_min": 94,
+                "column_max": 95,
+                "row_max": 115
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 6,
+            "width": 24,
+            "position": {
+                "column_min": 223,
+                "row_min": 110,
+                "column_max": 247,
+                "row_max": 116
+            }
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 6,
+            "width": 20,
+            "position": {
+                "column_min": 248,
+                "row_min": 110,
+                "column_max": 268,
+                "row_max": 116
+            }
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 9,
+            "width": 69,
+            "position": {
+                "column_min": 30,
+                "row_min": 127,
+                "column_max": 99,
+                "row_max": 136
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 56,
+            "width": 171,
+            "position": {
+                "column_min": 104,
+                "row_min": 127,
+                "column_max": 275,
+                "row_max": 183
+            }
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 112,
+            "width": 70,
+            "position": {
+                "column_min": 30,
+                "row_min": 140,
+                "column_max": 100,
+                "row_max": 252
+            }
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "height": 6,
+            "width": 16,
+            "position": {
+                "column_min": 123,
+                "row_min": 194,
+                "column_max": 139,
+                "row_max": 200
+            }
+        },
+        {
+            "id": 12,
+            "class": "Compo",
+            "height": 9,
+            "width": 9,
+            "position": {
+                "column_min": 262,
+                "row_min": 192,
+                "column_max": 271,
+                "row_max": 201
+            }
+        },
+        {
+            "id": 13,
+            "class": "Compo",
+            "height": 57,
+            "width": 169,
+            "position": {
+                "column_min": 107,
+                "row_min": 249,
+                "column_max": 276,
+                "row_max": 306
+            }
+        },
+        {
+            "id": 14,
+            "class": "Compo",
+            "height": 82,
+            "width": 70,
+            "position": {
+                "column_min": 30,
+                "row_min": 255,
+                "column_max": 100,
+                "row_max": 337
+            }
+        },
+        {
+            "id": 15,
+            "class": "Compo",
+            "height": 56,
+            "width": 171,
+            "position": {
+                "column_min": 104,
+                "row_min": 314,
+                "column_max": 275,
+                "row_max": 370
+            }
+        },
+        {
+            "id": 16,
+            "class": "Compo",
+            "height": 9,
+            "width": 9,
+            "position": {
+                "column_min": 262,
+                "row_min": 379,
+                "column_max": 271,
+                "row_max": 388
+            }
+        },
+        {
+            "id": 17,
+            "class": "Compo",
+            "height": 6,
+            "width": 19,
+            "position": {
+                "column_min": 252,
+                "row_min": 394,
+                "column_max": 271,
+                "row_max": 400
+            }
+        },
+        {
+            "id": 18,
+            "class": "Compo",
+            "height": 10,
+            "width": 50,
+            "position": {
+                "column_min": 47,
+                "row_min": 401,
+                "column_max": 97,
+                "row_max": 411
+            }
+        },
+        {
+            "id": 19,
+            "class": "Compo",
+            "height": 72,
+            "width": 172,
+            "position": {
+                "column_min": 104,
+                "row_min": 437,
+                "column_max": 276,
+                "row_max": 509
+            }
+        },
+        {
+            "id": 20,
+            "class": "Compo",
+            "height": 70,
+            "width": 171,
+            "position": {
+                "column_min": 104,
+                "row_min": 515,
+                "column_max": 275,
+                "row_max": 585
+            }
+        },
+        {
+            "id": 21,
+            "class": "Compo",
+            "height": 71,
+            "width": 171,
+            "position": {
+                "column_min": 104,
+                "row_min": 591,
+                "column_max": 275,
+                "row_max": 662
+            }
+        },
+        {
+            "id": 22,
+            "class": "Compo",
+            "height": 57,
+            "width": 169,
+            "position": {
+                "column_min": 104,
+                "row_min": 667,
+                "column_max": 273,
+                "row_max": 724
+            }
+        },
+        {
+            "id": 23,
+            "class": "Compo",
+            "height": 7,
+            "width": 13,
+            "position": {
+                "column_min": 217,
+                "row_min": 728,
+                "column_max": 230,
+                "row_max": 735
+            }
+        },
+        {
+            "id": 24,
+            "class": "Compo",
+            "height": 6,
+            "width": 16,
+            "position": {
+                "column_min": 199,
+                "row_min": 730,
+                "column_max": 215,
+                "row_max": 736
+            }
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 5,
+            "width": 25,
+            "position": {
+                "column_min": 183,
+                "row_min": 21,
+                "column_max": 208,
+                "row_max": 26
+            },
+            "text_content": "سوالات حل نشده"
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 223,
+                "row_min": 22,
+                "column_max": 236,
+                "row_max": 25
+            },
+            "text_content": "9رد تما"
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 6,
+            "width": 26,
+            "position": {
+                "column_min": 247,
+                "row_min": 20,
+                "column_max": 273,
+                "row_max": 26
+            },
+            "text_content": "م آخرين ارسالها"
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 6,
+            "width": 47,
+            "position": {
+                "column_min": 205,
+                "row_min": 38,
+                "column_max": 252,
+                "row_max": 44
+            },
+            "text_content": "گوی جدید . گفت ایجاد سوال"
+        },
+        {
+            "id": 29,
+            "class": "Text",
+            "height": 6,
+            "width": 54,
+            "position": {
+                "column_min": 39,
+                "row_min": 41,
+                "column_max": 93,
+                "row_max": 47
+            },
+            "text_content": "جامعه برنامه نويسان ايران"
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 8,
+            "width": 58,
+            "position": {
+                "column_min": 37,
+                "row_min": 48,
+                "column_max": 95,
+                "row_max": 56
+            },
+            "text_content": "تشکلی از 5,921 برنامه نویس"
+        },
+        {
+            "id": 31,
+            "class": "Text",
+            "height": 4,
+            "width": 10,
+            "position": {
+                "column_min": 48,
+                "row_min": 59,
+                "column_max": 58,
+                "row_max": 63
+            },
+            "text_content": "است"
+        },
+        {
+            "id": 32,
+            "class": "Text",
+            "height": 7,
+            "width": 26,
+            "position": {
+                "column_min": 58,
+                "row_min": 57,
+                "column_max": 84,
+                "row_max": 64
+            },
+            "text_content": "شگفت انگیزا"
+        },
+        {
+            "id": 33,
+            "class": "Text",
+            "height": 5,
+            "width": 34,
+            "position": {
+                "column_min": 227,
+                "row_min": 65,
+                "column_max": 261,
+                "row_max": 70
+            },
+            "text_content": "پیش ایجاد شده در 2",
+            "children": [
+                34
+            ]
+        },
+        {
+            "id": 34,
+            "class": "Text",
+            "height": 2,
+            "width": 5,
+            "position": {
+                "column_min": 235,
+                "row_min": 66,
+                "column_max": 240,
+                "row_max": 68
+            },
+            "text_content": "و٦",
+            "parent": 33
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 6,
+            "width": 82,
+            "position": {
+                "column_min": 172,
+                "row_min": 74,
+                "column_max": 254,
+                "row_max": 80
+            },
+            "text_content": "بهترین پلاگینهای ووکامرس که باید نصب کنید!"
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 5,
+            "width": 11,
+            "position": {
+                "column_min": 258,
+                "row_min": 75,
+                "column_max": 269,
+                "row_max": 80
+            },
+            "text_content": "آموزش"
+        },
+        {
+            "id": 37,
+            "class": "Text",
+            "height": 6,
+            "width": 54,
+            "position": {
+                "column_min": 111,
+                "row_min": 84,
+                "column_max": 165,
+                "row_max": 90
+            },
+            "text_content": "برای داشتن یک فروشگاه آنلاین حرفه ای"
+        },
+        {
+            "id": 38,
+            "class": "Text",
+            "height": 6,
+            "width": 97,
+            "position": {
+                "column_min": 175,
+                "row_min": 84,
+                "column_max": 272,
+                "row_max": 90
+            },
+            "text_content": "ووكامرس کافى اگراز فروشگاهساز ووکامرس استفاده میکنید . تنها  نصب"
+        },
+        {
+            "id": 39,
+            "class": "Text",
+            "height": 4,
+            "width": 52,
+            "position": {
+                "column_min": 114,
+                "row_min": 92,
+                "column_max": 166,
+                "row_max": 96
+            },
+            "text_content": "برايتان فراهم ربرى بهترو اتوماسبون"
+        },
+        {
+            "id": 40,
+            "class": "Text",
+            "height": 5,
+            "width": 104,
+            "position": {
+                "column_min": 168,
+                "row_min": 91,
+                "column_max": 272,
+                "row_max": 96
+            },
+            "text_content": "موفق , باید ازافزونه هابی استفاده کنیدکه /مکانات ضروری , بهینه سازی , تجربه `"
+        },
+        {
+            "id": 41,
+            "class": "Text",
+            "height": 6,
+            "width": 110,
+            "position": {
+                "column_min": 162,
+                "row_min": 98,
+                "column_max": 272,
+                "row_max": 104
+            },
+            "text_content": "آنها برای  نصب معرفی میکنیم مرس کنند . درادامه بهترین پلاگین های ووکا"
+        },
+        {
+            "id": 42,
+            "class": "Text",
+            "height": 7,
+            "width": 27,
+            "position": {
+                "column_min": 229,
+                "row_min": 206,
+                "column_max": 256,
+                "row_max": 213
+            },
+            "text_content": "مبانی کامپیوتر"
+        },
+        {
+            "id": 43,
+            "class": "Text",
+            "height": 4,
+            "width": 22,
+            "position": {
+                "column_min": 112,
+                "row_min": 217,
+                "column_max": 134,
+                "row_max": 221
+            },
+            "text_content": "عداد حتما منفی"
+        },
+        {
+            "id": 44,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 135,
+                "row_min": 217,
+                "column_max": 143,
+                "row_max": 219
+            },
+            "text_content": "رر ر''ا"
+        },
+        {
+            "id": 45,
+            "class": "Text",
+            "height": 4,
+            "width": 59,
+            "position": {
+                "column_min": 142,
+                "row_min": 217,
+                "column_max": 201,
+                "row_max": 221
+            },
+            "text_content": "بعد تشخيص دهد عدد وارد شده چند رفمی"
+        },
+        {
+            "id": 46,
+            "class": "Text",
+            "height": 4,
+            "width": 25,
+            "position": {
+                "column_min": 204,
+                "row_min": 217,
+                "column_max": 229,
+                "row_max": 221
+            },
+            "text_content": "ازکاربر دریافت کند"
+        },
+        {
+            "id": 47,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 248,
+                "row_min": 223,
+                "column_max": 254,
+                "row_max": 226
+            },
+            "text_content": "++c"
+        },
+        {
+            "id": 48,
+            "class": "Text",
+            "height": 5,
+            "width": 7,
+            "position": {
+                "column_min": 254,
+                "row_min": 223,
+                "column_max": 261,
+                "row_max": 228
+            },
+            "text_content": "زبان"
+        },
+        {
+            "id": 49,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 263,
+                "row_min": 223,
+                "column_max": 272,
+                "row_max": 226
+            },
+            "text_content": "راشد "
+        },
+        {
+            "id": 50,
+            "class": "Text",
+            "height": 5,
+            "width": 30,
+            "position": {
+                "column_min": 215,
+                "row_min": 235,
+                "column_max": 245,
+                "row_max": 240
+            },
+            "text_content": "0 پاسخ به اين سوال"
+        },
+        {
+            "id": 51,
+            "class": "Text",
+            "height": 5,
+            "width": 34,
+            "position": {
+                "column_min": 67,
+                "row_min": 344,
+                "column_max": 101,
+                "row_max": 349
+            },
+            "text_content": "ش آكهى هاى استخدام"
+        },
+        {
+            "id": 52,
+            "class": "Text",
+            "height": 4,
+            "width": 6,
+            "position": {
+                "column_min": 52,
+                "row_min": 356,
+                "column_max": 58,
+                "row_max": 360
+            },
+            "text_content": "پران"
+        },
+        {
+            "id": 53,
+            "class": "Text",
+            "height": 5,
+            "width": 18,
+            "position": {
+                "column_min": 70,
+                "row_min": 355,
+                "column_max": 88,
+                "row_max": 360
+            },
+            "text_content": "برنامه الجمن"
+        },
+        {
+            "id": 54,
+            "class": "Text",
+            "height": 5,
+            "width": 30,
+            "position": {
+                "column_min": 38,
+                "row_min": 364,
+                "column_max": 68,
+                "row_max": 369
+            },
+            "text_content": "پورتال داخلی سیستم"
+        },
+        {
+            "id": 55,
+            "class": "Text",
+            "height": 4,
+            "width": 22,
+            "position": {
+                "column_min": 67,
+                "row_min": 379,
+                "column_max": 89,
+                "row_max": 383
+            },
+            "text_content": "استخدام برنامه"
+        },
+        {
+            "id": 56,
+            "class": "Text",
+            "height": 4,
+            "width": 17,
+            "position": {
+                "column_min": 126,
+                "row_min": 382,
+                "column_max": 143,
+                "row_max": 386
+            },
+            "text_content": "Wordpress"
+        },
+        {
+            "id": 57,
+            "class": "Text",
+            "height": 5,
+            "width": 26,
+            "position": {
+                "column_min": 40,
+                "row_min": 392,
+                "column_max": 66,
+                "row_max": 397
+            },
+            "text_content": "PHP نويسى برنامه"
+        },
+        {
+            "id": 58,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 65,
+                "row_min": 394,
+                "column_max": 75,
+                "row_max": 397
+            },
+            "text_content": "مدرس"
+        },
+        {
+            "id": 59,
+            "class": "Text",
+            "height": 4,
+            "width": 11,
+            "position": {
+                "column_min": 77,
+                "row_min": 392,
+                "column_max": 88,
+                "row_max": 396
+            },
+            "text_content": "استخدا"
+        },
+        {
+            "id": 60,
+            "class": "Text",
+            "height": 7,
+            "width": 57,
+            "position": {
+                "column_min": 193,
+                "row_min": 392,
+                "column_max": 250,
+                "row_max": 399
+            },
+            "text_content": "های ورد پرس  قالب طراح حرفه ای"
+        },
+        {
+            "id": 61,
+            "class": "Text",
+            "height": 4,
+            "width": 24,
+            "position": {
+                "column_min": 32,
+                "row_min": 402,
+                "column_max": 56,
+                "row_max": 406
+            },
+            "text_content": "نویسى سى شارپ"
+        },
+        {
+            "id": 62,
+            "class": "Text",
+            "height": 5,
+            "width": 95,
+            "position": {
+                "column_min": 117,
+                "row_min": 403,
+                "column_max": 212,
+                "row_max": 408
+            },
+            "text_content": "ورد پرس هستم طوریکه طراح قادرباشد هرنوع ایده را درورد پرس پیاده"
+        },
+        {
+            "id": 63,
+            "class": "Text",
+            "height": 5,
+            "width": 23,
+            "position": {
+                "column_min": 226,
+                "row_min": 403,
+                "column_max": 249,
+                "row_max": 408
+            },
+            "text_content": "دنبال طراح حرفه"
+        },
+        {
+            "id": 64,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 125,
+                "row_min": 411,
+                "column_max": 133,
+                "row_max": 414
+            },
+            "text_content": "C55 9"
+        },
+        {
+            "id": 65,
+            "class": "Text",
+            "height": 6,
+            "width": 68,
+            "position": {
+                "column_min": 133,
+                "row_min": 410,
+                "column_max": 201,
+                "row_max": 416
+            },
+            "text_content": "htmlو php زبان برنامه نويسى مثل کاملا مسلط"
+        },
+        {
+            "id": 66,
+            "class": "Text",
+            "height": 6,
+            "width": 22,
+            "position": {
+                "column_min": 211,
+                "row_min": 410,
+                "column_max": 233,
+                "row_max": 416
+            },
+            "text_content": "طراح يك برنامه"
+        },
+        {
+            "id": 67,
+            "class": "Text",
+            "height": 6,
+            "width": 20,
+            "position": {
+                "column_min": 237,
+                "row_min": 410,
+                "column_max": 257,
+                "row_max": 416
+            },
+            "text_content": "البته باید گفت"
+        },
+        {
+            "id": 68,
+            "class": "Text",
+            "height": 4,
+            "width": 15,
+            "position": {
+                "column_min": 257,
+                "row_min": 410,
+                "column_max": 272,
+                "row_max": 414
+            },
+            "text_content": "سازى کند."
+        },
+        {
+            "id": 69,
+            "class": "Text",
+            "height": 6,
+            "width": 21,
+            "position": {
+                "column_min": 219,
+                "row_min": 422,
+                "column_max": 240,
+                "row_max": 428
+            },
+            "text_content": "ارسال پیشنهاد"
+        },
+        {
+            "id": 70,
+            "class": "Text",
+            "height": 3,
+            "width": 36,
+            "position": {
+                "column_min": 39,
+                "row_min": 430,
+                "column_max": 75,
+                "row_max": 433
+            },
+            "text_content": "React Native رنامه نويس"
+        },
+        {
+            "id": 71,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 77,
+                "row_min": 430,
+                "column_max": 87,
+                "row_max": 433
+            },
+            "text_content": "سدتخدا"
+        },
+        {
+            "id": 72,
+            "class": "Text",
+            "height": 4,
+            "width": 9,
+            "position": {
+                "column_min": 91,
+                "row_min": 435,
+                "column_max": 100,
+                "row_max": 439
+            },
+            "text_content": "تهران"
+        },
+        {
+            "id": 73,
+            "class": "Text",
+            "height": 5,
+            "width": 35,
+            "position": {
+                "column_min": 41,
+                "row_min": 443,
+                "column_max": 76,
+                "row_max": 448
+            },
+            "text_content": "همکاری برنامه نویس بک"
+        },
+        {
+            "id": 74,
+            "class": "Text",
+            "height": 4,
+            "width": 9,
+            "position": {
+                "column_min": 80,
+                "row_min": 444,
+                "column_max": 89,
+                "row_max": 448
+            },
+            "text_content": "دعوت"
+        },
+        {
+            "id": 75,
+            "class": "Text",
+            "height": 4,
+            "width": 30,
+            "position": {
+                "column_min": 36,
+                "row_min": 453,
+                "column_max": 66,
+                "row_max": 457
+            },
+            "text_content": "[ Django نويس پايتون"
+        },
+        {
+            "id": 76,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 77,
+                "row_min": 453,
+                "column_max": 87,
+                "row_max": 456
+            },
+            "text_content": "سدتخدا"
+        },
+        {
+            "id": 77,
+            "class": "Text",
+            "height": 5,
+            "width": 42,
+            "position": {
+                "column_min": 33,
+                "row_min": 461,
+                "column_max": 75,
+                "row_max": 466
+            },
+            "text_content": "برنامه نویس در شرکت رهپویان"
+        },
+        {
+            "id": 78,
+            "class": "Text",
+            "height": 4,
+            "width": 9,
+            "position": {
+                "column_min": 214,
+                "row_min": 403,
+                "column_max": 223,
+                "row_max": 407
+            },
+            "text_content": "قالب "
+        },
+        {
+            "id": 79,
+            "class": "Text",
+            "height": 4,
+            "width": 8,
+            "position": {
+                "column_min": 203,
+                "row_min": 411,
+                "column_max": 211,
+                "row_max": 415
+            },
+            "text_content": "نويس"
+        },
+        {
+            "id": 80,
+            "class": "Text",
+            "height": 5,
+            "width": 9,
+            "position": {
+                "column_min": 66,
+                "row_min": 452,
+                "column_max": 75,
+                "row_max": 457
+            },
+            "text_content": "برنامه"
+        }
+    ],
+    "img_shape": [
+        800,
+        308,
+        3
+    ]
+}

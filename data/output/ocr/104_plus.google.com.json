@@ -1,0 +1,139 @@
+{
+    "img_shape": [
+        1080,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Google",
+            "column_min": 919,
+            "row_min": 333,
+            "column_max": 1000,
+            "row_max": 362,
+            "width": 81,
+            "height": 29
+        },
+        {
+            "id": 1,
+            "content": "in Sign ",
+            "column_min": 917,
+            "row_min": 374,
+            "column_max": 998,
+            "row_max": 415,
+            "width": 81,
+            "height": 41
+        },
+        {
+            "id": 2,
+            "content": "Use your Google Account",
+            "column_min": 866,
+            "row_min": 418,
+            "column_max": 1054,
+            "row_max": 442,
+            "width": 188,
+            "height": 24
+        },
+        {
+            "id": 3,
+            "content": "EI٤١/ ٥h٥٨٤",
+            "column_min": 789,
+            "row_min": 469,
+            "column_max": 873,
+            "row_max": 483,
+            "width": 84,
+            "height": 14
+        },
+        {
+            "id": 4,
+            "content": "Forgot email?",
+            "column_min": 775,
+            "row_min": 543,
+            "column_max": 869,
+            "row_max": 559,
+            "width": 94,
+            "height": 16
+        },
+        {
+            "id": 5,
+            "content": "Not your computer ? Use Guest Inode to signi ini privately",
+            "column_min": 775,
+            "row_min": 605,
+            "column_max": 1121,
+            "row_max": 624,
+            "width": 346,
+            "height": 19
+        },
+        {
+            "id": 6,
+            "content": "Lear٥ IOr٤",
+            "column_min": 775,
+            "row_min": 627,
+            "column_max": 853,
+            "row_max": 641,
+            "width": 78,
+            "height": 14
+        },
+        {
+            "id": 7,
+            "content": "Create account",
+            "column_min": 775,
+            "row_min": 689,
+            "column_max": 883,
+            "row_max": 703,
+            "width": 108,
+            "height": 14
+        },
+        {
+            "id": 8,
+            "content": "Next",
+            "column_min": 1087,
+            "row_min": 689,
+            "column_max": 1123,
+            "row_max": 703,
+            "width": 36,
+            "height": 14
+        },
+        {
+            "id": 9,
+            "content": "English (United Statesi",
+            "column_min": 735,
+            "row_min": 814,
+            "column_max": 861,
+            "row_max": 831,
+            "width": 126,
+            "height": 17
+        },
+        {
+            "id": 10,
+            "content": "Privacy",
+            "column_min": 1078,
+            "row_min": 814,
+            "column_max": 1123,
+            "row_max": 831,
+            "width": 45,
+            "height": 17
+        },
+        {
+            "id": 11,
+            "content": "| EFIS",
+            "column_min": 1151,
+            "row_min": 815,
+            "column_max": 1187,
+            "row_max": 829,
+            "width": 36,
+            "height": 14
+        },
+        {
+            "id": 12,
+            "content": "٤١٥ ٧",
+            "column_min": 1019,
+            "row_min": 813,
+            "column_max": 1051,
+            "row_max": 830,
+            "width": 32,
+            "height": 17
+        }
+    ]
+}

@@ -1,0 +1,699 @@
+{
+    "img_shape": [
+        1769,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Hiya Jelly is a semi weekly work together, and you re invited!",
+            "column_min": 951,
+            "row_min": 109,
+            "column_max": 1865,
+            "row_max": 221,
+            "width": 914,
+            "height": 112
+        },
+        {
+            "id": 1,
+            "content": "As seen ٧ ٨٨٠٠٠eع",
+            "column_min": 591,
+            "row_min": 329,
+            "column_max": 723,
+            "row_max": 345,
+            "width": 132,
+            "height": 16
+        },
+        {
+            "id": 2,
+            "content": "NPRs Ialk of the Nation NY Post CNN NPRs Moring Edition Cuent I PRs Marketplace and NBC's Today",
+            "column_min": 729,
+            "row_min": 323,
+            "column_max": 1510,
+            "row_max": 348,
+            "width": 781,
+            "height": 25
+        },
+        {
+            "id": 3,
+            "content": "5٨10w!",
+            "column_min": 591,
+            "row_min": 345,
+            "column_max": 637,
+            "row_max": 359,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 4,
+            "content": "Find Jelly in.",
+            "column_min": 240,
+            "row_min": 354,
+            "column_max": 370,
+            "row_max": 378,
+            "width": 130,
+            "height": 24
+        },
+        {
+            "id": 5,
+            "content": "Over 1o0 cities around the world",
+            "column_min": 185,
+            "row_min": 391,
+            "column_max": 437,
+            "row_max": 409,
+            "width": 252,
+            "height": 18
+        },
+        {
+            "id": 6,
+            "content": "What is Jelly?",
+            "column_min": 586,
+            "row_min": 382,
+            "column_max": 742,
+            "row_max": 412,
+            "width": 156,
+            "height": 30
+        },
+        {
+            "id": 7,
+            "content": "For the full list  visit our wiki:",
+            "column_min": 211,
+            "row_min": 413,
+            "column_max": 413,
+            "row_max": 429,
+            "width": 202,
+            "height": 16
+        },
+        {
+            "id": 8,
+            "content": "Jelly is casual working event It's taken place in over hundred cities where people have come together tin",
+            "column_min": 591,
+            "row_min": 421,
+            "column_max": 1365,
+            "row_max": 441,
+            "width": 774,
+            "height": 20
+        },
+        {
+            "id": 9,
+            "content": "person's home",
+            "column_min": 1379,
+            "row_min": 425,
+            "column_max": 1487,
+            "row_max": 441,
+            "width": 108,
+            "height": 16
+        },
+        {
+            "id": 10,
+            "content": "wiki",
+            "column_min": 229,
+            "row_min": 435,
+            "column_max": 263,
+            "row_max": 451,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 11,
+            "content": "workatjelly com",
+            "column_min": 263,
+            "row_min": 430,
+            "column_max": 394,
+            "row_max": 455,
+            "width": 131,
+            "height": 25
+        },
+        {
+            "id": 12,
+            "content": "coffee shop",
+            "column_min": 595,
+            "row_min": 443,
+            "column_max": 681,
+            "row_max": 461,
+            "width": 86,
+            "height": 18
+        },
+        {
+            "id": 13,
+            "content": "٥٢ a٨",
+            "column_min": 685,
+            "row_min": 447,
+            "column_max": 725,
+            "row_max": 461,
+            "width": 40,
+            "height": 14
+        },
+        {
+            "id": 14,
+            "content": "officel to work for the day Ive provide chairs and sofas, wireless internet and interesting people to talk to",
+            "column_min": 725,
+            "row_min": 441,
+            "column_max": 1475,
+            "row_max": 463,
+            "width": 750,
+            "height": 22
+        },
+        {
+            "id": 15,
+            "content": "collaborate with and bounce ideas off of",
+            "column_min": 595,
+            "row_min": 463,
+            "column_max": 889,
+            "row_max": 483,
+            "width": 294,
+            "height": 20
+        },
+        {
+            "id": 16,
+            "content": "Start your own!",
+            "column_min": 247,
+            "row_min": 477,
+            "column_max": 375,
+            "row_max": 495,
+            "width": 128,
+            "height": 18
+        },
+        {
+            "id": 17,
+            "content": "Check out How to Start Jelly",
+            "column_min": 221,
+            "row_min": 497,
+            "column_max": 405,
+            "row_max": 515,
+            "width": 184,
+            "height": 18
+        },
+        {
+            "id": 18,
+            "content": "You bring laptop for whatever you need to get your work done) and friendly disposition",
+            "column_min": 593,
+            "row_min": 499,
+            "column_max": 1235,
+            "row_max": 519,
+            "width": 642,
+            "height": 20
+        },
+        {
+            "id": 19,
+            "content": "join the Jelly Organizers G٢0UP",
+            "column_min": 223,
+            "row_min": 517,
+            "column_max": 410,
+            "row_max": 535,
+            "width": 187,
+            "height": 18
+        },
+        {
+            "id": 20,
+            "content": "Match this Lideo aboutlelly or read about it in Mied",
+            "column_min": 592,
+            "row_min": 534,
+            "column_max": 975,
+            "row_max": 554,
+            "width": 383,
+            "height": 20
+        },
+        {
+            "id": 21,
+            "content": "WHAT IS IT?",
+            "column_min": 259,
+            "row_min": 571,
+            "column_max": 357,
+            "row_max": 589,
+            "width": 98,
+            "height": 18
+        },
+        {
+            "id": 22,
+            "content": "Why do you do this?",
+            "column_min": 584,
+            "row_min": 570,
+            "column_max": 812,
+            "row_max": 602,
+            "width": 228,
+            "height": 32
+        },
+        {
+            "id": 23,
+            "content": "Watch this video",
+            "column_min": 249,
+            "row_min": 591,
+            "column_max": 367,
+            "row_max": 611,
+            "width": 118,
+            "height": 20
+        },
+        {
+            "id": 24,
+            "content": "to see what Jelly is like ",
+            "column_min": 225,
+            "row_min": 609,
+            "column_max": 387,
+            "row_max": 627,
+            "width": 162,
+            "height": 18
+        },
+        {
+            "id": 25,
+            "content": "Jelly started in NYC in February of 2OO6 when roommates Amit and Luke realized that they loved working from home but they",
+            "column_min": 591,
+            "row_min": 613,
+            "column_max": 1485,
+            "row_max": 633,
+            "width": 894,
+            "height": 20
+        },
+        {
+            "id": 26,
+            "content": "missed the creative brainstorming  sharing and camaraderie of a traditional office  ;Office politics",
+            "column_min": 595,
+            "row_min": 633,
+            "column_max": 1293,
+            "row_max": 653,
+            "width": 698,
+            "height": 20
+        },
+        {
+            "id": 27,
+            "content": "n٥t 50 IUc٨)",
+            "column_min": 1299,
+            "row_min": 637,
+            "column_max": 1397,
+            "row_max": 651,
+            "width": 98,
+            "height": 14
+        },
+        {
+            "id": 28,
+            "content": "So they started inviting friends to come work from their home one day week They soon found that working in close proximity to",
+            "column_min": 595,
+            "row_min": 668,
+            "column_max": 1513,
+            "row_max": 690,
+            "width": 918,
+            "height": 22
+        },
+        {
+            "id": 29,
+            "content": "JELLY UPDATES",
+            "column_min": 245,
+            "row_min": 679,
+            "column_max": 369,
+            "row_max": 697,
+            "width": 124,
+            "height": 18
+        },
+        {
+            "id": 30,
+            "content": "٥٨٥ ٨٤١",
+            "column_min": 595,
+            "row_min": 693,
+            "column_max": 657,
+            "row_max": 707,
+            "width": 62,
+            "height": 14
+        },
+        {
+            "id": 31,
+            "content": "interesting people every couple weeks resulted in new ideas and interesting conversations",
+            "column_min": 658,
+            "row_min": 689,
+            "column_max": 1303,
+            "row_max": 709,
+            "width": 645,
+            "height": 20
+        },
+        {
+            "id": 32,
+            "content": "VoLr MAME here",
+            "column_min": 251,
+            "row_min": 711,
+            "column_max": 333,
+            "row_max": 723,
+            "width": 82,
+            "height": 12
+        },
+        {
+            "id": 33,
+            "content": "Emboldened by their early success, they made it a more regular thing Jelly was born",
+            "column_min": 594,
+            "row_min": 722,
+            "column_max": 1198,
+            "row_max": 747,
+            "width": 604,
+            "height": 25
+        },
+        {
+            "id": 34,
+            "content": "٧٢ ٧٥",
+            "column_min": 252,
+            "row_min": 742,
+            "column_max": 276,
+            "row_max": 750,
+            "width": 24,
+            "height": 8
+        },
+        {
+            "id": 35,
+            "content": "٤٢٤ ٦ ٤١ ٤٢٦",
+            "column_min": 280,
+            "row_min": 740,
+            "column_max": 332,
+            "row_max": 748,
+            "width": 52,
+            "height": 8
+        },
+        {
+            "id": 36,
+            "content": "Subscribe",
+            "column_min": 281,
+            "row_min": 767,
+            "column_max": 333,
+            "row_max": 779,
+            "width": 52,
+            "height": 12
+        },
+        {
+            "id": 37,
+            "content": "Who can come to Jelly?",
+            "column_min": 586,
+            "row_min": 764,
+            "column_max": 850,
+            "row_max": 794,
+            "width": 264,
+            "height": 30
+        },
+        {
+            "id": 38,
+            "content": "Sign up for occasional updates",
+            "column_min": 195,
+            "row_min": 791,
+            "column_max": 417,
+            "row_max": 809,
+            "width": 222,
+            "height": 18
+        },
+        {
+            "id": 39,
+            "content": "IAbout new Jellys and such. )",
+            "column_min": 207,
+            "row_min": 807,
+            "column_max": 407,
+            "row_max": 825,
+            "width": 200,
+            "height": 18
+        },
+        {
+            "id": 40,
+            "content": "Anyone!",
+            "column_min": 595,
+            "row_min": 807,
+            "column_max": 657,
+            "row_max": 823,
+            "width": 62,
+            "height": 16
+        },
+        {
+            "id": 41,
+            "content": "We see lot of designers  developers and internet types  but we\"ve also had musicians  cooks, sound designers  tea sommeliers ",
+            "column_min": 595,
+            "row_min": 839,
+            "column_max": 1505,
+            "row_max": 860,
+            "width": 910,
+            "height": 21
+        },
+        {
+            "id": 42,
+            "content": "product designers, photographers,",
+            "column_min": 593,
+            "row_min": 858,
+            "column_max": 840,
+            "row_max": 882,
+            "width": 247,
+            "height": 24
+        },
+        {
+            "id": 43,
+            "content": "WrIters  a٨٥ Io٢٤",
+            "column_min": 843,
+            "row_min": 863,
+            "column_max": 971,
+            "row_max": 877,
+            "width": 128,
+            "height": 14
+        },
+        {
+            "id": 44,
+            "content": "RECENTLY,",
+            "column_min": 258,
+            "row_min": 873,
+            "column_max": 351,
+            "row_max": 893,
+            "width": 93,
+            "height": 20
+        },
+        {
+            "id": 45,
+            "content": "NPRs Ialk of the Nation",
+            "column_min": 221,
+            "row_min": 895,
+            "column_max": 393,
+            "row_max": 913,
+            "width": 172,
+            "height": 18
+        },
+        {
+            "id": 46,
+            "content": "Some of us are entrepreneurs or freelancers Others work in an office most of the time  but work at Jelly for fresh ideas and a",
+            "column_min": 595,
+            "row_min": 895,
+            "column_max": 1479,
+            "row_max": 916,
+            "width": 884,
+            "height": 21
+        },
+        {
+            "id": 47,
+            "content": "COSICO Connection PCPlI NPRs Marketplace !",
+            "column_min": 235,
+            "row_min": 911,
+            "column_max": 377,
+            "row_max": 963,
+            "width": 142,
+            "height": 52
+        },
+        {
+            "id": 48,
+            "content": "change of pace",
+            "column_min": 595,
+            "row_min": 917,
+            "column_max": 707,
+            "row_max": 935,
+            "width": 112,
+            "height": 18
+        },
+        {
+            "id": 49,
+            "content": "No matter what you do or what you create  youre welcome to come to Jelly and share your talent and learn from others",
+            "column_min": 595,
+            "row_min": 951,
+            "column_max": 1445,
+            "row_max": 971,
+            "width": 850,
+            "height": 20
+        },
+        {
+            "id": 50,
+            "content": "elly on Cuent Lر لelly on Cر Jelly onletset EpicFu Jelly on Clark Houards Radio Shou Jelly on NBCs Today Show ng Editionنrع elly On NPRر Jelly in Philadelphia Inguirer ellyin Brooklyn Basedر elly in PSEKر",
+            "column_min": 177,
+            "row_min": 961,
+            "column_max": 435,
+            "row_max": 1107,
+            "width": 258,
+            "height": 146
+        },
+        {
+            "id": 51,
+            "content": "When is the next one?",
+            "column_min": 586,
+            "row_min": 990,
+            "column_max": 836,
+            "row_max": 1014,
+            "width": 250,
+            "height": 24
+        },
+        {
+            "id": 52,
+            "content": "depends! Check out the left side of this page to find more information about Jelly in",
+            "column_min": 606,
+            "row_min": 1028,
+            "column_max": 1199,
+            "row_max": 1050,
+            "width": 593,
+            "height": 22
+        },
+        {
+            "id": 53,
+            "content": "city near you There are رellies starting LP",
+            "column_min": 1213,
+            "row_min": 1031,
+            "column_max": 1511,
+            "row_max": 1049,
+            "width": 298,
+            "height": 18
+        },
+        {
+            "id": 54,
+            "content": "eeruhere Start your own or help out!",
+            "column_min": 594,
+            "row_min": 1052,
+            "column_max": 879,
+            "row_max": 1071,
+            "width": 285,
+            "height": 19
+        },
+        {
+            "id": 55,
+            "content": "Can I start a Jelly?",
+            "column_min": 584,
+            "row_min": 1090,
+            "column_max": 796,
+            "row_max": 1118,
+            "width": 212,
+            "height": 28
+        },
+        {
+            "id": 56,
+            "content": "elly in iedر",
+            "column_min": 259,
+            "row_min": 1105,
+            "column_max": 355,
+            "row_max": 1121,
+            "width": 96,
+            "height": 16
+        },
+        {
+            "id": 57,
+            "content": "elly on Buzzfeedر",
+            "column_min": 245,
+            "row_min": 1121,
+            "column_max": 369,
+            "row_max": 1137,
+            "width": 124,
+            "height": 16
+        },
+        {
+            "id": 58,
+            "content": "elly in the N Postر",
+            "column_min": 237,
+            "row_min": 1135,
+            "column_max": 375,
+            "row_max": 1155,
+            "width": 138,
+            "height": 20
+        },
+        {
+            "id": 59,
+            "content": "Hells yeah! Email helloeuorkatiellycom and we Il help you get started.",
+            "column_min": 595,
+            "row_min": 1130,
+            "column_max": 1101,
+            "row_max": 1149,
+            "width": 506,
+            "height": 19
+        },
+        {
+            "id": 60,
+            "content": "Can you show me what Jelly is?",
+            "column_min": 584,
+            "row_min": 1168,
+            "column_max": 938,
+            "row_max": 1200,
+            "width": 354,
+            "height": 32
+        },
+        {
+            "id": 61,
+            "content": "Ok Push play",
+            "column_min": 595,
+            "row_min": 1209,
+            "column_max": 693,
+            "row_max": 1229,
+            "width": 98,
+            "height": 20
+        },
+        {
+            "id": 62,
+            "content": "Couldn t load plugin ",
+            "column_min": 761,
+            "row_min": 1423,
+            "column_max": 915,
+            "row_max": 1441,
+            "width": 154,
+            "height": 18
+        },
+        {
+            "id": 63,
+            "content": "Other projects: Photcigio! House 2 @ Bacamp YC and LARIer",
+            "column_min": 735,
+            "row_min": 1665,
+            "column_max": 1197,
+            "row_max": 1685,
+            "width": 462,
+            "height": 20
+        },
+        {
+            "id": 64,
+            "content": "Me like: Ganas Coworking",
+            "column_min": 869,
+            "row_min": 1701,
+            "column_max": 1061,
+            "row_max": 1719,
+            "width": 192,
+            "height": 18
+        },
+        {
+            "id": 65,
+            "content": "The lovely Jelly logo",
+            "column_min": 723,
+            "row_min": 1745,
+            "column_max": 847,
+            "row_max": 1761,
+            "width": 124,
+            "height": 16
+        },
+        {
+            "id": 66,
+            "content": "٤ة ٦",
+            "column_min": 850,
+            "row_min": 1748,
+            "column_max": 872,
+            "row_max": 1756,
+            "width": 22,
+            "height": 8
+        },
+        {
+            "id": 67,
+            "content": "made by Brian Massey This welsite was built by Amit",
+            "column_min": 877,
+            "row_min": 1745,
+            "column_max": 1203,
+            "row_max": 1761,
+            "width": 326,
+            "height": 16
+        },
+        {
+            "id": 68,
+            "content": "٥٥٥٥٢",
+            "column_min": 104,
+            "row_min": 66,
+            "column_max": 412,
+            "row_max": 241,
+            "width": 308,
+            "height": 175
+        }
+    ]
+}

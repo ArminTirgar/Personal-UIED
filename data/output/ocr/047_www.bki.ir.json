@@ -1,0 +1,829 @@
+{
+    "img_shape": [
+        1746,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "تنظيمات كم بينايان",
+            "column_min": 89,
+            "row_min": 13,
+            "column_max": 199,
+            "row_max": 33,
+            "width": 110,
+            "height": 20
+        },
+        {
+            "id": 1,
+            "content": "اینترنت بانک",
+            "column_min": 239,
+            "row_min": 11,
+            "column_max": 315,
+            "row_max": 31,
+            "width": 76,
+            "height": 20
+        },
+        {
+            "id": 2,
+            "content": "اپلیكیشن باران",
+            "column_min": 347,
+            "row_min": 11,
+            "column_max": 435,
+            "row_max": 31,
+            "width": 88,
+            "height": 20
+        },
+        {
+            "id": 3,
+            "content": "٤ ٧ ٤٥N ١Fينجشنبه ٠٩ مرداد ٠٤",
+            "column_min": 103,
+            "row_min": 87,
+            "column_max": 285,
+            "row_max": 107,
+            "width": 182,
+            "height": 20
+        },
+        {
+            "id": 4,
+            "content": "ویژه",
+            "column_min": 539,
+            "row_min": 89,
+            "column_max": 571,
+            "row_max": 109,
+            "width": 32,
+            "height": 20
+        },
+        {
+            "id": 5,
+            "content": "ارتباط با ما",
+            "column_min": 603,
+            "row_min": 87,
+            "column_max": 675,
+            "row_max": 107,
+            "width": 72,
+            "height": 20
+        },
+        {
+            "id": 6,
+            "content": "با ما",
+            "column_min": 707,
+            "row_min": 89,
+            "column_max": 737,
+            "row_max": 107,
+            "width": 30,
+            "height": 18
+        },
+        {
+            "id": 7,
+            "content": "شعب",
+            "column_min": 817,
+            "row_min": 87,
+            "column_max": 855,
+            "row_max": 105,
+            "width": 38,
+            "height": 18
+        },
+        {
+            "id": 8,
+            "content": "محصولات",
+            "column_min": 889,
+            "row_min": 89,
+            "column_max": 955,
+            "row_max": 109,
+            "width": 66,
+            "height": 20
+        },
+        {
+            "id": 9,
+            "content": "خدمات",
+            "column_min": 969,
+            "row_min": 89,
+            "column_max": 1017,
+            "row_max": 105,
+            "width": 48,
+            "height": 16
+        },
+        {
+            "id": 10,
+            "content": "صفحه اصلى",
+            "column_min": 1051,
+            "row_min": 89,
+            "column_max": 1131,
+            "row_max": 109,
+            "width": 80,
+            "height": 20
+        },
+        {
+            "id": 11,
+            "content": "حساب غیر حضوری افتتاح",
+            "column_min": 1283,
+            "row_min": 235,
+            "column_max": 1430,
+            "row_max": 258,
+            "width": 147,
+            "height": 23
+        },
+        {
+            "id": 12,
+            "content": "پیشخوان مجازی",
+            "column_min": 1309,
+            "row_min": 303,
+            "column_max": 1405,
+            "row_max": 321,
+            "width": 96,
+            "height": 18
+        },
+        {
+            "id": 13,
+            "content": "تسهيلات غيرحضورى ) آسان (",
+            "column_min": 1277,
+            "row_min": 367,
+            "column_max": 1437,
+            "row_max": 387,
+            "width": 160,
+            "height": 20
+        },
+        {
+            "id": 14,
+            "content": "زمسینی سرسبز آبی پاک",
+            "column_min": 640,
+            "row_min": 370,
+            "column_max": 1166,
+            "row_max": 442,
+            "width": 526,
+            "height": 72
+        },
+        {
+            "id": 15,
+            "content": "باشگا مشتريان",
+            "column_min": 1309,
+            "row_min": 429,
+            "column_max": 1402,
+            "row_max": 450,
+            "width": 93,
+            "height": 21
+        },
+        {
+            "id": 16,
+            "content": "جهانی بدون کیسهای پلاستیکی",
+            "column_min": 641,
+            "row_min": 441,
+            "column_max": 1166,
+            "row_max": 503,
+            "width": 525,
+            "height": 62
+        },
+        {
+            "id": 17,
+            "content": "0 0",
+            "column_min": 743,
+            "row_min": 689,
+            "column_max": 779,
+            "row_max": 703,
+            "width": 36,
+            "height": 14
+        },
+        {
+            "id": 18,
+            "content": "اخبارو اطلاعیدها",
+            "column_min": 411,
+            "row_min": 765,
+            "column_max": 507,
+            "row_max": 785,
+            "width": 96,
+            "height": 20
+        },
+        {
+            "id": 19,
+            "content": "خدمات نوين",
+            "column_min": 581,
+            "row_min": 767,
+            "column_max": 655,
+            "row_max": 785,
+            "width": 74,
+            "height": 18
+        },
+        {
+            "id": 20,
+            "content": "سامانههای کاربردی",
+            "column_min": 726,
+            "row_min": 762,
+            "column_max": 838,
+            "row_max": 786,
+            "width": 112,
+            "height": 24
+        },
+        {
+            "id": 21,
+            "content": "ميز خدمت الكترونيك",
+            "column_min": 913,
+            "row_min": 767,
+            "column_max": 1031,
+            "row_max": 785,
+            "width": 118,
+            "height": 18
+        },
+        {
+            "id": 22,
+            "content": "سایر خدمات",
+            "column_min": 187,
+            "row_min": 949,
+            "column_max": 267,
+            "row_max": 969,
+            "width": 80,
+            "height": 20
+        },
+        {
+            "id": 23,
+            "content": "سامانه ها",
+            "column_min": 525,
+            "row_min": 949,
+            "column_max": 589,
+            "row_max": 965,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 24,
+            "content": "دستیار بانکی",
+            "column_min": 842,
+            "row_min": 946,
+            "column_max": 928,
+            "row_max": 970,
+            "width": 86,
+            "height": 24
+        },
+        {
+            "id": 25,
+            "content": "بانكداری غیر حضوری",
+            "column_min": 1143,
+            "row_min": 942,
+            "column_max": 1284,
+            "row_max": 971,
+            "width": 141,
+            "height": 29
+        },
+        {
+            "id": 26,
+            "content": "پیکیری قبوض",
+            "column_min": 281,
+            "row_min": 1013,
+            "column_max": 361,
+            "row_max": 1031,
+            "width": 80,
+            "height": 18
+        },
+        {
+            "id": 27,
+            "content": "سامانه های تسهیلانی",
+            "column_min": 569,
+            "row_min": 1013,
+            "column_max": 691,
+            "row_max": 1031,
+            "width": 122,
+            "height": 18
+        },
+        {
+            "id": 28,
+            "content": "سمراه ثلفن خرید شارژ",
+            "column_min": 897,
+            "row_min": 1011,
+            "column_max": 1019,
+            "row_max": 1031,
+            "width": 122,
+            "height": 20
+        },
+        {
+            "id": 29,
+            "content": "اپلیكیشن باران",
+            "column_min": 1263,
+            "row_min": 1011,
+            "column_max": 1351,
+            "row_max": 1031,
+            "width": 88,
+            "height": 20
+        },
+        {
+            "id": 30,
+            "content": "IPG اينترئتى پرداخت",
+            "column_min": 149,
+            "row_min": 1038,
+            "column_max": 274,
+            "row_max": 1063,
+            "width": 125,
+            "height": 25
+        },
+        {
+            "id": 31,
+            "content": "درخواست درگاه",
+            "column_min": 273,
+            "row_min": 1043,
+            "column_max": 361,
+            "row_max": 1061,
+            "width": 88,
+            "height": 18
+        },
+        {
+            "id": 32,
+            "content": "سهام _ آئلاين",
+            "column_min": 591,
+            "row_min": 1041,
+            "column_max": 662,
+            "row_max": 1062,
+            "width": 71,
+            "height": 21
+        },
+        {
+            "id": 33,
+            "content": "حرید",
+            "column_min": 661,
+            "row_min": 1045,
+            "column_max": 689,
+            "row_max": 1061,
+            "width": 28,
+            "height": 16
+        },
+        {
+            "id": 34,
+            "content": "ائتقال 9جه",
+            "column_min": 959,
+            "row_min": 1043,
+            "column_max": 1021,
+            "row_max": 1061,
+            "width": 62,
+            "height": 18
+        },
+        {
+            "id": 35,
+            "content": "ينترئت",
+            "column_min": 1307,
+            "row_min": 1045,
+            "column_max": 1347,
+            "row_max": 1061,
+            "width": 40,
+            "height": 16
+        },
+        {
+            "id": 36,
+            "content": "نظام های  پرداخت",
+            "column_min": 254,
+            "row_min": 1072,
+            "column_max": 361,
+            "row_max": 1096,
+            "width": 107,
+            "height": 24
+        },
+        {
+            "id": 37,
+            "content": "يارانه ها",
+            "column_min": 567,
+            "row_min": 1077,
+            "column_max": 615,
+            "row_max": 1093,
+            "width": 48,
+            "height": 16
+        },
+        {
+            "id": 38,
+            "content": "هدفمند سازی",
+            "column_min": 614,
+            "row_min": 1073,
+            "column_max": 691,
+            "row_max": 1093,
+            "width": 77,
+            "height": 20
+        },
+        {
+            "id": 39,
+            "content": "قبوض",
+            "column_min": 935,
+            "row_min": 1075,
+            "column_max": 973,
+            "row_max": 1093,
+            "width": 38,
+            "height": 18
+        },
+        {
+            "id": 40,
+            "content": "همراه بانک",
+            "column_min": 1285,
+            "row_min": 1075,
+            "column_max": 1351,
+            "row_max": 1093,
+            "width": 66,
+            "height": 18
+        },
+        {
+            "id": 41,
+            "content": "ویژه ناظرین طرح",
+            "column_min": 263,
+            "row_min": 1105,
+            "column_max": 360,
+            "row_max": 1128,
+            "width": 97,
+            "height": 23
+        },
+        {
+            "id": 42,
+            "content": "ثبت درخواست ضمانت نامه",
+            "column_min": 535,
+            "row_min": 1107,
+            "column_max": 691,
+            "row_max": 1125,
+            "width": 156,
+            "height": 18
+        },
+        {
+            "id": 43,
+            "content": "محاسبه سود سپرده",
+            "column_min": 908,
+            "row_min": 1106,
+            "column_max": 1021,
+            "row_max": 1128,
+            "width": 113,
+            "height": 22
+        },
+        {
+            "id": 44,
+            "content": "شناسه شبا دریافت",
+            "column_min": 1247,
+            "row_min": 1102,
+            "column_max": 1352,
+            "row_max": 1128,
+            "width": 105,
+            "height": 26
+        },
+        {
+            "id": 45,
+            "content": "طرح نواؤر",
+            "column_min": 301,
+            "row_min": 1141,
+            "column_max": 359,
+            "row_max": 1159,
+            "width": 58,
+            "height": 18
+        },
+        {
+            "id": 46,
+            "content": "مسدودی کارت",
+            "column_min": 607,
+            "row_min": 1139,
+            "column_max": 691,
+            "row_max": 1157,
+            "width": 84,
+            "height": 18
+        },
+        {
+            "id": 47,
+            "content": "دریافت شهاب",
+            "column_min": 920,
+            "row_min": 1136,
+            "column_max": 1021,
+            "row_max": 1160,
+            "width": 101,
+            "height": 24
+        },
+        {
+            "id": 48,
+            "content": "سامانه صیاد ) پیچک",
+            "column_min": 1243,
+            "row_min": 1141,
+            "column_max": 1351,
+            "row_max": 1157,
+            "width": 108,
+            "height": 16
+        },
+        {
+            "id": 49,
+            "content": "طرح احسان",
+            "column_min": 291,
+            "row_min": 1173,
+            "column_max": 361,
+            "row_max": 1191,
+            "width": 70,
+            "height": 18
+        },
+        {
+            "id": 50,
+            "content": "سامانه مفایرت کارت",
+            "column_min": 577,
+            "row_min": 1171,
+            "column_max": 691,
+            "row_max": 1189,
+            "width": 114,
+            "height": 18
+        },
+        {
+            "id": 51,
+            "content": "غير فعالسازی حدمات",
+            "column_min": 901,
+            "row_min": 1173,
+            "column_max": 1021,
+            "row_max": 1189,
+            "width": 120,
+            "height": 16
+        },
+        {
+            "id": 52,
+            "content": "حساب کردن وكالتى",
+            "column_min": 1239,
+            "row_min": 1167,
+            "column_max": 1352,
+            "row_max": 1192,
+            "width": 113,
+            "height": 25
+        },
+        {
+            "id": 53,
+            "content": "طرح ئويان",
+            "column_min": 299,
+            "row_min": 1203,
+            "column_max": 361,
+            "row_max": 1221,
+            "width": 62,
+            "height": 18
+        },
+        {
+            "id": 54,
+            "content": "تلفنبانک",
+            "column_min": 641,
+            "row_min": 1203,
+            "column_max": 691,
+            "row_max": 1217,
+            "width": 50,
+            "height": 14
+        },
+        {
+            "id": 55,
+            "content": "باران غير فعالسازى همراه بائك",
+            "column_min": 837,
+            "row_min": 1201,
+            "column_max": 1021,
+            "row_max": 1221,
+            "width": 184,
+            "height": 20
+        },
+        {
+            "id": 56,
+            "content": "تسهیلات غیرحضوری ) آسان (",
+            "column_min": 1187,
+            "row_min": 1197,
+            "column_max": 1352,
+            "row_max": 1223,
+            "width": 165,
+            "height": 26
+        },
+        {
+            "id": 57,
+            "content": "برنامه ریزی",
+            "column_min": 261,
+            "row_min": 1423,
+            "column_max": 337,
+            "row_max": 1443,
+            "width": 76,
+            "height": 20
+        },
+        {
+            "id": 58,
+            "content": "اداره کل پژوهش",
+            "column_min": 344,
+            "row_min": 1418,
+            "column_max": 456,
+            "row_max": 1444,
+            "width": 112,
+            "height": 26
+        },
+        {
+            "id": 59,
+            "content": "بانکداری شرکتی",
+            "column_min": 530,
+            "row_min": 1416,
+            "column_max": 638,
+            "row_max": 1445,
+            "width": 108,
+            "height": 29
+        },
+        {
+            "id": 60,
+            "content": "بانکداری  اسلامی",
+            "column_min": 756,
+            "row_min": 1416,
+            "column_max": 866,
+            "row_max": 1444,
+            "width": 110,
+            "height": 28
+        },
+        {
+            "id": 61,
+            "content": "_ اموال مازاد بانک مزایده",
+            "column_min": 956,
+            "row_min": 1418,
+            "column_max": 1118,
+            "row_max": 1444,
+            "width": 162,
+            "height": 26
+        },
+        {
+            "id": 62,
+            "content": "مشارکت الكترونيكی",
+            "column_min": 1197,
+            "row_min": 1417,
+            "column_max": 1328,
+            "row_max": 1445,
+            "width": 131,
+            "height": 28
+        },
+        {
+            "id": 63,
+            "content": "لحظانی پیش دستیار هوشمند بانک کشاورزی",
+            "column_min": 1177,
+            "row_min": 1519,
+            "column_max": 1403,
+            "row_max": 1537,
+            "width": 226,
+            "height": 18
+        },
+        {
+            "id": 64,
+            "content": "ماشین حساب طرح نویان",
+            "column_min": 106,
+            "row_min": 1546,
+            "column_max": 280,
+            "row_max": 1572,
+            "width": 174,
+            "height": 26
+        },
+        {
+            "id": 65,
+            "content": "ماشین حساب طرح احسان",
+            "column_min": 366,
+            "row_min": 1546,
+            "column_max": 548,
+            "row_max": 1572,
+            "width": 182,
+            "height": 26
+        },
+        {
+            "id": 66,
+            "content": "حساب طرح نوآور ماشین ",
+            "column_min": 634,
+            "row_min": 1542,
+            "column_max": 806,
+            "row_max": 1574,
+            "width": 172,
+            "height": 32
+        },
+        {
+            "id": 67,
+            "content": "محاسبه سود سپرددها",
+            "column_min": 910,
+            "row_min": 1547,
+            "column_max": 1060,
+            "row_max": 1573,
+            "width": 150,
+            "height": 26
+        },
+        {
+            "id": 68,
+            "content": "مستم . کشاورزی دستیار بانک من سام .",
+            "column_min": 1181,
+            "row_min": 1544,
+            "column_max": 1403,
+            "row_max": 1564,
+            "width": 222,
+            "height": 20
+        },
+        {
+            "id": 69,
+            "content": "داشتی میتونی ازمن بپرسی",
+            "column_min": 1199,
+            "row_min": 1562,
+            "column_max": 1360,
+            "row_max": 1586,
+            "width": 161,
+            "height": 24
+        },
+        {
+            "id": 70,
+            "content": "مشکلر",
+            "column_min": 1366,
+            "row_min": 1564,
+            "column_max": 1403,
+            "row_max": 1581,
+            "width": 37,
+            "height": 17
+        },
+        {
+            "id": 71,
+            "content": "پیام لييما",
+            "column_min": 1345,
+            "row_min": 1629,
+            "column_max": 1399,
+            "row_max": 1645,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 72,
+            "content": "٨١٣٠١",
+            "column_min": 204,
+            "row_min": 1678,
+            "column_max": 260,
+            "row_max": 1702,
+            "width": 56,
+            "height": 24
+        },
+        {
+            "id": 73,
+            "content": "مرکز ارتباط سبز",
+            "column_min": 275,
+            "row_min": 1687,
+            "column_max": 363,
+            "row_max": 1705,
+            "width": 88,
+            "height": 18
+        },
+        {
+            "id": 74,
+            "content": "پیوندها",
+            "column_min": 1333,
+            "row_min": 1681,
+            "column_max": 1373,
+            "row_max": 1697,
+            "width": 40,
+            "height": 16
+        },
+        {
+            "id": 75,
+            "content": "پليس فتا",
+            "column_min": 1327,
+            "row_min": 1711,
+            "column_max": 1373,
+            "row_max": 1729,
+            "width": 46,
+            "height": 18
+        },
+        {
+            "id": 76,
+            "content": "٠١٤٥٤ ١٣٨٤ ٥",
+            "column_min": 249,
+            "row_min": 1733,
+            "column_max": 331,
+            "row_max": 1746,
+            "width": 82,
+            "height": 13
+        },
+        {
+            "id": 77,
+            "content": "همکاران",
+            "column_min": 482,
+            "row_min": 84,
+            "column_max": 541,
+            "row_max": 109,
+            "width": 59,
+            "height": 25
+        },
+        {
+            "id": 78,
+            "content": "آشنایی",
+            "column_min": 736,
+            "row_min": 84,
+            "column_max": 788,
+            "row_max": 109,
+            "width": 52,
+            "height": 25
+        },
+        {
+            "id": 79,
+            "content": "بانگ",
+            "column_min": 1274,
+            "row_min": 1041,
+            "column_max": 1307,
+            "row_max": 1058,
+            "width": 33,
+            "height": 17
+        },
+        {
+            "id": 80,
+            "content": "پرداخت",
+            "column_min": 972,
+            "row_min": 1071,
+            "column_max": 1022,
+            "row_max": 1095,
+            "width": 50,
+            "height": 24
+        },
+        {
+            "id": 81,
+            "content": "گالری",
+            "column_min": 107,
+            "row_min": 1415,
+            "column_max": 155,
+            "row_max": 1446,
+            "width": 48,
+            "height": 31
+        }
+    ]
+}

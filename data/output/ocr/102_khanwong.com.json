@@ -1,0 +1,289 @@
+{
+    "img_shape": [
+        2242,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Khan Wong",
+            "column_min": 396,
+            "row_min": 166,
+            "column_max": 852,
+            "row_max": 271,
+            "width": 456,
+            "height": 105
+        },
+        {
+            "id": 1,
+            "content": "Queer SFF",
+            "column_min": 398,
+            "row_min": 272,
+            "column_max": 492,
+            "row_max": 296,
+            "width": 94,
+            "height": 24
+        },
+        {
+            "id": 2,
+            "content": "About",
+            "column_min": 398,
+            "row_min": 440,
+            "column_max": 470,
+            "row_max": 464,
+            "width": 72,
+            "height": 24
+        },
+        {
+            "id": 3,
+            "content": "Books",
+            "column_min": 504,
+            "row_min": 440,
+            "column_max": 574,
+            "row_max": 464,
+            "width": 70,
+            "height": 24
+        },
+        {
+            "id": 4,
+            "content": "News & Events",
+            "column_min": 608,
+            "row_min": 440,
+            "column_max": 772,
+            "row_max": 464,
+            "width": 164,
+            "height": 24
+        },
+        {
+            "id": 5,
+            "content": "Contact",
+            "column_min": 805,
+            "row_min": 439,
+            "column_max": 894,
+            "row_max": 466,
+            "width": 89,
+            "height": 27
+        },
+        {
+            "id": 6,
+            "content": "Welcome",
+            "column_min": 849,
+            "row_min": 595,
+            "column_max": 1076,
+            "row_max": 648,
+            "width": 227,
+            "height": 53
+        },
+        {
+            "id": 7,
+            "content": "Welcome to the website",
+            "column_min": 430,
+            "row_min": 802,
+            "column_max": 790,
+            "row_max": 834,
+            "width": 360,
+            "height": 32
+        },
+        {
+            "id": 8,
+            "content": "of Science Fiction and",
+            "column_min": 428,
+            "row_min": 852,
+            "column_max": 758,
+            "row_max": 884,
+            "width": 330,
+            "height": 32
+        },
+        {
+            "id": 9,
+            "content": "Fantasy author Khan",
+            "column_min": 425,
+            "row_min": 901,
+            "column_max": 731,
+            "row_max": 941,
+            "width": 306,
+            "height": 40
+        },
+        {
+            "id": 10,
+            "content": "Wong His debut space",
+            "column_min": 427,
+            "row_min": 951,
+            "column_max": 773,
+            "row_max": 994,
+            "width": 346,
+            "height": 43
+        },
+        {
+            "id": 11,
+            "content": "fantasy, THE CIRCUS",
+            "column_min": 423,
+            "row_min": 1003,
+            "column_max": 729,
+            "row_max": 1043,
+            "width": 306,
+            "height": 40
+        },
+        {
+            "id": 12,
+            "content": "INFINITE, is out now from",
+            "column_min": 424,
+            "row_min": 1053,
+            "column_max": 800,
+            "row_max": 1091,
+            "width": 376,
+            "height": 38
+        },
+        {
+            "id": 13,
+            "content": "Angry Robot Books",
+            "column_min": 427,
+            "row_min": 1105,
+            "column_max": 722,
+            "row_max": 1147,
+            "width": 295,
+            "height": 42
+        },
+        {
+            "id": 14,
+            "content": "Keep an eye on this space",
+            "column_min": 425,
+            "row_min": 1207,
+            "column_max": 825,
+            "row_max": 1248,
+            "width": 400,
+            "height": 41
+        },
+        {
+            "id": 15,
+            "content": "for updates, Khans",
+            "column_min": 425,
+            "row_min": 1255,
+            "column_max": 715,
+            "row_max": 1300,
+            "width": 290,
+            "height": 45
+        },
+        {
+            "id": 16,
+            "content": "appearances around the",
+            "column_min": 427,
+            "row_min": 1309,
+            "column_max": 795,
+            "row_max": 1351,
+            "width": 368,
+            "height": 42
+        },
+        {
+            "id": 17,
+            "content": "internet and news",
+            "column_min": 426,
+            "row_min": 1362,
+            "column_max": 696,
+            "row_max": 1394,
+            "width": 270,
+            "height": 32
+        },
+        {
+            "id": 18,
+            "content": "0n",
+            "column_min": 704,
+            "row_min": 1368,
+            "column_max": 744,
+            "row_max": 1392,
+            "width": 40,
+            "height": 24
+        },
+        {
+            "id": 19,
+            "content": "future work",
+            "column_min": 423,
+            "row_min": 1412,
+            "column_max": 604,
+            "row_max": 1450,
+            "width": 181,
+            "height": 38
+        },
+        {
+            "id": 20,
+            "content": "photo by Rich Porter",
+            "column_min": 1110,
+            "row_min": 1450,
+            "column_max": 1278,
+            "row_max": 1474,
+            "width": 168,
+            "height": 24
+        },
+        {
+            "id": 21,
+            "content": "Drop your email address to keep in",
+            "column_min": 861,
+            "row_min": 1719,
+            "column_max": 1061,
+            "row_max": 1735,
+            "width": 200,
+            "height": 16
+        },
+        {
+            "id": 22,
+            "content": "touch with Iriy latest news!",
+            "column_min": 885,
+            "row_min": 1739,
+            "column_max": 1039,
+            "row_max": 1753,
+            "width": 154,
+            "height": 14
+        },
+        {
+            "id": 23,
+            "content": "Email (recuired)",
+            "column_min": 855,
+            "row_min": 1759,
+            "column_max": 989,
+            "row_max": 1779,
+            "width": 134,
+            "height": 20
+        },
+        {
+            "id": 24,
+            "content": "٧٥",
+            "column_min": 915,
+            "row_min": 1861,
+            "column_max": 939,
+            "row_max": 1877,
+            "width": 24,
+            "height": 16
+        },
+        {
+            "id": 25,
+            "content": "Soc/a/",
+            "column_min": 939,
+            "row_min": 2037,
+            "column_max": 985,
+            "row_max": 2051,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 26,
+            "content": "2022 Khan Wong Wordress Theme by Kadence UP",
+            "column_min": 411,
+            "row_min": 2181,
+            "column_max": 727,
+            "row_max": 2197,
+            "width": 316,
+            "height": 16
+        },
+        {
+            "id": 27,
+            "content": "Sign",
+            "column_min": 867,
+            "row_min": 1851,
+            "column_max": 917,
+            "row_max": 1882,
+            "width": 50,
+            "height": 31
+        }
+    ]
+}

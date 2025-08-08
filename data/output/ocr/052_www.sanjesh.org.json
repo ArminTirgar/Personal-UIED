@@ -1,0 +1,1459 @@
+{
+    "img_shape": [
+        1994,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "يامنداری بایاوب",
+            "column_min": 168,
+            "row_min": 36,
+            "column_max": 252,
+            "row_max": 66,
+            "width": 84,
+            "height": 30
+        },
+        {
+            "id": 1,
+            "content": "ساذالجْث آموزژکثور",
+            "column_min": 1075,
+            "row_min": 24,
+            "column_max": 1220,
+            "row_max": 80,
+            "width": 145,
+            "height": 56
+        },
+        {
+            "id": 2,
+            "content": "با ما",
+            "column_min": 431,
+            "row_min": 117,
+            "column_max": 459,
+            "row_max": 131,
+            "width": 28,
+            "height": 14
+        },
+        {
+            "id": 3,
+            "content": "ارتباط",
+            "column_min": 457,
+            "row_min": 113,
+            "column_max": 497,
+            "row_max": 133,
+            "width": 40,
+            "height": 20
+        },
+        {
+            "id": 4,
+            "content": "میز خدمت",
+            "column_min": 531,
+            "row_min": 117,
+            "column_max": 597,
+            "row_max": 133,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 5,
+            "content": "آزمون ها",
+            "column_min": 637,
+            "row_min": 115,
+            "column_max": 689,
+            "row_max": 133,
+            "width": 52,
+            "height": 18
+        },
+        {
+            "id": 6,
+            "content": "اخبار",
+            "column_min": 747,
+            "row_min": 117,
+            "column_max": 779,
+            "row_max": 133,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 7,
+            "content": "معرفى سازمان",
+            "column_min": 827,
+            "row_min": 117,
+            "column_max": 913,
+            "row_max": 135,
+            "width": 86,
+            "height": 18
+        },
+        {
+            "id": 8,
+            "content": "صفحه اصلی",
+            "column_min": 941,
+            "row_min": 117,
+            "column_max": 1013,
+            "row_max": 133,
+            "width": 72,
+            "height": 16
+        },
+        {
+            "id": 9,
+            "content": "اميدوار ایستادد ایم  پرتلاش",
+            "column_min": 189,
+            "row_min": 171,
+            "column_max": 363,
+            "row_max": 191,
+            "width": 174,
+            "height": 20
+        },
+        {
+            "id": 10,
+            "content": "كنكور سالمء دانشكاه بالندهء",
+            "column_min": 201,
+            "row_min": 191,
+            "column_max": 363,
+            "row_max": 211,
+            "width": 162,
+            "height": 20
+        },
+        {
+            "id": 11,
+            "content": "جامعه پیشرو",
+            "column_min": 282,
+            "row_min": 213,
+            "column_max": 361,
+            "row_max": 233,
+            "width": 79,
+            "height": 20
+        },
+        {
+            "id": 12,
+            "content": "للند اداذله",
+            "column_min": 412,
+            "row_min": 234,
+            "column_max": 452,
+            "row_max": 242,
+            "width": 40,
+            "height": 8
+        },
+        {
+            "id": 13,
+            "content": "دبيرخانه شوراى اطلاعیة",
+            "column_min": 223,
+            "row_min": 282,
+            "column_max": 363,
+            "row_max": 301,
+            "width": 140,
+            "height": 19
+        },
+        {
+            "id": 14,
+            "content": "پذیرش",
+            "column_min": 257,
+            "row_min": 305,
+            "column_max": 303,
+            "row_max": 323,
+            "width": 46,
+            "height": 18
+        },
+        {
+            "id": 15,
+            "content": "خصوص متقاضيان ورود",
+            "column_min": 223,
+            "row_min": 325,
+            "column_max": 362,
+            "row_max": 344,
+            "width": 139,
+            "height": 19
+        },
+        {
+            "id": 16,
+            "content": "اطلاعیه ٥30",
+            "column_min": 387,
+            "row_min": 322,
+            "column_max": 483,
+            "row_max": 355,
+            "width": 96,
+            "height": 33
+        },
+        {
+            "id": 17,
+            "content": "آموزش عالى درسال تحصيلى",
+            "column_min": 190,
+            "row_min": 346,
+            "column_max": 363,
+            "row_max": 366,
+            "width": 173,
+            "height": 20
+        },
+        {
+            "id": 18,
+            "content": "٦٢ ٠٠٠٦ ٦٠ ؟٠١ ٢",
+            "column_min": 400,
+            "row_min": 354,
+            "column_max": 462,
+            "row_max": 362,
+            "width": 62,
+            "height": 8
+        },
+        {
+            "id": 19,
+            "content": "با توجه به ٠٥ ١٤ ٤٠ ١٤٥",
+            "column_min": 221,
+            "row_min": 369,
+            "column_max": 363,
+            "row_max": 385,
+            "width": 142,
+            "height": 16
+        },
+        {
+            "id": 20,
+            "content": "مورخ ١٩ ١٨ ٤٥٣١ اشوراى عالى مصوبه جلسه ١٥",
+            "column_min": 213,
+            "row_min": 389,
+            "column_max": 493,
+            "row_max": 407,
+            "width": 280,
+            "height": 18
+        },
+        {
+            "id": 21,
+            "content": "فرهنکی انقلاب",
+            "column_min": 409,
+            "row_min": 407,
+            "column_max": 498,
+            "row_max": 427,
+            "width": 89,
+            "height": 20
+        },
+        {
+            "id": 22,
+            "content": "برگزاری برنامه زمانى ثبتنام",
+            "column_min": 189,
+            "row_min": 449,
+            "column_max": 363,
+            "row_max": 469,
+            "width": 174,
+            "height": 20
+        },
+        {
+            "id": 23,
+            "content": "ازمونهاى 9رودى به",
+            "column_min": 243,
+            "row_min": 473,
+            "column_max": 363,
+            "row_max": 489,
+            "width": 120,
+            "height": 16
+        },
+        {
+            "id": 24,
+            "content": "موسسات آموزش",
+            "column_min": 185,
+            "row_min": 493,
+            "column_max": 287,
+            "row_max": 511,
+            "width": 102,
+            "height": 18
+        },
+        {
+            "id": 25,
+            "content": "دانشگا ه ها",
+            "column_min": 301,
+            "row_min": 491,
+            "column_max": 363,
+            "row_max": 507,
+            "width": 62,
+            "height": 16
+        },
+        {
+            "id": 26,
+            "content": "اطالاعیه",
+            "column_min": 409,
+            "row_min": 489,
+            "column_max": 459,
+            "row_max": 505,
+            "width": 50,
+            "height": 16
+        },
+        {
+            "id": 27,
+            "content": "عالى در سال ١٤٥٥",
+            "column_min": 253,
+            "row_min": 515,
+            "column_max": 363,
+            "row_max": 531,
+            "width": 110,
+            "height": 16
+        },
+        {
+            "id": 28,
+            "content": "برنامه زمافى آزعون ها",
+            "column_min": 380,
+            "row_min": 507,
+            "column_max": 486,
+            "row_max": 525,
+            "width": 106,
+            "height": 18
+        },
+        {
+            "id": 29,
+            "content": "اخبار بیشتر",
+            "column_min": 183,
+            "row_min": 591,
+            "column_max": 249,
+            "row_max": 607,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 30,
+            "content": "حرفةای",
+            "column_min": 217,
+            "row_min": 665,
+            "column_max": 265,
+            "row_max": 683,
+            "width": 48,
+            "height": 18
+        },
+        {
+            "id": 31,
+            "content": "کاردانی فُنی",
+            "column_min": 278,
+            "row_min": 660,
+            "column_max": 363,
+            "row_max": 684,
+            "width": 85,
+            "height": 24
+        },
+        {
+            "id": 32,
+            "content": "به کارشناسی",
+            "column_min": 505,
+            "row_min": 665,
+            "column_max": 595,
+            "row_max": 683,
+            "width": 90,
+            "height": 18
+        },
+        {
+            "id": 33,
+            "content": "کاردانی",
+            "column_min": 595,
+            "row_min": 661,
+            "column_max": 650,
+            "row_max": 686,
+            "width": 55,
+            "height": 25
+        },
+        {
+            "id": 34,
+            "content": "كارشناسى ارشد",
+            "column_min": 811,
+            "row_min": 665,
+            "column_max": 917,
+            "row_max": 683,
+            "width": 106,
+            "height": 18
+        },
+        {
+            "id": 35,
+            "content": "سراسری",
+            "column_min": 1125,
+            "row_min": 665,
+            "column_max": 1181,
+            "row_max": 683,
+            "width": 56,
+            "height": 18
+        },
+        {
+            "id": 36,
+            "content": "آزمونهاى بينالملل",
+            "column_min": 221,
+            "row_min": 742,
+            "column_max": 358,
+            "row_max": 767,
+            "width": 137,
+            "height": 25
+        },
+        {
+            "id": 37,
+            "content": "پیام نور",
+            "column_min": 548,
+            "row_min": 742,
+            "column_max": 606,
+            "row_max": 766,
+            "width": 58,
+            "height": 24
+        },
+        {
+            "id": 38,
+            "content": "(Ph D )دكتراى تخصصى",
+            "column_min": 783,
+            "row_min": 740,
+            "column_max": 946,
+            "row_max": 766,
+            "width": 163,
+            "height": 26
+        },
+        {
+            "id": 39,
+            "content": "کاربردی علمی",
+            "column_min": 1087,
+            "row_min": 743,
+            "column_max": 1179,
+            "row_max": 763,
+            "width": 92,
+            "height": 20
+        },
+        {
+            "id": 40,
+            "content": "جامع",
+            "column_min": 1181,
+            "row_min": 747,
+            "column_max": 1217,
+            "row_max": 765,
+            "width": 36,
+            "height": 18
+        },
+        {
+            "id": 41,
+            "content": "استخدامی متمركز دستگاه / جرايی",
+            "column_min": 176,
+            "row_min": 822,
+            "column_max": 404,
+            "row_max": 846,
+            "width": 228,
+            "height": 24
+        },
+        {
+            "id": 42,
+            "content": "ساير آزمونهاى استخدامى",
+            "column_min": 485,
+            "row_min": 820,
+            "column_max": 668,
+            "row_max": 846,
+            "width": 183,
+            "height": 26
+        },
+        {
+            "id": 43,
+            "content": "TOLIMO",
+            "column_min": 831,
+            "row_min": 821,
+            "column_max": 895,
+            "row_max": 841,
+            "width": 64,
+            "height": 20
+        },
+        {
+            "id": 44,
+            "content": "درخشان استعدادهای",
+            "column_min": 1081,
+            "row_min": 825,
+            "column_max": 1223,
+            "row_max": 843,
+            "width": 142,
+            "height": 18
+        },
+        {
+            "id": 45,
+            "content": "سازمان",
+            "column_min": 221,
+            "row_min": 931,
+            "column_max": 269,
+            "row_max": 949,
+            "width": 48,
+            "height": 18
+        },
+        {
+            "id": 46,
+            "content": "ارتباط",
+            "column_min": 285,
+            "row_min": 929,
+            "column_max": 327,
+            "row_max": 949,
+            "width": 42,
+            "height": 20
+        },
+        {
+            "id": 47,
+            "content": "پاسخگویی",
+            "column_min": 338,
+            "row_min": 925,
+            "column_max": 416,
+            "row_max": 952,
+            "width": 78,
+            "height": 27
+        },
+        {
+            "id": 48,
+            "content": "اطلاعیه",
+            "column_min": 1219,
+            "row_min": 931,
+            "column_max": 1273,
+            "row_max": 947,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 49,
+            "content": "طراحى رشته هاى تحصيلى محل بركزارى آزمون عملى",
+            "column_min": 789,
+            "row_min": 989,
+            "column_max": 1101,
+            "row_max": 1009,
+            "width": 312,
+            "height": 20
+        },
+        {
+            "id": 50,
+            "content": "اطلاعيه اعلام زمان",
+            "column_min": 1113,
+            "row_min": 993,
+            "column_max": 1225,
+            "row_max": 1009,
+            "width": 112,
+            "height": 16
+        },
+        {
+            "id": 51,
+            "content": "جدید",
+            "column_min": 835,
+            "row_min": 1015,
+            "column_max": 867,
+            "row_max": 1029,
+            "width": 32,
+            "height": 14
+        },
+        {
+            "id": 52,
+            "content": "آزمايشى هنر درآزمون سراسرى سال ٤٥٤ ١ کروۀ آزمون",
+            "column_min": 871,
+            "row_min": 1008,
+            "column_max": 1184,
+            "row_max": 1033,
+            "width": 313,
+            "height": 25
+        },
+        {
+            "id": 53,
+            "content": "پذیرش",
+            "column_min": 1197,
+            "row_min": 1013,
+            "column_max": 1241,
+            "row_max": 1031,
+            "width": 44,
+            "height": 18
+        },
+        {
+            "id": 54,
+            "content": "موسسات اطلاعيه زمان برگزارى آزمون عملى رشته علوم ورزشى دانشكاهها",
+            "column_min": 788,
+            "row_min": 1041,
+            "column_max": 1223,
+            "row_max": 1062,
+            "width": 435,
+            "height": 21
+        },
+        {
+            "id": 55,
+            "content": "جذید",
+            "column_min": 961,
+            "row_min": 1067,
+            "column_max": 993,
+            "row_max": 1081,
+            "width": 32,
+            "height": 14
+        },
+        {
+            "id": 56,
+            "content": "آموزش عالى در آزمون سراسرى سال ١٤٥٤",
+            "column_min": 997,
+            "row_min": 1063,
+            "column_max": 1243,
+            "row_max": 1083,
+            "width": 246,
+            "height": 20
+        },
+        {
+            "id": 57,
+            "content": "مدذور",
+            "column_min": 929,
+            "row_min": 1099,
+            "column_max": 963,
+            "row_max": 1111,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 58,
+            "content": "آزمون کنئد نظرسنجى از داوطلبان سركت",
+            "column_min": 967,
+            "row_min": 1093,
+            "column_max": 1225,
+            "row_max": 1113,
+            "width": 258,
+            "height": 20
+        },
+        {
+            "id": 59,
+            "content": "IFoF خدمات الكترونيك قضائى سال",
+            "column_min": 1029,
+            "row_min": 1114,
+            "column_max": 1241,
+            "row_max": 1135,
+            "width": 212,
+            "height": 21
+        },
+        {
+            "id": 60,
+            "content": "دفتر",
+            "column_min": 775,
+            "row_min": 1149,
+            "column_max": 801,
+            "row_max": 1163,
+            "width": 26,
+            "height": 14
+        },
+        {
+            "id": 61,
+            "content": "نظرسنجى از داوطلبان معلول شركت كننده در آزمون صدور تاسیس پروانه",
+            "column_min": 801,
+            "row_min": 1145,
+            "column_max": 1225,
+            "row_max": 1167,
+            "width": 424,
+            "height": 22
+        },
+        {
+            "id": 62,
+            "content": "سامانه پاسخکوپی",
+            "column_min": 179,
+            "row_min": 1167,
+            "column_max": 301,
+            "row_max": 1187,
+            "width": 122,
+            "height": 20
+        },
+        {
+            "id": 63,
+            "content": "IFoF خدمات الكترونيك قضائى سال",
+            "column_min": 1029,
+            "row_min": 1166,
+            "column_max": 1241,
+            "row_max": 1187,
+            "width": 212,
+            "height": 21
+        },
+        {
+            "id": 64,
+            "content": "مؤشن كرافيك وظايف متقاضيان قبلء حين",
+            "column_min": 493,
+            "row_min": 1179,
+            "column_max": 707,
+            "row_max": 1197,
+            "width": 214,
+            "height": 18
+        },
+        {
+            "id": 65,
+            "content": "سراسرى ٥٢ ٣ ١ آرمون",
+            "column_min": 527,
+            "row_min": 1197,
+            "column_max": 633,
+            "row_max": 1219,
+            "width": 106,
+            "height": 22
+        },
+        {
+            "id": 66,
+            "content": "نظرسنجى از داوطلبان معلول شركت كننده شركت در آزمون معوق متقاضيان اخذ پروانه كارشناسى رسمى دادكسترى - مركز وكلاءء كارشناسان مشاوران رسمی",
+            "column_min": 773,
+            "row_min": 1198,
+            "column_max": 1242,
+            "row_max": 1240,
+            "width": 469,
+            "height": 42
+        },
+        {
+            "id": 67,
+            "content": "خانواده قوه قضائيه سال ١٤٥٤",
+            "column_min": 1061,
+            "row_min": 1239,
+            "column_max": 1241,
+            "row_max": 1260,
+            "width": 180,
+            "height": 21
+        },
+        {
+            "id": 68,
+            "content": "نظرسنجى از داوطلبان شركت كننده درآزمون معوق متقاضيان اخذ پروانه",
+            "column_min": 808,
+            "row_min": 1269,
+            "column_max": 1225,
+            "row_max": 1294,
+            "width": 417,
+            "height": 25
+        },
+        {
+            "id": 69,
+            "content": "مشاوران خانواده رسمى مركز وكلاءه كارشناسان كارشناسى رسمى دادگستری",
+            "column_min": 789,
+            "row_min": 1291,
+            "column_max": 1241,
+            "row_max": 1311,
+            "width": 452,
+            "height": 20
+        },
+        {
+            "id": 70,
+            "content": "قوه قضائيه سال ١٤٥٤",
+            "column_min": 1107,
+            "row_min": 1312,
+            "column_max": 1241,
+            "row_max": 1333,
+            "width": 134,
+            "height": 21
+        },
+        {
+            "id": 71,
+            "content": "دفتر اسناد رسمى سال ١٤٠٤",
+            "column_min": 815,
+            "row_min": 1347,
+            "column_max": 983,
+            "row_max": 1363,
+            "width": 168,
+            "height": 16
+        },
+        {
+            "id": 72,
+            "content": "دفتریاری انتخاب",
+            "column_min": 981,
+            "row_min": 1342,
+            "column_max": 1086,
+            "row_max": 1367,
+            "width": 105,
+            "height": 25
+        },
+        {
+            "id": 73,
+            "content": "سيستم ثبت نام آزمون",
+            "column_min": 1085,
+            "row_min": 1344,
+            "column_max": 1221,
+            "row_max": 1363,
+            "width": 136,
+            "height": 19
+        },
+        {
+            "id": 74,
+            "content": "بعذی",
+            "column_min": 1219,
+            "row_min": 1375,
+            "column_max": 1245,
+            "row_max": 1387,
+            "width": 26,
+            "height": 12
+        },
+        {
+            "id": 75,
+            "content": "سنجش",
+            "column_min": 211,
+            "row_min": 1499,
+            "column_max": 253,
+            "row_max": 1513,
+            "width": 42,
+            "height": 14
+        },
+        {
+            "id": 76,
+            "content": "مرکز المپیاد دانشجویی کسور علمرا",
+            "column_min": 413,
+            "row_min": 1495,
+            "column_max": 509,
+            "row_max": 1528,
+            "width": 96,
+            "height": 33
+        },
+        {
+            "id": 77,
+            "content": "سنجی",
+            "column_min": 685,
+            "row_min": 1499,
+            "column_max": 721,
+            "row_max": 1513,
+            "width": 36,
+            "height": 14
+        },
+        {
+            "id": 78,
+            "content": "دریافت کزارشات",
+            "column_min": 881,
+            "row_min": 1497,
+            "column_max": 971,
+            "row_max": 1513,
+            "width": 90,
+            "height": 16
+        },
+        {
+            "id": 79,
+            "content": "سامانه طراحان سوال",
+            "column_min": 1095,
+            "row_min": 1497,
+            "column_max": 1201,
+            "row_max": 1513,
+            "width": 106,
+            "height": 16
+        },
+        {
+            "id": 80,
+            "content": "مردمی آرمون",
+            "column_min": 899,
+            "row_min": 1511,
+            "column_max": 971,
+            "row_max": 1527,
+            "width": 72,
+            "height": 16
+        },
+        {
+            "id": 81,
+            "content": "هفته نامه خبری",
+            "column_min": 193,
+            "row_min": 1533,
+            "column_max": 277,
+            "row_max": 1549,
+            "width": 84,
+            "height": 16
+        },
+        {
+            "id": 82,
+            "content": "میزان رضایت",
+            "column_min": 671,
+            "row_min": 1533,
+            "column_max": 741,
+            "row_max": 1549,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 83,
+            "content": "سامانه طراحان",
+            "column_min": 1117,
+            "row_min": 1535,
+            "column_max": 1203,
+            "row_max": 1551,
+            "width": 86,
+            "height": 16
+        },
+        {
+            "id": 84,
+            "content": "سازمن",
+            "column_min": 175,
+            "row_min": 1551,
+            "column_max": 213,
+            "row_max": 1565,
+            "width": 38,
+            "height": 14
+        },
+        {
+            "id": 85,
+            "content": "اطلاع",
+            "column_min": 247,
+            "row_min": 1549,
+            "column_max": 279,
+            "row_max": 1565,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 86,
+            "content": "برکزارکننده  آزمون های علمی كشور التپیاد دانشجویی",
+            "column_min": 400,
+            "row_min": 1546,
+            "column_max": 509,
+            "row_max": 1598,
+            "width": 109,
+            "height": 52
+        },
+        {
+            "id": 87,
+            "content": "خدمات الكترونيك",
+            "column_min": 647,
+            "row_min": 1549,
+            "column_max": 737,
+            "row_max": 1565,
+            "width": 90,
+            "height": 16
+        },
+        {
+            "id": 88,
+            "content": "دریافت گرارشات",
+            "column_min": 887,
+            "row_min": 1545,
+            "column_max": 971,
+            "row_max": 1563,
+            "width": 84,
+            "height": 18
+        },
+        {
+            "id": 89,
+            "content": "سوال سازمان",
+            "column_min": 1123,
+            "row_min": 1555,
+            "column_max": 1203,
+            "row_max": 1571,
+            "width": 80,
+            "height": 16
+        },
+        {
+            "id": 90,
+            "content": "سنجش  آموزش كشور",
+            "column_min": 161,
+            "row_min": 1565,
+            "column_max": 275,
+            "row_max": 1581,
+            "width": 114,
+            "height": 16
+        },
+        {
+            "id": 91,
+            "content": "سازمان سنجش",
+            "column_min": 659,
+            "row_min": 1567,
+            "column_max": 741,
+            "row_max": 1581,
+            "width": 82,
+            "height": 14
+        },
+        {
+            "id": 92,
+            "content": "مردمى آزمون های",
+            "column_min": 879,
+            "row_min": 1563,
+            "column_max": 969,
+            "row_max": 1579,
+            "width": 90,
+            "height": 16
+        },
+        {
+            "id": 93,
+            "content": "آتوزش كشور",
+            "column_min": 669,
+            "row_min": 1581,
+            "column_max": 741,
+            "row_max": 1597,
+            "width": 72,
+            "height": 16
+        },
+        {
+            "id": 94,
+            "content": "سازمان سنجش",
+            "column_min": 889,
+            "row_min": 1581,
+            "column_max": 971,
+            "row_max": 1595,
+            "width": 82,
+            "height": 14
+        },
+        {
+            "id": 95,
+            "content": "سنجش آموزش",
+            "column_min": 1108,
+            "row_min": 1572,
+            "column_max": 1203,
+            "row_max": 1593,
+            "width": 95,
+            "height": 21
+        },
+        {
+            "id": 96,
+            "content": "آموزش كشور",
+            "column_min": 901,
+            "row_min": 1593,
+            "column_max": 973,
+            "row_max": 1611,
+            "width": 72,
+            "height": 18
+        },
+        {
+            "id": 97,
+            "content": "وزارت",
+            "column_min": 285,
+            "row_min": 1663,
+            "column_max": 317,
+            "row_max": 1679,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 98,
+            "content": "وزارت",
+            "column_min": 475,
+            "row_min": 1663,
+            "column_max": 507,
+            "row_max": 1679,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 99,
+            "content": "وزارت",
+            "column_min": 665,
+            "row_min": 1663,
+            "column_max": 697,
+            "row_max": 1679,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 100,
+            "content": "بایکاه",
+            "column_min": 851,
+            "row_min": 1661,
+            "column_max": 887,
+            "row_max": 1677,
+            "width": 36,
+            "height": 16
+        },
+        {
+            "id": 101,
+            "content": "پایکاه",
+            "column_min": 1041,
+            "row_min": 1661,
+            "column_max": 1077,
+            "row_max": 1679,
+            "width": 36,
+            "height": 18
+        },
+        {
+            "id": 102,
+            "content": "وزارت آموزش",
+            "column_min": 193,
+            "row_min": 1679,
+            "column_max": 261,
+            "row_max": 1693,
+            "width": 68,
+            "height": 14
+        },
+        {
+            "id": 103,
+            "content": "ذر دارتا",
+            "column_min": 364,
+            "row_min": 1682,
+            "column_max": 392,
+            "row_max": 1690,
+            "width": 28,
+            "height": 8
+        },
+        {
+            "id": 104,
+            "content": "وزارت بهداشت بهداشت   آمورش پرُشکی",
+            "column_min": 392,
+            "row_min": 1677,
+            "column_max": 523,
+            "row_max": 1707,
+            "width": 131,
+            "height": 30
+        },
+        {
+            "id": 105,
+            "content": "ج٠ وار",
+            "column_min": 550,
+            "row_min": 1680,
+            "column_max": 588,
+            "row_max": 1688,
+            "width": 38,
+            "height": 8
+        },
+        {
+            "id": 106,
+            "content": " عموم فزاورتی",
+            "column_min": 595,
+            "row_min": 1676,
+            "column_max": 652,
+            "row_max": 1708,
+            "width": 57,
+            "height": 32
+        },
+        {
+            "id": 107,
+            "content": "اسان",
+            "column_min": 748,
+            "row_min": 1682,
+            "column_max": 776,
+            "row_max": 1690,
+            "width": 28,
+            "height": 8
+        },
+        {
+            "id": 108,
+            "content": "پايکاه اطلاع >ولج",
+            "column_min": 777,
+            "row_min": 1679,
+            "column_max": 831,
+            "row_max": 1703,
+            "width": 54,
+            "height": 24
+        },
+        {
+            "id": 109,
+            "content": "رسانی ریاست",
+            "column_min": 917,
+            "row_min": 1679,
+            "column_max": 979,
+            "row_max": 1691,
+            "width": 62,
+            "height": 12
+        },
+        {
+            "id": 110,
+            "content": "اطلاع جمعوری بابکان",
+            "column_min": 981,
+            "row_min": 1676,
+            "column_max": 1034,
+            "row_max": 1705,
+            "width": 53,
+            "height": 29
+        },
+        {
+            "id": 111,
+            "content": "اسا ماع ممظم مقاج دفىر بامخاء",
+            "column_min": 1126,
+            "row_min": 1670,
+            "column_max": 1208,
+            "row_max": 1699,
+            "width": 82,
+            "height": 29
+        },
+        {
+            "id": 112,
+            "content": "پرورش",
+            "column_min": 222,
+            "row_min": 1691,
+            "column_max": 261,
+            "row_max": 1707,
+            "width": 39,
+            "height": 16
+        },
+        {
+            "id": 113,
+            "content": "آموزش",
+            "column_min": 291,
+            "row_min": 1689,
+            "column_max": 333,
+            "row_max": 1705,
+            "width": 42,
+            "height": 16
+        },
+        {
+            "id": 114,
+            "content": "علوم",
+            "column_min": 683,
+            "row_min": 1691,
+            "column_max": 713,
+            "row_max": 1705,
+            "width": 30,
+            "height": 14
+        },
+        {
+            "id": 115,
+            "content": "اطلاع رسانی",
+            "column_min": 835,
+            "row_min": 1689,
+            "column_max": 903,
+            "row_max": 1705,
+            "width": 68,
+            "height": 16
+        },
+        {
+            "id": 116,
+            "content": "اطلاع",
+            "column_min": 1061,
+            "row_min": 1689,
+            "column_max": 1093,
+            "row_max": 1705,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 117,
+            "content": "م ٠5",
+            "column_min": 1176,
+            "row_min": 1700,
+            "column_max": 1206,
+            "row_max": 1708,
+            "width": 30,
+            "height": 8
+        },
+        {
+            "id": 118,
+            "content": "درما رت [",
+            "column_min": 489,
+            "row_min": 1717,
+            "column_max": 523,
+            "row_max": 1731,
+            "width": 34,
+            "height": 14
+        },
+        {
+            "id": 119,
+            "content": "تحقيقا",
+            "column_min": 671,
+            "row_min": 1715,
+            "column_max": 713,
+            "row_max": 1729,
+            "width": 42,
+            "height": 14
+        },
+        {
+            "id": 120,
+            "content": "ذولت",
+            "column_min": 869,
+            "row_min": 1715,
+            "column_max": 901,
+            "row_max": 1727,
+            "width": 32,
+            "height": 12
+        },
+        {
+            "id": 121,
+            "content": "رسانب (",
+            "column_min": 1054,
+            "row_min": 1713,
+            "column_max": 1091,
+            "row_max": 1729,
+            "width": 37,
+            "height": 16
+        },
+        {
+            "id": 122,
+            "content": "می باشد. کشور سازمان سنجش آموزش كليه حقوق اين سايت متعلق",
+            "column_min": 901,
+            "row_min": 1773,
+            "column_max": 1263,
+            "row_max": 1794,
+            "width": 362,
+            "height": 21
+        },
+        {
+            "id": 123,
+            "content": "با ما تماس",
+            "column_min": 467,
+            "row_min": 1839,
+            "column_max": 535,
+            "row_max": 1859,
+            "width": 68,
+            "height": 20
+        },
+        {
+            "id": 124,
+            "content": "واحد ارتباطات مردمى: تهرانء خيابان كريمخان زند خيابان استاد",
+            "column_min": 187,
+            "row_min": 1862,
+            "column_max": 535,
+            "row_max": 1883,
+            "width": 348,
+            "height": 21
+        },
+        {
+            "id": 125,
+            "content": "١٤٠٤١٠٥١٠٨ ١٨:١٢ بروزرسانى سايت آخرین",
+            "column_min": 1033,
+            "row_min": 1865,
+            "column_max": 1291,
+            "row_max": 1886,
+            "width": 258,
+            "height": 21
+        },
+        {
+            "id": 126,
+            "content": "نجات الهى ) ويلااء كوجه شهيد امانى واحد ارتباطات مردمى",
+            "column_min": 216,
+            "row_min": 1891,
+            "column_max": 535,
+            "row_max": 1907,
+            "width": 319,
+            "height": 16
+        },
+        {
+            "id": 127,
+            "content": "٤ ٤٧٣٥٨٥١",
+            "column_min": 1111,
+            "row_min": 1895,
+            "column_max": 1175,
+            "row_max": 1909,
+            "width": 64,
+            "height": 14
+        },
+        {
+            "id": 128,
+            "content": "آمار بازدید سايت",
+            "column_min": 1193,
+            "row_min": 1893,
+            "column_max": 1289,
+            "row_max": 1911,
+            "width": 96,
+            "height": 18
+        },
+        {
+            "id": 129,
+            "content": "(٤٣ ١ ٤٢ ٠ ١ ١ ٠٢ تلفن هاى مستقيم روابط عمومى",
+            "column_min": 259,
+            "row_min": 1915,
+            "column_max": 535,
+            "row_max": 1933,
+            "width": 276,
+            "height": 18
+        },
+        {
+            "id": 130,
+            "content": "Chrome Iمروركرشما :٣٨",
+            "column_min": 1145,
+            "row_min": 1919,
+            "column_max": 1287,
+            "row_max": 1937,
+            "width": 142,
+            "height": 18
+        },
+        {
+            "id": 131,
+            "content": "٤NAMADءir",
+            "column_min": 753,
+            "row_min": 1927,
+            "column_max": 823,
+            "row_max": 1941,
+            "width": 70,
+            "height": 14
+        },
+        {
+            "id": 132,
+            "content": "حفاظت آزمون اداره حراست تماس",
+            "column_min": 327,
+            "row_min": 1941,
+            "column_max": 536,
+            "row_max": 1959,
+            "width": 209,
+            "height": 18
+        },
+        {
+            "id": 133,
+            "content": "ذاخ آو",
+            "column_min": 601,
+            "row_min": 1931,
+            "column_max": 693,
+            "row_max": 1967,
+            "width": 92,
+            "height": 36
+        },
+        {
+            "id": 134,
+            "content": "4444",
+            "column_min": 756,
+            "row_min": 1940,
+            "column_max": 836,
+            "row_max": 1964,
+            "width": 80,
+            "height": 24
+        },
+        {
+            "id": 135,
+            "content": "IP شما :١٠٥٤ ٠٠٤ ٩ ١ ٢٠",
+            "column_min": 1165,
+            "row_min": 1945,
+            "column_max": 1287,
+            "row_max": 1961,
+            "width": 122,
+            "height": 16
+        },
+        {
+            "id": 136,
+            "content": " م ",
+            "column_min": 754,
+            "row_min": 1966,
+            "column_max": 820,
+            "row_max": 1974,
+            "width": 66,
+            "height": 8
+        },
+        {
+            "id": 137,
+            "content": "hefazatazmon @sanjesh.org",
+            "column_min": 373,
+            "row_min": 1969,
+            "column_max": 535,
+            "row_max": 1985,
+            "width": 162,
+            "height": 16
+        },
+        {
+            "id": 138,
+            "content": "دانسجو",
+            "column_min": 208,
+            "row_min": 301,
+            "column_max": 258,
+            "row_max": 323,
+            "width": 50,
+            "height": 22
+        },
+        {
+            "id": 139,
+            "content": "سنجش",
+            "column_min": 312,
+            "row_min": 301,
+            "column_max": 363,
+            "row_max": 322,
+            "width": 51,
+            "height": 21
+        },
+        {
+            "id": 140,
+            "content": "رسانه",
+            "column_min": 630,
+            "row_min": 927,
+            "column_max": 674,
+            "row_max": 950,
+            "width": 44,
+            "height": 23
+        },
+        {
+            "id": 141,
+            "content": "دفتر تاسیس پروانه",
+            "column_min": 808,
+            "row_min": 1092,
+            "column_max": 930,
+            "row_max": 1115,
+            "width": 122,
+            "height": 23
+        },
+        {
+            "id": 142,
+            "content": "اسانی",
+            "column_min": 212,
+            "row_min": 1547,
+            "column_max": 244,
+            "row_max": 1562,
+            "width": 32,
+            "height": 15
+        },
+        {
+            "id": 143,
+            "content": "کشور",
+            "column_min": 1164,
+            "row_min": 1592,
+            "column_max": 1204,
+            "row_max": 1611,
+            "width": 40,
+            "height": 19
+        },
+        {
+            "id": 144,
+            "content": "ر ٩رلر",
+            "column_min": 297,
+            "row_min": 1713,
+            "column_max": 333,
+            "row_max": 1732,
+            "width": 36,
+            "height": 19
+        }
+    ]
+}

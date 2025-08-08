@@ -1,0 +1,22 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Text",
+            "height": 10,
+            "width": 169,
+            "position": {
+                "column_min": 1,
+                "row_min": 26,
+                "column_max": 170,
+                "row_max": 36
+            },
+            "text_content": "You don't have permission to access this resource"
+        }
+    ],
+    "img_shape": [
+        450,
+        800,
+        3
+    ]
+}

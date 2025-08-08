@@ -1,0 +1,513 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 109,
+            "width": 74,
+            "position": {
+                "column_min": 225,
+                "row_min": 182,
+                "column_max": 299,
+                "row_max": 291
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 51,
+            "width": 160,
+            "position": {
+                "column_min": 93,
+                "row_min": 384,
+                "column_max": 253,
+                "row_max": 435
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 51,
+            "width": 173,
+            "position": {
+                "column_min": 257,
+                "row_min": 384,
+                "column_max": 430,
+                "row_max": 435
+            }
+        },
+        {
+            "id": 3,
+            "class": "Text",
+            "height": 8,
+            "width": 48,
+            "position": {
+                "column_min": 5,
+                "row_min": 21,
+                "column_max": 53,
+                "row_max": 29
+            },
+            "text_content": "bcauty ٥٨٥ Derfect"
+        },
+        {
+            "id": 4,
+            "class": "Text",
+            "height": 6,
+            "width": 16,
+            "position": {
+                "column_min": 4,
+                "row_min": 44,
+                "column_max": 20,
+                "row_max": 50
+            },
+            "text_content": "H٥m٤"
+        },
+        {
+            "id": 5,
+            "class": "Text",
+            "height": 7,
+            "width": 51,
+            "position": {
+                "column_min": 31,
+                "row_min": 44,
+                "column_max": 82,
+                "row_max": 51
+            },
+            "text_content": "Beauty And WomE٨"
+        },
+        {
+            "id": 6,
+            "class": "Text",
+            "height": 9,
+            "width": 37,
+            "position": {
+                "column_min": 90,
+                "row_min": 42,
+                "column_max": 127,
+                "row_max": 51
+            },
+            "text_content": "Privacy Policy"
+        },
+        {
+            "id": 7,
+            "class": "Text",
+            "height": 7,
+            "width": 30,
+            "position": {
+                "column_min": 136,
+                "row_min": 43,
+                "column_max": 166,
+                "row_max": 50
+            },
+            "text_content": "Contact Us"
+        },
+        {
+            "id": 8,
+            "class": "Text",
+            "height": 14,
+            "width": 215,
+            "position": {
+                "column_min": 6,
+                "row_min": 65,
+                "column_max": 221,
+                "row_max": 79
+            },
+            "text_content": "Fools Gold Rob Schultheis PDF 725cc1584"
+        },
+        {
+            "id": 9,
+            "class": "Text",
+            "height": 5,
+            "width": 60,
+            "position": {
+                "column_min": 8,
+                "row_min": 92,
+                "column_max": 68,
+                "row_max": 97
+            },
+            "text_content": "٥ ٧ ٥١٧  ٧ ٥1 ٦ ١٧٨٤ 9 2022"
+        },
+        {
+            "id": 10,
+            "class": "Text",
+            "height": 8,
+            "width": 69,
+            "position": {
+                "column_min": 4,
+                "row_min": 119,
+                "column_max": 73,
+                "row_max": 127
+            },
+            "text_content": "IPub  72BdS] Download"
+        },
+        {
+            "id": 11,
+            "class": "Text",
+            "height": 11,
+            "width": 78,
+            "position": {
+                "column_min": 5,
+                "row_min": 138,
+                "column_max": 83,
+                "row_max": 149
+            },
+            "text_content": "Fools Gold PDF"
+        },
+        {
+            "id": 12,
+            "class": "Text",
+            "height": 9,
+            "width": 81,
+            "position": {
+                "column_min": 222,
+                "row_min": 311,
+                "column_max": 303,
+                "row_max": 320
+            },
+            "text_content": "by Rob Schultheis : Fools Gold"
+        },
+        {
+            "id": 13,
+            "class": "Text",
+            "height": 7,
+            "width": 73,
+            "position": {
+                "column_min": 226,
+                "row_min": 329,
+                "column_max": 299,
+                "row_max": 336
+            },
+            "text_content": "ISBN # | Date : 2001-03-01"
+        },
+        {
+            "id": 14,
+            "class": "Text",
+            "height": 9,
+            "width": 29,
+            "position": {
+                "column_min": 247,
+                "row_min": 346,
+                "column_max": 276,
+                "row_max": 355
+            },
+            "text_content": "Description"
+        },
+        {
+            "id": 15,
+            "class": "Text",
+            "height": 7,
+            "width": 28,
+            "position": {
+                "column_min": 28,
+                "row_min": 364,
+                "column_max": 56,
+                "row_max": 371
+            },
+            "text_content": "PDF-U55cb"
+        },
+        {
+            "id": 16,
+            "class": "Text",
+            "height": 10,
+            "width": 408,
+            "position": {
+                "column_min": 58,
+                "row_min": 363,
+                "column_max": 466,
+                "row_max": 373
+            },
+            "text_content": "With wit and insight, Schultheis chronicles the changing face of the once-remote regions of the West, and their sometimes reluctant journey into the mainstream  "
+        },
+        {
+            "id": 17,
+            "class": "Text",
+            "height": 7,
+            "width": 28,
+            "position": {
+                "column_min": 472,
+                "row_min": 364,
+                "column_max": 500,
+                "row_max": 371
+            },
+            "text_content": "F٥0/ 5 G٥١٥"
+        },
+        {
+            "id": 18,
+            "class": "Text",
+            "height": 9,
+            "width": 265,
+            "position": {
+                "column_min": 130,
+                "row_min": 457,
+                "column_max": 395,
+                "row_max": 466
+            },
+            "text_content": "Download eBook Fools Gold by Rob Schultheis across multiple file formats including EPUB DOC, and PDF"
+        },
+        {
+            "id": 19,
+            "class": "Text",
+            "height": 7,
+            "width": 41,
+            "position": {
+                "column_min": 242,
+                "row_min": 475,
+                "column_max": 283,
+                "row_max": 482
+            },
+            "text_content": "PDF Foolfs Gold"
+        },
+        {
+            "id": 20,
+            "class": "Text",
+            "height": 8,
+            "width": 42,
+            "position": {
+                "column_min": 242,
+                "row_min": 492,
+                "column_max": 284,
+                "row_max": 500
+            },
+            "text_content": "PUD Fols Gol٥ع"
+        },
+        {
+            "id": 21,
+            "class": "Text",
+            "height": 6,
+            "width": 40,
+            "position": {
+                "column_min": 243,
+                "row_min": 511,
+                "column_max": 283,
+                "row_max": 517
+            },
+            "text_content": "Doc Fools G٥ld"
+        },
+        {
+            "id": 22,
+            "class": "Text",
+            "height": 8,
+            "width": 132,
+            "position": {
+                "column_min": 197,
+                "row_min": 528,
+                "column_max": 329,
+                "row_max": 536
+            },
+            "text_content": "Follow these steps to enable get access Fool's Gold"
+        },
+        {
+            "id": 23,
+            "class": "Text",
+            "height": 7,
+            "width": 66,
+            "position": {
+                "column_min": 233,
+                "row_min": 545,
+                "column_max": 299,
+                "row_max": 552
+            },
+            "text_content": "Download Fcols oId PDF"
+        },
+        {
+            "id": 24,
+            "class": "Text",
+            "height": 13,
+            "width": 241,
+            "position": {
+                "column_min": 4,
+                "row_min": 589,
+                "column_max": 245,
+                "row_max": 602
+            },
+            "text_content": "[Pub 56QIWJ Fool's Gold PDF by Rob Schultheis"
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 8,
+            "width": 95,
+            "position": {
+                "column_min": 4,
+                "row_min": 618,
+                "column_max": 99,
+                "row_max": 626
+            },
+            "text_content": "Fool's Gold by by Rob Schultheis"
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 10,
+            "width": 517,
+            "position": {
+                "column_min": 4,
+                "row_min": 634,
+                "column_max": 521,
+                "row_max": 644
+            },
+            "text_content": "This Fools Gold book is not really ordinary book you have it then the world is in your hands  The benefit you get by reading this book is actually information inside this reserve"
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 9,
+            "width": 517,
+            "position": {
+                "column_min": 4,
+                "row_min": 644,
+                "column_max": 521,
+                "row_max": 653
+            },
+            "text_content": "incredible fresh, you will get information which is getting deeper an individual read a lot of information you will get This kind of Fools Gold without we recognize teach the one"
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 6,
+            "width": 13,
+            "position": {
+                "column_min": 5,
+                "row_min": 654,
+                "column_max": 18,
+                "row_max": 660
+            },
+            "text_content": "W٨0"
+        },
+        {
+            "id": 29,
+            "class": "Text",
+            "height": 9,
+            "width": 468,
+            "position": {
+                "column_min": 17,
+                "row_min": 652,
+                "column_max": 485,
+                "row_max": 661
+            },
+            "text_content": "looking at it become critical in imagining and analyzing Don't be worry Fools Gold can bring any time you are and not make your tote space or bookshelves"
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 7,
+            "width": 33,
+            "position": {
+                "column_min": 488,
+                "row_min": 654,
+                "column_max": 521,
+                "row_max": 661
+            },
+            "text_content": "groW to be"
+        },
+        {
+            "id": 31,
+            "class": "Text",
+            "height": 9,
+            "width": 518,
+            "position": {
+                "column_min": 3,
+                "row_min": 661,
+                "column_max": 521,
+                "row_max": 670
+            },
+            "text_content": "full because you can have it inside your lovely laptop even cell phone  This Fools Gold having great arrangement in word and layout so you will not really feel uninterested in"
+        },
+        {
+            "id": 32,
+            "class": "Text",
+            "height": 9,
+            "width": 26,
+            "position": {
+                "column_min": 4,
+                "row_min": 670,
+                "column_max": 30,
+                "row_max": 679
+            },
+            "text_content": "reading "
+        },
+        {
+            "id": 33,
+            "class": "Text",
+            "height": 9,
+            "width": 91,
+            "position": {
+                "column_min": 4,
+                "row_min": 687,
+                "column_max": 95,
+                "row_max": 696
+            },
+            "text_content": "tشRead Online: Fool's Gold PDF"
+        },
+        {
+            "id": 34,
+            "class": "Text",
+            "height": 5,
+            "width": 18,
+            "position": {
+                "column_min": 6,
+                "row_min": 744,
+                "column_max": 24,
+                "row_max": 749
+            },
+            "text_content": "٢05TEL"
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 5,
+            "width": 44,
+            "position": {
+                "column_min": 30,
+                "row_min": 744,
+                "column_max": 74,
+                "row_max": 749
+            },
+            "text_content": "٤ ٥4 ٧٥» ٨٥ ٩ ٧٢٢M EM"
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 5,
+            "width": 88,
+            "position": {
+                "column_min": 4,
+                "row_min": 768,
+                "column_max": 92,
+                "row_max": 773
+            },
+            "text_content": "٨٨،٤ ١ ٧٧R؟ LRIM E TRIL٥٥٢ P٥F 73H517BD2"
+        },
+        {
+            "id": 37,
+            "class": "Text",
+            "height": 5,
+            "width": 97,
+            "position": {
+                "column_min": 424,
+                "row_min": 768,
+                "column_max": 521,
+                "row_max": 773
+            },
+            "text_content": "BEST EAS7 ٥AY HIKES HA٦Al PDF Usu5114iF"
+        },
+        {
+            "id": 38,
+            "class": "Text",
+            "height": 10,
+            "width": 82,
+            "position": {
+                "column_min": 309,
+                "row_min": 787,
+                "column_max": 391,
+                "row_max": 797
+            },
+            "text_content": "Copvright O 2022 Love Singles"
+        }
+    ],
+    "img_shape": [
+        800,
+        701,
+        3
+    ]
+}

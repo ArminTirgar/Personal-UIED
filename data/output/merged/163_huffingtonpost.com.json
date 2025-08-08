@@ -1,0 +1,489 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 18,
+            "width": 116,
+            "position": {
+                "column_min": 340,
+                "row_min": 174,
+                "column_max": 456,
+                "row_max": 192
+            }
+        },
+        {
+            "id": 1,
+            "class": "Text",
+            "height": 5,
+            "width": 19,
+            "position": {
+                "column_min": 235,
+                "row_min": 27,
+                "column_max": 254,
+                "row_max": 32
+            },
+            "text_content": "NEWS"
+        },
+        {
+            "id": 2,
+            "class": "Text",
+            "height": 5,
+            "width": 29,
+            "position": {
+                "column_min": 276,
+                "row_min": 27,
+                "column_max": 305,
+                "row_max": 32
+            },
+            "text_content": "POLITIGS"
+        },
+        {
+            "id": 3,
+            "class": "Text",
+            "height": 6,
+            "width": 52,
+            "position": {
+                "column_min": 326,
+                "row_min": 27,
+                "column_max": 378,
+                "row_max": 33
+            },
+            "text_content": "ENT BR TAINM ENT"
+        },
+        {
+            "id": 4,
+            "class": "Text",
+            "height": 5,
+            "width": 14,
+            "position": {
+                "column_min": 399,
+                "row_min": 27,
+                "column_max": 413,
+                "row_max": 32
+            },
+            "text_content": "٥١٤"
+        },
+        {
+            "id": 5,
+            "class": "Text",
+            "height": 6,
+            "width": 33,
+            "position": {
+                "column_min": 434,
+                "row_min": 27,
+                "column_max": 467,
+                "row_max": 33
+            },
+            "text_content": "PERSONAL"
+        },
+        {
+            "id": 6,
+            "class": "Text",
+            "height": 5,
+            "width": 33,
+            "position": {
+                "column_min": 488,
+                "row_min": 27,
+                "column_max": 521,
+                "row_max": 32
+            },
+            "text_content": "SHO PPING"
+        },
+        {
+            "id": 7,
+            "class": "Text",
+            "height": 5,
+            "width": 20,
+            "position": {
+                "column_min": 542,
+                "row_min": 27,
+                "column_max": 562,
+                "row_max": 32
+            },
+            "text_content": "VI٥٤0"
+        },
+        {
+            "id": 8,
+            "class": "Text",
+            "height": 6,
+            "width": 28,
+            "position": {
+                "column_min": 763,
+                "row_min": 26,
+                "column_max": 791,
+                "row_max": 32
+            },
+            "text_content": "US, Edition"
+        },
+        {
+            "id": 9,
+            "class": "Text",
+            "height": 37,
+            "width": 80,
+            "position": {
+                "column_min": 360,
+                "row_min": 106,
+                "column_max": 440,
+                "row_max": 143
+            },
+            "text_content": "404"
+        },
+        {
+            "id": 10,
+            "class": "Text",
+            "height": 15,
+            "width": 74,
+            "position": {
+                "column_min": 362,
+                "row_min": 145,
+                "column_max": 436,
+                "row_max": 160
+            },
+            "text_content": "Page not found!"
+        },
+        {
+            "id": 11,
+            "class": "Text",
+            "height": 6,
+            "width": 19,
+            "position": {
+                "column_min": 224,
+                "row_min": 418,
+                "column_max": 243,
+                "row_max": 424
+            },
+            "text_content": "NW5"
+        },
+        {
+            "id": 12,
+            "class": "Text",
+            "height": 6,
+            "width": 43,
+            "position": {
+                "column_min": 299,
+                "row_min": 418,
+                "column_max": 342,
+                "row_max": 424
+            },
+            "text_content": "COMMUNITIBS"
+        },
+        {
+            "id": 13,
+            "class": "Text",
+            "height": 6,
+            "width": 27,
+            "position": {
+                "column_min": 399,
+                "row_min": 417,
+                "column_max": 426,
+                "row_max": 423
+            },
+            "text_content": "ABOUT US"
+        },
+        {
+            "id": 14,
+            "class": "Text",
+            "height": 6,
+            "width": 25,
+            "position": {
+                "column_min": 467,
+                "row_min": 417,
+                "column_max": 492,
+                "row_max": 423
+            },
+            "text_content": "CAFEEFS"
+        },
+        {
+            "id": 15,
+            "class": "Text",
+            "height": 6,
+            "width": 62,
+            "position": {
+                "column_min": 536,
+                "row_min": 417,
+                "column_max": 598,
+                "row_max": 423
+            },
+            "text_content": "HUFFPOST PFESS FOOL"
+        },
+        {
+            "id": 16,
+            "class": "Text",
+            "height": 6,
+            "width": 28,
+            "position": {
+                "column_min": 225,
+                "row_min": 431,
+                "column_max": 253,
+                "row_max": 437
+            },
+            "text_content": "POLITICS"
+        },
+        {
+            "id": 17,
+            "class": "Text",
+            "height": 6,
+            "width": 65,
+            "position": {
+                "column_min": 298,
+                "row_min": 431,
+                "column_max": 363,
+                "row_max": 437
+            },
+            "text_content": "HUFFPOST PERSONAL"
+        },
+        {
+            "id": 18,
+            "class": "Text",
+            "height": 7,
+            "width": 29,
+            "position": {
+                "column_min": 399,
+                "row_min": 428,
+                "column_max": 428,
+                "row_max": 435
+            },
+            "text_content": "ADVEFTISE"
+        },
+        {
+            "id": 19,
+            "class": "Text",
+            "height": 6,
+            "width": 25,
+            "position": {
+                "column_min": 467,
+                "row_min": 428,
+                "column_max": 492,
+                "row_max": 434
+            },
+            "text_content": "AFCHE"
+        },
+        {
+            "id": 20,
+            "class": "Text",
+            "height": 7,
+            "width": 69,
+            "position": {
+                "column_min": 536,
+                "row_min": 428,
+                "column_max": 605,
+                "row_max": 435
+            },
+            "text_content": "ACCESSIEILITY S TAT EMENT"
+        },
+        {
+            "id": 21,
+            "class": "Text",
+            "height": 12,
+            "width": 68,
+            "position": {
+                "column_min": 142,
+                "row_min": 438,
+                "column_max": 210,
+                "row_max": 450
+            },
+            "text_content": "HUFFP0ST"
+        },
+        {
+            "id": 22,
+            "class": "Text",
+            "height": 6,
+            "width": 33,
+            "position": {
+                "column_min": 399,
+                "row_min": 440,
+                "column_max": 432,
+                "row_max": 446
+            },
+            "text_content": "C0NTACT US"
+        },
+        {
+            "id": 23,
+            "class": "Text",
+            "height": 6,
+            "width": 47,
+            "position": {
+                "column_min": 467,
+                "row_min": 440,
+                "column_max": 514,
+                "row_max": 446
+            },
+            "text_content": "USEF AGF EEIENT"
+        },
+        {
+            "id": 24,
+            "class": "Text",
+            "height": 6,
+            "width": 42,
+            "position": {
+                "column_min": 536,
+                "row_min": 440,
+                "column_max": 578,
+                "row_max": 446
+            },
+            "text_content": "FRIACY FOLICY"
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 7,
+            "width": 50,
+            "position": {
+                "column_min": 225,
+                "row_min": 443,
+                "column_max": 275,
+                "row_max": 450
+            },
+            "text_content": "ENTER TAINMENT"
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 7,
+            "width": 20,
+            "position": {
+                "column_min": 298,
+                "row_min": 443,
+                "column_max": 318,
+                "row_max": 450
+            },
+            "text_content": "VIDBO"
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 6,
+            "width": 11,
+            "position": {
+                "column_min": 399,
+                "row_min": 451,
+                "column_max": 410,
+                "row_max": 457
+            },
+            "text_content": "FSS"
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 6,
+            "width": 47,
+            "position": {
+                "column_min": 467,
+                "row_min": 451,
+                "column_max": 514,
+                "row_max": 457
+            },
+            "text_content": "CCIMENT POLICY"
+        },
+        {
+            "id": 29,
+            "class": "Text",
+            "height": 6,
+            "width": 62,
+            "position": {
+                "column_min": 536,
+                "row_min": 451,
+                "column_max": 598,
+                "row_max": 457
+            },
+            "text_content": "CONSENT FFEFEFENCES"
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 7,
+            "width": 14,
+            "position": {
+                "column_min": 224,
+                "row_min": 455,
+                "column_max": 238,
+                "row_max": 462
+            },
+            "text_content": "L١٥٤"
+        },
+        {
+            "id": 31,
+            "class": "Text",
+            "height": 6,
+            "width": 45,
+            "position": {
+                "column_min": 298,
+                "row_min": 456,
+                "column_max": 343,
+                "row_max": 462
+            },
+            "text_content": "NEWSLETTERS"
+        },
+        {
+            "id": 32,
+            "class": "Text",
+            "height": 6,
+            "width": 12,
+            "position": {
+                "column_min": 399,
+                "row_min": 462,
+                "column_max": 411,
+                "row_max": 468
+            },
+            "text_content": "FA C"
+        },
+        {
+            "id": 33,
+            "class": "Text",
+            "height": 6,
+            "width": 36,
+            "position": {
+                "column_min": 467,
+                "row_min": 462,
+                "column_max": 503,
+                "row_max": 468
+            },
+            "text_content": "EMCA POLICY"
+        },
+        {
+            "id": 34,
+            "class": "Text",
+            "height": 7,
+            "width": 113,
+            "position": {
+                "column_min": 536,
+                "row_min": 462,
+                "column_max": 649,
+                "row_max": 469
+            },
+            "text_content": "DO NOT SELL MY FERSONAL INFOFMATICN"
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 8,
+            "width": 152,
+            "position": {
+                "column_min": 138,
+                "row_min": 496,
+                "column_max": 290,
+                "row_max": 504
+            },
+            "text_content": "Pait cf HuffPost New5 O2022 BuzzFEEC, Inc All rights rESEIVE٥"
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 6,
+            "width": 49,
+            "position": {
+                "column_min": 611,
+                "row_min": 497,
+                "column_max": 660,
+                "row_max": 503
+            },
+            "text_content": "The Huffington Post"
+        }
+    ],
+    "img_shape": [
+        507,
+        798,
+        3
+    ]
+}

@@ -1,0 +1,409 @@
+{
+    "img_shape": [
+        1219,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "HUP057",
+            "column_min": 882,
+            "row_min": 8,
+            "column_max": 1040,
+            "row_max": 38,
+            "width": 158,
+            "height": 30
+        },
+        {
+            "id": 1,
+            "content": "Log In",
+            "column_min": 1735,
+            "row_min": 17,
+            "column_max": 1777,
+            "row_max": 35,
+            "width": 42,
+            "height": 18
+        },
+        {
+            "id": 2,
+            "content": "Join HuffPost",
+            "column_min": 1811,
+            "row_min": 17,
+            "column_max": 1903,
+            "row_max": 33,
+            "width": 92,
+            "height": 16
+        },
+        {
+            "id": 3,
+            "content": "NEWS",
+            "column_min": 567,
+            "row_min": 65,
+            "column_max": 613,
+            "row_max": 79,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 4,
+            "content": "POLITIGS",
+            "column_min": 665,
+            "row_min": 65,
+            "column_max": 735,
+            "row_max": 79,
+            "width": 70,
+            "height": 14
+        },
+        {
+            "id": 5,
+            "content": "ENT BR TAINM ENT",
+            "column_min": 785,
+            "row_min": 65,
+            "column_max": 909,
+            "row_max": 81,
+            "width": 124,
+            "height": 16
+        },
+        {
+            "id": 6,
+            "content": "٥١٤",
+            "column_min": 961,
+            "row_min": 65,
+            "column_max": 995,
+            "row_max": 79,
+            "width": 34,
+            "height": 14
+        },
+        {
+            "id": 7,
+            "content": "PERSONAL",
+            "column_min": 1045,
+            "row_min": 65,
+            "column_max": 1123,
+            "row_max": 81,
+            "width": 78,
+            "height": 16
+        },
+        {
+            "id": 8,
+            "content": "SHO PPING",
+            "column_min": 1175,
+            "row_min": 65,
+            "column_max": 1253,
+            "row_max": 79,
+            "width": 78,
+            "height": 14
+        },
+        {
+            "id": 9,
+            "content": "VI٥٤0",
+            "column_min": 1305,
+            "row_min": 65,
+            "column_max": 1353,
+            "row_max": 79,
+            "width": 48,
+            "height": 14
+        },
+        {
+            "id": 10,
+            "content": "US, Edition",
+            "column_min": 1835,
+            "row_min": 63,
+            "column_max": 1903,
+            "row_max": 77,
+            "width": 68,
+            "height": 14
+        },
+        {
+            "id": 11,
+            "content": "404",
+            "column_min": 867,
+            "row_min": 257,
+            "column_max": 1059,
+            "row_max": 345,
+            "width": 192,
+            "height": 88
+        },
+        {
+            "id": 12,
+            "content": "Page not found!",
+            "column_min": 871,
+            "row_min": 349,
+            "column_max": 1049,
+            "row_max": 385,
+            "width": 178,
+            "height": 36
+        },
+        {
+            "id": 13,
+            "content": "TAKE ME TO THE FRONT PAGE",
+            "column_min": 863,
+            "row_min": 429,
+            "column_max": 1061,
+            "row_max": 447,
+            "width": 198,
+            "height": 18
+        },
+        {
+            "id": 14,
+            "content": "NW5",
+            "column_min": 539,
+            "row_min": 1007,
+            "column_max": 585,
+            "row_max": 1021,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 15,
+            "content": "COMMUNITIBS",
+            "column_min": 719,
+            "row_min": 1007,
+            "column_max": 823,
+            "row_max": 1021,
+            "width": 104,
+            "height": 14
+        },
+        {
+            "id": 16,
+            "content": "ABOUT US",
+            "column_min": 961,
+            "row_min": 1005,
+            "column_max": 1025,
+            "row_max": 1019,
+            "width": 64,
+            "height": 14
+        },
+        {
+            "id": 17,
+            "content": "CAFEEFS",
+            "column_min": 1125,
+            "row_min": 1005,
+            "column_max": 1183,
+            "row_max": 1019,
+            "width": 58,
+            "height": 14
+        },
+        {
+            "id": 18,
+            "content": "HUFFPOST PFESS FOOL",
+            "column_min": 1289,
+            "row_min": 1005,
+            "column_max": 1439,
+            "row_max": 1019,
+            "width": 150,
+            "height": 14
+        },
+        {
+            "id": 19,
+            "content": "POLITICS",
+            "column_min": 541,
+            "row_min": 1037,
+            "column_max": 609,
+            "row_max": 1051,
+            "width": 68,
+            "height": 14
+        },
+        {
+            "id": 20,
+            "content": "HUFFPOST PERSONAL",
+            "column_min": 717,
+            "row_min": 1037,
+            "column_max": 875,
+            "row_max": 1053,
+            "width": 158,
+            "height": 16
+        },
+        {
+            "id": 21,
+            "content": "ADVEFTISE",
+            "column_min": 961,
+            "row_min": 1031,
+            "column_max": 1031,
+            "row_max": 1047,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 22,
+            "content": "AFCHE",
+            "column_min": 1125,
+            "row_min": 1031,
+            "column_max": 1183,
+            "row_max": 1045,
+            "width": 58,
+            "height": 14
+        },
+        {
+            "id": 23,
+            "content": "ACCESSIEILITY S TAT EMENT",
+            "column_min": 1289,
+            "row_min": 1031,
+            "column_max": 1455,
+            "row_max": 1047,
+            "width": 166,
+            "height": 16
+        },
+        {
+            "id": 24,
+            "content": "HUFFP0ST",
+            "column_min": 342,
+            "row_min": 1054,
+            "column_max": 506,
+            "row_max": 1084,
+            "width": 164,
+            "height": 30
+        },
+        {
+            "id": 25,
+            "content": "C0NTACT US",
+            "column_min": 961,
+            "row_min": 1059,
+            "column_max": 1041,
+            "row_max": 1073,
+            "width": 80,
+            "height": 14
+        },
+        {
+            "id": 26,
+            "content": "USEF AGF EEIENT",
+            "column_min": 1125,
+            "row_min": 1059,
+            "column_max": 1237,
+            "row_max": 1073,
+            "width": 112,
+            "height": 14
+        },
+        {
+            "id": 27,
+            "content": "FRIACY FOLICY",
+            "column_min": 1291,
+            "row_min": 1059,
+            "column_max": 1391,
+            "row_max": 1073,
+            "width": 100,
+            "height": 14
+        },
+        {
+            "id": 28,
+            "content": "ENTER TAINMENT",
+            "column_min": 541,
+            "row_min": 1067,
+            "column_max": 663,
+            "row_max": 1083,
+            "width": 122,
+            "height": 16
+        },
+        {
+            "id": 29,
+            "content": "VIDBO",
+            "column_min": 717,
+            "row_min": 1067,
+            "column_max": 765,
+            "row_max": 1083,
+            "width": 48,
+            "height": 16
+        },
+        {
+            "id": 30,
+            "content": "FSS",
+            "column_min": 961,
+            "row_min": 1085,
+            "column_max": 987,
+            "row_max": 1099,
+            "width": 26,
+            "height": 14
+        },
+        {
+            "id": 31,
+            "content": "CCIMENT POLICY",
+            "column_min": 1125,
+            "row_min": 1085,
+            "column_max": 1237,
+            "row_max": 1099,
+            "width": 112,
+            "height": 14
+        },
+        {
+            "id": 32,
+            "content": "CONSENT FFEFEFENCES",
+            "column_min": 1291,
+            "row_min": 1085,
+            "column_max": 1439,
+            "row_max": 1099,
+            "width": 148,
+            "height": 14
+        },
+        {
+            "id": 33,
+            "content": "L١٥٤",
+            "column_min": 539,
+            "row_min": 1095,
+            "column_max": 573,
+            "row_max": 1111,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 34,
+            "content": "NEWSLETTERS",
+            "column_min": 717,
+            "row_min": 1097,
+            "column_max": 825,
+            "row_max": 1113,
+            "width": 108,
+            "height": 16
+        },
+        {
+            "id": 35,
+            "content": "FA C",
+            "column_min": 961,
+            "row_min": 1113,
+            "column_max": 989,
+            "row_max": 1127,
+            "width": 28,
+            "height": 14
+        },
+        {
+            "id": 36,
+            "content": "EMCA POLICY",
+            "column_min": 1125,
+            "row_min": 1113,
+            "column_max": 1211,
+            "row_max": 1127,
+            "width": 86,
+            "height": 14
+        },
+        {
+            "id": 37,
+            "content": "DO NOT SELL MY FERSONAL INFOFMATICN",
+            "column_min": 1291,
+            "row_min": 1112,
+            "column_max": 1561,
+            "row_max": 1129,
+            "width": 270,
+            "height": 17
+        },
+        {
+            "id": 38,
+            "content": "Pait cf HuffPost New5 O2022 BuzzFEEC, Inc All rights rESEIVE٥",
+            "column_min": 333,
+            "row_min": 1194,
+            "column_max": 699,
+            "row_max": 1213,
+            "width": 366,
+            "height": 19
+        },
+        {
+            "id": 39,
+            "content": "The Huffington Post",
+            "column_min": 1471,
+            "row_min": 1195,
+            "column_max": 1589,
+            "row_max": 1211,
+            "width": 118,
+            "height": 16
+        }
+    ]
+}

@@ -1,0 +1,679 @@
+{
+    "img_shape": [
+        1568,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "ذمن م ,",
+            "column_min": 377,
+            "row_min": 61,
+            "column_max": 505,
+            "row_max": 81,
+            "width": 128,
+            "height": 20
+        },
+        {
+            "id": 1,
+            "content": "مورکرنت وذت گ",
+            "column_min": 753,
+            "row_min": 60,
+            "column_max": 924,
+            "row_max": 93,
+            "width": 171,
+            "height": 33
+        },
+        {
+            "id": 2,
+            "content": "اندیشه آوینی",
+            "column_min": 377,
+            "row_min": 80,
+            "column_max": 447,
+            "row_max": 138,
+            "width": 70,
+            "height": 58
+        },
+        {
+            "id": 3,
+            "content": "باب شد » آاجیت طر !ل",
+            "column_min": 768,
+            "row_min": 94,
+            "column_max": 954,
+            "row_max": 122,
+            "width": 186,
+            "height": 28
+        },
+        {
+            "id": 4,
+            "content": "يروأذي",
+            "column_min": 769,
+            "row_min": 123,
+            "column_max": 803,
+            "row_max": 143,
+            "width": 34,
+            "height": 20
+        },
+        {
+            "id": 5,
+            "content": "حدمات",
+            "column_min": 925,
+            "row_min": 189,
+            "column_max": 967,
+            "row_max": 203,
+            "width": 42,
+            "height": 14
+        },
+        {
+            "id": 6,
+            "content": "آثار هنری",
+            "column_min": 1040,
+            "row_min": 187,
+            "column_max": 1099,
+            "row_max": 208,
+            "width": 59,
+            "height": 21
+        },
+        {
+            "id": 7,
+            "content": "اخبار فرهنگ",
+            "column_min": 1167,
+            "row_min": 186,
+            "column_max": 1235,
+            "row_max": 206,
+            "width": 68,
+            "height": 20
+        },
+        {
+            "id": 8,
+            "content": "اصلی صفحه",
+            "column_min": 1295,
+            "row_min": 189,
+            "column_max": 1367,
+            "row_max": 205,
+            "width": 72,
+            "height": 16
+        },
+        {
+            "id": 9,
+            "content": "شهيد آوينى",
+            "column_min": 480,
+            "row_min": 241,
+            "column_max": 564,
+            "row_max": 269,
+            "width": 84,
+            "height": 28
+        },
+        {
+            "id": 10,
+            "content": "زندگینامه",
+            "column_min": 501,
+            "row_min": 276,
+            "column_max": 564,
+            "row_max": 302,
+            "width": 63,
+            "height": 26
+        },
+        {
+            "id": 11,
+            "content": "معرفی آثار",
+            "column_min": 473,
+            "row_min": 311,
+            "column_max": 564,
+            "row_max": 340,
+            "width": 91,
+            "height": 29
+        },
+        {
+            "id": 12,
+            "content": "از نگاه دیگسران",
+            "column_min": 450,
+            "row_min": 348,
+            "column_max": 564,
+            "row_max": 375,
+            "width": 114,
+            "height": 27
+        },
+        {
+            "id": 13,
+            "content": "لخ تاند",
+            "column_min": 327,
+            "row_min": 409,
+            "column_max": 369,
+            "row_max": 423,
+            "width": 42,
+            "height": 14
+        },
+        {
+            "id": 14,
+            "content": "اتفار9 لنبا",
+            "column_min": 334,
+            "row_min": 430,
+            "column_max": 386,
+            "row_max": 438,
+            "width": 52,
+            "height": 8
+        },
+        {
+            "id": 15,
+            "content": "قران استحارن",
+            "column_min": 477,
+            "row_min": 425,
+            "column_max": 549,
+            "row_max": 443,
+            "width": 72,
+            "height": 18
+        },
+        {
+            "id": 16,
+            "content": "محاسبه کنبل",
+            "column_min": 333,
+            "row_min": 505,
+            "column_max": 387,
+            "row_max": 517,
+            "width": 54,
+            "height": 12
+        },
+        {
+            "id": 17,
+            "content": "اوقات ذرعی",
+            "column_min": 487,
+            "row_min": 501,
+            "column_max": 549,
+            "row_max": 519,
+            "width": 62,
+            "height": 18
+        },
+        {
+            "id": 18,
+            "content": "ا373 UBIEED٥I شد + معرفی پوستر » بازی خونی @ منتشر سایر عوامل",
+            "column_min": 944,
+            "row_min": 355,
+            "column_max": 1369,
+            "row_max": 562,
+            "width": 425,
+            "height": 207
+        },
+        {
+            "id": 19,
+            "content": "بيشتر بخوانيد",
+            "column_min": 644,
+            "row_min": 536,
+            "column_max": 738,
+            "row_max": 560,
+            "width": 94,
+            "height": 24
+        },
+        {
+            "id": 20,
+            "content": "نسخ قدیم",
+            "column_min": 470,
+            "row_min": 565,
+            "column_max": 549,
+            "row_max": 593,
+            "width": 79,
+            "height": 28
+        },
+        {
+            "id": 21,
+            "content": "سایت",
+            "column_min": 491,
+            "row_min": 591,
+            "column_max": 533,
+            "row_max": 609,
+            "width": 42,
+            "height": 18
+        },
+        {
+            "id": 22,
+            "content": "MiNy",
+            "column_min": 366,
+            "row_min": 596,
+            "column_max": 406,
+            "row_max": 622,
+            "width": 40,
+            "height": 26
+        },
+        {
+            "id": 23,
+            "content": "فاخوان و",
+            "column_min": 1275,
+            "row_min": 609,
+            "column_max": 1323,
+            "row_max": 629,
+            "width": 48,
+            "height": 20
+        },
+        {
+            "id": 24,
+            "content": "پربازدیدها",
+            "column_min": 323,
+            "row_min": 651,
+            "column_max": 391,
+            "row_max": 671,
+            "width": 68,
+            "height": 20
+        },
+        {
+            "id": 25,
+            "content": "خبرها",
+            "column_min": 455,
+            "row_min": 650,
+            "column_max": 497,
+            "row_max": 670,
+            "width": 42,
+            "height": 20
+        },
+        {
+            "id": 26,
+            "content": "اك",
+            "column_min": 954,
+            "row_min": 642,
+            "column_max": 980,
+            "row_max": 670,
+            "width": 26,
+            "height": 28
+        },
+        {
+            "id": 27,
+            "content": "فراخوان ملى »برای ايران \"",
+            "column_min": 429,
+            "row_min": 697,
+            "column_max": 563,
+            "row_max": 715,
+            "width": 134,
+            "height": 18
+        },
+        {
+            "id": 28,
+            "content": "تيزرجديد سريال \"آلاء \"",
+            "column_min": 441,
+            "row_min": 729,
+            "column_max": 563,
+            "row_max": 747,
+            "width": 122,
+            "height": 18
+        },
+        {
+            "id": 29,
+            "content": "انتشارات",
+            "column_min": 639,
+            "row_min": 733,
+            "column_max": 697,
+            "row_max": 753,
+            "width": 58,
+            "height": 20
+        },
+        {
+            "id": 30,
+            "content": "موشن گرافیک",
+            "column_min": 782,
+            "row_min": 730,
+            "column_max": 876,
+            "row_max": 754,
+            "width": 94,
+            "height": 24
+        },
+        {
+            "id": 31,
+            "content": "برنامهای تلویزیونی",
+            "column_min": 922,
+            "row_min": 730,
+            "column_max": 1058,
+            "row_max": 754,
+            "width": 136,
+            "height": 24
+        },
+        {
+            "id": 32,
+            "content": "مستنل",
+            "column_min": 1131,
+            "row_min": 735,
+            "column_max": 1175,
+            "row_max": 749,
+            "width": 44,
+            "height": 14
+        },
+        {
+            "id": 33,
+            "content": "سریال فیلم",
+            "column_min": 1271,
+            "row_min": 730,
+            "column_max": 1358,
+            "row_max": 754,
+            "width": 87,
+            "height": 24
+        },
+        {
+            "id": 34,
+            "content": "امحافظ @ رونمایی",
+            "column_min": 409,
+            "row_min": 761,
+            "column_max": 503,
+            "row_max": 779,
+            "width": 94,
+            "height": 18
+        },
+        {
+            "id": 35,
+            "content": " دبر ت'ل",
+            "column_min": 506,
+            "row_min": 764,
+            "column_max": 536,
+            "row_max": 772,
+            "width": 30,
+            "height": 8
+        },
+        {
+            "id": 36,
+            "content": "تیزر",
+            "column_min": 539,
+            "row_min": 763,
+            "column_max": 563,
+            "row_max": 779,
+            "width": 24,
+            "height": 16
+        },
+        {
+            "id": 37,
+            "content": "معرفی ساير عوامل",
+            "column_min": 295,
+            "row_min": 793,
+            "column_max": 391,
+            "row_max": 811,
+            "width": 96,
+            "height": 18
+        },
+        {
+            "id": 38,
+            "content": "پوستر \" بازی خونی \" منتشر شد",
+            "column_min": 403,
+            "row_min": 793,
+            "column_max": 563,
+            "row_max": 811,
+            "width": 160,
+            "height": 18
+        },
+        {
+            "id": 39,
+            "content": "اولين تصوير از ٠ بازی انتشار فهرست بازيگران",
+            "column_min": 323,
+            "row_min": 823,
+            "column_max": 563,
+            "row_max": 844,
+            "width": 240,
+            "height": 21
+        },
+        {
+            "id": 40,
+            "content": "روايتى ملتهب دردهه ٦٠ خونی \"",
+            "column_min": 387,
+            "row_min": 847,
+            "column_max": 561,
+            "row_max": 865,
+            "width": 174,
+            "height": 18
+        },
+        {
+            "id": 41,
+            "content": "بيشتر بخوائيد",
+            "column_min": 395,
+            "row_min": 889,
+            "column_max": 477,
+            "row_max": 907,
+            "width": 82,
+            "height": 18
+        },
+        {
+            "id": 42,
+            "content": "جاغاها {N&57$",
+            "column_min": 625,
+            "row_min": 889,
+            "column_max": 765,
+            "row_max": 983,
+            "width": 140,
+            "height": 94
+        },
+        {
+            "id": 43,
+            "content": "كزارش تصویری",
+            "column_min": 381,
+            "row_min": 942,
+            "column_max": 474,
+            "row_max": 966,
+            "width": 93,
+            "height": 24
+        },
+        {
+            "id": 44,
+            "content": "چراغهاى ناتمام \"",
+            "column_min": 652,
+            "row_min": 1033,
+            "column_max": 774,
+            "row_max": 1062,
+            "width": 122,
+            "height": 29
+        },
+        {
+            "id": 45,
+            "content": "ترور",
+            "column_min": 1338,
+            "row_min": 1036,
+            "column_max": 1374,
+            "row_max": 1062,
+            "width": 36,
+            "height": 26
+        },
+        {
+            "id": 46,
+            "content": "عيلم سينماپی",
+            "column_min": 703,
+            "row_min": 1069,
+            "column_max": 779,
+            "row_max": 1085,
+            "width": 76,
+            "height": 16
+        },
+        {
+            "id": 47,
+            "content": "سریال",
+            "column_min": 939,
+            "row_min": 1069,
+            "column_max": 977,
+            "row_max": 1087,
+            "width": 38,
+            "height": 18
+        },
+        {
+            "id": 48,
+            "content": "سریال",
+            "column_min": 1137,
+            "row_min": 1069,
+            "column_max": 1175,
+            "row_max": 1085,
+            "width": 38,
+            "height": 16
+        },
+        {
+            "id": 49,
+            "content": "مینی سریال",
+            "column_min": 1305,
+            "row_min": 1069,
+            "column_max": 1373,
+            "row_max": 1087,
+            "width": 68,
+            "height": 18
+        },
+        {
+            "id": 50,
+            "content": "کارکردان",
+            "column_min": 729,
+            "row_min": 1093,
+            "column_max": 779,
+            "row_max": 1111,
+            "width": 50,
+            "height": 18
+        },
+        {
+            "id": 51,
+            "content": "کارگردان جواد افشا",
+            "column_min": 863,
+            "row_min": 1091,
+            "column_max": 977,
+            "row_max": 1111,
+            "width": 114,
+            "height": 20
+        },
+        {
+            "id": 52,
+            "content": "افشا",
+            "column_min": 1061,
+            "row_min": 1093,
+            "column_max": 1089,
+            "row_max": 1107,
+            "width": 28,
+            "height": 14
+        },
+        {
+            "id": 53,
+            "content": "کارگردان جواد",
+            "column_min": 1088,
+            "row_min": 1088,
+            "column_max": 1176,
+            "row_max": 1112,
+            "width": 88,
+            "height": 24
+        },
+        {
+            "id": 54,
+            "content": "کارگردان   خیرالله تقیانی پور",
+            "column_min": 1216,
+            "row_min": 1088,
+            "column_max": 1374,
+            "row_max": 1112,
+            "width": 158,
+            "height": 24
+        },
+        {
+            "id": 55,
+            "content": "١٣٩٥ تولیل",
+            "column_min": 709,
+            "row_min": 1117,
+            "column_max": 779,
+            "row_max": 1133,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 56,
+            "content": "١٣٩٨",
+            "column_min": 907,
+            "row_min": 1119,
+            "column_max": 939,
+            "row_max": 1133,
+            "width": 32,
+            "height": 14
+        },
+        {
+            "id": 57,
+            "content": "IFog ١٣٦٩ تولیل",
+            "column_min": 1071,
+            "row_min": 1117,
+            "column_max": 1175,
+            "row_max": 1135,
+            "width": 104,
+            "height": 18
+        },
+        {
+            "id": 58,
+            "content": "IFa٢ تولیل",
+            "column_min": 1307,
+            "row_min": 1119,
+            "column_max": 1373,
+            "row_max": 1135,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 59,
+            "content": "سريال ترور مراسم رونمايى از پوستر",
+            "column_min": 331,
+            "row_min": 1192,
+            "column_max": 525,
+            "row_max": 1214,
+            "width": 194,
+            "height": 22
+        },
+        {
+            "id": 60,
+            "content": "سریال",
+            "column_min": 935,
+            "row_min": 1197,
+            "column_max": 973,
+            "row_max": 1215,
+            "width": 38,
+            "height": 18
+        },
+        {
+            "id": 61,
+            "content": "آرشيو فیلم",
+            "column_min": 982,
+            "row_min": 1192,
+            "column_max": 1049,
+            "row_max": 1216,
+            "width": 67,
+            "height": 24
+        },
+        {
+            "id": 62,
+            "content": "تماس",
+            "column_min": 811,
+            "row_min": 185,
+            "column_max": 851,
+            "row_max": 205,
+            "width": 40,
+            "height": 20
+        },
+        {
+            "id": 63,
+            "content": "آخرین",
+            "column_min": 495,
+            "row_min": 646,
+            "column_max": 545,
+            "row_max": 673,
+            "width": 50,
+            "height": 27
+        },
+        {
+            "id": 64,
+            "content": "گاندو \"",
+            "column_min": 924,
+            "row_min": 1032,
+            "column_max": 979,
+            "row_max": 1059,
+            "width": 55,
+            "height": 27
+        },
+        {
+            "id": 65,
+            "content": "\"گاندو",
+            "column_min": 1121,
+            "row_min": 1030,
+            "column_max": 1177,
+            "row_max": 1062,
+            "width": 56,
+            "height": 32
+        },
+        {
+            "id": 66,
+            "content": "سلطانی مصطفی",
+            "column_min": 626,
+            "row_min": 1089,
+            "column_max": 723,
+            "row_max": 1111,
+            "width": 97,
+            "height": 22
+        }
+    ]
+}

@@ -1,0 +1,371 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 16,
+            "width": 200,
+            "position": {
+                "column_min": 299,
+                "row_min": 33,
+                "column_max": 499,
+                "row_max": 49
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 72,
+            "width": 71,
+            "position": {
+                "column_min": 326,
+                "row_min": 116,
+                "column_max": 397,
+                "row_max": 188
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 71,
+            "width": 72,
+            "position": {
+                "column_min": 400,
+                "row_min": 116,
+                "column_max": 472,
+                "row_max": 187
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 81,
+            "width": 71,
+            "position": {
+                "column_min": 104,
+                "row_min": 228,
+                "column_max": 175,
+                "row_max": 309
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 81,
+            "width": 71,
+            "position": {
+                "column_min": 178,
+                "row_min": 228,
+                "column_max": 249,
+                "row_max": 309
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 81,
+            "width": 72,
+            "position": {
+                "column_min": 252,
+                "row_min": 228,
+                "column_max": 324,
+                "row_max": 309
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 82,
+            "width": 71,
+            "position": {
+                "column_min": 326,
+                "row_min": 228,
+                "column_max": 397,
+                "row_max": 310
+            }
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 81,
+            "width": 71,
+            "position": {
+                "column_min": 400,
+                "row_min": 228,
+                "column_max": 471,
+                "row_max": 309
+            }
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 81,
+            "width": 71,
+            "position": {
+                "column_min": 474,
+                "row_min": 228,
+                "column_max": 545,
+                "row_max": 309
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 81,
+            "width": 72,
+            "position": {
+                "column_min": 548,
+                "row_min": 228,
+                "column_max": 620,
+                "row_max": 309
+            }
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 81,
+            "width": 71,
+            "position": {
+                "column_min": 622,
+                "row_min": 228,
+                "column_max": 693,
+                "row_max": 309
+            }
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "height": 90,
+            "width": 72,
+            "position": {
+                "column_min": 363,
+                "row_min": 363,
+                "column_max": 435,
+                "row_max": 453
+            }
+        },
+        {
+            "id": 12,
+            "class": "Compo",
+            "height": 89,
+            "width": 71,
+            "position": {
+                "column_min": 289,
+                "row_min": 553,
+                "column_max": 360,
+                "row_max": 642
+            }
+        },
+        {
+            "id": 13,
+            "class": "Compo",
+            "height": 81,
+            "width": 72,
+            "position": {
+                "column_min": 363,
+                "row_min": 553,
+                "column_max": 435,
+                "row_max": 634
+            }
+        },
+        {
+            "id": 14,
+            "class": "Compo",
+            "height": 81,
+            "width": 71,
+            "position": {
+                "column_min": 437,
+                "row_min": 553,
+                "column_max": 508,
+                "row_max": 634
+            }
+        },
+        {
+            "id": 15,
+            "class": "Text",
+            "height": 15,
+            "width": 261,
+            "position": {
+                "column_min": 270,
+                "row_min": 54,
+                "column_max": 531,
+                "row_max": 69
+            },
+            "text_content": "Animal Crossing: New Horizons Lists & Guides"
+        },
+        {
+            "id": 16,
+            "class": "Text",
+            "height": 10,
+            "width": 104,
+            "position": {
+                "column_min": 348,
+                "row_min": 75,
+                "column_max": 452,
+                "row_max": 85
+            },
+            "text_content": "Whats Available Now?"
+        },
+        {
+            "id": 17,
+            "class": "Text",
+            "height": 9,
+            "width": 77,
+            "position": {
+                "column_min": 361,
+                "row_min": 92,
+                "column_max": 438,
+                "row_max": 101
+            },
+            "text_content": "Choose a hemisphere:"
+        },
+        {
+            "id": 18,
+            "class": "Text",
+            "height": 10,
+            "width": 23,
+            "position": {
+                "column_min": 388,
+                "row_min": 202,
+                "column_max": 411,
+                "row_max": 212
+            },
+            "text_content": "Lists"
+        },
+        {
+            "id": 19,
+            "class": "Text",
+            "height": 10,
+            "width": 128,
+            "position": {
+                "column_min": 336,
+                "row_min": 324,
+                "column_max": 464,
+                "row_max": 334
+            },
+            "text_content": "Downloadable Spreadsheet"
+        },
+        {
+            "id": 20,
+            "class": "Text",
+            "height": 10,
+            "width": 418,
+            "position": {
+                "column_min": 189,
+                "row_min": 339,
+                "column_max": 607,
+                "row_max": 349
+            },
+            "text_content": "Would you like to have the list offline and interactive? Download the offline Excel spreadsheet to keep track of your collection"
+        },
+        {
+            "id": 21,
+            "class": "Text",
+            "height": 9,
+            "width": 79,
+            "position": {
+                "column_min": 360,
+                "row_min": 466,
+                "column_max": 439,
+                "row_max": 475
+            },
+            "text_content": "Need an older version?"
+        },
+        {
+            "id": 22,
+            "class": "Text",
+            "height": 13,
+            "width": 85,
+            "position": {
+                "column_min": 357,
+                "row_min": 511,
+                "column_max": 442,
+                "row_max": 524
+            },
+            "text_content": "Lists Coming Soon"
+        },
+        {
+            "id": 23,
+            "class": "Text",
+            "height": 10,
+            "width": 205,
+            "position": {
+                "column_min": 297,
+                "row_min": 529,
+                "column_max": 502,
+                "row_max": 539
+            },
+            "text_content": "These lists aren't available yet, but expect to see them soon"
+        },
+        {
+            "id": 24,
+            "class": "Text",
+            "height": 10,
+            "width": 552,
+            "position": {
+                "column_min": 111,
+                "row_min": 659,
+                "column_max": 663,
+                "row_max": 669
+            },
+            "text_content": "The data presented on this website are assumed to be accurate as of Version 13٥ This site was last updated July 3, 2020 Please contact me below if you see a٨y"
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 7,
+            "width": 22,
+            "position": {
+                "column_min": 664,
+                "row_min": 661,
+                "column_max": 686,
+                "row_max": 668
+            },
+            "text_content": "٤٢٣٥r5"
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 10,
+            "width": 293,
+            "position": {
+                "column_min": 253,
+                "row_min": 674,
+                "column_max": 546,
+                "row_max": 684
+            },
+            "text_content": "02020-2022 Scott \"Cat333Pokemon\" Cheney Email m٤ GitHub Ly other سebsites"
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 8,
+            "width": 59,
+            "position": {
+                "column_min": 370,
+                "row_min": 689,
+                "column_max": 429,
+                "row_max": 697
+            },
+            "text_content": "Additional credits"
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 10,
+            "width": 182,
+            "position": {
+                "column_min": 309,
+                "row_min": 703,
+                "column_max": 491,
+                "row_max": 713
+            },
+            "text_content": "Animal Crossing : New Horizons 02020-2022 Nintendo"
+        }
+    ],
+    "img_shape": [
+        719,
+        799,
+        3
+    ]
+}

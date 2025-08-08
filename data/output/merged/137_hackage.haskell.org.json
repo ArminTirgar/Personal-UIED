@@ -1,0 +1,1568 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 13,
+            "width": 92,
+            "position": {
+                "column_min": 333,
+                "row_min": 479,
+                "column_max": 425,
+                "row_max": 492
+            }
+        },
+        {
+            "id": 1,
+            "class": "Text",
+            "height": 13,
+            "width": 157,
+            "position": {
+                "column_min": 118,
+                "row_min": 32,
+                "column_max": 275,
+                "row_max": 45
+            },
+            "text_content": "hakyll: A static website compiler library"
+        },
+        {
+            "id": 2,
+            "class": "Text",
+            "height": 6,
+            "width": 46,
+            "position": {
+                "column_min": 120,
+                "row_min": 51,
+                "column_max": 166,
+                "row_max": 57
+            },
+            "text_content": "bsd5, Library, F٢ Dgfarfi, w٤b"
+        },
+        {
+            "id": 3,
+            "class": "Text",
+            "height": 5,
+            "width": 26,
+            "position": {
+                "column_min": 171,
+                "row_min": 52,
+                "column_max": 197,
+                "row_max": 57
+            },
+            "text_content": "Prupuse Tags ]"
+        },
+        {
+            "id": 4,
+            "class": "Text",
+            "height": 6,
+            "width": 32,
+            "position": {
+                "column_min": 333,
+                "row_min": 61,
+                "column_max": 365,
+                "row_max": 67
+            },
+            "text_content": "Versions [RSS]"
+        },
+        {
+            "id": 5,
+            "class": "Text",
+            "height": 7,
+            "width": 138,
+            "position": {
+                "column_min": 335,
+                "row_min": 68,
+                "column_max": 473,
+                "row_max": 75
+            },
+            "text_content": "٥،1, 0،2,0،3, 0،3،1,0،3،2,0،4,0،4،1, 1،٥, 1،0،1,1،1,12,1.3,14, 2.0,"
+        },
+        {
+            "id": 6,
+            "class": "Text",
+            "height": 6,
+            "width": 135,
+            "position": {
+                "column_min": 335,
+                "row_min": 75,
+                "column_max": 470,
+                "row_max": 81
+            },
+            "text_content": "2.1, 2.1.1,2.2,2.2.1,2.2.2,2.3,2.31,2.4,2.4.1,2.4.2,2.4.3, 2.4.4,"
+        },
+        {
+            "id": 7,
+            "class": "Text",
+            "height": 6,
+            "width": 130,
+            "position": {
+                "column_min": 335,
+                "row_min": 81,
+                "column_max": 465,
+                "row_max": 87
+            },
+            "text_content": "3.0.0.2,3.0.0.3,3.0.0.4, 3.0.1.0, 3.0.1.1,3.0.1.2,3.0.1.3,3.0.1.4,"
+        },
+        {
+            "id": 8,
+            "class": "Text",
+            "height": 8,
+            "width": 60,
+            "position": {
+                "column_min": 128,
+                "row_min": 86,
+                "column_max": 188,
+                "row_max": 94
+            },
+            "text_content": "http /jaspervdj be hakyll"
+        },
+        {
+            "id": 9,
+            "class": "Text",
+            "height": 6,
+            "width": 129,
+            "position": {
+                "column_min": 336,
+                "row_min": 87,
+                "column_max": 465,
+                "row_max": 93
+            },
+            "text_content": "3.0.2.0, 3.0.2.1,3.0.2.2,3.1.0.0, 3.1.1.0,3.1.1.1,3.1.1.2,3.1.2.0,"
+        },
+        {
+            "id": 10,
+            "class": "Text",
+            "height": 7,
+            "width": 129,
+            "position": {
+                "column_min": 335,
+                "row_min": 93,
+                "column_max": 464,
+                "row_max": 100
+            },
+            "text_content": "3.1.2.1,3.1.2.2,3.1.2.3,3.1.2.4,3.12.5,3.1.2.6, 3.1.2.7, 3.12.8_"
+        },
+        {
+            "id": 11,
+            "class": "Text",
+            "height": 7,
+            "width": 70,
+            "position": {
+                "column_min": 118,
+                "row_min": 99,
+                "column_max": 188,
+                "row_max": 106
+            },
+            "text_content": "If you seek assistance , there s:"
+        },
+        {
+            "id": 12,
+            "class": "Text",
+            "height": 6,
+            "width": 129,
+            "position": {
+                "column_min": 336,
+                "row_min": 100,
+                "column_max": 465,
+                "row_max": 106
+            },
+            "text_content": "3.2.0.0, 3.2.0.1,3.2.0.2,3.2.0.3,3.2.0.4,3.2.0.5,32.0.6, 3.2.0.7,"
+        },
+        {
+            "id": 13,
+            "class": "Text",
+            "height": 6,
+            "width": 133,
+            "position": {
+                "column_min": 335,
+                "row_min": 106,
+                "column_max": 468,
+                "row_max": 112
+            },
+            "text_content": "3.2.0.8. 3.2.0.9. 3.2.0.10. 3.2.1.0. 3.22.0. 3.2.3.0.3.2.3.1.32.32"
+        },
+        {
+            "id": 14,
+            "class": "Text",
+            "height": 8,
+            "width": 127,
+            "position": {
+                "column_min": 129,
+                "row_min": 109,
+                "column_max": 256,
+                "row_max": 117
+            },
+            "text_content": "A google group: http /groups google com group hakyll"
+        },
+        {
+            "id": 15,
+            "class": "Text",
+            "height": 6,
+            "width": 130,
+            "position": {
+                "column_min": 335,
+                "row_min": 113,
+                "column_max": 465,
+                "row_max": 119
+            },
+            "text_content": "32.4.0, 3.2.4.1, 3.2.4.2, 3.2.5.0, 3.2.5.1,3.2.6.0, 3.2.6.1, 3.26.2"
+        },
+        {
+            "id": 16,
+            "class": "Text",
+            "height": 8,
+            "width": 129,
+            "position": {
+                "column_min": 128,
+                "row_min": 119,
+                "column_max": 257,
+                "row_max": 127
+            },
+            "text_content": "An IRC channel #hakyll on ircliberachat (we 'do not"
+        },
+        {
+            "id": 17,
+            "class": "Text",
+            "height": 6,
+            "width": 65,
+            "position": {
+                "column_min": 258,
+                "row_min": 120,
+                "column_max": 323,
+                "row_max": 126
+            },
+            "text_content": "hav٤ channel ٥n Freenode"
+        },
+        {
+            "id": 18,
+            "class": "Text",
+            "height": 6,
+            "width": 129,
+            "position": {
+                "column_min": 335,
+                "row_min": 119,
+                "column_max": 464,
+                "row_max": 125
+            },
+            "text_content": "3.2.7.0,3.2.7.1,3.2.72,3.2.8.0,3.2.8.1,3.3.0.0,3.3.0.1,3.4.0.0,"
+        },
+        {
+            "id": 19,
+            "class": "Text",
+            "height": 5,
+            "width": 22,
+            "position": {
+                "column_min": 129,
+                "row_min": 128,
+                "column_max": 151,
+                "row_max": 133
+            },
+            "text_content": "a٨y٨١٥٢٤ )"
+        },
+        {
+            "id": 20,
+            "class": "Text",
+            "height": 7,
+            "width": 130,
+            "position": {
+                "column_min": 335,
+                "row_min": 125,
+                "column_max": 465,
+                "row_max": 132
+            },
+            "text_content": "3.4.1.0, 3.4.2.0, 3.4.2.1,3.5.0.0, 3.5.1.0,3.5.2.0,3.5.2.1,3.5.30,"
+        },
+        {
+            "id": 21,
+            "class": "Text",
+            "height": 6,
+            "width": 130,
+            "position": {
+                "column_min": 335,
+                "row_min": 132,
+                "column_max": 465,
+                "row_max": 138
+            },
+            "text_content": "4.0.0.0,4.1.0.0, 4.1.1.0, 4.1.2.0,4.1.2.1,4.1.3.0,4.1.4.0, 42.0.0,"
+        },
+        {
+            "id": 22,
+            "class": "Text",
+            "height": 7,
+            "width": 196,
+            "position": {
+                "column_min": 118,
+                "row_min": 138,
+                "column_max": 314,
+                "row_max": 145
+            },
+            "text_content": "Additionally, there s the Haddock documentation in the different modules, meant as a"
+        },
+        {
+            "id": 23,
+            "class": "Text",
+            "height": 6,
+            "width": 130,
+            "position": {
+                "column_min": 335,
+                "row_min": 138,
+                "column_max": 465,
+                "row_max": 144
+            },
+            "text_content": "4.2.1.0,4.2.1.1,4.2.1.2,4.2.2.0,4.3.0.0,4.3.1.0,4.3.2.0, 4.3.3.0,"
+        },
+        {
+            "id": 24,
+            "class": "Text",
+            "height": 5,
+            "width": 23,
+            "position": {
+                "column_min": 119,
+                "row_min": 147,
+                "column_max": 142,
+                "row_max": 152
+            },
+            "text_content": "٢٤f٤٢٤٨٥٤"
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 6,
+            "width": 130,
+            "position": {
+                "column_min": 335,
+                "row_min": 144,
+                "column_max": 465,
+                "row_max": 150
+            },
+            "text_content": "4.4.0.0,4.4.1.0,4.4.1.1,4.4.1.2,4.4.2.0,4.4.3.0,4.4.3.1,4.4.3.2,"
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 6,
+            "width": 129,
+            "position": {
+                "column_min": 336,
+                "row_min": 151,
+                "column_max": 465,
+                "row_max": 157
+            },
+            "text_content": "4.5.0.0,4.5.0.1,4.5.0.2,4.5.1.0,4.5.2.0,4.53.0,4.5.4.0,4.5.5.0,"
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 5,
+            "width": 76,
+            "position": {
+                "column_min": 120,
+                "row_min": 160,
+                "column_max": 196,
+                "row_max": 165
+            },
+            "text_content": "Euild Instal lDk Dotumnentationi Available"
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 6,
+            "width": 130,
+            "position": {
+                "column_min": 335,
+                "row_min": 157,
+                "column_max": 465,
+                "row_max": 163
+            },
+            "text_content": "4.5.5.1,4.6.0.0,4.6.1.0,4.6.1.1,4.6.2.0,4.6.3.0,4.6.4.0, 4.6.5.0,"
+        },
+        {
+            "id": 29,
+            "class": "Text",
+            "height": 7,
+            "width": 128,
+            "position": {
+                "column_min": 335,
+                "row_min": 163,
+                "column_max": 463,
+                "row_max": 170
+            },
+            "text_content": "4.6.6.0, 4.6.7.0,4.6.7.1,4.6.8.0, 4.6.8.1,4.6.9.0. 47.0.0, 4.7.1.0,"
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 6,
+            "width": 141,
+            "position": {
+                "column_min": 335,
+                "row_min": 170,
+                "column_max": 476,
+                "row_max": 176
+            },
+            "text_content": "4.7.2.0, 4.7.2.1,4.7.2.2,4.7.2.3,4.7.3.0,4.7.3.1,4.7.4.0,4.7.5.0,4.7.5.1,"
+        },
+        {
+            "id": 31,
+            "class": "Text",
+            "height": 8,
+            "width": 27,
+            "position": {
+                "column_min": 118,
+                "row_min": 176,
+                "column_max": 145,
+                "row_max": 184
+            },
+            "text_content": "Modules"
+        },
+        {
+            "id": 32,
+            "class": "Text",
+            "height": 6,
+            "width": 130,
+            "position": {
+                "column_min": 335,
+                "row_min": 176,
+                "column_max": 465,
+                "row_max": 182
+            },
+            "text_content": "4.7.5.2,4.8.0.0, 4.8.0.1,4.8.1.0,4.8.2.0,4.8.3.0,4.8.3.1,4.8.3.2,"
+        },
+        {
+            "id": 33,
+            "class": "Text",
+            "height": 6,
+            "width": 129,
+            "position": {
+                "column_min": 336,
+                "row_min": 182,
+                "column_max": 465,
+                "row_max": 188
+            },
+            "text_content": "4.9.0.0, 4.9.1.0,4.9.2.0,4.9.3.0,4.9.4.0,4.9.5.0,4.9.5.1,4.9.6.0,"
+        },
+        {
+            "id": 34,
+            "class": "Text",
+            "height": 7,
+            "width": 128,
+            "position": {
+                "column_min": 335,
+                "row_min": 188,
+                "column_max": 463,
+                "row_max": 195
+            },
+            "text_content": "4.9.7.0, 4.9.8.0,4.10.0.0,4.11.0.0,4.12.0.0,4.12.0.1,4.12.1.0,"
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 6,
+            "width": 133,
+            "position": {
+                "column_min": 335,
+                "row_min": 195,
+                "column_max": 468,
+                "row_max": 201
+            },
+            "text_content": "4.12.2.0,4.12.3.0,4.12.4.0,4.12.5.0,4.12.5.1,4.12.5.2,4.13.0.0"
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 6,
+            "width": 135,
+            "position": {
+                "column_min": 335,
+                "row_min": 202,
+                "column_max": 470,
+                "row_max": 208
+            },
+            "text_content": "4.13.0.1,4.13.1.0,4.13.2.0,4.13.3.0,4.134.0,4.13.4.1,4.14.0.0,"
+        },
+        {
+            "id": 37,
+            "class": "Text",
+            "height": 5,
+            "width": 10,
+            "position": {
+                "column_min": 125,
+                "row_min": 210,
+                "column_max": 135,
+                "row_max": 215
+            },
+            "text_content": "C0r٤"
+        },
+        {
+            "id": 38,
+            "class": "Text",
+            "height": 5,
+            "width": 95,
+            "position": {
+                "column_min": 336,
+                "row_min": 208,
+                "column_max": 431,
+                "row_max": 213
+            },
+            "text_content": "4.14.1.0. 4.15.0.0.4.15.0.1.4.15.1.0.4.15.1.1"
+        },
+        {
+            "id": 39,
+            "class": "Text",
+            "height": 14,
+            "width": 39,
+            "position": {
+                "column_min": 333,
+                "row_min": 216,
+                "column_max": 372,
+                "row_max": 230
+            },
+            "text_content": "Change log CHANGELOGءmd"
+        },
+        {
+            "id": 40,
+            "class": "Text",
+            "height": 8,
+            "width": 60,
+            "position": {
+                "column_min": 130,
+                "row_min": 231,
+                "column_max": 190,
+                "row_max": 239
+            },
+            "text_content": "HakylL Core Configuration"
+        },
+        {
+            "id": 41,
+            "class": "Text",
+            "height": 5,
+            "width": 33,
+            "position": {
+                "column_min": 334,
+                "row_min": 234,
+                "column_max": 367,
+                "row_max": 239
+            },
+            "text_content": "Dependencies"
+        },
+        {
+            "id": 42,
+            "class": "Text",
+            "height": 6,
+            "width": 61,
+            "position": {
+                "column_min": 130,
+                "row_min": 239,
+                "column_max": 191,
+                "row_max": 245
+            },
+            "text_content": "HakylL Core Dependencies"
+        },
+        {
+            "id": 43,
+            "class": "Text",
+            "height": 14,
+            "width": 131,
+            "position": {
+                "column_min": 335,
+                "row_min": 239,
+                "column_max": 466,
+                "row_max": 253
+            },
+            "text_content": "aeson (>=1.0 && <1.6 ||>=2.0 && <2.1), base (>=4.8 && <5), binary (>=O5 & & <O1O) blaze htmt (>=05 && <0.10),"
+        },
+        {
+            "id": 44,
+            "class": "Text",
+            "height": 8,
+            "width": 37,
+            "position": {
+                "column_min": 130,
+                "row_min": 246,
+                "column_max": 167,
+                "row_max": 254
+            },
+            "text_content": "HakylL Core File"
+        },
+        {
+            "id": 45,
+            "class": "Text",
+            "height": 19,
+            "width": 133,
+            "position": {
+                "column_min": 335,
+                "row_min": 253,
+                "column_max": 468,
+                "row_max": 272
+            },
+            "text_content": "blaze -markup (>=051 & & <0 9) bytestring (>=09 & & <012) containers (>=03 & & <O7), data default (>=0 4 & & <0.8), deepseq (>=13 & & <15), directory (>=12.7.0 && <14),"
+        },
+        {
+            "id": 46,
+            "class": "Text",
+            "height": 7,
+            "width": 39,
+            "position": {
+                "column_min": 130,
+                "row_min": 268,
+                "column_max": 169,
+                "row_max": 275
+            },
+            "text_content": "HakylL Core Item"
+        },
+        {
+            "id": 47,
+            "class": "Text",
+            "height": 7,
+            "width": 131,
+            "position": {
+                "column_min": 336,
+                "row_min": 271,
+                "column_max": 467,
+                "row_max": 278
+            },
+            "text_content": "file embed |>=0D101 && <0D16) filepath (>=1 0 && <15),"
+        },
+        {
+            "id": 48,
+            "class": "Text",
+            "height": 8,
+            "width": 44,
+            "position": {
+                "column_min": 130,
+                "row_min": 276,
+                "column_max": 174,
+                "row_max": 284
+            },
+            "text_content": "Hakyll Core Logger"
+        },
+        {
+            "id": 49,
+            "class": "Text",
+            "height": 45,
+            "width": 127,
+            "position": {
+                "column_min": 335,
+                "row_min": 278,
+                "column_max": 462,
+                "row_max": 323
+            },
+            "text_content": "fsnotify (>=02 && <04) hakyll, hashable (>=10 & & <2) <0.13), lifte d-async (>=O1O & & <1) Irucache (>=111 && <13), mtl (>=1 & & <23), network-uri (>=2.6 && <2.7), optparse-applicative (>=0.12 & & <0.18), pandoc (>=211 && <219), parsec (>=3.0 && <3.2), process (>=16 & & <17) random (>=1 0 && <13) http conduit (>=22 & & <2 4) http types (>=07 & &"
+        },
+        {
+            "id": 50,
+            "class": "Text",
+            "height": 7,
+            "width": 50,
+            "position": {
+                "column_min": 130,
+                "row_min": 284,
+                "column_max": 180,
+                "row_max": 291
+            },
+            "text_content": "HakylL Core Metadata"
+        },
+        {
+            "id": 51,
+            "class": "Text",
+            "height": 6,
+            "width": 44,
+            "position": {
+                "column_min": 130,
+                "row_min": 307,
+                "column_max": 174,
+                "row_max": 313
+            },
+            "text_content": "HakylL Core Routes"
+        },
+        {
+            "id": 52,
+            "class": "Text",
+            "height": 7,
+            "width": 116,
+            "position": {
+                "column_min": 336,
+                "row_min": 322,
+                "column_max": 452,
+                "row_max": 329
+            },
+            "text_content": "regex tdfa (>=l1 & & <14) resourcet [>=11 && <13)"
+        },
+        {
+            "id": 53,
+            "class": "Text",
+            "height": 7,
+            "width": 124,
+            "position": {
+                "column_min": 336,
+                "row_min": 328,
+                "column_max": 460,
+                "row_max": 335
+            },
+            "text_content": "scientific (>=03 4 && <04), tagsoup (>=0.13.1 && <0.15),"
+        },
+        {
+            "id": 54,
+            "class": "Text",
+            "height": 7,
+            "width": 41,
+            "position": {
+                "column_min": 130,
+                "row_min": 336,
+                "column_max": 171,
+                "row_max": 343
+            },
+            "text_content": "HakylL Core Store"
+        },
+        {
+            "id": 55,
+            "class": "Text",
+            "height": 19,
+            "width": 135,
+            "position": {
+                "column_min": 335,
+                "row_min": 335,
+                "column_max": 470,
+                "row_max": 354
+            },
+            "text_content": "template haskelt (>=214 & & <2.19), (>=0.11 && <1.3 |[>=2.0 && <2.1), time (>=1.8 && <1.12), <0,2), IexI time-locale compat (>=0،1 & &"
+        },
+        {
+            "id": 56,
+            "class": "Text",
+            "height": 6,
+            "width": 52,
+            "position": {
+                "column_min": 130,
+                "row_min": 344,
+                "column_max": 182,
+                "row_max": 350
+            },
+            "text_content": "HakylL Core UniixFilter"
+        },
+        {
+            "id": 57,
+            "class": "Text",
+            "height": 6,
+            "width": 10,
+            "position": {
+                "column_min": 130,
+                "row_min": 352,
+                "column_max": 140,
+                "row_max": 358
+            },
+            "text_content": "Util"
+        },
+        {
+            "id": 58,
+            "class": "Text",
+            "height": 6,
+            "width": 139,
+            "position": {
+                "column_min": 336,
+                "row_min": 354,
+                "column_max": 475,
+                "row_max": 360
+            },
+            "text_content": "unordered containers (>=02 && <03) vector (>=011 && <0.13),"
+        },
+        {
+            "id": 59,
+            "class": "Text",
+            "height": 7,
+            "width": 46,
+            "position": {
+                "column_min": 137,
+                "row_min": 360,
+                "column_max": 183,
+                "row_max": 367
+            },
+            "text_content": "HakylL Core  UtiLFile"
+        },
+        {
+            "id": 60,
+            "class": "Text",
+            "height": 7,
+            "width": 112,
+            "position": {
+                "column_min": 336,
+                "row_min": 360,
+                "column_max": 448,
+                "row_max": 367
+            },
+            "text_content": "wai (>=32 && <33), wai-app-static (>=3.1 && <3.2),"
+        },
+        {
+            "id": 61,
+            "class": "Text",
+            "height": 8,
+            "width": 53,
+            "position": {
+                "column_min": 136,
+                "row_min": 367,
+                "column_max": 189,
+                "row_max": 375
+            },
+            "text_content": "HakylL Core UtiL String"
+        },
+        {
+            "id": 62,
+            "class": "Text",
+            "height": 8,
+            "width": 119,
+            "position": {
+                "column_min": 335,
+                "row_min": 366,
+                "column_max": 454,
+                "row_max": 374
+            },
+            "text_content": "warp (>=3.2 && <3.4), yamt (>=0.811 && <012) [details]"
+        },
+        {
+            "id": 63,
+            "class": "Text",
+            "height": 6,
+            "width": 48,
+            "position": {
+                "column_min": 130,
+                "row_min": 375,
+                "column_max": 178,
+                "row_max": 381
+            },
+            "text_content": "Hakyll Core Writable"
+        },
+        {
+            "id": 64,
+            "class": "Text",
+            "height": 4,
+            "width": 18,
+            "position": {
+                "column_min": 334,
+                "row_min": 377,
+                "column_max": 352,
+                "row_max": 381
+            },
+            "text_content": "License"
+        },
+        {
+            "id": 65,
+            "class": "Text",
+            "height": 7,
+            "width": 28,
+            "position": {
+                "column_min": 124,
+                "row_min": 383,
+                "column_max": 152,
+                "row_max": 390
+            },
+            "text_content": "HakylL Main"
+        },
+        {
+            "id": 66,
+            "class": "Text",
+            "height": 6,
+            "width": 32,
+            "position": {
+                "column_min": 335,
+                "row_min": 383,
+                "column_max": 367,
+                "row_max": 389
+            },
+            "text_content": "BSD-3 -Clause"
+        },
+        {
+            "id": 67,
+            "class": "Text",
+            "height": 6,
+            "width": 11,
+            "position": {
+                "column_min": 124,
+                "row_min": 391,
+                "column_max": 135,
+                "row_max": 397
+            },
+            "text_content": "Web"
+        },
+        {
+            "id": 68,
+            "class": "Text",
+            "height": 7,
+            "width": 17,
+            "position": {
+                "column_min": 333,
+                "row_min": 391,
+                "column_max": 350,
+                "row_max": 398
+            },
+            "text_content": "Author"
+        },
+        {
+            "id": 69,
+            "class": "Text",
+            "height": 6,
+            "width": 58,
+            "position": {
+                "column_min": 130,
+                "row_min": 399,
+                "column_max": 188,
+                "row_max": 405
+            },
+            "text_content": "HakylL Web CompressCss"
+        },
+        {
+            "id": 70,
+            "class": "Text",
+            "height": 5,
+            "width": 85,
+            "position": {
+                "column_min": 335,
+                "row_min": 400,
+                "column_max": 420,
+                "row_max": 405
+            },
+            "text_content": "Jasper Van der Jeugt <m@jaspervdjbe>"
+        },
+        {
+            "id": 71,
+            "class": "Text",
+            "height": 8,
+            "width": 39,
+            "position": {
+                "column_min": 130,
+                "row_min": 406,
+                "column_max": 169,
+                "row_max": 414
+            },
+            "text_content": "Hakyll Web Feed"
+        },
+        {
+            "id": 72,
+            "class": "Text",
+            "height": 4,
+            "width": 26,
+            "position": {
+                "column_min": 334,
+                "row_min": 409,
+                "column_max": 360,
+                "row_max": 413
+            },
+            "text_content": "Maintainer"
+        },
+        {
+            "id": 73,
+            "class": "Text",
+            "height": 6,
+            "width": 24,
+            "position": {
+                "column_min": 335,
+                "row_min": 415,
+                "column_max": 359,
+                "row_max": 421
+            },
+            "text_content": "Jasper Van"
+        },
+        {
+            "id": 74,
+            "class": "Text",
+            "height": 6,
+            "width": 61,
+            "position": {
+                "column_min": 360,
+                "row_min": 416,
+                "column_max": 421,
+                "row_max": 422
+            },
+            "text_content": "der Jeugt <mojaspervdjbe>"
+        },
+        {
+            "id": 75,
+            "class": "Text",
+            "height": 7,
+            "width": 19,
+            "position": {
+                "column_min": 333,
+                "row_min": 423,
+                "column_max": 352,
+                "row_max": 430
+            },
+            "text_content": "Revised"
+        },
+        {
+            "id": 76,
+            "class": "Text",
+            "height": 6,
+            "width": 13,
+            "position": {
+                "column_min": 130,
+                "row_min": 429,
+                "column_max": 143,
+                "row_max": 435
+            },
+            "text_content": "Meto"
+        },
+        {
+            "id": 77,
+            "class": "Text",
+            "height": 6,
+            "width": 58,
+            "position": {
+                "column_min": 137,
+                "row_min": 437,
+                "column_max": 195,
+                "row_max": 443
+            },
+            "text_content": "HakylL Web Meta JSONLD"
+        },
+        {
+            "id": 78,
+            "class": "Text",
+            "height": 8,
+            "width": 66,
+            "position": {
+                "column_min": 136,
+                "row_min": 444,
+                "column_max": 202,
+                "row_max": 452
+            },
+            "text_content": "HakylL Web Meta OpenGraph"
+        },
+        {
+            "id": 79,
+            "class": "Text",
+            "height": 9,
+            "width": 23,
+            "position": {
+                "column_min": 333,
+                "row_min": 445,
+                "column_max": 356,
+                "row_max": 454
+            },
+            "text_content": "Category"
+        },
+        {
+            "id": 80,
+            "class": "Text",
+            "height": 5,
+            "width": 10,
+            "position": {
+                "column_min": 336,
+                "row_min": 454,
+                "column_max": 346,
+                "row_max": 459
+            },
+            "text_content": "Web"
+        },
+        {
+            "id": 81,
+            "class": "Text",
+            "height": 8,
+            "width": 65,
+            "position": {
+                "column_min": 136,
+                "row_min": 482,
+                "column_max": 201,
+                "row_max": 490
+            },
+            "text_content": "HakylL Web Pandoc FileType"
+        },
+        {
+            "id": 82,
+            "class": "Text",
+            "height": 6,
+            "width": 47,
+            "position": {
+                "column_min": 130,
+                "row_min": 490,
+                "column_max": 177,
+                "row_max": 496
+            },
+            "text_content": "HakylL Web Redirect"
+        },
+        {
+            "id": 83,
+            "class": "Text",
+            "height": 6,
+            "width": 28,
+            "position": {
+                "column_min": 334,
+                "row_min": 494,
+                "column_max": 362,
+                "row_max": 500
+            },
+            "text_content": "Source repo"
+        },
+        {
+            "id": 84,
+            "class": "Text",
+            "height": 8,
+            "width": 38,
+            "position": {
+                "column_min": 130,
+                "row_min": 497,
+                "column_max": 168,
+                "row_max": 505
+            },
+            "text_content": "HakylL Web Tags"
+        },
+        {
+            "id": 85,
+            "class": "Text",
+            "height": 8,
+            "width": 107,
+            "position": {
+                "column_min": 335,
+                "row_min": 516,
+                "column_max": 442,
+                "row_max": 524
+            },
+            "text_content": "byAlexanderBatischev at 2022-01-20T19:23:27Z"
+        },
+        {
+            "id": 86,
+            "class": "Text",
+            "height": 7,
+            "width": 31,
+            "position": {
+                "column_min": 333,
+                "row_min": 525,
+                "column_max": 364,
+                "row_max": 532
+            },
+            "text_content": "Distributions"
+        },
+        {
+            "id": 87,
+            "class": "Text",
+            "height": 6,
+            "width": 78,
+            "position": {
+                "column_min": 143,
+                "row_min": 535,
+                "column_max": 221,
+                "row_max": 541
+            },
+            "text_content": "HakylL Web Template InternaL Trim"
+        },
+        {
+            "id": 88,
+            "class": "Text",
+            "height": 8,
+            "width": 60,
+            "position": {
+                "column_min": 136,
+                "row_min": 542,
+                "column_max": 196,
+                "row_max": 550
+            },
+            "text_content": "HakylL Web Template List"
+        },
+        {
+            "id": 89,
+            "class": "Text",
+            "height": 5,
+            "width": 28,
+            "position": {
+                "column_min": 334,
+                "row_min": 548,
+                "column_max": 362,
+                "row_max": 553
+            },
+            "text_content": "Executables"
+        },
+        {
+            "id": 90,
+            "class": "Text",
+            "height": 6,
+            "width": 57,
+            "position": {
+                "column_min": 336,
+                "row_min": 555,
+                "column_max": 393,
+                "row_max": 561
+            },
+            "text_content": "hakulI website, hakull-init"
+        },
+        {
+            "id": 91,
+            "class": "Text",
+            "height": 5,
+            "width": 26,
+            "position": {
+                "column_min": 334,
+                "row_min": 565,
+                "column_max": 360,
+                "row_max": 570
+            },
+            "text_content": "Downloads"
+        },
+        {
+            "id": 92,
+            "class": "Text",
+            "height": 10,
+            "width": 37,
+            "position": {
+                "column_min": 119,
+                "row_min": 572,
+                "column_max": 156,
+                "row_max": 582
+            },
+            "text_content": "Manual Flags"
+        },
+        {
+            "id": 93,
+            "class": "Text",
+            "height": 7,
+            "width": 83,
+            "position": {
+                "column_min": 335,
+                "row_min": 571,
+                "column_max": 418,
+                "row_max": 578
+            },
+            "text_content": "175623 total (9O8 in the last 30 days)"
+        },
+        {
+            "id": 94,
+            "class": "Text",
+            "height": 6,
+            "width": 14,
+            "position": {
+                "column_min": 119,
+                "row_min": 585,
+                "column_max": 133,
+                "row_max": 591
+            },
+            "text_content": "Name"
+        },
+        {
+            "id": 95,
+            "class": "Text",
+            "height": 7,
+            "width": 28,
+            "position": {
+                "column_min": 162,
+                "row_min": 585,
+                "column_max": 190,
+                "row_max": 592
+            },
+            "text_content": "Description"
+        },
+        {
+            "id": 96,
+            "class": "Text",
+            "height": 8,
+            "width": 91,
+            "position": {
+                "column_min": 335,
+                "row_min": 586,
+                "column_max": 426,
+                "row_max": 594
+            },
+            "text_content": "275 (votes  10) [estimated by Bayesiani average]"
+        },
+        {
+            "id": 97,
+            "class": "Text",
+            "height": 7,
+            "width": 125,
+            "position": {
+                "column_min": 119,
+                "row_min": 592,
+                "column_max": 244,
+                "row_max": 599
+            },
+            "text_content": "bui ldwebsite Build the hakyll website Disabled"
+        },
+        {
+            "id": 98,
+            "class": "Text",
+            "height": 16,
+            "width": 28,
+            "position": {
+                "column_min": 333,
+                "row_min": 595,
+                "column_max": 361,
+                "row_max": 611
+            },
+            "text_content": "Your Rating ٨ ٨٨"
+        },
+        {
+            "id": 99,
+            "class": "Text",
+            "height": 8,
+            "width": 30,
+            "position": {
+                "column_min": 118,
+                "row_min": 600,
+                "column_max": 148,
+                "row_max": 608
+            },
+            "text_content": "usepandoc"
+        },
+        {
+            "id": 100,
+            "class": "Text",
+            "height": 7,
+            "width": 56,
+            "position": {
+                "column_min": 161,
+                "row_min": 601,
+                "column_max": 217,
+                "row_max": 608
+            },
+            "text_content": "Include Pandoc support"
+        },
+        {
+            "id": 101,
+            "class": "Text",
+            "height": 6,
+            "width": 20,
+            "position": {
+                "column_min": 223,
+                "row_min": 601,
+                "column_max": 243,
+                "row_max": 607
+            },
+            "text_content": "Enabled"
+        },
+        {
+            "id": 102,
+            "class": "Text",
+            "height": 9,
+            "width": 38,
+            "position": {
+                "column_min": 124,
+                "row_min": 613,
+                "column_max": 162,
+                "row_max": 622
+            },
+            "text_content": "Automatic Flags"
+        },
+        {
+            "id": 103,
+            "class": "Text",
+            "height": 5,
+            "width": 16,
+            "position": {
+                "column_min": 333,
+                "row_min": 615,
+                "column_max": 349,
+                "row_max": 620
+            },
+            "text_content": "Status"
+        },
+        {
+            "id": 104,
+            "class": "Text",
+            "height": 7,
+            "width": 52,
+            "position": {
+                "column_min": 336,
+                "row_min": 621,
+                "column_max": 388,
+                "row_max": 628
+            },
+            "text_content": "Docs available [build log]"
+        },
+        {
+            "id": 105,
+            "class": "Text",
+            "height": 4,
+            "width": 8,
+            "position": {
+                "column_min": 119,
+                "row_min": 626,
+                "column_max": 127,
+                "row_max": 630
+            },
+            "text_content": "٧5٤"
+        },
+        {
+            "id": 106,
+            "class": "Text",
+            "height": 6,
+            "width": 143,
+            "position": {
+                "column_min": 128,
+                "row_min": 625,
+                "column_max": 271,
+                "row_max": 631
+            },
+            "text_content": "f <flag> to enable flag, or -f -<flag>to disable that flag More Info"
+        },
+        {
+            "id": 107,
+            "class": "Text",
+            "height": 7,
+            "width": 90,
+            "position": {
+                "column_min": 335,
+                "row_min": 628,
+                "column_max": 425,
+                "row_max": 635
+            },
+            "text_content": "Last success reported on 2022-01-20 [a!t _"
+        },
+        {
+            "id": 108,
+            "class": "Text",
+            "height": 4,
+            "width": 15,
+            "position": {
+                "column_min": 426,
+                "row_min": 630,
+                "column_max": 441,
+                "row_max": 634
+            },
+            "text_content": "٢٤٥٥٢t5]"
+        },
+        {
+            "id": 109,
+            "class": "Text",
+            "height": 7,
+            "width": 34,
+            "position": {
+                "column_min": 118,
+                "row_min": 641,
+                "column_max": 152,
+                "row_max": 648
+            },
+            "text_content": "Downloads"
+        },
+        {
+            "id": 110,
+            "class": "Text",
+            "height": 16,
+            "width": 124,
+            "position": {
+                "column_min": 128,
+                "row_min": 652,
+                "column_max": 252,
+                "row_max": 668
+            },
+            "text_content": "hakyll 415litargz Ibrowse]  Cabal source package) Package description (revised from the package)"
+        },
+        {
+            "id": 111,
+            "class": "Text",
+            "height": 8,
+            "width": 202,
+            "position": {
+                "column_min": 118,
+                "row_min": 672,
+                "column_max": 320,
+                "row_max": 680
+            },
+            "text_content": "Note : This package has metadata revisions in the cabal description newer than included"
+        },
+        {
+            "id": 112,
+            "class": "Text",
+            "height": 8,
+            "width": 173,
+            "position": {
+                "column_min": 118,
+                "row_min": 680,
+                "column_max": 291,
+                "row_max": 688
+            },
+            "text_content": "in the tarball To unpack the package including the revisions use cabal get "
+        },
+        {
+            "id": 113,
+            "class": "Text",
+            "height": 6,
+            "width": 45,
+            "position": {
+                "column_min": 118,
+                "row_min": 694,
+                "column_max": 163,
+                "row_max": 700
+            },
+            "text_content": "Maintainers Corner"
+        },
+        {
+            "id": 114,
+            "class": "Text",
+            "height": 9,
+            "width": 107,
+            "position": {
+                "column_min": 118,
+                "row_min": 703,
+                "column_max": 225,
+                "row_max": 712
+            },
+            "text_content": "For package maintainers and hackage trustees"
+        },
+        {
+            "id": 115,
+            "class": "Text",
+            "height": 8,
+            "width": 60,
+            "position": {
+                "column_min": 128,
+                "row_min": 713,
+                "column_max": 188,
+                "row_max": 721
+            },
+            "text_content": "edit package information"
+        },
+        {
+            "id": 116,
+            "class": "Text",
+            "height": 5,
+            "width": 26,
+            "position": {
+                "column_min": 119,
+                "row_min": 726,
+                "column_max": 145,
+                "row_max": 731
+            },
+            "text_content": "Candidates"
+        },
+        {
+            "id": 117,
+            "class": "Text",
+            "height": 6,
+            "width": 34,
+            "position": {
+                "column_min": 129,
+                "row_min": 735,
+                "column_max": 163,
+                "row_max": 741
+            },
+            "text_content": "No Canididates"
+        },
+        {
+            "id": 118,
+            "class": "Text",
+            "height": 6,
+            "width": 90,
+            "position": {
+                "column_min": 253,
+                "row_min": 785,
+                "column_max": 343,
+                "row_max": 791
+            },
+            "text_content": "Produced by hackage and Cabal 3.6.3.0."
+        },
+        {
+            "id": 119,
+            "class": "Text",
+            "height": 11,
+            "width": 18,
+            "position": {
+                "column_min": 117,
+                "row_min": 557,
+                "column_max": 135,
+                "row_max": 568
+            },
+            "text_content": "Flags"
+        }
+    ],
+    "img_shape": [
+        800,
+        596,
+        3
+    ]
+}

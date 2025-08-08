@@ -1,0 +1,29 @@
+{
+    "img_shape": [
+        1080,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "404 Not Found",
+            "column_min": 827,
+            "row_min": 9,
+            "column_max": 1097,
+            "row_max": 45,
+            "width": 270,
+            "height": 36
+        },
+        {
+            "id": 1,
+            "content": "nginx",
+            "column_min": 939,
+            "row_min": 79,
+            "column_max": 985,
+            "row_max": 97,
+            "width": 46,
+            "height": 18
+        }
+    ]
+}

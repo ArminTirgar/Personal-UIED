@@ -1,0 +1,763 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 119,
+            "width": 237,
+            "position": {
+                "column_min": 1,
+                "row_min": 0,
+                "column_max": 238,
+                "row_max": 119
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 88,
+            "width": 108,
+            "position": {
+                "column_min": 39,
+                "row_min": 135,
+                "column_max": 147,
+                "row_max": 223
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 88,
+            "width": 52,
+            "position": {
+                "column_min": 151,
+                "row_min": 135,
+                "column_max": 203,
+                "row_max": 223
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 16,
+            "width": 8,
+            "position": {
+                "column_min": 133,
+                "row_min": 241,
+                "column_max": 141,
+                "row_max": 257
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 17,
+            "width": 13,
+            "position": {
+                "column_min": 189,
+                "row_min": 241,
+                "column_max": 202,
+                "row_max": 258
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 16,
+            "width": 69,
+            "position": {
+                "column_min": 39,
+                "row_min": 249,
+                "column_max": 108,
+                "row_max": 265
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 72,
+            "width": 20,
+            "position": {
+                "column_min": 110,
+                "row_min": 257,
+                "column_max": 130,
+                "row_max": 329
+            }
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 14,
+            "width": 15,
+            "position": {
+                "column_min": 49,
+                "row_min": 274,
+                "column_max": 64,
+                "row_max": 288
+            }
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 14,
+            "width": 15,
+            "position": {
+                "column_min": 83,
+                "row_min": 274,
+                "column_max": 98,
+                "row_max": 288
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 14,
+            "width": 15,
+            "position": {
+                "column_min": 49,
+                "row_min": 297,
+                "column_max": 64,
+                "row_max": 311
+            }
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 14,
+            "width": 15,
+            "position": {
+                "column_min": 83,
+                "row_min": 297,
+                "column_max": 98,
+                "row_max": 311
+            }
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "height": 41,
+            "width": 69,
+            "position": {
+                "column_min": 134,
+                "row_min": 300,
+                "column_max": 203,
+                "row_max": 341
+            }
+        },
+        {
+            "id": 12,
+            "class": "Compo",
+            "height": 51,
+            "width": 79,
+            "position": {
+                "column_min": 82,
+                "row_min": 391,
+                "column_max": 161,
+                "row_max": 442
+            }
+        },
+        {
+            "id": 13,
+            "class": "Compo",
+            "height": 50,
+            "width": 37,
+            "position": {
+                "column_min": 166,
+                "row_min": 391,
+                "column_max": 203,
+                "row_max": 441
+            }
+        },
+        {
+            "id": 14,
+            "class": "Compo",
+            "height": 45,
+            "width": 34,
+            "position": {
+                "column_min": 39,
+                "row_min": 464,
+                "column_max": 73,
+                "row_max": 509
+            }
+        },
+        {
+            "id": 15,
+            "class": "Compo",
+            "height": 45,
+            "width": 33,
+            "position": {
+                "column_min": 115,
+                "row_min": 464,
+                "column_max": 148,
+                "row_max": 509
+            }
+        },
+        {
+            "id": 16,
+            "class": "Compo",
+            "height": 45,
+            "width": 34,
+            "position": {
+                "column_min": 152,
+                "row_min": 464,
+                "column_max": 186,
+                "row_max": 509
+            }
+        },
+        {
+            "id": 17,
+            "class": "Compo",
+            "height": 45,
+            "width": 13,
+            "position": {
+                "column_min": 190,
+                "row_min": 464,
+                "column_max": 203,
+                "row_max": 509
+            }
+        },
+        {
+            "id": 18,
+            "class": "Compo",
+            "height": 42,
+            "width": 31,
+            "position": {
+                "column_min": 78,
+                "row_min": 467,
+                "column_max": 109,
+                "row_max": 509
+            }
+        },
+        {
+            "id": 19,
+            "class": "Compo",
+            "height": 39,
+            "width": 52,
+            "position": {
+                "column_min": 39,
+                "row_min": 540,
+                "column_max": 91,
+                "row_max": 579
+            }
+        },
+        {
+            "id": 20,
+            "class": "Compo",
+            "height": 39,
+            "width": 52,
+            "position": {
+                "column_min": 95,
+                "row_min": 540,
+                "column_max": 147,
+                "row_max": 579
+            }
+        },
+        {
+            "id": 21,
+            "class": "Compo",
+            "height": 39,
+            "width": 52,
+            "position": {
+                "column_min": 151,
+                "row_min": 540,
+                "column_max": 203,
+                "row_max": 579
+            }
+        },
+        {
+            "id": 22,
+            "class": "Compo",
+            "height": 39,
+            "width": 52,
+            "position": {
+                "column_min": 39,
+                "row_min": 586,
+                "column_max": 91,
+                "row_max": 625
+            }
+        },
+        {
+            "id": 23,
+            "class": "Compo",
+            "height": 39,
+            "width": 52,
+            "position": {
+                "column_min": 95,
+                "row_min": 586,
+                "column_max": 147,
+                "row_max": 625
+            }
+        },
+        {
+            "id": 24,
+            "class": "Compo",
+            "height": 39,
+            "width": 52,
+            "position": {
+                "column_min": 151,
+                "row_min": 586,
+                "column_max": 203,
+                "row_max": 625
+            }
+        },
+        {
+            "id": 25,
+            "class": "Compo",
+            "height": 24,
+            "width": 236,
+            "position": {
+                "column_min": 2,
+                "row_min": 658,
+                "column_max": 238,
+                "row_max": 682
+            }
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 6,
+            "width": 21,
+            "position": {
+                "column_min": 64,
+                "row_min": 239,
+                "column_max": 85,
+                "row_max": 245
+            },
+            "text_content": "سریع دسترسی"
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 9,
+            "width": 54,
+            "position": {
+                "column_min": 142,
+                "row_min": 250,
+                "column_max": 196,
+                "row_max": 259
+            },
+            "text_content": "اولین دانشهاه سبرایران و دومن دالْ انشگاه سبنز خاورمیان"
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 5,
+            "width": 24,
+            "position": {
+                "column_min": 45,
+                "row_min": 266,
+                "column_max": 69,
+                "row_max": 271
+            },
+            "text_content": "روال آرائه خدمات دانشگاه"
+        },
+        {
+            "id": 29,
+            "class": "Text",
+            "height": 3,
+            "width": 27,
+            "position": {
+                "column_min": 78,
+                "row_min": 267,
+                "column_max": 105,
+                "row_max": 270
+            },
+            "text_content": "قوانين آئين نامه ها وفرم ها"
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 3,
+            "width": 26,
+            "position": {
+                "column_min": 44,
+                "row_min": 290,
+                "column_max": 70,
+                "row_max": 293
+            },
+            "text_content": "مناقصات امزاندات دانشكاه"
+        },
+        {
+            "id": 31,
+            "class": "Text",
+            "height": 3,
+            "width": 22,
+            "position": {
+                "column_min": 81,
+                "row_min": 290,
+                "column_max": 103,
+                "row_max": 293
+            },
+            "text_content": "لنماء استفاده ١ز سامانه"
+        },
+        {
+            "id": 32,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 51,
+                "row_min": 313,
+                "column_max": 64,
+                "row_max": 316
+            },
+            "text_content": "سالنامه آماری"
+        },
+        {
+            "id": 33,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 92,
+                "row_min": 313,
+                "column_max": 98,
+                "row_max": 316
+            },
+            "text_content": "تقویم |"
+        },
+        {
+            "id": 34,
+            "class": "Text",
+            "height": 5,
+            "width": 27,
+            "position": {
+                "column_min": 164,
+                "row_min": 452,
+                "column_max": 191,
+                "row_max": 457
+            },
+            "text_content": "مجلات دانشگاه"
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 4,
+            "width": 14,
+            "position": {
+                "column_min": 114,
+                "row_min": 514,
+                "column_max": 128,
+                "row_max": 518
+            },
+            "text_content": "حلات ساير"
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 2,
+            "width": 19,
+            "position": {
+                "column_min": 112,
+                "row_min": 529,
+                "column_max": 131,
+                "row_max": 531
+            },
+            "text_content": "مراسم روز درختكارى"
+        },
+        {
+            "id": 37,
+            "class": "Text",
+            "height": 4,
+            "width": 45,
+            "position": {
+                "column_min": 47,
+                "row_min": 693,
+                "column_max": 92,
+                "row_max": 697
+            },
+            "text_content": "ما را در شبکههای اجتماعی دنبال کنید"
+        },
+        {
+            "id": 38,
+            "class": "Text",
+            "height": 4,
+            "width": 10,
+            "position": {
+                "column_min": 152,
+                "row_min": 693,
+                "column_max": 162,
+                "row_max": 697
+            },
+            "text_content": "پیوندها"
+        },
+        {
+            "id": 39,
+            "class": "Text",
+            "height": 4,
+            "width": 15,
+            "position": {
+                "column_min": 190,
+                "row_min": 693,
+                "column_max": 205,
+                "row_max": 697
+            },
+            "text_content": "ارتباط با ما"
+        },
+        {
+            "id": 40,
+            "class": "Text",
+            "height": 3,
+            "width": 20,
+            "position": {
+                "column_min": 112,
+                "row_min": 701,
+                "column_max": 132,
+                "row_max": 704
+            },
+            "text_content": "دفاتر بيشخوان شهر"
+        },
+        {
+            "id": 41,
+            "class": "Text",
+            "height": 3,
+            "width": 18,
+            "position": {
+                "column_min": 142,
+                "row_min": 701,
+                "column_max": 160,
+                "row_max": 704
+            },
+            "text_content": "دانشگاه های آيران"
+        },
+        {
+            "id": 42,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 127,
+                "row_min": 706,
+                "column_max": 133,
+                "row_max": 709
+            },
+            "text_content": "نجان "
+        },
+        {
+            "id": 43,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 152,
+                "row_min": 706,
+                "column_max": 160,
+                "row_max": 708
+            },
+            "text_content": "صندوق["
+        },
+        {
+            "id": 44,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 50,
+                "row_min": 715,
+                "column_max": 56,
+                "row_max": 718
+            },
+            "text_content": "٣٧٧٢"
+        },
+        {
+            "id": 45,
+            "class": "Text",
+            "height": 4,
+            "width": 14,
+            "position": {
+                "column_min": 57,
+                "row_min": 715,
+                "column_max": 71,
+                "row_max": 719
+            },
+            "text_content": "بازدید دیروز :"
+        },
+        {
+            "id": 46,
+            "class": "Text",
+            "height": 4,
+            "width": 18,
+            "position": {
+                "column_min": 74,
+                "row_min": 715,
+                "column_max": 92,
+                "row_max": 719
+            },
+            "text_content": "بازديد امروز: ٢٠٤"
+        },
+        {
+            "id": 47,
+            "class": "Text",
+            "height": 3,
+            "width": 4,
+            "position": {
+                "column_min": 174,
+                "row_min": 715,
+                "column_max": 178,
+                "row_max": 718
+            },
+            "text_content": " +٩/"
+        },
+        {
+            "id": 48,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 46,
+                "row_min": 725,
+                "column_max": 55,
+                "row_max": 728
+            },
+            "text_content": "خصوصی"
+        },
+        {
+            "id": 49,
+            "class": "Text",
+            "height": 5,
+            "width": 36,
+            "position": {
+                "column_min": 56,
+                "row_min": 725,
+                "column_max": 92,
+                "row_max": 730
+            },
+            "text_content": "بیانیه صیانت از داددها و حفظ حریم"
+        },
+        {
+            "id": 50,
+            "class": "Text",
+            "height": 4,
+            "width": 31,
+            "position": {
+                "column_min": 172,
+                "row_min": 728,
+                "column_max": 203,
+                "row_max": 732
+            },
+            "text_content": "Z٨٧ LpratJznu ac ir : الكترونيك"
+        },
+        {
+            "id": 51,
+            "class": "Text",
+            "height": 2,
+            "width": 5,
+            "position": {
+                "column_min": 156,
+                "row_min": 739,
+                "column_max": 161,
+                "row_max": 741
+            },
+            "text_content": "دولت"
+        },
+        {
+            "id": 52,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 147,
+                "row_min": 743,
+                "column_max": 160,
+                "row_max": 746
+            },
+            "text_content": "مرکذا تباطات"
+        },
+        {
+            "id": 53,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 145,
+                "row_min": 748,
+                "column_max": 154,
+                "row_max": 751
+            },
+            "text_content": "جمهوری"
+        },
+        {
+            "id": 54,
+            "class": "Text",
+            "height": 3,
+            "width": 5,
+            "position": {
+                "column_min": 157,
+                "row_min": 748,
+                "column_max": 162,
+                "row_max": 751
+            },
+            "text_content": "ریاس"
+        },
+        {
+            "id": 55,
+            "class": "Text",
+            "height": 3,
+            "width": 21,
+            "position": {
+                "column_min": 139,
+                "row_min": 752,
+                "column_max": 160,
+                "row_max": 755
+            },
+            "text_content": "وزارت علوم تحقيقات"
+        },
+        {
+            "id": 56,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 145,
+                "row_min": 762,
+                "column_max": 160,
+                "row_max": 765
+            },
+            "text_content": "سامانه تدارکات"
+        },
+        {
+            "id": 57,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 146,
+                "row_min": 776,
+                "column_max": 161,
+                "row_max": 779
+            },
+            "text_content": "مقام وزير علوم"
+        },
+        {
+            "id": 58,
+            "class": "Text",
+            "height": 10,
+            "width": 17,
+            "position": {
+                "column_min": 163,
+                "row_min": 239,
+                "column_max": 180,
+                "row_max": 249
+            },
+            "text_content": "دانشاه زنجان"
+        },
+        {
+            "id": 59,
+            "class": "Text",
+            "height": 5,
+            "width": 7,
+            "position": {
+                "column_min": 153,
+                "row_min": 756,
+                "column_max": 160,
+                "row_max": 761
+            },
+            "text_content": "فناوری"
+        }
+    ],
+    "img_shape": [
+        800,
+        239,
+        3
+    ]
+}

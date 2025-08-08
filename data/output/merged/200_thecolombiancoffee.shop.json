@@ -1,0 +1,1191 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 44,
+            "width": 69,
+            "position": {
+                "column_min": 54,
+                "row_min": 17,
+                "column_max": 123,
+                "row_max": 61
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 13,
+            "width": 27,
+            "position": {
+                "column_min": 204,
+                "row_min": 34,
+                "column_max": 231,
+                "row_max": 47
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 6,
+            "width": 8,
+            "position": {
+                "column_min": 204,
+                "row_min": 52,
+                "column_max": 212,
+                "row_max": 58
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 12,
+            "width": 8,
+            "position": {
+                "column_min": 204,
+                "row_min": 61,
+                "column_max": 212,
+                "row_max": 73
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 89,
+            "width": 140,
+            "position": {
+                "column_min": 54,
+                "row_min": 62,
+                "column_max": 194,
+                "row_max": 151
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 7,
+            "width": 8,
+            "position": {
+                "column_min": 204,
+                "row_min": 78,
+                "column_max": 212,
+                "row_max": 85
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 20,
+            "width": 8,
+            "position": {
+                "column_min": 204,
+                "row_min": 91,
+                "column_max": 212,
+                "row_max": 111
+            }
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 8,
+            "width": 9,
+            "position": {
+                "column_min": 204,
+                "row_min": 116,
+                "column_max": 213,
+                "row_max": 124
+            }
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 9,
+            "width": 42,
+            "position": {
+                "column_min": 204,
+                "row_min": 128,
+                "column_max": 246,
+                "row_max": 137
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 8,
+            "width": 8,
+            "position": {
+                "column_min": 204,
+                "row_min": 141,
+                "column_max": 212,
+                "row_max": 149
+            }
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 44,
+            "width": 70,
+            "position": {
+                "column_min": 124,
+                "row_min": 155,
+                "column_max": 194,
+                "row_max": 199
+            }
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "height": 8,
+            "width": 8,
+            "position": {
+                "column_min": 204,
+                "row_min": 154,
+                "column_max": 212,
+                "row_max": 162
+            }
+        },
+        {
+            "id": 12,
+            "class": "Compo",
+            "height": 8,
+            "width": 8,
+            "position": {
+                "column_min": 204,
+                "row_min": 167,
+                "column_max": 212,
+                "row_max": 175
+            }
+        },
+        {
+            "id": 13,
+            "class": "Compo",
+            "height": 6,
+            "width": 8,
+            "position": {
+                "column_min": 204,
+                "row_min": 179,
+                "column_max": 212,
+                "row_max": 185
+            }
+        },
+        {
+            "id": 14,
+            "class": "Compo",
+            "height": 8,
+            "width": 8,
+            "position": {
+                "column_min": 204,
+                "row_min": 191,
+                "column_max": 212,
+                "row_max": 199
+            }
+        },
+        {
+            "id": 15,
+            "class": "Compo",
+            "height": 44,
+            "width": 69,
+            "position": {
+                "column_min": 54,
+                "row_min": 200,
+                "column_max": 123,
+                "row_max": 244
+            }
+        },
+        {
+            "id": 16,
+            "class": "Compo",
+            "height": 8,
+            "width": 8,
+            "position": {
+                "column_min": 204,
+                "row_min": 217,
+                "column_max": 212,
+                "row_max": 225
+            }
+        },
+        {
+            "id": 17,
+            "class": "Compo",
+            "height": 9,
+            "width": 39,
+            "position": {
+                "column_min": 204,
+                "row_min": 229,
+                "column_max": 243,
+                "row_max": 238
+            }
+        },
+        {
+            "id": 18,
+            "class": "Compo",
+            "height": 7,
+            "width": 8,
+            "position": {
+                "column_min": 204,
+                "row_min": 243,
+                "column_max": 212,
+                "row_max": 250
+            }
+        },
+        {
+            "id": 19,
+            "class": "Compo",
+            "height": 40,
+            "width": 70,
+            "position": {
+                "column_min": 124,
+                "row_min": 253,
+                "column_max": 194,
+                "row_max": 293
+            }
+        },
+        {
+            "id": 20,
+            "class": "Compo",
+            "height": 9,
+            "width": 45,
+            "position": {
+                "column_min": 204,
+                "row_min": 255,
+                "column_max": 249,
+                "row_max": 264
+            }
+        },
+        {
+            "id": 21,
+            "class": "Compo",
+            "height": 8,
+            "width": 8,
+            "position": {
+                "column_min": 204,
+                "row_min": 268,
+                "column_max": 212,
+                "row_max": 276
+            }
+        },
+        {
+            "id": 22,
+            "class": "Compo",
+            "height": 9,
+            "width": 48,
+            "position": {
+                "column_min": 204,
+                "row_min": 280,
+                "column_max": 252,
+                "row_max": 289
+            }
+        },
+        {
+            "id": 23,
+            "class": "Compo",
+            "height": 45,
+            "width": 69,
+            "position": {
+                "column_min": 54,
+                "row_min": 306,
+                "column_max": 123,
+                "row_max": 351
+            }
+        },
+        {
+            "id": 24,
+            "class": "Compo",
+            "height": 45,
+            "width": 7,
+            "position": {
+                "column_min": 187,
+                "row_min": 359,
+                "column_max": 194,
+                "row_max": 404
+            }
+        },
+        {
+            "id": 25,
+            "class": "Compo",
+            "height": 38,
+            "width": 56,
+            "position": {
+                "column_min": 131,
+                "row_min": 362,
+                "column_max": 187,
+                "row_max": 400
+            }
+        },
+        {
+            "id": 26,
+            "class": "Compo",
+            "height": 17,
+            "width": 63,
+            "position": {
+                "column_min": 58,
+                "row_min": 391,
+                "column_max": 121,
+                "row_max": 408
+            }
+        },
+        {
+            "id": 27,
+            "class": "Compo",
+            "height": 45,
+            "width": 69,
+            "position": {
+                "column_min": 54,
+                "row_min": 412,
+                "column_max": 123,
+                "row_max": 457
+            }
+        },
+        {
+            "id": 28,
+            "class": "Compo",
+            "height": 40,
+            "width": 70,
+            "position": {
+                "column_min": 124,
+                "row_min": 470,
+                "column_max": 194,
+                "row_max": 510
+            }
+        },
+        {
+            "id": 29,
+            "class": "Compo",
+            "height": 41,
+            "width": 69,
+            "position": {
+                "column_min": 54,
+                "row_min": 514,
+                "column_max": 123,
+                "row_max": 555
+            }
+        },
+        {
+            "id": 30,
+            "class": "Compo",
+            "height": 41,
+            "width": 70,
+            "position": {
+                "column_min": 124,
+                "row_min": 567,
+                "column_max": 194,
+                "row_max": 608
+            }
+        },
+        {
+            "id": 31,
+            "class": "Compo",
+            "height": 17,
+            "width": 63,
+            "position": {
+                "column_min": 58,
+                "row_min": 599,
+                "column_max": 121,
+                "row_max": 616
+            }
+        },
+        {
+            "id": 32,
+            "class": "Compo",
+            "height": 43,
+            "width": 69,
+            "position": {
+                "column_min": 54,
+                "row_min": 622,
+                "column_max": 123,
+                "row_max": 665
+            }
+        },
+        {
+            "id": 33,
+            "class": "Compo",
+            "height": 43,
+            "width": 69,
+            "position": {
+                "column_min": 125,
+                "row_min": 674,
+                "column_max": 194,
+                "row_max": 717
+            }
+        },
+        {
+            "id": 34,
+            "class": "Compo",
+            "height": 40,
+            "width": 69,
+            "position": {
+                "column_min": 54,
+                "row_min": 727,
+                "column_max": 123,
+                "row_max": 767
+            }
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 2,
+            "width": 18,
+            "position": {
+                "column_min": 164,
+                "row_min": 19,
+                "column_max": 182,
+                "row_max": 21
+            },
+            "text_content": "٧٨ ٠ig٧٢ ؛٨٢ ٩٦، ؟٦"
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 15,
+            "width": 68,
+            "position": {
+                "column_min": 126,
+                "row_min": 22,
+                "column_max": 194,
+                "row_max": 37
+            },
+            "text_content": "Guide Building Your Business Case PDF 52lla7b33"
+        },
+        {
+            "id": 37,
+            "class": "Text",
+            "height": 3,
+            "width": 19,
+            "position": {
+                "column_min": 234,
+                "row_min": 38,
+                "column_max": 253,
+                "row_max": 41
+            },
+            "text_content": "Business Case PDF"
+        },
+        {
+            "id": 38,
+            "class": "Text",
+            "height": 3,
+            "width": 53,
+            "position": {
+                "column_min": 131,
+                "row_min": 41,
+                "column_max": 184,
+                "row_max": 44
+            },
+            "text_content": "Read Online and Download Ebook HBR Guide"
+        },
+        {
+            "id": 39,
+            "class": "Text",
+            "height": 3,
+            "width": 62,
+            "position": {
+                "column_min": 128,
+                "row_min": 46,
+                "column_max": 190,
+                "row_max": 49
+            },
+            "text_content": "Building Your Business Case ( HBR Guide Series) PDE"
+        },
+        {
+            "id": 40,
+            "class": "Text",
+            "height": 2,
+            "width": 16,
+            "position": {
+                "column_min": 159,
+                "row_min": 51,
+                "column_max": 175,
+                "row_max": 53
+            },
+            "text_content": "online library"
+        },
+        {
+            "id": 41,
+            "class": "Text",
+            "height": 7,
+            "width": 37,
+            "position": {
+                "column_min": 214,
+                "row_min": 76,
+                "column_max": 251,
+                "row_max": 83
+            },
+            "text_content": "Streatogy Pbli Relatins Leadership GcPUty"
+        },
+        {
+            "id": 42,
+            "class": "Text",
+            "height": 3,
+            "width": 31,
+            "position": {
+                "column_min": 214,
+                "row_min": 102,
+                "column_max": 245,
+                "row_max": 105
+            },
+            "text_content": "Application Social Media Crisis",
+            "children": [
+                43
+            ]
+        },
+        {
+            "id": 43,
+            "class": "Text",
+            "height": 2,
+            "width": 30,
+            "position": {
+                "column_min": 214,
+                "row_min": 105,
+                "column_max": 244,
+                "row_max": 107
+            },
+            "text_content": "ManagEIEn[ PDF C68284802",
+            "parent": 42
+        },
+        {
+            "id": 44,
+            "class": "Text",
+            "height": 6,
+            "width": 36,
+            "position": {
+                "column_min": 214,
+                "row_min": 114,
+                "column_max": 250,
+                "row_max": 120
+            },
+            "text_content": "Chiangngg PIs 6 Glnbal Markets Fast"
+        },
+        {
+            "id": 45,
+            "class": "Text",
+            "height": 3,
+            "width": 36,
+            "position": {
+                "column_min": 214,
+                "row_min": 152,
+                "column_max": 250,
+                "row_max": 155
+            },
+            "text_content": "Leading Performance Management"
+        },
+        {
+            "id": 46,
+            "class": "Text",
+            "height": 3,
+            "width": 28,
+            "position": {
+                "column_min": 220,
+                "row_min": 155,
+                "column_max": 248,
+                "row_max": 158
+            },
+            "text_content": "GUVEIIEII PDF OCL di85a"
+        },
+        {
+            "id": 47,
+            "class": "Text",
+            "height": 2,
+            "width": 26,
+            "position": {
+                "column_min": 86,
+                "row_min": 157,
+                "column_max": 112,
+                "row_max": 159
+            },
+            "text_content": "2022 Hotels ؛nd Travel"
+        },
+        {
+            "id": 48,
+            "class": "Text",
+            "height": 21,
+            "width": 59,
+            "position": {
+                "column_min": 60,
+                "row_min": 161,
+                "column_max": 119,
+                "row_max": 182
+            },
+            "text_content": "Strategic Public Relations Leadership Gregory PDF 57de23b9c"
+        },
+        {
+            "id": 49,
+            "class": "Text",
+            "height": 2,
+            "width": 45,
+            "position": {
+                "column_min": 138,
+                "row_min": 202,
+                "column_max": 183,
+                "row_max": 204
+            },
+            "text_content": "٥٧10I Jule 22 2022 . Hotels And Travgl"
+        },
+        {
+            "id": 50,
+            "class": "Text",
+            "height": 7,
+            "width": 61,
+            "position": {
+                "column_min": 130,
+                "row_min": 206,
+                "column_max": 191,
+                "row_max": 213
+            },
+            "text_content": "Oxford Handbook Creative"
+        },
+        {
+            "id": 51,
+            "class": "Text",
+            "height": 6,
+            "width": 61,
+            "position": {
+                "column_min": 130,
+                "row_min": 213,
+                "column_max": 191,
+                "row_max": 219
+            },
+            "text_content": "Industries Handbooks PDF"
+        },
+        {
+            "id": 52,
+            "class": "Text",
+            "height": 7,
+            "width": 24,
+            "position": {
+                "column_min": 148,
+                "row_min": 220,
+                "column_max": 172,
+                "row_max": 227
+            },
+            "text_content": "Ea5efelc5"
+        },
+        {
+            "id": 53,
+            "class": "Text",
+            "height": 3,
+            "width": 36,
+            "position": {
+                "column_min": 214,
+                "row_min": 241,
+                "column_max": 250,
+                "row_max": 244
+            },
+            "text_content": "Networks Sustainability Harnessing",
+            "children": [
+                54
+            ]
+        },
+        {
+            "id": 54,
+            "class": "Text",
+            "height": 2,
+            "width": 32,
+            "position": {
+                "column_min": 214,
+                "row_min": 244,
+                "column_max": 246,
+                "row_max": 246
+            },
+            "text_content": "Deliver DoShorts PDF Le6ufiob",
+            "parent": 53
+        },
+        {
+            "id": 55,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 67,
+                "row_min": 251,
+                "column_max": 76,
+                "row_max": 253
+            },
+            "text_content": "n!01نئ3"
+        },
+        {
+            "id": 56,
+            "class": "Text",
+            "height": 3,
+            "width": 35,
+            "position": {
+                "column_min": 77,
+                "row_min": 250,
+                "column_max": 112,
+                "row_max": 253
+            },
+            "text_content": "J٧n٤ 21, 2٥22 / Hotels ،ind Travgl"
+        },
+        {
+            "id": 57,
+            "class": "Text",
+            "height": 14,
+            "width": 56,
+            "position": {
+                "column_min": 61,
+                "row_min": 262,
+                "column_max": 117,
+                "row_max": 276
+            },
+            "text_content": "Crisis Management PDF C68e84802"
+        },
+        {
+            "id": 58,
+            "class": "Text",
+            "height": 4,
+            "width": 14,
+            "position": {
+                "column_min": 204,
+                "row_min": 300,
+                "column_max": 218,
+                "row_max": 304
+            },
+            "text_content": "ARCHIVES"
+        },
+        {
+            "id": 59,
+            "class": "Text",
+            "height": 2,
+            "width": 11,
+            "position": {
+                "column_min": 171,
+                "row_min": 308,
+                "column_max": 182,
+                "row_max": 310
+            },
+            "text_content": "٦٢٥٧٤٧ ٧٥٥"
+        },
+        {
+            "id": 60,
+            "class": "Text",
+            "height": 3,
+            "width": 16,
+            "position": {
+                "column_min": 207,
+                "row_min": 308,
+                "column_max": 223,
+                "row_max": 311
+            },
+            "text_content": "June 2022 (41)"
+        },
+        {
+            "id": 61,
+            "class": "Text",
+            "height": 23,
+            "width": 64,
+            "position": {
+                "column_min": 128,
+                "row_min": 311,
+                "column_max": 192,
+                "row_max": 334
+            },
+            "text_content": "Winning Across Global Markets Fast Changing PDF 65318fegb"
+        },
+        {
+            "id": 62,
+            "class": "Text",
+            "height": 3,
+            "width": 17,
+            "position": {
+                "column_min": 207,
+                "row_min": 315,
+                "column_max": 224,
+                "row_max": 318
+            },
+            "text_content": "May 2022 (64)"
+        },
+        {
+            "id": 63,
+            "class": "Text",
+            "height": 2,
+            "width": 18,
+            "position": {
+                "column_min": 207,
+                "row_min": 322,
+                "column_max": 225,
+                "row_max": 324
+            },
+            "text_content": "ADr1 2022(5_١"
+        },
+        {
+            "id": 64,
+            "class": "Text",
+            "height": 3,
+            "width": 20,
+            "position": {
+                "column_min": 208,
+                "row_min": 342,
+                "column_max": 228,
+                "row_max": 345
+            },
+            "text_content": "January 2022 ( 40)"
+        },
+        {
+            "id": 65,
+            "class": "Text",
+            "height": 3,
+            "width": 21,
+            "position": {
+                "column_min": 149,
+                "row_min": 351,
+                "column_max": 170,
+                "row_max": 354
+            },
+            "text_content": "our online library"
+        },
+        {
+            "id": 66,
+            "class": "Text",
+            "height": 3,
+            "width": 16,
+            "position": {
+                "column_min": 204,
+                "row_min": 355,
+                "column_max": 220,
+                "row_max": 358
+            },
+            "text_content": "BEST LINKS"
+        },
+        {
+            "id": 67,
+            "class": "Text",
+            "height": 13,
+            "width": 68,
+            "position": {
+                "column_min": 55,
+                "row_min": 373,
+                "column_max": 123,
+                "row_max": 386
+            },
+            "text_content": "Critical Perspectives Palgrave PDF D03191956"
+        },
+        {
+            "id": 68,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 164,
+                "row_min": 414,
+                "column_max": 171,
+                "row_max": 416
+            },
+            "text_content": ". HULEls"
+        },
+        {
+            "id": 69,
+            "class": "Text",
+            "height": 15,
+            "width": 65,
+            "position": {
+                "column_min": 128,
+                "row_min": 418,
+                "column_max": 193,
+                "row_max": 433
+            },
+            "text_content": "Data Warehousing Ultimate Corporate Intelligence PDF"
+        },
+        {
+            "id": 70,
+            "class": "Text",
+            "height": 6,
+            "width": 25,
+            "position": {
+                "column_min": 148,
+                "row_min": 433,
+                "column_max": 173,
+                "row_max": 439
+            },
+            "text_content": "66dcieboa"
+        },
+        {
+            "id": 71,
+            "class": "Text",
+            "height": 3,
+            "width": 18,
+            "position": {
+                "column_min": 67,
+                "row_min": 467,
+                "column_max": 85,
+                "row_max": 470
+            },
+            "text_content": "adnin٥l  une 1"
+        },
+        {
+            "id": 72,
+            "class": "Text",
+            "height": 3,
+            "width": 12,
+            "position": {
+                "column_min": 100,
+                "row_min": 467,
+                "column_max": 112,
+                "row_max": 470
+            },
+            "text_content": "٨٥٥ Ta٧٤l"
+        },
+        {
+            "id": 73,
+            "class": "Text",
+            "height": 15,
+            "width": 50,
+            "position": {
+                "column_min": 64,
+                "row_min": 471,
+                "column_max": 114,
+                "row_max": 486
+            },
+            "text_content": "Leading Performance Management Local"
+        },
+        {
+            "id": 74,
+            "class": "Text",
+            "height": 14,
+            "width": 67,
+            "position": {
+                "column_min": 127,
+                "row_min": 521,
+                "column_max": 194,
+                "row_max": 535
+            },
+            "text_content": "Uncommon Sense Common Nonsense Organisations PDF"
+        },
+        {
+            "id": 75,
+            "class": "Text",
+            "height": 2,
+            "width": 14,
+            "position": {
+                "column_min": 129,
+                "row_min": 546,
+                "column_max": 143,
+                "row_max": 548
+            },
+            "text_content": "Read Online"
+        },
+        {
+            "id": 76,
+            "class": "Text",
+            "height": 2,
+            "width": 42,
+            "position": {
+                "column_min": 148,
+                "row_min": 546,
+                "column_max": 190,
+                "row_max": 548
+            },
+            "text_content": "Download Ebook Uncommon Sense"
+        },
+        {
+            "id": 77,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 91,
+                "row_min": 569,
+                "column_max": 98,
+                "row_max": 572
+            },
+            "text_content": " Hote"
+        },
+        {
+            "id": 78,
+            "class": "Text",
+            "height": 15,
+            "width": 63,
+            "position": {
+                "column_min": 58,
+                "row_min": 573,
+                "column_max": 121,
+                "row_max": 588
+            },
+            "text_content": "Handling Difficult People Situations Fifty Minute PDF"
+        },
+        {
+            "id": 79,
+            "class": "Text",
+            "height": 7,
+            "width": 26,
+            "position": {
+                "column_min": 76,
+                "row_min": 588,
+                "column_max": 102,
+                "row_max": 595
+            },
+            "text_content": "362c7c633"
+        },
+        {
+            "id": 80,
+            "class": "Text",
+            "height": 3,
+            "width": 18,
+            "position": {
+                "column_min": 138,
+                "row_min": 622,
+                "column_max": 156,
+                "row_max": 625
+            },
+            "text_content": "adminUl / Iuie 13"
+        },
+        {
+            "id": 81,
+            "class": "Text",
+            "height": 3,
+            "width": 18,
+            "position": {
+                "column_min": 164,
+                "row_min": 622,
+                "column_max": 182,
+                "row_max": 625
+            },
+            "text_content": ".HoLels And Travel"
+        },
+        {
+            "id": 82,
+            "class": "Text",
+            "height": 7,
+            "width": 62,
+            "position": {
+                "column_min": 129,
+                "row_min": 627,
+                "column_max": 191,
+                "row_max": 634
+            },
+            "text_content": "Brainstorming Reinvented"
+        },
+        {
+            "id": 83,
+            "class": "Text",
+            "height": 15,
+            "width": 64,
+            "position": {
+                "column_min": 128,
+                "row_min": 634,
+                "column_max": 192,
+                "row_max": 649
+            },
+            "text_content": "Corporate Communications Ideation PDF 8f472534a"
+        },
+        {
+            "id": 84,
+            "class": "Text",
+            "height": 3,
+            "width": 34,
+            "position": {
+                "column_min": 77,
+                "row_min": 675,
+                "column_max": 111,
+                "row_max": 678
+            },
+            "text_content": "Iun18 152022 .HoLels nd Travgl"
+        },
+        {
+            "id": 85,
+            "class": "Text",
+            "height": 14,
+            "width": 67,
+            "position": {
+                "column_min": 56,
+                "row_min": 680,
+                "column_max": 123,
+                "row_max": 694
+            },
+            "text_content": "Managing Satisfaction Information Communication"
+        },
+        {
+            "id": 86,
+            "class": "Text",
+            "height": 7,
+            "width": 68,
+            "position": {
+                "column_min": 55,
+                "row_min": 694,
+                "column_max": 123,
+                "row_max": 701
+            },
+            "text_content": "Technologies PDF 94478cSib"
+        },
+        {
+            "id": 87,
+            "class": "Text",
+            "height": 2,
+            "width": 11,
+            "position": {
+                "column_min": 171,
+                "row_min": 729,
+                "column_max": 182,
+                "row_max": 731
+            },
+            "text_content": "٨٥٥ TaV٤"
+        },
+        {
+            "id": 88,
+            "class": "Text",
+            "height": 15,
+            "width": 70,
+            "position": {
+                "column_min": 125,
+                "row_min": 733,
+                "column_max": 195,
+                "row_max": 748
+            },
+            "text_content": "Sovereign Individual James Dale Davidson PDF 7gee4f4zb"
+        },
+        {
+            "id": 89,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 86,
+                "row_min": 775,
+                "column_max": 93,
+                "row_max": 778
+            },
+            "text_content": "Next »"
+        },
+        {
+            "id": 90,
+            "class": "Text",
+            "height": 3,
+            "width": 14,
+            "position": {
+                "column_min": 175,
+                "row_min": 775,
+                "column_max": 189,
+                "row_max": 778
+            },
+            "text_content": "Page 1 0f 20"
+        },
+        {
+            "id": 91,
+            "class": "Text",
+            "height": 2,
+            "width": 23,
+            "position": {
+                "column_min": 159,
+                "row_min": 792,
+                "column_max": 182,
+                "row_max": 794
+            },
+            "text_content": "Mو٨ Col٨mbi5n nf،2"
+        },
+        {
+            "id": 92,
+            "class": "Text",
+            "height": 4,
+            "width": 7,
+            "position": {
+                "column_min": 147,
+                "row_min": 50,
+                "column_max": 154,
+                "row_max": 54
+            },
+            "text_content": ", ILOI"
+        }
+    ],
+    "img_shape": [
+        800,
+        312,
+        3
+    ]
+}

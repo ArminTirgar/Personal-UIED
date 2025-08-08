@@ -1,0 +1,609 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 7,
+            "width": 13,
+            "position": {
+                "column_min": 225,
+                "row_min": 89,
+                "column_max": 238,
+                "row_max": 96
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 31,
+            "width": 282,
+            "position": {
+                "column_min": 260,
+                "row_min": 88,
+                "column_max": 542,
+                "row_max": 119
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 110,
+            "width": 104,
+            "position": {
+                "column_min": 552,
+                "row_min": 92,
+                "column_max": 656,
+                "row_max": 202
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 145,
+            "width": 100,
+            "position": {
+                "column_min": 144,
+                "row_min": 124,
+                "column_max": 244,
+                "row_max": 269
+            },
+            "children": [
+                14
+            ]
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 31,
+            "width": 282,
+            "position": {
+                "column_min": 260,
+                "row_min": 127,
+                "column_max": 542,
+                "row_max": 158
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 30,
+            "width": 282,
+            "position": {
+                "column_min": 260,
+                "row_min": 166,
+                "column_max": 542,
+                "row_max": 196
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 24,
+            "width": 286,
+            "position": {
+                "column_min": 257,
+                "row_min": 204,
+                "column_max": 543,
+                "row_max": 228
+            }
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 73,
+            "width": 100,
+            "position": {
+                "column_min": 554,
+                "row_min": 211,
+                "column_max": 654,
+                "row_max": 284
+            }
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 8,
+            "width": 11,
+            "position": {
+                "column_min": 510,
+                "row_min": 255,
+                "column_max": 521,
+                "row_max": 263
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 12,
+            "width": 275,
+            "position": {
+                "column_min": 262,
+                "row_min": 263,
+                "column_max": 537,
+                "row_max": 275
+            }
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 11,
+            "width": 275,
+            "position": {
+                "column_min": 262,
+                "row_min": 380,
+                "column_max": 537,
+                "row_max": 391
+            }
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "height": 12,
+            "width": 275,
+            "position": {
+                "column_min": 262,
+                "row_min": 469,
+                "column_max": 537,
+                "row_max": 481
+            }
+        },
+        {
+            "id": 12,
+            "class": "Compo",
+            "height": 7,
+            "width": 8,
+            "position": {
+                "column_min": 371,
+                "row_min": 674,
+                "column_max": 379,
+                "row_max": 681
+            }
+        },
+        {
+            "id": 13,
+            "class": "Compo",
+            "height": 7,
+            "width": 11,
+            "position": {
+                "column_min": 644,
+                "row_min": 724,
+                "column_max": 655,
+                "row_max": 731
+            }
+        },
+        {
+            "id": 14,
+            "class": "Compo",
+            "height": 33,
+            "width": 97,
+            "position": {
+                "column_min": 146,
+                "row_min": 234,
+                "column_max": 243,
+                "row_max": 267
+            },
+            "parent": 3
+        },
+        {
+            "id": 15,
+            "class": "Text",
+            "height": 8,
+            "width": 35,
+            "position": {
+                "column_min": 162,
+                "row_min": 36,
+                "column_max": 197,
+                "row_max": 44
+            },
+            "text_content": "سال 1404"
+        },
+        {
+            "id": 16,
+            "class": "Text",
+            "height": 23,
+            "width": 220,
+            "position": {
+                "column_min": 383,
+                "row_min": 33,
+                "column_max": 603,
+                "row_max": 56
+            },
+            "text_content": "مرکز سنجش , پذیرش 9امور فارغ التحصیلی"
+        },
+        {
+            "id": 17,
+            "class": "Text",
+            "height": 21,
+            "width": 108,
+            "position": {
+                "column_min": 495,
+                "row_min": 57,
+                "column_max": 603,
+                "row_max": 78
+            },
+            "text_content": "دانشگاه آذاد  اسلامی"
+        },
+        {
+            "id": 18,
+            "class": "Text",
+            "height": 4,
+            "width": 17,
+            "position": {
+                "column_min": 612,
+                "row_min": 73,
+                "column_max": 629,
+                "row_max": 77
+            },
+            "text_content": "ووا، وا عا!"
+        },
+        {
+            "id": 19,
+            "class": "Text",
+            "height": 11,
+            "width": 226,
+            "position": {
+                "column_min": 312,
+                "row_min": 237,
+                "column_max": 538,
+                "row_max": 248
+            },
+            "text_content": "سامانه جامع بذيرش ) ثبت نام غيرحضورك بذيرفته سدكان دانشكاه("
+        },
+        {
+            "id": 20,
+            "class": "Text",
+            "height": 8,
+            "width": 16,
+            "position": {
+                "column_min": 262,
+                "row_min": 255,
+                "column_max": 278,
+                "row_max": 263
+            },
+            "text_content": "ويره"
+        },
+        {
+            "id": 21,
+            "class": "Text",
+            "height": 10,
+            "width": 212,
+            "position": {
+                "column_min": 286,
+                "row_min": 253,
+                "column_max": 498,
+                "row_max": 263
+            },
+            "text_content": "1404 مئظور سركت در مصاحبه ارمون دكترى تخصصى سال"
+        },
+        {
+            "id": 22,
+            "class": "Text",
+            "height": 8,
+            "width": 13,
+            "position": {
+                "column_min": 525,
+                "row_min": 254,
+                "column_max": 538,
+                "row_max": 262
+            },
+            "text_content": "ثبت"
+        },
+        {
+            "id": 23,
+            "class": "Text",
+            "height": 10,
+            "width": 276,
+            "position": {
+                "column_min": 262,
+                "row_min": 278,
+                "column_max": 538,
+                "row_max": 288
+            },
+            "text_content": "بخصصی ) ویره بدون آرمون دكترى دوره مصاحیة مىظور سرکت در نام به ثبت"
+        },
+        {
+            "id": 24,
+            "class": "Text",
+            "height": 11,
+            "width": 169,
+            "position": {
+                "column_min": 371,
+                "row_min": 286,
+                "column_max": 540,
+                "row_max": 297
+            },
+            "text_content": "ویژ متاخرین استعدادهای درخشان ( سال 1404"
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 10,
+            "width": 46,
+            "position": {
+                "column_min": 262,
+                "row_min": 303,
+                "column_max": 308,
+                "row_max": 313
+            },
+            "text_content": "نيم سال اول"
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 19,
+            "width": 225,
+            "position": {
+                "column_min": 315,
+                "row_min": 303,
+                "column_max": 540,
+                "row_max": 322
+            },
+            "text_content": "دوره بدون آرمون كاردانى بيوسته 1404 )بذيرس صرفا براساس سوابق تحصيلى ( انتخاب رشته سامانه ثبت نام"
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 10,
+            "width": 254,
+            "position": {
+                "column_min": 284,
+                "row_min": 353,
+                "column_max": 538,
+                "row_max": 363
+            },
+            "text_content": "بركرارى مصاحبه هاى مجارى ارمون دكىرى بخممى سامانه اطلاع رسانى"
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 10,
+            "width": 190,
+            "position": {
+                "column_min": 263,
+                "row_min": 369,
+                "column_max": 453,
+                "row_max": 379
+            },
+            "text_content": "بدون ارمون دكىرى مجاری   دوره های بركراری مصاحبه"
+        },
+        {
+            "id": 29,
+            "class": "Text",
+            "height": 9,
+            "width": 75,
+            "position": {
+                "column_min": 463,
+                "row_min": 370,
+                "column_max": 538,
+                "row_max": 379
+            },
+            "text_content": "سامانه اطلاع رسای"
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 10,
+            "width": 103,
+            "position": {
+                "column_min": 263,
+                "row_min": 443,
+                "column_max": 366,
+                "row_max": 453
+            },
+            "text_content": "ارشد بدون آرمون سال 1404"
+        },
+        {
+            "id": 31,
+            "class": "Text",
+            "height": 12,
+            "width": 92,
+            "position": {
+                "column_min": 382,
+                "row_min": 442,
+                "column_max": 474,
+                "row_max": 454
+            },
+            "text_content": "دوره كارشنا رسیه انبخاب"
+        },
+        {
+            "id": 32,
+            "class": "Text",
+            "height": 10,
+            "width": 98,
+            "position": {
+                "column_min": 440,
+                "row_min": 452,
+                "column_max": 538,
+                "row_max": 462
+            },
+            "text_content": ")ویژه استعدادهای درخسان ("
+        },
+        {
+            "id": 33,
+            "class": "Text",
+            "height": 10,
+            "width": 278,
+            "position": {
+                "column_min": 262,
+                "row_min": 484,
+                "column_max": 540,
+                "row_max": 494
+            },
+            "text_content": "اوليه دوره دكترى بخصمى بدون آرمون ) ويره استعدادهاى درخسان( اعلام یجه"
+        },
+        {
+            "id": 34,
+            "class": "Text",
+            "height": 9,
+            "width": 175,
+            "position": {
+                "column_min": 365,
+                "row_min": 509,
+                "column_max": 540,
+                "row_max": 518
+            },
+            "text_content": "اعلام نتيجه اوليه آرمون دكبرى تخصمى سال 1404"
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 22,
+            "width": 277,
+            "position": {
+                "column_min": 263,
+                "row_min": 522,
+                "column_max": 540,
+                "row_max": 544
+            },
+            "text_content": "نتيجه دوره بدون آرمون مقطع كارشناسى بيوسته نيمسال دوم سال ١٢٠٣ اساس سوابق تحصيلى ( دانشكاه آاراد اسلامی ) بذیرس صرفا بر اعلام"
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 9,
+            "width": 278,
+            "position": {
+                "column_min": 262,
+                "row_min": 575,
+                "column_max": 540,
+                "row_max": 584
+            },
+            "text_content": "اعلام نتيجه نهايى دوره بدون ارمون مقطع كارشناسى ارسد ) ويره استعدادهاى درخشان ("
+        },
+        {
+            "id": 37,
+            "class": "Text",
+            "height": 20,
+            "width": 276,
+            "position": {
+                "column_min": 262,
+                "row_min": 597,
+                "column_max": 538,
+                "row_max": 617
+            },
+            "text_content": "آرمون مقطع كاردانى بيوسته بذيرش بر اساس تحصيلى نيمسال دوم ١٢٠٢ بلون دور0 سامانه اعلام نتیجه صرفا سوابؤ"
+        },
+        {
+            "id": 38,
+            "class": "Text",
+            "height": 9,
+            "width": 90,
+            "position": {
+                "column_min": 262,
+                "row_min": 624,
+                "column_max": 352,
+                "row_max": 633
+            },
+            "text_content": "نابيوسته بذيرس براساس"
+        },
+        {
+            "id": 39,
+            "class": "Text",
+            "height": 20,
+            "width": 170,
+            "position": {
+                "column_min": 368,
+                "row_min": 622,
+                "column_max": 538,
+                "row_max": 642
+            },
+            "text_content": "سامانه اعلام نتيجه دوره بدون آرمون مقطع كارشنا صرفا سوابق تحصيلى نيمسال دوم ١٢٠٢"
+        },
+        {
+            "id": 40,
+            "class": "Text",
+            "height": 19,
+            "width": 277,
+            "position": {
+                "column_min": 263,
+                "row_min": 647,
+                "column_max": 540,
+                "row_max": 666
+            },
+            "text_content": "اعلام نتيجه آرمون تعيين سطح ربان انكليسى ويژه رشته هاى كروه علوم برشكى آذرماه 1403"
+        },
+        {
+            "id": 41,
+            "class": "Text",
+            "height": 9,
+            "width": 49,
+            "position": {
+                "column_min": 382,
+                "row_min": 674,
+                "column_max": 431,
+                "row_max": 683
+            },
+            "text_content": "ارشيو سامانه"
+        },
+        {
+            "id": 42,
+            "class": "Text",
+            "height": 7,
+            "width": 14,
+            "position": {
+                "column_min": 621,
+                "row_min": 709,
+                "column_max": 635,
+                "row_max": 716
+            },
+            "text_content": "صلد"
+        },
+        {
+            "id": 43,
+            "class": "Text",
+            "height": 5,
+            "width": 15,
+            "position": {
+                "column_min": 638,
+                "row_min": 711,
+                "column_max": 653,
+                "row_max": 716
+            },
+            "text_content": "مجج"
+        },
+        {
+            "id": 44,
+            "class": "Text",
+            "height": 8,
+            "width": 74,
+            "position": {
+                "column_min": 544,
+                "row_min": 723,
+                "column_max": 618,
+                "row_max": 731
+            },
+            "text_content": " بدبرىش دانسكاه آراد اسلامى"
+        },
+        {
+            "id": 45,
+            "class": "Text",
+            "height": 5,
+            "width": 20,
+            "position": {
+                "column_min": 622,
+                "row_min": 724,
+                "column_max": 642,
+                "row_max": 729
+            },
+            "text_content": "مدتحلث ١"
+        },
+        {
+            "id": 46,
+            "class": "Text",
+            "height": 9,
+            "width": 18,
+            "position": {
+                "column_min": 595,
+                "row_min": 708,
+                "column_max": 613,
+                "row_max": 717
+            },
+            "text_content": "تسام"
+        }
+    ],
+    "img_shape": [
+        736,
+        799,
+        3
+    ]
+}

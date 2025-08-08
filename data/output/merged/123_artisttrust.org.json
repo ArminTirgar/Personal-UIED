@@ -1,0 +1,1290 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 4,
+            "width": 25,
+            "position": {
+                "column_min": 174,
+                "row_min": 14,
+                "column_max": 199,
+                "row_max": 18
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 65,
+            "width": 217,
+            "position": {
+                "column_min": 20,
+                "row_min": 27,
+                "column_max": 237,
+                "row_max": 92
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 58,
+            "width": 147,
+            "position": {
+                "column_min": 52,
+                "row_min": 210,
+                "column_max": 199,
+                "row_max": 268
+            },
+            "children": [
+                22
+            ]
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 53,
+            "width": 74,
+            "position": {
+                "column_min": 125,
+                "row_min": 274,
+                "column_max": 199,
+                "row_max": 327
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 23,
+            "width": 45,
+            "position": {
+                "column_min": 65,
+                "row_min": 281,
+                "column_max": 110,
+                "row_max": 304
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 53,
+            "width": 74,
+            "position": {
+                "column_min": 52,
+                "row_min": 333,
+                "column_max": 126,
+                "row_max": 386
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 40,
+            "width": 34,
+            "position": {
+                "column_min": 52,
+                "row_min": 409,
+                "column_max": 86,
+                "row_max": 449
+            }
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 40,
+            "width": 35,
+            "position": {
+                "column_min": 89,
+                "row_min": 409,
+                "column_max": 124,
+                "row_max": 449
+            }
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 40,
+            "width": 35,
+            "position": {
+                "column_min": 127,
+                "row_min": 409,
+                "column_max": 162,
+                "row_max": 449
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 40,
+            "width": 34,
+            "position": {
+                "column_min": 165,
+                "row_min": 409,
+                "column_max": 199,
+                "row_max": 449
+            }
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 8,
+            "width": 31,
+            "position": {
+                "column_min": 110,
+                "row_min": 455,
+                "column_max": 141,
+                "row_max": 463
+            }
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "height": 5,
+            "width": 47,
+            "position": {
+                "column_min": 52,
+                "row_min": 563,
+                "column_max": 99,
+                "row_max": 568
+            }
+        },
+        {
+            "id": 12,
+            "class": "Compo",
+            "height": 5,
+            "width": 47,
+            "position": {
+                "column_min": 102,
+                "row_min": 563,
+                "column_max": 149,
+                "row_max": 568
+            }
+        },
+        {
+            "id": 13,
+            "class": "Compo",
+            "height": 5,
+            "width": 47,
+            "position": {
+                "column_min": 152,
+                "row_min": 563,
+                "column_max": 199,
+                "row_max": 568
+            }
+        },
+        {
+            "id": 14,
+            "class": "Compo",
+            "height": 6,
+            "width": 47,
+            "position": {
+                "column_min": 52,
+                "row_min": 645,
+                "column_max": 99,
+                "row_max": 651
+            }
+        },
+        {
+            "id": 15,
+            "class": "Compo",
+            "height": 6,
+            "width": 47,
+            "position": {
+                "column_min": 102,
+                "row_min": 645,
+                "column_max": 149,
+                "row_max": 651
+            }
+        },
+        {
+            "id": 16,
+            "class": "Compo",
+            "height": 6,
+            "width": 47,
+            "position": {
+                "column_min": 152,
+                "row_min": 645,
+                "column_max": 199,
+                "row_max": 651
+            }
+        },
+        {
+            "id": 17,
+            "class": "Compo",
+            "height": 67,
+            "width": 215,
+            "position": {
+                "column_min": 5,
+                "row_min": 656,
+                "column_max": 220,
+                "row_max": 723
+            }
+        },
+        {
+            "id": 18,
+            "class": "Compo",
+            "height": 15,
+            "width": 29,
+            "position": {
+                "column_min": 220,
+                "row_min": 680,
+                "column_max": 249,
+                "row_max": 695
+            }
+        },
+        {
+            "id": 19,
+            "class": "Compo",
+            "height": 7,
+            "width": 6,
+            "position": {
+                "column_min": 165,
+                "row_min": 736,
+                "column_max": 171,
+                "row_max": 743
+            }
+        },
+        {
+            "id": 20,
+            "class": "Compo",
+            "height": 7,
+            "width": 7,
+            "position": {
+                "column_min": 184,
+                "row_min": 736,
+                "column_max": 191,
+                "row_max": 743
+            }
+        },
+        {
+            "id": 21,
+            "class": "Compo",
+            "height": 9,
+            "width": 34,
+            "position": {
+                "column_min": 165,
+                "row_min": 747,
+                "column_max": 199,
+                "row_max": 756
+            }
+        },
+        {
+            "id": 22,
+            "class": "Compo",
+            "height": 56,
+            "width": 71,
+            "position": {
+                "column_min": 127,
+                "row_min": 210,
+                "column_max": 198,
+                "row_max": 266
+            },
+            "parent": 2
+        },
+        {
+            "id": 23,
+            "class": "Text",
+            "height": 2,
+            "width": 11,
+            "position": {
+                "column_min": 82,
+                "row_min": 13,
+                "column_max": 93,
+                "row_max": 15
+            },
+            "text_content": "٥ 80٧7"
+        },
+        {
+            "id": 24,
+            "class": "Text",
+            "height": 4,
+            "width": 18,
+            "position": {
+                "column_min": 102,
+                "row_min": 12,
+                "column_max": 120,
+                "row_max": 16
+            },
+            "text_content": "FOR ARTISTS"
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 3,
+            "width": 16,
+            "position": {
+                "column_min": 129,
+                "row_min": 12,
+                "column_max": 145,
+                "row_max": 15
+            },
+            "text_content": "G٥٥٧7؟٤٤"
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 2,
+            "width": 14,
+            "position": {
+                "column_min": 152,
+                "row_min": 13,
+                "column_max": 166,
+                "row_max": 15
+            },
+            "text_content": "C01٥-10"
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 3,
+            "width": 5,
+            "position": {
+                "column_min": 112,
+                "row_min": 94,
+                "column_max": 117,
+                "row_max": 97
+            },
+            "text_content": "202"
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 119,
+                "row_min": 95,
+                "column_max": 125,
+                "row_max": 97
+            },
+            "text_content": "Artis"
+        },
+        {
+            "id": 29,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 127,
+                "row_min": 94,
+                "column_max": 133,
+                "row_max": 97
+            },
+            "text_content": "Trust"
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 147,
+                "row_min": 95,
+                "column_max": 156,
+                "row_max": 97
+            },
+            "text_content": "Artists"
+        },
+        {
+            "id": 31,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 159,
+                "row_min": 95,
+                "column_max": 169,
+                "row_max": 98
+            },
+            "text_content": "rogress"
+        },
+        {
+            "id": 32,
+            "class": "Text",
+            "height": 3,
+            "width": 11,
+            "position": {
+                "column_min": 189,
+                "row_min": 94,
+                "column_max": 200,
+                "row_max": 97
+            },
+            "text_content": "Esoinosa"
+        },
+        {
+            "id": 33,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 56,
+                "row_min": 109,
+                "column_max": 62,
+                "row_max": 112
+            },
+            "text_content": "Stor "
+        },
+        {
+            "id": 34,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 93,
+                "row_min": 109,
+                "column_max": 100,
+                "row_max": 112
+            },
+            "text_content": "Stor "
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 131,
+                "row_min": 109,
+                "column_max": 138,
+                "row_max": 112
+            },
+            "text_content": "Storv"
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 169,
+                "row_min": 109,
+                "column_max": 176,
+                "row_max": 112
+            },
+            "text_content": "Event"
+        },
+        {
+            "id": 37,
+            "class": "Text",
+            "height": 4,
+            "width": 27,
+            "position": {
+                "column_min": 131,
+                "row_min": 115,
+                "column_max": 158,
+                "row_max": 119
+            },
+            "text_content": "Celebrating the"
+        },
+        {
+            "id": 38,
+            "class": "Text",
+            "height": 4,
+            "width": 24,
+            "position": {
+                "column_min": 168,
+                "row_min": 115,
+                "column_max": 192,
+                "row_max": 119
+            },
+            "text_content": "Thanking the"
+        },
+        {
+            "id": 39,
+            "class": "Text",
+            "height": 13,
+            "width": 28,
+            "position": {
+                "column_min": 93,
+                "row_min": 119,
+                "column_max": 121,
+                "row_max": 132
+            },
+            "text_content": "Campaign 2022 Featuring: Bernice Ye"
+        },
+        {
+            "id": 40,
+            "class": "Text",
+            "height": 4,
+            "width": 17,
+            "position": {
+                "column_min": 131,
+                "row_min": 119,
+                "column_max": 148,
+                "row_max": 123
+            },
+            "text_content": "2022 Arts"
+        },
+        {
+            "id": 41,
+            "class": "Text",
+            "height": 4,
+            "width": 21,
+            "position": {
+                "column_min": 168,
+                "row_min": 119,
+                "column_max": 189,
+                "row_max": 123
+            },
+            "text_content": "Community"
+        },
+        {
+            "id": 42,
+            "class": "Text",
+            "height": 14,
+            "width": 21,
+            "position": {
+                "column_min": 55,
+                "row_min": 123,
+                "column_max": 76,
+                "row_max": 137
+            },
+            "text_content": "Emergency Support for Washington"
+        },
+        {
+            "id": 43,
+            "class": "Text",
+            "height": 3,
+            "width": 28,
+            "position": {
+                "column_min": 131,
+                "row_min": 124,
+                "column_max": 159,
+                "row_max": 127
+            },
+            "text_content": "Innovator Hwarc"
+        },
+        {
+            "id": 44,
+            "class": "Text",
+            "height": 8,
+            "width": 26,
+            "position": {
+                "column_min": 131,
+                "row_min": 129,
+                "column_max": 157,
+                "row_max": 137
+            },
+            "text_content": "Recipients ano Community"
+        },
+        {
+            "id": 45,
+            "class": "Text",
+            "height": 5,
+            "width": 22,
+            "position": {
+                "column_min": 55,
+                "row_min": 137,
+                "column_max": 77,
+                "row_max": 142
+            },
+            "text_content": "State Artists"
+        },
+        {
+            "id": 46,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 56,
+                "row_min": 142,
+                "column_max": 71,
+                "row_max": 145
+            },
+            "text_content": "READ MORE"
+        },
+        {
+            "id": 47,
+            "class": "Text",
+            "height": 3,
+            "width": 16,
+            "position": {
+                "column_min": 93,
+                "row_min": 142,
+                "column_max": 109,
+                "row_max": 145
+            },
+            "text_content": "READ MORE"
+        },
+        {
+            "id": 48,
+            "class": "Text",
+            "height": 3,
+            "width": 17,
+            "position": {
+                "column_min": 130,
+                "row_min": 142,
+                "column_max": 147,
+                "row_max": 145
+            },
+            "text_content": "READ MORE"
+        },
+        {
+            "id": 49,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 169,
+                "row_min": 142,
+                "column_max": 184,
+                "row_max": 145
+            },
+            "text_content": "READ MORE"
+        },
+        {
+            "id": 50,
+            "class": "Text",
+            "height": 4,
+            "width": 27,
+            "position": {
+                "column_min": 165,
+                "row_min": 173,
+                "column_max": 192,
+                "row_max": 177
+            },
+            "text_content": "make this work"
+        },
+        {
+            "id": 51,
+            "class": "Text",
+            "height": 6,
+            "width": 15,
+            "position": {
+                "column_min": 52,
+                "row_min": 177,
+                "column_max": 67,
+                "row_max": 183
+            },
+            "text_content": "possible."
+        },
+        {
+            "id": 52,
+            "class": "Text",
+            "height": 4,
+            "width": 18,
+            "position": {
+                "column_min": 117,
+                "row_min": 188,
+                "column_max": 135,
+                "row_max": 192
+            },
+            "text_content": "LEARN MORE"
+        },
+        {
+            "id": 53,
+            "class": "Text",
+            "height": 4,
+            "width": 17,
+            "position": {
+                "column_min": 65,
+                "row_min": 306,
+                "column_max": 82,
+                "row_max": 310
+            },
+            "text_content": "LEARN MORE"
+        },
+        {
+            "id": 54,
+            "class": "Text",
+            "height": 3,
+            "width": 16,
+            "position": {
+                "column_min": 139,
+                "row_min": 361,
+                "column_max": 155,
+                "row_max": 364
+            },
+            "text_content": "١١٥ ٥٧ ٤٥ ١PF"
+        },
+        {
+            "id": 55,
+            "class": "Text",
+            "height": 7,
+            "width": 52,
+            "position": {
+                "column_min": 52,
+                "row_min": 398,
+                "column_max": 104,
+                "row_max": 405
+            },
+            "text_content": "Featured Stories"
+        },
+        {
+            "id": 56,
+            "class": "Text",
+            "height": 9,
+            "width": 81,
+            "position": {
+                "column_min": 52,
+                "row_min": 477,
+                "column_max": 133,
+                "row_max": 486
+            },
+            "text_content": "Featured Grant Recipients"
+        },
+        {
+            "id": 57,
+            "class": "Text",
+            "height": 3,
+            "width": 30,
+            "position": {
+                "column_min": 55,
+                "row_min": 537,
+                "column_max": 85,
+                "row_max": 540
+            },
+            "text_content": "Arts Innovator uward 2021"
+        },
+        {
+            "id": 58,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 105,
+                "row_min": 538,
+                "column_max": 113,
+                "row_max": 540
+            },
+            "text_content": "Cirants"
+        },
+        {
+            "id": 59,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 117,
+                "row_min": 538,
+                "column_max": 125,
+                "row_max": 540
+            },
+            "text_content": "Ar'sts '"
+        },
+        {
+            "id": 60,
+            "class": "Text",
+            "height": 4,
+            "width": 19,
+            "position": {
+                "column_min": 127,
+                "row_min": 537,
+                "column_max": 146,
+                "row_max": 541
+            },
+            "text_content": "rogress (GAP) .."
+        },
+        {
+            "id": 61,
+            "class": "Text",
+            "height": 4,
+            "width": 20,
+            "position": {
+                "column_min": 155,
+                "row_min": 537,
+                "column_max": 175,
+                "row_max": 541
+            },
+            "text_content": "GAP Award 2019"
+        },
+        {
+            "id": 62,
+            "class": "Text",
+            "height": 4,
+            "width": 19,
+            "position": {
+                "column_min": 55,
+                "row_min": 544,
+                "column_max": 74,
+                "row_max": 548
+            },
+            "text_content": "Tessa Hulls"
+        },
+        {
+            "id": 63,
+            "class": "Text",
+            "height": 4,
+            "width": 24,
+            "position": {
+                "column_min": 105,
+                "row_min": 544,
+                "column_max": 129,
+                "row_max": 548
+            },
+            "text_content": "Brianna Miller"
+        },
+        {
+            "id": 64,
+            "class": "Text",
+            "height": 4,
+            "width": 28,
+            "position": {
+                "column_min": 155,
+                "row_min": 544,
+                "column_max": 183,
+                "row_max": 548
+            },
+            "text_content": "Beth Harrington"
+        },
+        {
+            "id": 65,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 104,
+                "row_min": 550,
+                "column_max": 112,
+                "row_max": 553
+            },
+            "text_content": "Visua"
+        },
+        {
+            "id": 66,
+            "class": "Text",
+            "height": 3,
+            "width": 17,
+            "position": {
+                "column_min": 108,
+                "row_min": 554,
+                "column_max": 125,
+                "row_max": 557
+            },
+            "text_content": "okane Countu"
+        },
+        {
+            "id": 67,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 155,
+                "row_min": 554,
+                "column_max": 170,
+                "row_max": 557
+            },
+            "text_content": "Clark Count"
+        },
+        {
+            "id": 68,
+            "class": "Text",
+            "height": 2,
+            "width": 20,
+            "position": {
+                "column_min": 55,
+                "row_min": 621,
+                "column_max": 75,
+                "row_max": 623
+            },
+            "text_content": "GAF Award 2019"
+        },
+        {
+            "id": 69,
+            "class": "Text",
+            "height": 2,
+            "width": 11,
+            "position": {
+                "column_min": 105,
+                "row_min": 621,
+                "column_max": 116,
+                "row_max": 623
+            },
+            "text_content": "GAP Awal"
+        },
+        {
+            "id": 70,
+            "class": "Text",
+            "height": 4,
+            "width": 7,
+            "position": {
+                "column_min": 119,
+                "row_min": 620,
+                "column_max": 126,
+                "row_max": 624
+            },
+            "text_content": "2019"
+        },
+        {
+            "id": 71,
+            "class": "Text",
+            "height": 4,
+            "width": 29,
+            "position": {
+                "column_min": 155,
+                "row_min": 620,
+                "column_max": 184,
+                "row_max": 624
+            },
+            "text_content": "Fellowship Awards 2015"
+        },
+        {
+            "id": 72,
+            "class": "Text",
+            "height": 4,
+            "width": 17,
+            "position": {
+                "column_min": 54,
+                "row_min": 627,
+                "column_max": 71,
+                "row_max": 631
+            },
+            "text_content": "Mary Pan"
+        },
+        {
+            "id": 73,
+            "class": "Text",
+            "height": 4,
+            "width": 23,
+            "position": {
+                "column_min": 105,
+                "row_min": 627,
+                "column_max": 128,
+                "row_max": 631
+            },
+            "text_content": "Gina Williams"
+        },
+        {
+            "id": 74,
+            "class": "Text",
+            "height": 4,
+            "width": 31,
+            "position": {
+                "column_min": 155,
+                "row_min": 627,
+                "column_max": 186,
+                "row_max": 631
+            },
+            "text_content": "Nico/ Pietrantoni"
+        },
+        {
+            "id": 75,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 55,
+                "row_min": 633,
+                "column_max": 64,
+                "row_max": 636
+            },
+            "text_content": "Literar "
+        },
+        {
+            "id": 76,
+            "class": "Text",
+            "height": 4,
+            "width": 14,
+            "position": {
+                "column_min": 105,
+                "row_min": 633,
+                "column_max": 119,
+                "row_max": 637
+            },
+            "text_content": "Performing"
+        },
+        {
+            "id": 77,
+            "class": "Text",
+            "height": 4,
+            "width": 14,
+            "position": {
+                "column_min": 55,
+                "row_min": 637,
+                "column_max": 69,
+                "row_max": 641
+            },
+            "text_content": "King County"
+        },
+        {
+            "id": 78,
+            "class": "Text",
+            "height": 3,
+            "width": 20,
+            "position": {
+                "column_min": 105,
+                "row_min": 637,
+                "column_max": 125,
+                "row_max": 640
+            },
+            "text_content": "Whatcom Count"
+        },
+        {
+            "id": 79,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 52,
+                "row_min": 730,
+                "column_max": 62,
+                "row_max": 732
+            },
+            "text_content": "Contact"
+        },
+        {
+            "id": 80,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 90,
+                "row_min": 731,
+                "column_max": 98,
+                "row_max": 733
+            },
+            "text_content": "About"
+        },
+        {
+            "id": 81,
+            "class": "Text",
+            "height": 2,
+            "width": 13,
+            "position": {
+                "column_min": 127,
+                "row_min": 730,
+                "column_max": 140,
+                "row_max": 732
+            },
+            "text_content": "For ٥rtists"
+        },
+        {
+            "id": 82,
+            "class": "Text",
+            "height": 2,
+            "width": 16,
+            "position": {
+                "column_min": 165,
+                "row_min": 730,
+                "column_max": 181,
+                "row_max": 732
+            },
+            "text_content": "Socia Media"
+        },
+        {
+            "id": 83,
+            "class": "Text",
+            "height": 2,
+            "width": 18,
+            "position": {
+                "column_min": 90,
+                "row_min": 736,
+                "column_max": 108,
+                "row_max": 738
+            },
+            "text_content": "News Stories"
+        },
+        {
+            "id": 84,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 127,
+                "row_min": 735,
+                "column_max": 136,
+                "row_max": 738
+            },
+            "text_content": "Events"
+        },
+        {
+            "id": 85,
+            "class": "Text",
+            "height": 4,
+            "width": 17,
+            "position": {
+                "column_min": 52,
+                "row_min": 738,
+                "column_max": 69,
+                "row_max": 742
+            },
+            "text_content": "'nI602! Tisttrus"
+        },
+        {
+            "id": 86,
+            "class": "Text",
+            "height": 2,
+            "width": 5,
+            "position": {
+                "column_min": 70,
+                "row_min": 739,
+                "column_max": 75,
+                "row_max": 741
+            },
+            "text_content": ".0٣0"
+        },
+        {
+            "id": 87,
+            "class": "Text",
+            "height": 3,
+            "width": 5,
+            "position": {
+                "column_min": 100,
+                "row_min": 740,
+                "column_max": 105,
+                "row_max": 743
+            },
+            "text_content": "Give"
+        },
+        {
+            "id": 88,
+            "class": "Text",
+            "height": 3,
+            "width": 16,
+            "position": {
+                "column_min": 127,
+                "row_min": 740,
+                "column_max": 143,
+                "row_max": 743
+            },
+            "text_content": "Membership"
+        },
+        {
+            "id": 89,
+            "class": "Text",
+            "height": 3,
+            "width": 11,
+            "position": {
+                "column_min": 90,
+                "row_min": 745,
+                "column_max": 101,
+                "row_max": 748
+            },
+            "text_content": "Volunteer"
+        },
+        {
+            "id": 90,
+            "class": "Text",
+            "height": 3,
+            "width": 18,
+            "position": {
+                "column_min": 52,
+                "row_min": 747,
+                "column_max": 70,
+                "row_max": 750
+            },
+            "text_content": "/206` 467.8734"
+        },
+        {
+            "id": 91,
+            "class": "Text",
+            "height": 3,
+            "width": 19,
+            "position": {
+                "column_min": 90,
+                "row_min": 750,
+                "column_max": 109,
+                "row_max": 753
+            },
+            "text_content": "Meet the Artists"
+        },
+        {
+            "id": 92,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 90,
+                "row_min": 759,
+                "column_max": 96,
+                "row_max": 762
+            },
+            "text_content": "Leda"
+        },
+        {
+            "id": 93,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 127,
+                "row_min": 759,
+                "column_max": 140,
+                "row_max": 762
+            },
+            "text_content": "C0|D-19"
+        },
+        {
+            "id": 94,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 167,
+                "row_min": 764,
+                "column_max": 173,
+                "row_max": 766
+            },
+            "text_content": "Email"
+        },
+        {
+            "id": 95,
+            "class": "Text",
+            "height": 2,
+            "width": 26,
+            "position": {
+                "column_min": 52,
+                "row_min": 769,
+                "column_max": 78,
+                "row_max": 771
+            },
+            "text_content": "Board Member Portal"
+        },
+        {
+            "id": 96,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 127,
+                "row_min": 769,
+                "column_max": 137,
+                "row_max": 771
+            },
+            "text_content": "Profess"
+        },
+        {
+            "id": 97,
+            "class": "Text",
+            "height": 2,
+            "width": 11,
+            "position": {
+                "column_min": 149,
+                "row_min": 769,
+                "column_max": 160,
+                "row_max": 771
+            },
+            "text_content": "lopment"
+        },
+        {
+            "id": 98,
+            "class": "Text",
+            "height": 4,
+            "width": 11,
+            "position": {
+                "column_min": 190,
+                "row_min": 769,
+                "column_max": 201,
+                "row_max": 773
+            },
+            "text_content": "Sign Up"
+        },
+        {
+            "id": 99,
+            "class": "Text",
+            "height": 3,
+            "width": 14,
+            "position": {
+                "column_min": 127,
+                "row_min": 774,
+                "column_max": 141,
+                "row_max": 777
+            },
+            "text_content": "Workshops"
+        }
+    ],
+    "img_shape": [
+        800,
+        253,
+        3
+    ]
+}

@@ -1,0 +1,1121 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 66,
+            "width": 595,
+            "position": {
+                "column_min": 31,
+                "row_min": 3,
+                "column_max": 626,
+                "row_max": 69
+            }
+        },
+        {
+            "id": 1,
+            "class": "Block",
+            "height": 240,
+            "width": 197,
+            "position": {
+                "column_min": 78,
+                "row_min": 80,
+                "column_max": 275,
+                "row_max": 320
+            },
+            "children": [
+                3,
+                7
+            ]
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 26,
+            "width": 78,
+            "position": {
+                "column_min": 580,
+                "row_min": 100,
+                "column_max": 658,
+                "row_max": 126
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 12,
+            "width": 23,
+            "position": {
+                "column_min": 78,
+                "row_min": 123,
+                "column_max": 101,
+                "row_max": 135
+            },
+            "parent": 1
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 26,
+            "width": 78,
+            "position": {
+                "column_min": 580,
+                "row_min": 130,
+                "column_max": 658,
+                "row_max": 156
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 25,
+            "width": 78,
+            "position": {
+                "column_min": 580,
+                "row_min": 160,
+                "column_max": 658,
+                "row_max": 185
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 26,
+            "width": 78,
+            "position": {
+                "column_min": 580,
+                "row_min": 189,
+                "column_max": 658,
+                "row_max": 215
+            }
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 8,
+            "width": 11,
+            "position": {
+                "column_min": 113,
+                "row_min": 226,
+                "column_max": 124,
+                "row_max": 234
+            },
+            "parent": 1
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 21,
+            "width": 79,
+            "position": {
+                "column_min": 404,
+                "row_min": 345,
+                "column_max": 483,
+                "row_max": 366
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 33,
+            "width": 33,
+            "position": {
+                "column_min": 86,
+                "row_min": 390,
+                "column_max": 119,
+                "row_max": 423
+            }
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 33,
+            "width": 33,
+            "position": {
+                "column_min": 237,
+                "row_min": 390,
+                "column_max": 270,
+                "row_max": 423
+            }
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "height": 33,
+            "width": 33,
+            "position": {
+                "column_min": 388,
+                "row_min": 390,
+                "column_max": 421,
+                "row_max": 423
+            }
+        },
+        {
+            "id": 12,
+            "class": "Compo",
+            "height": 33,
+            "width": 33,
+            "position": {
+                "column_min": 539,
+                "row_min": 390,
+                "column_max": 572,
+                "row_max": 423
+            }
+        },
+        {
+            "id": 13,
+            "class": "Block",
+            "height": 121,
+            "width": 142,
+            "position": {
+                "column_min": 31,
+                "row_min": 451,
+                "column_max": 173,
+                "row_max": 572
+            },
+            "children": [
+                17,
+                40,
+                44,
+                45,
+                50,
+                54,
+                58,
+                65
+            ]
+        },
+        {
+            "id": 14,
+            "class": "Block",
+            "height": 121,
+            "width": 142,
+            "position": {
+                "column_min": 182,
+                "row_min": 451,
+                "column_max": 324,
+                "row_max": 572
+            },
+            "children": [
+                41,
+                46,
+                47,
+                51,
+                52,
+                55,
+                59,
+                62,
+                66
+            ]
+        },
+        {
+            "id": 15,
+            "class": "Block",
+            "height": 121,
+            "width": 142,
+            "position": {
+                "column_min": 333,
+                "row_min": 451,
+                "column_max": 475,
+                "row_max": 572
+            },
+            "children": [
+                42,
+                48,
+                56,
+                60,
+                63,
+                67
+            ]
+        },
+        {
+            "id": 16,
+            "class": "Block",
+            "height": 121,
+            "width": 142,
+            "position": {
+                "column_min": 484,
+                "row_min": 451,
+                "column_max": 626,
+                "row_max": 572
+            },
+            "children": [
+                43,
+                49,
+                53,
+                57,
+                61,
+                64,
+                68,
+                80
+            ]
+        },
+        {
+            "id": 17,
+            "class": "Compo",
+            "height": 11,
+            "width": 122,
+            "position": {
+                "column_min": 41,
+                "row_min": 537,
+                "column_max": 163,
+                "row_max": 548
+            },
+            "parent": 13
+        },
+        {
+            "id": 18,
+            "class": "Compo",
+            "height": 35,
+            "width": 35,
+            "position": {
+                "column_min": 42,
+                "row_min": 605,
+                "column_max": 77,
+                "row_max": 640
+            }
+        },
+        {
+            "id": 19,
+            "class": "Compo",
+            "height": 35,
+            "width": 35,
+            "position": {
+                "column_min": 145,
+                "row_min": 605,
+                "column_max": 180,
+                "row_max": 640
+            }
+        },
+        {
+            "id": 20,
+            "class": "Compo",
+            "height": 35,
+            "width": 35,
+            "position": {
+                "column_min": 249,
+                "row_min": 605,
+                "column_max": 284,
+                "row_max": 640
+            }
+        },
+        {
+            "id": 21,
+            "class": "Compo",
+            "height": 35,
+            "width": 35,
+            "position": {
+                "column_min": 352,
+                "row_min": 605,
+                "column_max": 387,
+                "row_max": 640
+            }
+        },
+        {
+            "id": 22,
+            "class": "Compo",
+            "height": 35,
+            "width": 35,
+            "position": {
+                "column_min": 456,
+                "row_min": 605,
+                "column_max": 491,
+                "row_max": 640
+            }
+        },
+        {
+            "id": 23,
+            "class": "Compo",
+            "height": 35,
+            "width": 36,
+            "position": {
+                "column_min": 559,
+                "row_min": 605,
+                "column_max": 595,
+                "row_max": 640
+            }
+        },
+        {
+            "id": 24,
+            "class": "Compo",
+            "height": 44,
+            "width": 138,
+            "position": {
+                "column_min": 511,
+                "row_min": 689,
+                "column_max": 649,
+                "row_max": 733
+            }
+        },
+        {
+            "id": 25,
+            "class": "Compo",
+            "height": 15,
+            "width": 15,
+            "position": {
+                "column_min": 493,
+                "row_min": 718,
+                "column_max": 508,
+                "row_max": 733
+            }
+        },
+        {
+            "id": 26,
+            "class": "Compo",
+            "height": 25,
+            "width": 658,
+            "position": {
+                "column_min": 0,
+                "row_min": 738,
+                "column_max": 658,
+                "row_max": 763
+            }
+        },
+        {
+            "id": 27,
+            "class": "Compo",
+            "height": 38,
+            "width": 34,
+            "position": {
+                "column_min": 31,
+                "row_min": 761,
+                "column_max": 65,
+                "row_max": 799
+            }
+        },
+        {
+            "id": 28,
+            "class": "Compo",
+            "height": 24,
+            "width": 95,
+            "position": {
+                "column_min": 81,
+                "row_min": 764,
+                "column_max": 176,
+                "row_max": 788
+            }
+        },
+        {
+            "id": 29,
+            "class": "Compo",
+            "height": 22,
+            "width": 43,
+            "position": {
+                "column_min": 606,
+                "row_min": 769,
+                "column_max": 649,
+                "row_max": 791
+            }
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 33,
+            "width": 241,
+            "position": {
+                "column_min": 293,
+                "row_min": 169,
+                "column_max": 534,
+                "row_max": 202
+            },
+            "text_content": "زمسینی سرسبز آبی پاک"
+        },
+        {
+            "id": 31,
+            "class": "Text",
+            "height": 28,
+            "width": 241,
+            "position": {
+                "column_min": 293,
+                "row_min": 202,
+                "column_max": 534,
+                "row_max": 230
+            },
+            "text_content": "جهانی بدون کیسهای پلاستیکی"
+        },
+        {
+            "id": 32,
+            "class": "Text",
+            "height": 7,
+            "width": 16,
+            "position": {
+                "column_min": 340,
+                "row_min": 315,
+                "column_max": 356,
+                "row_max": 322
+            },
+            "text_content": "0 0"
+        },
+        {
+            "id": 33,
+            "class": "Text",
+            "height": 9,
+            "width": 44,
+            "position": {
+                "column_min": 188,
+                "row_min": 350,
+                "column_max": 232,
+                "row_max": 359
+            },
+            "text_content": "اخبارو اطلاعیدها"
+        },
+        {
+            "id": 34,
+            "class": "Text",
+            "height": 8,
+            "width": 34,
+            "position": {
+                "column_min": 266,
+                "row_min": 351,
+                "column_max": 300,
+                "row_max": 359
+            },
+            "text_content": "خدمات نوين"
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 11,
+            "width": 51,
+            "position": {
+                "column_min": 332,
+                "row_min": 349,
+                "column_max": 383,
+                "row_max": 360
+            },
+            "text_content": "سامانههای کاربردی"
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 9,
+            "width": 37,
+            "position": {
+                "column_min": 85,
+                "row_min": 434,
+                "column_max": 122,
+                "row_max": 443
+            },
+            "text_content": "سایر خدمات"
+        },
+        {
+            "id": 37,
+            "class": "Text",
+            "height": 8,
+            "width": 29,
+            "position": {
+                "column_min": 240,
+                "row_min": 434,
+                "column_max": 269,
+                "row_max": 442
+            },
+            "text_content": "سامانه ها"
+        },
+        {
+            "id": 38,
+            "class": "Text",
+            "height": 11,
+            "width": 40,
+            "position": {
+                "column_min": 385,
+                "row_min": 433,
+                "column_max": 425,
+                "row_max": 444
+            },
+            "text_content": "دستیار بانکی"
+        },
+        {
+            "id": 39,
+            "class": "Text",
+            "height": 13,
+            "width": 65,
+            "position": {
+                "column_min": 523,
+                "row_min": 431,
+                "column_max": 588,
+                "row_max": 444
+            },
+            "text_content": "بانكداری غیر حضوری"
+        },
+        {
+            "id": 40,
+            "class": "Text",
+            "height": 8,
+            "width": 37,
+            "position": {
+                "column_min": 128,
+                "row_min": 464,
+                "column_max": 165,
+                "row_max": 472
+            },
+            "text_content": "پیکیری قبوض",
+            "parent": 13
+        },
+        {
+            "id": 41,
+            "class": "Text",
+            "height": 8,
+            "width": 56,
+            "position": {
+                "column_min": 260,
+                "row_min": 464,
+                "column_max": 316,
+                "row_max": 472
+            },
+            "text_content": "سامانه های تسهیلانی",
+            "parent": 14
+        },
+        {
+            "id": 42,
+            "class": "Text",
+            "height": 9,
+            "width": 56,
+            "position": {
+                "column_min": 410,
+                "row_min": 463,
+                "column_max": 466,
+                "row_max": 472
+            },
+            "text_content": "سمراه ثلفن خرید شارژ",
+            "parent": 15
+        },
+        {
+            "id": 43,
+            "class": "Text",
+            "height": 9,
+            "width": 41,
+            "position": {
+                "column_min": 578,
+                "row_min": 463,
+                "column_max": 619,
+                "row_max": 472
+            },
+            "text_content": "اپلیكیشن باران",
+            "parent": 16
+        },
+        {
+            "id": 44,
+            "class": "Text",
+            "height": 12,
+            "width": 57,
+            "position": {
+                "column_min": 68,
+                "row_min": 475,
+                "column_max": 125,
+                "row_max": 487
+            },
+            "text_content": "IPG اينترئتى پرداخت",
+            "parent": 13
+        },
+        {
+            "id": 45,
+            "class": "Text",
+            "height": 9,
+            "width": 40,
+            "position": {
+                "column_min": 125,
+                "row_min": 477,
+                "column_max": 165,
+                "row_max": 486
+            },
+            "text_content": "درخواست درگاه",
+            "parent": 13
+        },
+        {
+            "id": 46,
+            "class": "Text",
+            "height": 10,
+            "width": 33,
+            "position": {
+                "column_min": 270,
+                "row_min": 476,
+                "column_max": 303,
+                "row_max": 486
+            },
+            "text_content": "سهام _ آئلاين",
+            "parent": 14
+        },
+        {
+            "id": 47,
+            "class": "Text",
+            "height": 8,
+            "width": 13,
+            "position": {
+                "column_min": 302,
+                "row_min": 478,
+                "column_max": 315,
+                "row_max": 486
+            },
+            "text_content": "حرید",
+            "parent": 14
+        },
+        {
+            "id": 48,
+            "class": "Text",
+            "height": 9,
+            "width": 28,
+            "position": {
+                "column_min": 439,
+                "row_min": 477,
+                "column_max": 467,
+                "row_max": 486
+            },
+            "text_content": "ائتقال 9جه",
+            "parent": 15
+        },
+        {
+            "id": 49,
+            "class": "Text",
+            "height": 8,
+            "width": 19,
+            "position": {
+                "column_min": 598,
+                "row_min": 478,
+                "column_max": 617,
+                "row_max": 486
+            },
+            "text_content": "ينترئت",
+            "parent": 16
+        },
+        {
+            "id": 50,
+            "class": "Text",
+            "height": 11,
+            "width": 49,
+            "position": {
+                "column_min": 116,
+                "row_min": 491,
+                "column_max": 165,
+                "row_max": 502
+            },
+            "text_content": "نظام های  پرداخت",
+            "parent": 13
+        },
+        {
+            "id": 51,
+            "class": "Text",
+            "height": 7,
+            "width": 22,
+            "position": {
+                "column_min": 259,
+                "row_min": 493,
+                "column_max": 281,
+                "row_max": 500
+            },
+            "text_content": "يارانه ها",
+            "parent": 14
+        },
+        {
+            "id": 52,
+            "class": "Text",
+            "height": 9,
+            "width": 35,
+            "position": {
+                "column_min": 281,
+                "row_min": 491,
+                "column_max": 316,
+                "row_max": 500
+            },
+            "text_content": "هدفمند سازی",
+            "parent": 14
+        },
+        {
+            "id": 53,
+            "class": "Text",
+            "height": 8,
+            "width": 31,
+            "position": {
+                "column_min": 588,
+                "row_min": 492,
+                "column_max": 619,
+                "row_max": 500
+            },
+            "text_content": "همراه بانک",
+            "parent": 16
+        },
+        {
+            "id": 54,
+            "class": "Text",
+            "height": 10,
+            "width": 44,
+            "position": {
+                "column_min": 120,
+                "row_min": 506,
+                "column_max": 164,
+                "row_max": 516
+            },
+            "text_content": "ویژه ناظرین طرح",
+            "parent": 13
+        },
+        {
+            "id": 55,
+            "class": "Text",
+            "height": 8,
+            "width": 71,
+            "position": {
+                "column_min": 245,
+                "row_min": 507,
+                "column_max": 316,
+                "row_max": 515
+            },
+            "text_content": "ثبت درخواست ضمانت نامه",
+            "parent": 14
+        },
+        {
+            "id": 56,
+            "class": "Text",
+            "height": 10,
+            "width": 51,
+            "position": {
+                "column_min": 416,
+                "row_min": 506,
+                "column_max": 467,
+                "row_max": 516
+            },
+            "text_content": "محاسبه سود سپرده",
+            "parent": 15
+        },
+        {
+            "id": 57,
+            "class": "Text",
+            "height": 12,
+            "width": 48,
+            "position": {
+                "column_min": 571,
+                "row_min": 504,
+                "column_max": 619,
+                "row_max": 516
+            },
+            "text_content": "شناسه شبا دریافت",
+            "parent": 16
+        },
+        {
+            "id": 58,
+            "class": "Text",
+            "height": 9,
+            "width": 27,
+            "position": {
+                "column_min": 137,
+                "row_min": 522,
+                "column_max": 164,
+                "row_max": 531
+            },
+            "text_content": "طرح نواؤر",
+            "parent": 13
+        },
+        {
+            "id": 59,
+            "class": "Text",
+            "height": 9,
+            "width": 38,
+            "position": {
+                "column_min": 278,
+                "row_min": 521,
+                "column_max": 316,
+                "row_max": 530
+            },
+            "text_content": "مسدودی کارت",
+            "parent": 14
+        },
+        {
+            "id": 60,
+            "class": "Text",
+            "height": 11,
+            "width": 46,
+            "position": {
+                "column_min": 421,
+                "row_min": 520,
+                "column_max": 467,
+                "row_max": 531
+            },
+            "text_content": "دریافت شهاب",
+            "parent": 15
+        },
+        {
+            "id": 61,
+            "class": "Text",
+            "height": 8,
+            "width": 50,
+            "position": {
+                "column_min": 569,
+                "row_min": 522,
+                "column_max": 619,
+                "row_max": 530
+            },
+            "text_content": "سامانه صیاد ) پیچک",
+            "parent": 16
+        },
+        {
+            "id": 62,
+            "class": "Text",
+            "height": 8,
+            "width": 52,
+            "position": {
+                "column_min": 264,
+                "row_min": 536,
+                "column_max": 316,
+                "row_max": 544
+            },
+            "text_content": "سامانه مفایرت کارت",
+            "parent": 14
+        },
+        {
+            "id": 63,
+            "class": "Text",
+            "height": 7,
+            "width": 55,
+            "position": {
+                "column_min": 412,
+                "row_min": 537,
+                "column_max": 467,
+                "row_max": 544
+            },
+            "text_content": "غير فعالسازی حدمات",
+            "parent": 15
+        },
+        {
+            "id": 64,
+            "class": "Text",
+            "height": 12,
+            "width": 52,
+            "position": {
+                "column_min": 567,
+                "row_min": 534,
+                "column_max": 619,
+                "row_max": 546
+            },
+            "text_content": "حساب کردن وكالتى",
+            "parent": 16
+        },
+        {
+            "id": 65,
+            "class": "Text",
+            "height": 8,
+            "width": 29,
+            "position": {
+                "column_min": 136,
+                "row_min": 551,
+                "column_max": 165,
+                "row_max": 559
+            },
+            "text_content": "طرح ئويان",
+            "parent": 13
+        },
+        {
+            "id": 66,
+            "class": "Text",
+            "height": 6,
+            "width": 23,
+            "position": {
+                "column_min": 293,
+                "row_min": 551,
+                "column_max": 316,
+                "row_max": 557
+            },
+            "text_content": "تلفنبانک",
+            "parent": 14
+        },
+        {
+            "id": 67,
+            "class": "Text",
+            "height": 9,
+            "width": 84,
+            "position": {
+                "column_min": 383,
+                "row_min": 550,
+                "column_max": 467,
+                "row_max": 559
+            },
+            "text_content": "باران غير فعالسازى همراه بائك",
+            "parent": 15
+        },
+        {
+            "id": 68,
+            "class": "Text",
+            "height": 12,
+            "width": 76,
+            "position": {
+                "column_min": 543,
+                "row_min": 548,
+                "column_max": 619,
+                "row_max": 560
+            },
+            "text_content": "تسهیلات غیرحضوری ) آسان (",
+            "parent": 16
+        },
+        {
+            "id": 69,
+            "class": "Text",
+            "height": 9,
+            "width": 35,
+            "position": {
+                "column_min": 119,
+                "row_min": 652,
+                "column_max": 154,
+                "row_max": 661
+            },
+            "text_content": "برنامه ریزی"
+        },
+        {
+            "id": 70,
+            "class": "Text",
+            "height": 12,
+            "width": 51,
+            "position": {
+                "column_min": 157,
+                "row_min": 649,
+                "column_max": 208,
+                "row_max": 661
+            },
+            "text_content": "اداره کل پژوهش"
+        },
+        {
+            "id": 71,
+            "class": "Text",
+            "height": 14,
+            "width": 50,
+            "position": {
+                "column_min": 242,
+                "row_min": 648,
+                "column_max": 292,
+                "row_max": 662
+            },
+            "text_content": "بانکداری شرکتی"
+        },
+        {
+            "id": 72,
+            "class": "Text",
+            "height": 13,
+            "width": 50,
+            "position": {
+                "column_min": 346,
+                "row_min": 648,
+                "column_max": 396,
+                "row_max": 661
+            },
+            "text_content": "بانکداری  اسلامی"
+        },
+        {
+            "id": 73,
+            "class": "Text",
+            "height": 12,
+            "width": 74,
+            "position": {
+                "column_min": 438,
+                "row_min": 649,
+                "column_max": 512,
+                "row_max": 661
+            },
+            "text_content": "_ اموال مازاد بانک مزایده"
+        },
+        {
+            "id": 74,
+            "class": "Text",
+            "height": 13,
+            "width": 60,
+            "position": {
+                "column_min": 548,
+                "row_min": 649,
+                "column_max": 608,
+                "row_max": 662
+            },
+            "text_content": "مشارکت الكترونيكی"
+        },
+        {
+            "id": 75,
+            "class": "Text",
+            "height": 12,
+            "width": 80,
+            "position": {
+                "column_min": 48,
+                "row_min": 708,
+                "column_max": 128,
+                "row_max": 720
+            },
+            "text_content": "ماشین حساب طرح نویان"
+        },
+        {
+            "id": 76,
+            "class": "Text",
+            "height": 12,
+            "width": 84,
+            "position": {
+                "column_min": 167,
+                "row_min": 708,
+                "column_max": 251,
+                "row_max": 720
+            },
+            "text_content": "ماشین حساب طرح احسان"
+        },
+        {
+            "id": 77,
+            "class": "Text",
+            "height": 15,
+            "width": 79,
+            "position": {
+                "column_min": 290,
+                "row_min": 706,
+                "column_max": 369,
+                "row_max": 721
+            },
+            "text_content": "حساب طرح نوآور ماشین "
+        },
+        {
+            "id": 78,
+            "class": "Text",
+            "height": 12,
+            "width": 69,
+            "position": {
+                "column_min": 416,
+                "row_min": 708,
+                "column_max": 485,
+                "row_max": 720
+            },
+            "text_content": "محاسبه سود سپرددها"
+        },
+        {
+            "id": 79,
+            "class": "Text",
+            "height": 6,
+            "width": 37,
+            "position": {
+                "column_min": 114,
+                "row_min": 794,
+                "column_max": 151,
+                "row_max": 800
+            },
+            "text_content": "٠١٤٥٤ ١٣٨٤ ٥"
+        },
+        {
+            "id": 80,
+            "class": "Text",
+            "height": 8,
+            "width": 15,
+            "position": {
+                "column_min": 583,
+                "row_min": 476,
+                "column_max": 598,
+                "row_max": 484
+            },
+            "text_content": "بانگ",
+            "parent": 16
+        },
+        {
+            "id": 81,
+            "class": "Text",
+            "height": 14,
+            "width": 22,
+            "position": {
+                "column_min": 49,
+                "row_min": 648,
+                "column_max": 71,
+                "row_max": 662
+            },
+            "text_content": "گالری"
+        }
+    ],
+    "img_shape": [
+        800,
+        659,
+        3
+    ]
+}

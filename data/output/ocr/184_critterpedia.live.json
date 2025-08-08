@@ -1,0 +1,409 @@
+{
+    "img_shape": [
+        1726,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "critterpedia",
+            "column_min": 843,
+            "row_min": 17,
+            "column_max": 1074,
+            "row_max": 65,
+            "width": 231,
+            "height": 48
+        },
+        {
+            "id": 1,
+            "content": "This site is under construction and may not work properly",
+            "column_min": 726,
+            "row_min": 86,
+            "column_max": 1196,
+            "row_max": 110,
+            "width": 470,
+            "height": 24
+        },
+        {
+            "id": 2,
+            "content": "Animal Crossing: New Horizons Lists & Guides",
+            "column_min": 649,
+            "row_min": 131,
+            "column_max": 1275,
+            "row_max": 167,
+            "width": 626,
+            "height": 36
+        },
+        {
+            "id": 3,
+            "content": "Whats Available Now?",
+            "column_min": 836,
+            "row_min": 181,
+            "column_max": 1086,
+            "row_max": 206,
+            "width": 250,
+            "height": 25
+        },
+        {
+            "id": 4,
+            "content": "Choose a hemisphere:",
+            "column_min": 869,
+            "row_min": 223,
+            "column_max": 1053,
+            "row_max": 243,
+            "width": 184,
+            "height": 20
+        },
+        {
+            "id": 5,
+            "content": "Northern",
+            "column_min": 833,
+            "row_min": 419,
+            "column_max": 909,
+            "row_max": 439,
+            "width": 76,
+            "height": 20
+        },
+        {
+            "id": 6,
+            "content": "Southern",
+            "column_min": 1011,
+            "row_min": 419,
+            "column_max": 1089,
+            "row_max": 439,
+            "width": 78,
+            "height": 20
+        },
+        {
+            "id": 7,
+            "content": "Lists",
+            "column_min": 932,
+            "row_min": 486,
+            "column_max": 988,
+            "row_max": 510,
+            "width": 56,
+            "height": 24
+        },
+        {
+            "id": 8,
+            "content": "Image Coming Soon",
+            "column_min": 984,
+            "row_min": 579,
+            "column_max": 1115,
+            "row_max": 680,
+            "width": 131,
+            "height": 101
+        },
+        {
+            "id": 9,
+            "content": "Image Coming Soon",
+            "column_min": 1338,
+            "row_min": 579,
+            "column_max": 1473,
+            "row_max": 681,
+            "width": 135,
+            "height": 102
+        },
+        {
+            "id": 10,
+            "content": "Bugs",
+            "column_min": 314,
+            "row_min": 709,
+            "column_max": 360,
+            "row_max": 735,
+            "width": 46,
+            "height": 26
+        },
+        {
+            "id": 11,
+            "content": "Fish",
+            "column_min": 499,
+            "row_min": 713,
+            "column_max": 533,
+            "row_max": 731,
+            "width": 34,
+            "height": 18
+        },
+        {
+            "id": 12,
+            "content": "Sea Creatures",
+            "column_min": 635,
+            "row_min": 711,
+            "column_max": 753,
+            "row_max": 731,
+            "width": 118,
+            "height": 20
+        },
+        {
+            "id": 13,
+            "content": "Fossils",
+            "column_min": 843,
+            "row_min": 711,
+            "column_max": 899,
+            "row_max": 731,
+            "width": 56,
+            "height": 20
+        },
+        {
+            "id": 14,
+            "content": "Art",
+            "column_min": 1037,
+            "row_min": 713,
+            "column_max": 1065,
+            "row_max": 731,
+            "width": 28,
+            "height": 18
+        },
+        {
+            "id": 15,
+            "content": "KK Slider Songs",
+            "column_min": 1156,
+            "row_min": 709,
+            "column_max": 1298,
+            "row_max": 735,
+            "width": 142,
+            "height": 26
+        },
+        {
+            "id": 16,
+            "content": "Animal Villagers",
+            "column_min": 1338,
+            "row_min": 710,
+            "column_max": 1472,
+            "row_max": 734,
+            "width": 134,
+            "height": 24
+        },
+        {
+            "id": 17,
+            "content": "Reactions",
+            "column_min": 1543,
+            "row_min": 711,
+            "column_max": 1625,
+            "row_max": 731,
+            "width": 82,
+            "height": 20
+        },
+        {
+            "id": 18,
+            "content": "Downloadable Spreadsheet",
+            "column_min": 808,
+            "row_min": 778,
+            "column_max": 1114,
+            "row_max": 804,
+            "width": 306,
+            "height": 26
+        },
+        {
+            "id": 19,
+            "content": "Would you like to have the list offline and interactive? Download the offline Excel spreadsheet to keep track of your collection",
+            "column_min": 456,
+            "row_min": 816,
+            "column_max": 1459,
+            "row_max": 840,
+            "width": 1003,
+            "height": 24
+        },
+        {
+            "id": 20,
+            "content": "Version 4",
+            "column_min": 921,
+            "row_min": 1037,
+            "column_max": 999,
+            "row_max": 1057,
+            "width": 78,
+            "height": 20
+        },
+        {
+            "id": 21,
+            "content": "(May 1, 2020)",
+            "column_min": 903,
+            "row_min": 1057,
+            "column_max": 1017,
+            "row_max": 1077,
+            "width": 114,
+            "height": 20
+        },
+        {
+            "id": 22,
+            "content": "Need an older version?",
+            "column_min": 865,
+            "row_min": 1121,
+            "column_max": 1055,
+            "row_max": 1141,
+            "width": 190,
+            "height": 20
+        },
+        {
+            "id": 23,
+            "content": "Version 3March 28.2020)",
+            "column_min": 849,
+            "row_min": 1157,
+            "column_max": 1071,
+            "row_max": 1177,
+            "width": 222,
+            "height": 20
+        },
+        {
+            "id": 24,
+            "content": "Version 2 IMach 26.202@",
+            "column_min": 849,
+            "row_min": 1175,
+            "column_max": 1063,
+            "row_max": 1195,
+            "width": 214,
+            "height": 20
+        },
+        {
+            "id": 25,
+            "content": "Version",
+            "column_min": 851,
+            "row_min": 1197,
+            "column_max": 913,
+            "row_max": 1213,
+            "width": 62,
+            "height": 16
+        },
+        {
+            "id": 26,
+            "content": "(March 24,_2020)",
+            "column_min": 931,
+            "row_min": 1195,
+            "column_max": 1071,
+            "row_max": 1215,
+            "width": 140,
+            "height": 20
+        },
+        {
+            "id": 27,
+            "content": "Lists Coming Soon",
+            "column_min": 858,
+            "row_min": 1228,
+            "column_max": 1062,
+            "row_max": 1258,
+            "width": 204,
+            "height": 30
+        },
+        {
+            "id": 28,
+            "content": "These lists aren't available yet, but expect to see them soon",
+            "column_min": 714,
+            "row_min": 1270,
+            "column_max": 1206,
+            "row_max": 1294,
+            "width": 492,
+            "height": 24
+        },
+        {
+            "id": 29,
+            "content": "Image Coming Soon",
+            "column_min": 719,
+            "row_min": 1358,
+            "column_max": 847,
+            "row_max": 1461,
+            "width": 128,
+            "height": 103
+        },
+        {
+            "id": 30,
+            "content": "Image coming Soon",
+            "column_min": 894,
+            "row_min": 1358,
+            "column_max": 1027,
+            "row_max": 1460,
+            "width": 133,
+            "height": 102
+        },
+        {
+            "id": 31,
+            "content": "Image coming Soon",
+            "column_min": 1072,
+            "row_min": 1358,
+            "column_max": 1205,
+            "row_max": 1460,
+            "width": 133,
+            "height": 102
+        },
+        {
+            "id": 32,
+            "content": "Nook Miles Challenges",
+            "column_min": 735,
+            "row_min": 1491,
+            "column_max": 830,
+            "row_max": 1533,
+            "width": 95,
+            "height": 42
+        },
+        {
+            "id": 33,
+            "content": "DIY Recipes",
+            "column_min": 913,
+            "row_min": 1491,
+            "column_max": 1009,
+            "row_max": 1511,
+            "width": 96,
+            "height": 20
+        },
+        {
+            "id": 34,
+            "content": "Flowers",
+            "column_min": 1107,
+            "row_min": 1493,
+            "column_max": 1171,
+            "row_max": 1511,
+            "width": 64,
+            "height": 18
+        },
+        {
+            "id": 35,
+            "content": "The data presented on this website are assumed to be accurate as of Version 13٥ This site was last updated July 3, 2020 Please contact me below if you see a٨y",
+            "column_min": 268,
+            "row_min": 1584,
+            "column_max": 1593,
+            "row_max": 1608,
+            "width": 1325,
+            "height": 24
+        },
+        {
+            "id": 36,
+            "content": "٤٢٣٥r5",
+            "column_min": 1595,
+            "row_min": 1589,
+            "column_max": 1647,
+            "row_max": 1605,
+            "width": 52,
+            "height": 16
+        },
+        {
+            "id": 37,
+            "content": "02020-2022 Scott \"Cat333Pokemon\" Cheney Email m٤ GitHub Ly other سebsites",
+            "column_min": 608,
+            "row_min": 1618,
+            "column_max": 1313,
+            "row_max": 1642,
+            "width": 705,
+            "height": 24
+        },
+        {
+            "id": 38,
+            "content": "Additional credits",
+            "column_min": 889,
+            "row_min": 1655,
+            "column_max": 1031,
+            "row_max": 1675,
+            "width": 142,
+            "height": 20
+        },
+        {
+            "id": 39,
+            "content": "Animal Crossing : New Horizons 02020-2022 Nintendo",
+            "column_min": 742,
+            "row_min": 1688,
+            "column_max": 1180,
+            "row_max": 1712,
+            "width": 438,
+            "height": 24
+        }
+    ]
+}

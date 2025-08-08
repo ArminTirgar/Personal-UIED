@@ -1,0 +1,439 @@
+{
+    "img_shape": [
+        3278,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "unlight giving",
+            "column_min": 431,
+            "row_min": 36,
+            "column_max": 628,
+            "row_max": 85,
+            "width": 197,
+            "height": 49
+        },
+        {
+            "id": 1,
+            "content": "0٥٧٥ 19",
+            "column_min": 913,
+            "row_min": 50,
+            "column_max": 979,
+            "row_max": 70,
+            "width": 66,
+            "height": 20
+        },
+        {
+            "id": 2,
+            "content": "CIVINC AREAS v",
+            "column_min": 1014,
+            "row_min": 49,
+            "column_max": 1139,
+            "row_max": 73,
+            "width": 125,
+            "height": 24
+        },
+        {
+            "id": 3,
+            "content": "CRANTMAKINC",
+            "column_min": 1174,
+            "row_min": 50,
+            "column_max": 1294,
+            "row_max": 70,
+            "width": 120,
+            "height": 20
+        },
+        {
+            "id": 4,
+            "content": "ABOUT US v",
+            "column_min": 1339,
+            "row_min": 46,
+            "column_max": 1438,
+            "row_max": 73,
+            "width": 99,
+            "height": 27
+        },
+        {
+            "id": 5,
+            "content": "FINDINCS",
+            "column_min": 1474,
+            "row_min": 50,
+            "column_max": 1547,
+            "row_max": 70,
+            "width": 73,
+            "height": 20
+        },
+        {
+            "id": 6,
+            "content": "Sunlight Civing believes a childs economic status should not define their future We are dedicated to supporting nonprofits that ensure young children and their families living in poverty in greater Silicon Valley have accesS to the resources ٨٥٥d٠ they",
+            "column_min": 194,
+            "row_min": 230,
+            "column_max": 1723,
+            "row_max": 377,
+            "width": 1529,
+            "height": 147
+        },
+        {
+            "id": 7,
+            "content": "FOUNDERS MESSAGE",
+            "column_min": 423,
+            "row_min": 797,
+            "column_max": 614,
+            "row_max": 824,
+            "width": 191,
+            "height": 27
+        },
+        {
+            "id": 8,
+            "content": "Too many families in Silicon Valley do not have access to basic resources  Current research suggests that safe and affordable housing  physical safety healthy food and quality health care are vital for families to achieve stability Resources that address these needs can have a significant impact on improved health and social and economic outcomes for families  In particular  young children see exponential benefits from having access to these resources These findings compel US to give ",
+            "column_min": 403,
+            "row_min": 876,
+            "column_max": 1513,
+            "row_max": 1072,
+            "width": 1110,
+            "height": 196
+        },
+        {
+            "id": 9,
+            "content": "As one of the three sister organizations in the Wildcard Giving family  Sunlight Giving s grantmaking works in tandem with Acton Family Giving s empathy building initiative and Solidarity Giving s stand for social justice  Together the three philanthropic entities support countryand beyond They share a commitment to the philanthropic values of in service to the public trust, upholding transparency in grantmaking providing general and flexible operating support continuing to learn and adapt and trusting grantees and the communities SeIVe. being they communities across the",
+            "column_min": 403,
+            "row_min": 1095,
+            "column_max": 1490,
+            "row_max": 1325,
+            "width": 1087,
+            "height": 230
+        },
+        {
+            "id": 10,
+            "content": "Tegan and Brian Acton",
+            "column_min": 418,
+            "row_min": 1346,
+            "column_max": 684,
+            "row_max": 1385,
+            "width": 266,
+            "height": 39
+        },
+        {
+            "id": 11,
+            "content": "FDD SECURITY",
+            "column_min": 607,
+            "row_min": 1716,
+            "column_max": 762,
+            "row_max": 1743,
+            "width": 155,
+            "height": 27
+        },
+        {
+            "id": 12,
+            "content": "HOUSING SIABILITY",
+            "column_min": 866,
+            "row_min": 1716,
+            "column_max": 1054,
+            "row_max": 1743,
+            "width": 188,
+            "height": 27
+        },
+        {
+            "id": 13,
+            "content": "FAMILY SUPPORT",
+            "column_min": 1150,
+            "row_min": 1716,
+            "column_max": 1318,
+            "row_max": 1743,
+            "width": 168,
+            "height": 27
+        },
+        {
+            "id": 14,
+            "content": "Food is a fundamental",
+            "column_min": 588,
+            "row_min": 1778,
+            "column_max": 784,
+            "row_max": 1798,
+            "width": 196,
+            "height": 20
+        },
+        {
+            "id": 15,
+            "content": "Safe and stable shelter is",
+            "column_min": 851,
+            "row_min": 1778,
+            "column_max": 1068,
+            "row_max": 1798,
+            "width": 217,
+            "height": 20
+        },
+        {
+            "id": 16,
+            "content": "Coordinated services",
+            "column_min": 1143,
+            "row_min": 1778,
+            "column_max": 1330,
+            "row_max": 1798,
+            "width": 187,
+            "height": 20
+        },
+        {
+            "id": 17,
+            "content": "human necessity",
+            "column_min": 607,
+            "row_min": 1803,
+            "column_max": 763,
+            "row_max": 1830,
+            "width": 156,
+            "height": 27
+        },
+        {
+            "id": 18,
+            "content": "the cornerstona ofall",
+            "column_min": 867,
+            "row_min": 1807,
+            "column_max": 1056,
+            "row_max": 1826,
+            "width": 189,
+            "height": 19
+        },
+        {
+            "id": 19,
+            "content": "connect families ito vital",
+            "column_min": 1130,
+            "row_min": 1807,
+            "column_max": 1342,
+            "row_max": 1826,
+            "width": 212,
+            "height": 19
+        },
+        {
+            "id": 20,
+            "content": "other basic needs",
+            "column_min": 882,
+            "row_min": 1835,
+            "column_max": 1038,
+            "row_max": 1855,
+            "width": 156,
+            "height": 20
+        },
+        {
+            "id": 21,
+            "content": "TeSOUICeS",
+            "column_min": 1189,
+            "row_min": 1837,
+            "column_max": 1278,
+            "row_max": 1855,
+            "width": 89,
+            "height": 18
+        },
+        {
+            "id": 22,
+            "content": "HEALTH CARE ACCESS",
+            "column_min": 581,
+            "row_min": 1992,
+            "column_max": 788,
+            "row_max": 2020,
+            "width": 207,
+            "height": 28
+        },
+        {
+            "id": 23,
+            "content": "SAFE SPACES",
+            "column_min": 896,
+            "row_min": 1992,
+            "column_max": 1021,
+            "row_max": 2020,
+            "width": 125,
+            "height": 28
+        },
+        {
+            "id": 24,
+            "content": "FAMILY OPPORTUNTY",
+            "column_min": 1127,
+            "row_min": 1992,
+            "column_max": 1341,
+            "row_max": 2020,
+            "width": 214,
+            "height": 28
+        },
+        {
+            "id": 25,
+            "content": "Health care is a human",
+            "column_min": 584,
+            "row_min": 2053,
+            "column_max": 788,
+            "row_max": 2077,
+            "width": 204,
+            "height": 24
+        },
+        {
+            "id": 26,
+            "content": "Families and children",
+            "column_min": 864,
+            "row_min": 2055,
+            "column_max": 1056,
+            "row_max": 2075,
+            "width": 192,
+            "height": 20
+        },
+        {
+            "id": 27,
+            "content": "Building pathways of",
+            "column_min": 1141,
+            "row_min": 2050,
+            "column_max": 1333,
+            "row_max": 2079,
+            "width": 192,
+            "height": 29
+        },
+        {
+            "id": 28,
+            "content": "right and should be",
+            "column_min": 599,
+            "row_min": 2082,
+            "column_max": 772,
+            "row_max": 2107,
+            "width": 173,
+            "height": 25
+        },
+        {
+            "id": 29,
+            "content": "deserVe safe and",
+            "column_min": 887,
+            "row_min": 2083,
+            "column_max": 1033,
+            "row_max": 2103,
+            "width": 146,
+            "height": 20
+        },
+        {
+            "id": 30,
+            "content": "mobility and  inclusion",
+            "column_min": 1135,
+            "row_min": 2082,
+            "column_max": 1335,
+            "row_max": 2107,
+            "width": 200,
+            "height": 25
+        },
+        {
+            "id": 31,
+            "content": "accessible to all",
+            "column_min": 615,
+            "row_min": 2108,
+            "column_max": 754,
+            "row_max": 2132,
+            "width": 139,
+            "height": 24
+        },
+        {
+            "id": 32,
+            "content": "nurturing environments",
+            "column_min": 847,
+            "row_min": 2106,
+            "column_max": 1072,
+            "row_max": 2135,
+            "width": 225,
+            "height": 29
+        },
+        {
+            "id": 33,
+            "content": "OUR COAL",
+            "column_min": 425,
+            "row_min": 2482,
+            "column_max": 521,
+            "row_max": 2509,
+            "width": 96,
+            "height": 27
+        },
+        {
+            "id": 34,
+            "content": "Sunlight Giving seeks to build vibrant diverse and safe communities where all families have access to stable shelter",
+            "column_min": 404,
+            "row_min": 2561,
+            "column_max": 1082,
+            "row_max": 2624,
+            "width": 678,
+            "height": 63
+        },
+        {
+            "id": 35,
+            "content": "food security quality health care, joy and opportunity",
+            "column_min": 404,
+            "row_min": 2627,
+            "column_max": 1019,
+            "row_max": 2665,
+            "width": 615,
+            "height": 38
+        },
+        {
+            "id": 36,
+            "content": "٥١٧N٥ AR EAS",
+            "column_min": 429,
+            "row_min": 2708,
+            "column_max": 554,
+            "row_max": 2728,
+            "width": 125,
+            "height": 20
+        },
+        {
+            "id": 37,
+            "content": "855 El Criinio Real Buiting ",
+            "column_min": 435,
+            "row_min": 3148,
+            "column_max": 597,
+            "row_max": 3173,
+            "width": 162,
+            "height": 25
+        },
+        {
+            "id": 38,
+            "content": "50|[9 200",
+            "column_min": 605,
+            "row_min": 3151,
+            "column_max": 661,
+            "row_max": 3168,
+            "width": 56,
+            "height": 17
+        },
+        {
+            "id": 39,
+            "content": "wildcord giving Sunlitht  is pait f thg Mildcaid Giving faniy ٨ذd sistgr organizations 63ving tomulgmgnts thg work of Dur tu",
+            "column_min": 1195,
+            "row_min": 3139,
+            "column_max": 1504,
+            "row_max": 3220,
+            "width": 309,
+            "height": 81
+        },
+        {
+            "id": 40,
+            "content": "P3٥ 4/0, 0٩ 94301",
+            "column_min": 436,
+            "row_min": 3172,
+            "column_max": 549,
+            "row_max": 3189,
+            "width": 113,
+            "height": 17
+        },
+        {
+            "id": 41,
+            "content": "2022",
+            "column_min": 449,
+            "row_min": 3205,
+            "column_max": 482,
+            "row_max": 3222,
+            "width": 33,
+            "height": 17
+        },
+        {
+            "id": 42,
+            "content": "Sunlight  ٨9أم٧أی",
+            "column_min": 480,
+            "row_min": 3203,
+            "column_max": 568,
+            "row_max": 3226,
+            "width": 88,
+            "height": 23
+        }
+    ]
+}

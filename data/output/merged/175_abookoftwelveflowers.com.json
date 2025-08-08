@@ -1,0 +1,147 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 18,
+            "width": 10,
+            "position": {
+                "column_min": 477,
+                "row_min": 196,
+                "column_max": 487,
+                "row_max": 214
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 18,
+            "width": 10,
+            "position": {
+                "column_min": 311,
+                "row_min": 221,
+                "column_max": 321,
+                "row_max": 239
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 18,
+            "width": 16,
+            "position": {
+                "column_min": 471,
+                "row_min": 221,
+                "column_max": 487,
+                "row_max": 239
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 16,
+            "width": 120,
+            "position": {
+                "column_min": 339,
+                "row_min": 275,
+                "column_max": 459,
+                "row_max": 291
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 8,
+            "width": 8,
+            "position": {
+                "column_min": 373,
+                "row_min": 406,
+                "column_max": 381,
+                "row_max": 414
+            }
+        },
+        {
+            "id": 5,
+            "class": "Text",
+            "height": 21,
+            "width": 54,
+            "position": {
+                "column_min": 380,
+                "row_min": 160,
+                "column_max": 434,
+                "row_max": 181
+            },
+            "text_content": "digisoc"
+        },
+        {
+            "id": 6,
+            "class": "Text",
+            "height": 6,
+            "width": 39,
+            "position": {
+                "column_min": 320,
+                "row_min": 203,
+                "column_max": 359,
+                "row_max": 209
+            },
+            "text_content": "L٤١٥١١ ٥٧ ١٨ق٥"
+        },
+        {
+            "id": 7,
+            "class": "Text",
+            "height": 6,
+            "width": 35,
+            "position": {
+                "column_min": 321,
+                "row_min": 227,
+                "column_max": 356,
+                "row_max": 233
+            },
+            "text_content": "Digite ٥ ١٦ ٥٤١٦"
+        },
+        {
+            "id": 8,
+            "class": "Text",
+            "height": 7,
+            "width": 66,
+            "position": {
+                "column_min": 422,
+                "row_min": 246,
+                "column_max": 488,
+                "row_max": 253
+            },
+            "text_content": "Esqueci Iiinha senha"
+        },
+        {
+            "id": 9,
+            "class": "Text",
+            "height": 7,
+            "width": 33,
+            "position": {
+                "column_min": 385,
+                "row_min": 406,
+                "column_max": 418,
+                "row_max": 413
+            },
+            "text_content": "Portugues"
+        },
+        {
+            "id": 10,
+            "class": "Text",
+            "height": 8,
+            "width": 96,
+            "position": {
+                "column_min": 352,
+                "row_min": 422,
+                "column_max": 448,
+                "row_max": 430
+            },
+            "text_content": "Digisac 0 2022 Termos de Uso"
+        }
+    ],
+    "img_shape": [
+        450,
+        800,
+        3
+    ]
+}

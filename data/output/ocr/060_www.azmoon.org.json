@@ -1,0 +1,699 @@
+{
+    "img_shape": [
+        1326,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "سال 1404",
+            "column_min": 293,
+            "row_min": 65,
+            "column_max": 355,
+            "row_max": 81,
+            "width": 62,
+            "height": 16
+        },
+        {
+            "id": 1,
+            "content": "مرکز سنجش , پذیرش 9امور فارغ التحصیلی",
+            "column_min": 691,
+            "row_min": 61,
+            "column_max": 1087,
+            "row_max": 101,
+            "width": 396,
+            "height": 40
+        },
+        {
+            "id": 2,
+            "content": "دانشگاه آذاد  اسلامی",
+            "column_min": 893,
+            "row_min": 103,
+            "column_max": 1087,
+            "row_max": 141,
+            "width": 194,
+            "height": 38
+        },
+        {
+            "id": 3,
+            "content": "ووا، وا عا!",
+            "column_min": 1104,
+            "row_min": 132,
+            "column_max": 1134,
+            "row_max": 140,
+            "width": 30,
+            "height": 8
+        },
+        {
+            "id": 4,
+            "content": "اصلی",
+            "column_min": 1099,
+            "row_min": 169,
+            "column_max": 1127,
+            "row_max": 181,
+            "width": 28,
+            "height": 12
+        },
+        {
+            "id": 5,
+            "content": "تمقحجن",
+            "column_min": 1132,
+            "row_min": 172,
+            "column_max": 1162,
+            "row_max": 180,
+            "width": 30,
+            "height": 8
+        },
+        {
+            "id": 6,
+            "content": "معرفى وآحدهاى دانشكاه آراد اسلامى به تفكيك استان",
+            "column_min": 649,
+            "row_min": 179,
+            "column_max": 961,
+            "row_max": 197,
+            "width": 312,
+            "height": 18
+        },
+        {
+            "id": 7,
+            "content": "کاردانی",
+            "column_min": 1123,
+            "row_min": 191,
+            "column_max": 1165,
+            "row_max": 205,
+            "width": 42,
+            "height": 14
+        },
+        {
+            "id": 8,
+            "content": "كارش ناسدى ييؤسته",
+            "column_min": 1064,
+            "row_min": 213,
+            "column_max": 1163,
+            "row_max": 227,
+            "width": 99,
+            "height": 14
+        },
+        {
+            "id": 9,
+            "content": "کارشناسی ناپیوسته",
+            "column_min": 1056,
+            "row_min": 234,
+            "column_max": 1165,
+            "row_max": 250,
+            "width": 109,
+            "height": 16
+        },
+        {
+            "id": 10,
+            "content": "سامانه ثبت درخواسن الكنرونيكى",
+            "column_min": 769,
+            "row_min": 251,
+            "column_max": 961,
+            "row_max": 267,
+            "width": 192,
+            "height": 16
+        },
+        {
+            "id": 11,
+            "content": "كارشناسی ارشد",
+            "column_min": 1075,
+            "row_min": 257,
+            "column_max": 1163,
+            "row_max": 269,
+            "width": 88,
+            "height": 12
+        },
+        {
+            "id": 12,
+            "content": "[PHD دكترى تخصهى",
+            "column_min": 1053,
+            "row_min": 279,
+            "column_max": 1163,
+            "row_max": 293,
+            "width": 110,
+            "height": 14
+        },
+        {
+            "id": 13,
+            "content": "وزارت علوم",
+            "column_min": 321,
+            "row_min": 301,
+            "column_max": 381,
+            "row_max": 317,
+            "width": 60,
+            "height": 16
+        },
+        {
+            "id": 14,
+            "content": "٤PT ثبت نام واعلام تنيجه ارمون",
+            "column_min": 1005,
+            "row_min": 301,
+            "column_max": 1163,
+            "row_max": 315,
+            "width": 158,
+            "height": 14
+        },
+        {
+            "id": 15,
+            "content": "فناوری تحقیقات",
+            "column_min": 303,
+            "row_min": 319,
+            "column_max": 397,
+            "row_max": 335,
+            "width": 94,
+            "height": 16
+        },
+        {
+            "id": 16,
+            "content": "التحصیلی",
+            "column_min": 591,
+            "row_min": 321,
+            "column_max": 651,
+            "row_max": 335,
+            "width": 60,
+            "height": 14
+        },
+        {
+            "id": 17,
+            "content": "فارغ",
+            "column_min": 649,
+            "row_min": 317,
+            "column_max": 679,
+            "row_max": 337,
+            "width": 30,
+            "height": 20
+        },
+        {
+            "id": 18,
+            "content": "سنجس , بلیرس  اطلاع رسانى مركر برنال خبری",
+            "column_min": 687,
+            "row_min": 321,
+            "column_max": 961,
+            "row_max": 337,
+            "width": 274,
+            "height": 16
+        },
+        {
+            "id": 19,
+            "content": "درخواست الكترونيكى",
+            "column_min": 1033,
+            "row_min": 323,
+            "column_max": 1141,
+            "row_max": 339,
+            "width": 108,
+            "height": 16
+        },
+        {
+            "id": 20,
+            "content": "ارتباط",
+            "column_min": 1133,
+            "row_min": 345,
+            "column_max": 1167,
+            "row_max": 359,
+            "width": 34,
+            "height": 14
+        },
+        {
+            "id": 21,
+            "content": "٧ک سامارة",
+            "column_min": 904,
+            "row_min": 382,
+            "column_max": 954,
+            "row_max": 390,
+            "width": 50,
+            "height": 8
+        },
+        {
+            "id": 22,
+            "content": "سازبالنجث آموزژ ثور",
+            "column_min": 303,
+            "row_min": 371,
+            "column_max": 407,
+            "row_max": 409,
+            "width": 104,
+            "height": 38
+        },
+        {
+            "id": 23,
+            "content": "يرتال خبری",
+            "column_min": 1034,
+            "row_min": 395,
+            "column_max": 1140,
+            "row_max": 423,
+            "width": 106,
+            "height": 28
+        },
+        {
+            "id": 24,
+            "content": "سامانه جامع بذيرش ) ثبت نام غيرحضورك بذيرفته سدكان دانشكاه(",
+            "column_min": 563,
+            "row_min": 427,
+            "column_max": 971,
+            "row_max": 447,
+            "width": 408,
+            "height": 20
+        },
+        {
+            "id": 25,
+            "content": "slamnic داْگادآدزادرسلر Azad Uniersity",
+            "column_min": 271,
+            "row_min": 422,
+            "column_max": 397,
+            "row_max": 481,
+            "width": 126,
+            "height": 59
+        },
+        {
+            "id": 26,
+            "content": "ويره",
+            "column_min": 473,
+            "row_min": 461,
+            "column_max": 501,
+            "row_max": 475,
+            "width": 28,
+            "height": 14
+        },
+        {
+            "id": 27,
+            "content": "1404 مئظور سركت در مصاحبه ارمون دكترى تخصصى سال",
+            "column_min": 517,
+            "row_min": 457,
+            "column_max": 899,
+            "row_max": 475,
+            "width": 382,
+            "height": 18
+        },
+        {
+            "id": 28,
+            "content": "ثبت",
+            "column_min": 947,
+            "row_min": 459,
+            "column_max": 971,
+            "row_max": 473,
+            "width": 24,
+            "height": 14
+        },
+        {
+            "id": 29,
+            "content": "مناخرین",
+            "column_min": 921,
+            "row_min": 475,
+            "column_max": 971,
+            "row_max": 491,
+            "width": 50,
+            "height": 16
+        },
+        {
+            "id": 30,
+            "content": "با ما",
+            "column_min": 1034,
+            "row_min": 466,
+            "column_max": 1080,
+            "row_max": 494,
+            "width": 46,
+            "height": 28
+        },
+        {
+            "id": 31,
+            "content": "ارتباط",
+            "column_min": 1080,
+            "row_min": 461,
+            "column_max": 1150,
+            "row_max": 502,
+            "width": 70,
+            "height": 41
+        },
+        {
+            "id": 32,
+            "content": "بخصصی ) ویره بدون آرمون دكترى دوره مصاحیة مىظور سرکت در نام به ثبت",
+            "column_min": 473,
+            "row_min": 501,
+            "column_max": 971,
+            "row_max": 519,
+            "width": 498,
+            "height": 18
+        },
+        {
+            "id": 33,
+            "content": "ویژ متاخرین استعدادهای درخشان ( سال 1404",
+            "column_min": 670,
+            "row_min": 517,
+            "column_max": 973,
+            "row_max": 536,
+            "width": 303,
+            "height": 19
+        },
+        {
+            "id": 34,
+            "content": "نيم سال اول",
+            "column_min": 473,
+            "row_min": 547,
+            "column_max": 555,
+            "row_max": 565,
+            "width": 82,
+            "height": 18
+        },
+        {
+            "id": 35,
+            "content": "دوره بدون آرمون كاردانى بيوسته 1404 )بذيرس صرفا براساس سوابق تحصيلى ( انتخاب رشته سامانه ثبت نام",
+            "column_min": 568,
+            "row_min": 546,
+            "column_max": 973,
+            "row_max": 581,
+            "width": 405,
+            "height": 35
+        },
+        {
+            "id": 36,
+            "content": "موسسات آمورس",
+            "column_min": 470,
+            "row_min": 589,
+            "column_max": 587,
+            "row_max": 612,
+            "width": 117,
+            "height": 23
+        },
+        {
+            "id": 37,
+            "content": "عمومى دكىرى بخصمى دانشكاهها صلاحیت های های عالٰی 9رم سال 1404 ) دکتری با ارمون",
+            "column_min": 603,
+            "row_min": 591,
+            "column_max": 972,
+            "row_max": 626,
+            "width": 369,
+            "height": 35
+        },
+        {
+            "id": 38,
+            "content": "بركرارى مصاحبه هاى مجارى ارمون دكىرى بخممى سامانه اطلاع رسانى",
+            "column_min": 513,
+            "row_min": 637,
+            "column_max": 971,
+            "row_max": 655,
+            "width": 458,
+            "height": 18
+        },
+        {
+            "id": 39,
+            "content": "بدون ارمون دكىرى مجاری   دوره های بركراری مصاحبه",
+            "column_min": 475,
+            "row_min": 665,
+            "column_max": 817,
+            "row_max": 683,
+            "width": 342,
+            "height": 18
+        },
+        {
+            "id": 40,
+            "content": "سامانه اطلاع رسای",
+            "column_min": 835,
+            "row_min": 667,
+            "column_max": 971,
+            "row_max": 683,
+            "width": 136,
+            "height": 16
+        },
+        {
+            "id": 41,
+            "content": "تخصصی",
+            "column_min": 914,
+            "row_min": 682,
+            "column_max": 971,
+            "row_max": 699,
+            "width": 57,
+            "height": 17
+        },
+        {
+            "id": 42,
+            "content": "نیم سال",
+            "column_min": 475,
+            "row_min": 711,
+            "column_max": 529,
+            "row_max": 727,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 43,
+            "content": "اسخاب رشته دوره بدون آرمون كارشناسى نابيوسته اساس سوابق تحصيلى ( اول 1404 ) بذیرس صرفا سامانه نبت",
+            "column_min": 543,
+            "row_min": 708,
+            "column_max": 973,
+            "row_max": 743,
+            "width": 430,
+            "height": 35
+        },
+        {
+            "id": 44,
+            "content": "كارشناسی",
+            "column_min": 479,
+            "row_min": 755,
+            "column_max": 551,
+            "row_max": 773,
+            "width": 72,
+            "height": 18
+        },
+        {
+            "id": 45,
+            "content": "کاردانی ناپیوسته همين سامانه اعلام مى شود مقاطع نبت نام پذيرس براساس سوابق تحصيلى بيوسته متعاقبا از طریق",
+            "column_min": 559,
+            "row_min": 751,
+            "column_max": 967,
+            "row_max": 790,
+            "width": 408,
+            "height": 39
+        },
+        {
+            "id": 46,
+            "content": "ارشد بدون آرمون سال 1404",
+            "column_min": 475,
+            "row_min": 799,
+            "column_max": 661,
+            "row_max": 817,
+            "width": 186,
+            "height": 18
+        },
+        {
+            "id": 47,
+            "content": "دوره كارشنا رسیه انبخاب",
+            "column_min": 690,
+            "row_min": 798,
+            "column_max": 855,
+            "row_max": 818,
+            "width": 165,
+            "height": 20
+        },
+        {
+            "id": 48,
+            "content": "نام ثبت سامانه",
+            "column_min": 871,
+            "row_min": 801,
+            "column_max": 971,
+            "row_max": 817,
+            "width": 100,
+            "height": 16
+        },
+        {
+            "id": 49,
+            "content": ")ویژه استعدادهای درخسان (",
+            "column_min": 794,
+            "row_min": 815,
+            "column_max": 971,
+            "row_max": 833,
+            "width": 177,
+            "height": 18
+        },
+        {
+            "id": 50,
+            "content": "سامانه انتخاب رشته آرمون كارسناسى ارسد سال 1404",
+            "column_min": 625,
+            "row_min": 843,
+            "column_max": 971,
+            "row_max": 861,
+            "width": 346,
+            "height": 18
+        },
+        {
+            "id": 51,
+            "content": "اوليه دوره دكترى بخصمى بدون آرمون ) ويره استعدادهاى درخسان( اعلام یجه",
+            "column_min": 473,
+            "row_min": 873,
+            "column_max": 973,
+            "row_max": 891,
+            "width": 500,
+            "height": 18
+        },
+        {
+            "id": 52,
+            "content": "سال 1404",
+            "column_min": 903,
+            "row_min": 891,
+            "column_max": 971,
+            "row_max": 905,
+            "width": 68,
+            "height": 14
+        },
+        {
+            "id": 53,
+            "content": "اعلام نتيجه اوليه آرمون دكبرى تخصمى سال 1404",
+            "column_min": 659,
+            "row_min": 918,
+            "column_max": 973,
+            "row_max": 935,
+            "width": 314,
+            "height": 17
+        },
+        {
+            "id": 54,
+            "content": "نتيجه دوره بدون آرمون مقطع كارشناسى بيوسته نيمسال دوم سال ١٢٠٣ اساس سوابق تحصيلى ( دانشكاه آاراد اسلامی ) بذیرس صرفا بر اعلام",
+            "column_min": 475,
+            "row_min": 942,
+            "column_max": 974,
+            "row_max": 981,
+            "width": 499,
+            "height": 39
+        },
+        {
+            "id": 55,
+            "content": "١٢٠٢ سال دؤم نیمسا بدون ارمون مقطع كاردانى نابيوسته دوره اعلام نتیجه",
+            "column_min": 475,
+            "row_min": 991,
+            "column_max": 973,
+            "row_max": 1009,
+            "width": 498,
+            "height": 18
+        },
+        {
+            "id": 56,
+            "content": "اساس سوابق بحصيلى ( دانشكاه آراد اسلامی ) بذیرس صرفا",
+            "column_min": 587,
+            "row_min": 1007,
+            "column_max": 971,
+            "row_max": 1025,
+            "width": 384,
+            "height": 18
+        },
+        {
+            "id": 57,
+            "content": "اعلام نتيجه نهايى دوره بدون ارمون مقطع كارشناسى ارسد ) ويره استعدادهاى درخشان (",
+            "column_min": 473,
+            "row_min": 1037,
+            "column_max": 973,
+            "row_max": 1053,
+            "width": 500,
+            "height": 16
+        },
+        {
+            "id": 58,
+            "content": "|٢٠T سال",
+            "column_min": 909,
+            "row_min": 1053,
+            "column_max": 971,
+            "row_max": 1067,
+            "width": 62,
+            "height": 14
+        },
+        {
+            "id": 59,
+            "content": "آرمون مقطع كاردانى بيوسته بذيرش بر اساس تحصيلى نيمسال دوم ١٢٠٢ بلون دور0 سامانه اعلام نتیجه صرفا سوابؤ",
+            "column_min": 473,
+            "row_min": 1077,
+            "column_max": 971,
+            "row_max": 1113,
+            "width": 498,
+            "height": 36
+        },
+        {
+            "id": 60,
+            "content": "نابيوسته بذيرس براساس",
+            "column_min": 473,
+            "row_min": 1125,
+            "column_max": 635,
+            "row_max": 1141,
+            "width": 162,
+            "height": 16
+        },
+        {
+            "id": 61,
+            "content": "سامانه اعلام نتيجه دوره بدون آرمون مقطع كارشنا صرفا سوابق تحصيلى نيمسال دوم ١٢٠٢",
+            "column_min": 664,
+            "row_min": 1122,
+            "column_max": 971,
+            "row_max": 1157,
+            "width": 307,
+            "height": 35
+        },
+        {
+            "id": 62,
+            "content": "اعلام نتيجه آرمون تعيين سطح ربان انكليسى ويژه رشته هاى كروه علوم برشكى آذرماه 1403",
+            "column_min": 475,
+            "row_min": 1167,
+            "column_max": 973,
+            "row_max": 1201,
+            "width": 498,
+            "height": 34
+        },
+        {
+            "id": 63,
+            "content": "ارشيو سامانه",
+            "column_min": 689,
+            "row_min": 1215,
+            "column_max": 777,
+            "row_max": 1231,
+            "width": 88,
+            "height": 16
+        },
+        {
+            "id": 64,
+            "content": "صلد",
+            "column_min": 1119,
+            "row_min": 1279,
+            "column_max": 1145,
+            "row_max": 1291,
+            "width": 26,
+            "height": 12
+        },
+        {
+            "id": 65,
+            "content": "مجج",
+            "column_min": 1150,
+            "row_min": 1282,
+            "column_max": 1178,
+            "row_max": 1290,
+            "width": 28,
+            "height": 8
+        },
+        {
+            "id": 66,
+            "content": " بدبرىش دانسكاه آراد اسلامى",
+            "column_min": 981,
+            "row_min": 1303,
+            "column_max": 1115,
+            "row_max": 1317,
+            "width": 134,
+            "height": 14
+        },
+        {
+            "id": 67,
+            "content": "مدتحلث ١",
+            "column_min": 1122,
+            "row_min": 1306,
+            "column_max": 1158,
+            "row_max": 1314,
+            "width": 36,
+            "height": 8
+        },
+        {
+            "id": 68,
+            "content": "تسام",
+            "column_min": 1073,
+            "row_min": 1276,
+            "column_max": 1105,
+            "row_max": 1292,
+            "width": 32,
+            "height": 16
+        }
+    ]
+}

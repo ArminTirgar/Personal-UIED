@@ -1,0 +1,169 @@
+{
+    "img_shape": [
+        1080,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Digitoucan",
+            "column_min": 13,
+            "row_min": 17,
+            "column_max": 91,
+            "row_max": 37,
+            "width": 78,
+            "height": 20
+        },
+        {
+            "id": 1,
+            "content": "Verkkosivustot",
+            "column_min": 329,
+            "row_min": 17,
+            "column_max": 439,
+            "row_max": 35,
+            "width": 110,
+            "height": 18
+        },
+        {
+            "id": 2,
+            "content": "Graafiset tyةt",
+            "column_min": 677,
+            "row_min": 17,
+            "column_max": 777,
+            "row_max": 35,
+            "width": 100,
+            "height": 18
+        },
+        {
+            "id": 3,
+            "content": "Kumppanit",
+            "column_min": 1015,
+            "row_min": 17,
+            "column_max": 1097,
+            "row_max": 35,
+            "width": 82,
+            "height": 18
+        },
+        {
+            "id": 4,
+            "content": "In English",
+            "column_min": 1620,
+            "row_min": 14,
+            "column_max": 1696,
+            "row_max": 38,
+            "width": 76,
+            "height": 24
+        },
+        {
+            "id": 5,
+            "content": "digitoucan",
+            "column_min": 32,
+            "row_min": 88,
+            "column_max": 432,
+            "row_max": 212,
+            "width": 400,
+            "height": 124
+        },
+        {
+            "id": 6,
+            "content": "Kokonaisvaltaista palvelua",
+            "column_min": 69,
+            "row_min": 251,
+            "column_max": 347,
+            "row_max": 287,
+            "width": 278,
+            "height": 36
+        },
+        {
+            "id": 7,
+            "content": "Digitoucan auttaa sinua verkkosivustojen",
+            "column_min": 70,
+            "row_min": 304,
+            "column_max": 430,
+            "row_max": 330,
+            "width": 360,
+            "height": 26
+        },
+        {
+            "id": 8,
+            "content": "seka graafisen materiaalin suunnittelussa ja",
+            "column_min": 68,
+            "row_min": 330,
+            "column_max": 448,
+            "row_max": 358,
+            "width": 380,
+            "height": 28
+        },
+        {
+            "id": 9,
+            "content": "toteutuksessa oheistarpeita",
+            "column_min": 68,
+            "row_min": 360,
+            "column_max": 330,
+            "row_max": 386,
+            "width": 262,
+            "height": 26
+        },
+        {
+            "id": 10,
+            "content": "unohtamatta",
+            "column_min": 70,
+            "row_min": 388,
+            "column_max": 192,
+            "row_max": 412,
+            "width": 122,
+            "height": 24
+        },
+        {
+            "id": 11,
+            "content": "Teknisen ja graafisen toteutuksen lisaksi",
+            "column_min": 70,
+            "row_min": 434,
+            "column_max": 420,
+            "row_max": 462,
+            "width": 350,
+            "height": 28
+        },
+        {
+            "id": 12,
+            "content": "myةs sisallةn laadulla on valia, joten",
+            "column_min": 70,
+            "row_min": 462,
+            "column_max": 384,
+            "row_max": 490,
+            "width": 314,
+            "height": 28
+        },
+        {
+            "id": 13,
+            "content": "autamme sinua tarvittaessa",
+            "column_min": 70,
+            "row_min": 492,
+            "column_max": 312,
+            "row_max": 516,
+            "width": 242,
+            "height": 24
+        },
+        {
+            "id": 14,
+            "content": "viimeistelemaan myةs sisaltقsi",
+            "column_min": 68,
+            "row_min": 520,
+            "column_max": 342,
+            "row_max": 546,
+            "width": 274,
+            "height": 26
+        },
+        {
+            "id": 15,
+            "content": "Yhteys",
+            "column_min": 1332,
+            "row_min": 13,
+            "column_max": 1385,
+            "row_max": 38,
+            "width": 53,
+            "height": 25
+        }
+    ]
+}

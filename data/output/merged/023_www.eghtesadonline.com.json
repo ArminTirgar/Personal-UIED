@@ -1,0 +1,1364 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 10,
+            "width": 16,
+            "position": {
+                "column_min": 47,
+                "row_min": 29,
+                "column_max": 63,
+                "row_max": 39
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 55,
+            "width": 81,
+            "position": {
+                "column_min": 67,
+                "row_min": 26,
+                "column_max": 148,
+                "row_max": 81
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 10,
+            "width": 16,
+            "position": {
+                "column_min": 47,
+                "row_min": 42,
+                "column_max": 63,
+                "row_max": 52
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 10,
+            "width": 16,
+            "position": {
+                "column_min": 47,
+                "row_min": 56,
+                "column_max": 63,
+                "row_max": 66
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 11,
+            "width": 16,
+            "position": {
+                "column_min": 47,
+                "row_min": 69,
+                "column_max": 63,
+                "row_max": 80
+            }
+        },
+        {
+            "id": 5,
+            "class": "Block",
+            "height": 156,
+            "width": 33,
+            "position": {
+                "column_min": 7,
+                "row_min": 87,
+                "column_max": 40,
+                "row_max": 243
+            },
+            "children": [
+                52,
+                53,
+                54,
+                57,
+                63,
+                64,
+                66,
+                67
+            ]
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 6,
+            "width": 23,
+            "position": {
+                "column_min": 91,
+                "row_min": 87,
+                "column_max": 114,
+                "row_max": 93
+            }
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 13,
+            "width": 17,
+            "position": {
+                "column_min": 131,
+                "row_min": 88,
+                "column_max": 148,
+                "row_max": 101
+            }
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 11,
+            "width": 21,
+            "position": {
+                "column_min": 67,
+                "row_min": 109,
+                "column_max": 88,
+                "row_max": 120
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 5,
+            "width": 31,
+            "position": {
+                "column_min": 116,
+                "row_min": 111,
+                "column_max": 147,
+                "row_max": 116
+            }
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 71,
+            "width": 57,
+            "position": {
+                "column_min": 91,
+                "row_min": 118,
+                "column_max": 148,
+                "row_max": 189
+            },
+            "children": [
+                41
+            ]
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "height": 14,
+            "width": 22,
+            "position": {
+                "column_min": 42,
+                "row_min": 174,
+                "column_max": 64,
+                "row_max": 188
+            }
+        },
+        {
+            "id": 12,
+            "class": "Compo",
+            "height": 14,
+            "width": 21,
+            "position": {
+                "column_min": 67,
+                "row_min": 174,
+                "column_max": 88,
+                "row_max": 188
+            }
+        },
+        {
+            "id": 13,
+            "class": "Compo",
+            "height": 7,
+            "width": 20,
+            "position": {
+                "column_min": 127,
+                "row_min": 199,
+                "column_max": 147,
+                "row_max": 206
+            }
+        },
+        {
+            "id": 14,
+            "class": "Compo",
+            "height": 13,
+            "width": 12,
+            "position": {
+                "column_min": 99,
+                "row_min": 205,
+                "column_max": 111,
+                "row_max": 218
+            }
+        },
+        {
+            "id": 15,
+            "class": "Compo",
+            "height": 4,
+            "width": 12,
+            "position": {
+                "column_min": 102,
+                "row_min": 223,
+                "column_max": 114,
+                "row_max": 227
+            }
+        },
+        {
+            "id": 16,
+            "class": "Compo",
+            "height": 17,
+            "width": 30,
+            "position": {
+                "column_min": 117,
+                "row_min": 228,
+                "column_max": 147,
+                "row_max": 245
+            }
+        },
+        {
+            "id": 17,
+            "class": "Compo",
+            "height": 21,
+            "width": 33,
+            "position": {
+                "column_min": 7,
+                "row_min": 246,
+                "column_max": 40,
+                "row_max": 267
+            }
+        },
+        {
+            "id": 18,
+            "class": "Compo",
+            "height": 11,
+            "width": 27,
+            "position": {
+                "column_min": 13,
+                "row_min": 270,
+                "column_max": 40,
+                "row_max": 281
+            }
+        },
+        {
+            "id": 19,
+            "class": "Compo",
+            "height": 22,
+            "width": 30,
+            "position": {
+                "column_min": 117,
+                "row_min": 267,
+                "column_max": 147,
+                "row_max": 289
+            }
+        },
+        {
+            "id": 20,
+            "class": "Compo",
+            "height": 22,
+            "width": 23,
+            "position": {
+                "column_min": 91,
+                "row_min": 275,
+                "column_max": 114,
+                "row_max": 297
+            }
+        },
+        {
+            "id": 21,
+            "class": "Compo",
+            "height": 15,
+            "width": 13,
+            "position": {
+                "column_min": 135,
+                "row_min": 304,
+                "column_max": 148,
+                "row_max": 319
+            }
+        },
+        {
+            "id": 22,
+            "class": "Compo",
+            "height": 19,
+            "width": 33,
+            "position": {
+                "column_min": 7,
+                "row_min": 316,
+                "column_max": 40,
+                "row_max": 335
+            }
+        },
+        {
+            "id": 23,
+            "class": "Compo",
+            "height": 5,
+            "width": 15,
+            "position": {
+                "column_min": 134,
+                "row_min": 382,
+                "column_max": 149,
+                "row_max": 387
+            }
+        },
+        {
+            "id": 24,
+            "class": "Compo",
+            "height": 3,
+            "width": 27,
+            "position": {
+                "column_min": 64,
+                "row_min": 389,
+                "column_max": 91,
+                "row_max": 392
+            }
+        },
+        {
+            "id": 25,
+            "class": "Compo",
+            "height": 51,
+            "width": 144,
+            "position": {
+                "column_min": 6,
+                "row_min": 396,
+                "column_max": 150,
+                "row_max": 447
+            },
+            "children": [
+                42
+            ]
+        },
+        {
+            "id": 26,
+            "class": "Compo",
+            "height": 12,
+            "width": 26,
+            "position": {
+                "column_min": 87,
+                "row_min": 486,
+                "column_max": 113,
+                "row_max": 498
+            }
+        },
+        {
+            "id": 27,
+            "class": "Compo",
+            "height": 19,
+            "width": 35,
+            "position": {
+                "column_min": 115,
+                "row_min": 486,
+                "column_max": 150,
+                "row_max": 505
+            }
+        },
+        {
+            "id": 28,
+            "class": "Compo",
+            "height": 4,
+            "width": 34,
+            "position": {
+                "column_min": 6,
+                "row_min": 531,
+                "column_max": 40,
+                "row_max": 535
+            }
+        },
+        {
+            "id": 29,
+            "class": "Compo",
+            "height": 10,
+            "width": 34,
+            "position": {
+                "column_min": 42,
+                "row_min": 531,
+                "column_max": 76,
+                "row_max": 541
+            }
+        },
+        {
+            "id": 30,
+            "class": "Compo",
+            "height": 10,
+            "width": 34,
+            "position": {
+                "column_min": 79,
+                "row_min": 531,
+                "column_max": 113,
+                "row_max": 541
+            }
+        },
+        {
+            "id": 31,
+            "class": "Compo",
+            "height": 4,
+            "width": 13,
+            "position": {
+                "column_min": 137,
+                "row_min": 546,
+                "column_max": 150,
+                "row_max": 550
+            }
+        },
+        {
+            "id": 32,
+            "class": "Compo",
+            "height": 9,
+            "width": 19,
+            "position": {
+                "column_min": 57,
+                "row_min": 578,
+                "column_max": 76,
+                "row_max": 587
+            }
+        },
+        {
+            "id": 33,
+            "class": "Compo",
+            "height": 15,
+            "width": 34,
+            "position": {
+                "column_min": 116,
+                "row_min": 578,
+                "column_max": 150,
+                "row_max": 593
+            }
+        },
+        {
+            "id": 34,
+            "class": "Compo",
+            "height": 19,
+            "width": 145,
+            "position": {
+                "column_min": 5,
+                "row_min": 620,
+                "column_max": 150,
+                "row_max": 639
+            }
+        },
+        {
+            "id": 35,
+            "class": "Compo",
+            "height": 9,
+            "width": 34,
+            "position": {
+                "column_min": 42,
+                "row_min": 666,
+                "column_max": 76,
+                "row_max": 675
+            }
+        },
+        {
+            "id": 36,
+            "class": "Compo",
+            "height": 5,
+            "width": 15,
+            "position": {
+                "column_min": 135,
+                "row_min": 679,
+                "column_max": 150,
+                "row_max": 684
+            }
+        },
+        {
+            "id": 37,
+            "class": "Compo",
+            "height": 10,
+            "width": 34,
+            "position": {
+                "column_min": 42,
+                "row_min": 710,
+                "column_max": 76,
+                "row_max": 720
+            }
+        },
+        {
+            "id": 38,
+            "class": "Compo",
+            "height": 7,
+            "width": 34,
+            "position": {
+                "column_min": 79,
+                "row_min": 710,
+                "column_max": 113,
+                "row_max": 717
+            }
+        },
+        {
+            "id": 39,
+            "class": "Compo",
+            "height": 6,
+            "width": 34,
+            "position": {
+                "column_min": 115,
+                "row_min": 710,
+                "column_max": 149,
+                "row_max": 716
+            }
+        },
+        {
+            "id": 40,
+            "class": "Compo",
+            "height": 33,
+            "width": 30,
+            "position": {
+                "column_min": 118,
+                "row_min": 758,
+                "column_max": 148,
+                "row_max": 791
+            }
+        },
+        {
+            "id": 41,
+            "class": "Compo",
+            "height": 32,
+            "width": 31,
+            "position": {
+                "column_min": 116,
+                "row_min": 156,
+                "column_max": 147,
+                "row_max": 188
+            },
+            "parent": 10
+        },
+        {
+            "id": 42,
+            "class": "Compo",
+            "height": 34,
+            "width": 76,
+            "position": {
+                "column_min": 73,
+                "row_min": 396,
+                "column_max": 149,
+                "row_max": 430
+            },
+            "parent": 25
+        },
+        {
+            "id": 43,
+            "class": "Text",
+            "height": 2,
+            "width": 13,
+            "position": {
+                "column_min": 6,
+                "row_min": 11,
+                "column_max": 19,
+                "row_max": 13
+            },
+            "text_content": "ظ ا عضويت در مدرممه"
+        },
+        {
+            "id": 44,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 133,
+                "row_min": 11,
+                "column_max": 141,
+                "row_max": 13
+            },
+            "text_content": "09 مرداد 1404"
+        },
+        {
+            "id": 45,
+            "class": "Text",
+            "height": 2,
+            "width": 5,
+            "position": {
+                "column_min": 41,
+                "row_min": 18,
+                "column_max": 46,
+                "row_max": 20
+            },
+            "text_content": "كشاورزی"
+        },
+        {
+            "id": 46,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 48,
+                "row_min": 18,
+                "column_max": 56,
+                "row_max": 21
+            },
+            "text_content": "ارزدیجیتال"
+        },
+        {
+            "id": 47,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 74,
+                "row_min": 18,
+                "column_max": 82,
+                "row_max": 20
+            },
+            "text_content": "فت و انرژی"
+        },
+        {
+            "id": 48,
+            "class": "Text",
+            "height": 7,
+            "width": 20,
+            "position": {
+                "column_min": 131,
+                "row_min": 16,
+                "column_max": 151,
+                "row_max": 23
+            },
+            "text_content": "|پلقتچپإدآتلإیر"
+        },
+        {
+            "id": 49,
+            "class": "Text",
+            "height": 6,
+            "width": 25,
+            "position": {
+                "column_min": 20,
+                "row_min": 44,
+                "column_max": 45,
+                "row_max": 50
+            },
+            "text_content": "در دسترسی به زیرساخت د مصرف مالیات توسط مردم تحقق"
+        },
+        {
+            "id": 50,
+            "class": "Text",
+            "height": 2,
+            "width": 4,
+            "position": {
+                "column_min": 41,
+                "row_min": 56,
+                "column_max": 45,
+                "row_max": 58
+            },
+            "text_content": "فوری |"
+        },
+        {
+            "id": 51,
+            "class": "Text",
+            "height": 4,
+            "width": 30,
+            "position": {
+                "column_min": 15,
+                "row_min": 71,
+                "column_max": 45,
+                "row_max": 75
+            },
+            "text_content": "مصوب شدا فوری | استرداد لایحه فضای مجازی ٥"
+        },
+        {
+            "id": 52,
+            "class": "Text",
+            "height": 3,
+            "width": 12,
+            "position": {
+                "column_min": 18,
+                "row_min": 91,
+                "column_max": 30,
+                "row_max": 94
+            },
+            "text_content": "حمل بار دريايى",
+            "parent": 5
+        },
+        {
+            "id": 53,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 22,
+                "row_min": 101,
+                "column_max": 28,
+                "row_max": 103
+            },
+            "text_content": "٦ تىءش",
+            "parent": 5
+        },
+        {
+            "id": 54,
+            "class": "Text",
+            "height": 3,
+            "width": 12,
+            "position": {
+                "column_min": 12,
+                "row_min": 104,
+                "column_max": 24,
+                "row_max": 107
+            },
+            "text_content": "تکمیل درمان .",
+            "parent": 5
+        },
+        {
+            "id": 55,
+            "class": "Text",
+            "height": 2,
+            "width": 16,
+            "position": {
+                "column_min": 123,
+                "row_min": 106,
+                "column_max": 139,
+                "row_max": 108
+            },
+            "text_content": "حوادت انفجاريس ازجن"
+        },
+        {
+            "id": 56,
+            "class": "Text",
+            "height": 2,
+            "width": 19,
+            "position": {
+                "column_min": 94,
+                "row_min": 109,
+                "column_max": 113,
+                "row_max": 111
+            },
+            "text_content": "/ آيا ايران 9آمريكا توافق مىك"
+        },
+        {
+            "id": 57,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 11,
+                "row_min": 127,
+                "column_max": 18,
+                "row_max": 130
+            },
+            "text_content": "عرحل فرع کنی",
+            "parent": 5
+        },
+        {
+            "id": 58,
+            "class": "Text",
+            "height": 3,
+            "width": 21,
+            "position": {
+                "column_min": 68,
+                "row_min": 139,
+                "column_max": 89,
+                "row_max": 142
+            },
+            "text_content": "اقتصادی در خصوص مدنی زاده -"
+        },
+        {
+            "id": 59,
+            "class": "Text",
+            "height": 3,
+            "width": 14,
+            "position": {
+                "column_min": 51,
+                "row_min": 145,
+                "column_max": 65,
+                "row_max": 148
+            },
+            "text_content": "١٤٥ ٢٢ خرداد {٦٤٥٣ ١ ١٧٤٤٣"
+        },
+        {
+            "id": 60,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 79,
+                "row_min": 145,
+                "column_max": 89,
+                "row_max": 148
+            },
+            "text_content": "٥ ٢٦ خرداد  ١٣٠٣ |"
+        },
+        {
+            "id": 61,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 42,
+                "row_min": 152,
+                "column_max": 48,
+                "row_max": 155
+            },
+            "text_content": "سشت 4"
+        },
+        {
+            "id": 62,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 135,
+                "row_min": 192,
+                "column_max": 145,
+                "row_max": 195
+            },
+            "text_content": "كربينندهترين ."
+        },
+        {
+            "id": 63,
+            "class": "Text",
+            "height": 5,
+            "width": 6,
+            "position": {
+                "column_min": 32,
+                "row_min": 195,
+                "column_max": 38,
+                "row_max": 200
+            },
+            "text_content": "رآفرینان ن",
+            "parent": 5
+        },
+        {
+            "id": 64,
+            "class": "Text",
+            "height": 3,
+            "width": 25,
+            "position": {
+                "column_min": 12,
+                "row_min": 210,
+                "column_max": 37,
+                "row_max": 213
+            },
+            "text_content": "آ7دخ4م031!",
+            "parent": 5
+        },
+        {
+            "id": 65,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 91,
+                "row_min": 210,
+                "column_max": 98,
+                "row_max": 212
+            },
+            "text_content": "تاثیری در"
+        },
+        {
+            "id": 66,
+            "class": "Text",
+            "height": 6,
+            "width": 24,
+            "position": {
+                "column_min": 12,
+                "row_min": 232,
+                "column_max": 36,
+                "row_max": 238
+            },
+            "text_content": "خرید بکلینک 9 رپورتاژ آگهی رسانه اقتصاد آنلاین",
+            "children": [
+                67
+            ],
+            "parent": 5
+        },
+        {
+            "id": 67,
+            "class": "Text",
+            "height": 2,
+            "width": 14,
+            "position": {
+                "column_min": 17,
+                "row_min": 238,
+                "column_max": 31,
+                "row_max": 240
+            },
+            "text_content": "٠٩٩٤٥٦١٢٩٣٥",
+            "parent": 66
+        },
+        {
+            "id": 68,
+            "class": "Text",
+            "height": 2,
+            "width": 11,
+            "position": {
+                "column_min": 52,
+                "row_min": 243,
+                "column_max": 63,
+                "row_max": 245
+            },
+            "text_content": "گزارش اقتصادائلاين"
+        },
+        {
+            "id": 69,
+            "class": "Text",
+            "height": 4,
+            "width": 16,
+            "position": {
+                "column_min": 117,
+                "row_min": 246,
+                "column_max": 133,
+                "row_max": 250
+            },
+            "text_content": "اعلام شد / كارخانه وبازار"
+        },
+        {
+            "id": 70,
+            "class": "Text",
+            "height": 6,
+            "width": 22,
+            "position": {
+                "column_min": 43,
+                "row_min": 249,
+                "column_max": 65,
+                "row_max": 255
+            },
+            "text_content": "/ فردا ٥١1 چند؟ + جدول مرداد ١٤٠٤ فرداموتورز"
+        },
+        {
+            "id": 71,
+            "class": "Text",
+            "height": 3,
+            "width": 14,
+            "position": {
+                "column_min": 134,
+                "row_min": 249,
+                "column_max": 148,
+                "row_max": 252
+            },
+            "text_content": "+ جدول مرداد ١٤٠٤ "
+        },
+        {
+            "id": 72,
+            "class": "Text",
+            "height": 5,
+            "width": 28,
+            "position": {
+                "column_min": 12,
+                "row_min": 283,
+                "column_max": 40,
+                "row_max": 288
+            },
+            "text_content": "دونا ٥ النت نت دستیار پزشکیان د / فیلترينگ رفع مىشود؟ ااخبر خوش"
+        },
+        {
+            "id": 73,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 55,
+                "row_min": 286,
+                "column_max": 65,
+                "row_max": 289
+            },
+            "text_content": "٥ ٠٨ ؛ مرداد { ٣٠٣{|"
+        },
+        {
+            "id": 74,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 117,
+                "row_min": 292,
+                "column_max": 125,
+                "row_max": 294
+            },
+            "text_content": "ذارات يكسره"
+        },
+        {
+            "id": 75,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 131,
+                "row_min": 292,
+                "column_max": 137,
+                "row_max": 294
+            },
+            "text_content": "تعطيلى ١"
+        },
+        {
+            "id": 76,
+            "class": "Text",
+            "height": 3,
+            "width": 20,
+            "position": {
+                "column_min": 20,
+                "row_min": 294,
+                "column_max": 40,
+                "row_max": 297
+            },
+            "text_content": "سازمان حج و زیارت بیانیه داد"
+        },
+        {
+            "id": 77,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 29,
+                "row_min": 299,
+                "column_max": 35,
+                "row_max": 301
+            },
+            "text_content": "ممنوعیت"
+        },
+        {
+            "id": 78,
+            "class": "Text",
+            "height": 2,
+            "width": 11,
+            "position": {
+                "column_min": 29,
+                "row_min": 309,
+                "column_max": 40,
+                "row_max": 311
+            },
+            "text_content": "جندساعت اخیر"
+        },
+        {
+            "id": 79,
+            "class": "Text",
+            "height": 2,
+            "width": 22,
+            "position": {
+                "column_min": 67,
+                "row_min": 314,
+                "column_max": 89,
+                "row_max": 316
+            },
+            "text_content": "اخبرمهم ازفروش سهام عدالت |"
+        },
+        {
+            "id": 80,
+            "class": "Text",
+            "height": 3,
+            "width": 22,
+            "position": {
+                "column_min": 91,
+                "row_min": 314,
+                "column_max": 113,
+                "row_max": 317
+            },
+            "text_content": "اآغاز ثبت نام خودروهاى وارداتى",
+            "children": [
+                83
+            ]
+        },
+        {
+            "id": 81,
+            "class": "Text",
+            "height": 6,
+            "width": 15,
+            "position": {
+                "column_min": 45,
+                "row_min": 313,
+                "column_max": 60,
+                "row_max": 319
+            },
+            "text_content": "يک هفتهای اعلام شد تصمیم"
+        },
+        {
+            "id": 82,
+            "class": "Text",
+            "height": 2,
+            "width": 20,
+            "position": {
+                "column_min": 69,
+                "row_min": 317,
+                "column_max": 89,
+                "row_max": 319
+            },
+            "text_content": "دارندگان سهام عدالت بخوانند"
+        },
+        {
+            "id": 83,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 91,
+                "row_min": 317,
+                "column_max": 97,
+                "row_max": 319
+            },
+            "text_content": "خودروها",
+            "parent": 80
+        },
+        {
+            "id": 84,
+            "class": "Text",
+            "height": 4,
+            "width": 11,
+            "position": {
+                "column_min": 47,
+                "row_min": 341,
+                "column_max": 58,
+                "row_max": 345
+            },
+            "text_content": "عایدی  مالیات بر :"
+        },
+        {
+            "id": 85,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 58,
+                "row_min": 345,
+                "column_max": 65,
+                "row_max": 347
+            },
+            "text_content": "اعلام شد"
+        },
+        {
+            "id": 86,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 6,
+                "row_min": 383,
+                "column_max": 12,
+                "row_max": 386
+            },
+            "text_content": "بیشتر٥"
+        },
+        {
+            "id": 87,
+            "class": "Text",
+            "height": 3,
+            "width": 17,
+            "position": {
+                "column_min": 128,
+                "row_min": 455,
+                "column_max": 145,
+                "row_max": 458
+            },
+            "text_content": "آخرين قیمتها دربازار  "
+        },
+        {
+            "id": 88,
+            "class": "Text",
+            "height": 4,
+            "width": 12,
+            "position": {
+                "column_min": 79,
+                "row_min": 488,
+                "column_max": 91,
+                "row_max": 492
+            },
+            "text_content": "IF٠٤ / خورشتى"
+        },
+        {
+            "id": 89,
+            "class": "Text",
+            "height": 3,
+            "width": 14,
+            "position": {
+                "column_min": 26,
+                "row_min": 538,
+                "column_max": 40,
+                "row_max": 541
+            },
+            "text_content": "٢٥ ٠٨؛مرداد  ١٤٠٣ ١ ١٢٤٢٧"
+        },
+        {
+            "id": 90,
+            "class": "Text",
+            "height": 3,
+            "width": 5,
+            "position": {
+                "column_min": 10,
+                "row_min": 577,
+                "column_max": 15,
+                "row_max": 580
+            },
+            "text_content": "آژانس"
+        },
+        {
+            "id": 91,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 95,
+                "row_min": 577,
+                "column_max": 110,
+                "row_max": 580
+            },
+            "text_content": "فوری / آماده باش كامل"
+        },
+        {
+            "id": 92,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 13,
+                "row_min": 666,
+                "column_max": 19,
+                "row_max": 668
+            },
+            "text_content": "بهادار به"
+        },
+        {
+            "id": 93,
+            "class": "Text",
+            "height": 2,
+            "width": 15,
+            "position": {
+                "column_min": 22,
+                "row_min": 666,
+                "column_max": 37,
+                "row_max": 668
+            },
+            "text_content": "سهم بازار بدهى از بازار|"
+        },
+        {
+            "id": 94,
+            "class": "Text",
+            "height": 2,
+            "width": 20,
+            "position": {
+                "column_min": 126,
+                "row_min": 666,
+                "column_max": 146,
+                "row_max": 668
+            },
+            "text_content": "ويه جديد واريز سود سهام عدالن"
+        },
+        {
+            "id": 95,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 33,
+                "row_min": 672,
+                "column_max": 40,
+                "row_max": 674
+            },
+            "text_content": "٢ ٠٧ مرداد"
+        },
+        {
+            "id": 96,
+            "class": "Text",
+            "height": 3,
+            "width": 24,
+            "position": {
+                "column_min": 13,
+                "row_min": 714,
+                "column_max": 37,
+                "row_max": 717
+            },
+            "text_content": "تفيير جهت حركت بيت كوين واتريوم"
+        },
+        {
+            "id": 97,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 139,
+                "row_min": 717,
+                "column_max": 147,
+                "row_max": 720
+            },
+            "text_content": "٠٨  مرداد ١٣٠٣١ ١"
+        },
+        {
+            "id": 98,
+            "class": "Text",
+            "height": 3,
+            "width": 16,
+            "position": {
+                "column_min": 129,
+                "row_min": 731,
+                "column_max": 145,
+                "row_max": 734
+            },
+            "text_content": "مدرسه اقتصاد آنلاين"
+        },
+        {
+            "id": 99,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 78,
+                "row_min": 759,
+                "column_max": 84,
+                "row_max": 761
+            },
+            "text_content": "ا تحلیل '"
+        },
+        {
+            "id": 100,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 101,
+                "row_min": 759,
+                "column_max": 108,
+                "row_max": 761
+            },
+            "text_content": "هم رقابت )"
+        },
+        {
+            "id": 101,
+            "class": "Text",
+            "height": 2,
+            "width": 5,
+            "position": {
+                "column_min": 111,
+                "row_min": 759,
+                "column_max": 116,
+                "row_max": 761
+            },
+            "text_content": "ا شرکت"
+        },
+        {
+            "id": 102,
+            "class": "Text",
+            "height": 2,
+            "width": 14,
+            "position": {
+                "column_min": 69,
+                "row_min": 786,
+                "column_max": 83,
+                "row_max": 788
+            },
+            "text_content": "سهام عدالت جيست ؟"
+        },
+        {
+            "id": 103,
+            "class": "Text",
+            "height": 2,
+            "width": 16,
+            "position": {
+                "column_min": 99,
+                "row_min": 786,
+                "column_max": 115,
+                "row_max": 788
+            },
+            "text_content": "منظور از ابرتورم چیست ؟"
+        },
+        {
+            "id": 104,
+            "class": "Text",
+            "height": 4,
+            "width": 7,
+            "position": {
+                "column_min": 26,
+                "row_min": 27,
+                "column_max": 33,
+                "row_max": 31
+            },
+            "text_content": "تعطیلی"
+        }
+    ],
+    "img_shape": [
+        800,
+        157,
+        3
+    ]
+}

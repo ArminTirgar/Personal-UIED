@@ -1,0 +1,1129 @@
+{
+    "img_shape": [
+        2923,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "٤N",
+            "column_min": 202,
+            "row_min": 12,
+            "column_max": 231,
+            "row_max": 32,
+            "width": 29,
+            "height": 20
+        },
+        {
+            "id": 1,
+            "content": "مرداد ٤٠٤ ١",
+            "column_min": 279,
+            "row_min": 14,
+            "column_max": 345,
+            "row_max": 30,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 2,
+            "content": "پنج سنیه ,",
+            "column_min": 359,
+            "row_min": 17,
+            "column_max": 407,
+            "row_max": 35,
+            "width": 48,
+            "height": 18
+        },
+        {
+            "id": 3,
+            "content": "سخاناند",
+            "column_min": 706,
+            "row_min": 12,
+            "column_max": 740,
+            "row_max": 26,
+            "width": 34,
+            "height": 14
+        },
+        {
+            "id": 4,
+            "content": "مکابانک",
+            "column_min": 745,
+            "row_min": 14,
+            "column_max": 791,
+            "row_max": 30,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 5,
+            "content": "همراه بانك | امضاى ديجيتال",
+            "column_min": 839,
+            "row_min": 14,
+            "column_max": 989,
+            "row_max": 33,
+            "width": 150,
+            "height": 19
+        },
+        {
+            "id": 6,
+            "content": "بانكدارى اينترنتى",
+            "column_min": 1038,
+            "row_min": 13,
+            "column_max": 1127,
+            "row_max": 33,
+            "width": 89,
+            "height": 20
+        },
+        {
+            "id": 7,
+            "content": "پيشخوان الكترونيك",
+            "column_min": 1175,
+            "row_min": 14,
+            "column_max": 1282,
+            "row_max": 32,
+            "width": 107,
+            "height": 18
+        },
+        {
+            "id": 8,
+            "content": "تجالی",
+            "column_min": 158,
+            "row_min": 81,
+            "column_max": 195,
+            "row_max": 96,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 9,
+            "content": "خدمات بانكدارى شرکتی  محصولات",
+            "column_min": 199,
+            "row_min": 76,
+            "column_max": 396,
+            "row_max": 97,
+            "width": 197,
+            "height": 21
+        },
+        {
+            "id": 10,
+            "content": "خدمات بانكدارى شخصى",
+            "column_min": 420,
+            "row_min": 77,
+            "column_max": 553,
+            "row_max": 97,
+            "width": 133,
+            "height": 20
+        },
+        {
+            "id": 11,
+            "content": "محصولات",
+            "column_min": 563,
+            "row_min": 78,
+            "column_max": 617,
+            "row_max": 92,
+            "width": 54,
+            "height": 14
+        },
+        {
+            "id": 12,
+            "content": "بانك ملت bank mellat",
+            "column_min": 1125,
+            "row_min": 60,
+            "column_max": 1288,
+            "row_max": 112,
+            "width": 163,
+            "height": 52
+        },
+        {
+            "id": 13,
+            "content": "بانكدارى الكترونيك",
+            "column_min": 505,
+            "row_min": 147,
+            "column_max": 624,
+            "row_max": 165,
+            "width": 119,
+            "height": 18
+        },
+        {
+            "id": 14,
+            "content": "خدمات",
+            "column_min": 668,
+            "row_min": 147,
+            "column_max": 715,
+            "row_max": 163,
+            "width": 47,
+            "height": 16
+        },
+        {
+            "id": 15,
+            "content": "اطلاع رسانی",
+            "column_min": 761,
+            "row_min": 147,
+            "column_max": 836,
+            "row_max": 167,
+            "width": 75,
+            "height": 20
+        },
+        {
+            "id": 16,
+            "content": "درباره ملت",
+            "column_min": 878,
+            "row_min": 147,
+            "column_max": 944,
+            "row_max": 165,
+            "width": 66,
+            "height": 18
+        },
+        {
+            "id": 17,
+            "content": "نیک وام",
+            "column_min": 918,
+            "row_min": 226,
+            "column_max": 1365,
+            "row_max": 362,
+            "width": 447,
+            "height": 136
+        },
+        {
+            "id": 18,
+            "content": "وام بدون سود | ميليارد تومانى",
+            "column_min": 733,
+            "row_min": 376,
+            "column_max": 1356,
+            "row_max": 444,
+            "width": 623,
+            "height": 68
+        },
+        {
+            "id": 19,
+            "content": "سپرده گذاری یک ماهه",
+            "column_min": 926,
+            "row_min": 451,
+            "column_max": 1354,
+            "row_max": 518,
+            "width": 428,
+            "height": 67
+        },
+        {
+            "id": 20,
+            "content": "بازپ رداخت تا م% ماه",
+            "column_min": 926,
+            "row_min": 517,
+            "column_max": 1354,
+            "row_max": 585,
+            "width": 428,
+            "height": 68
+        },
+        {
+            "id": 21,
+            "content": "بانك ملت",
+            "column_min": 1175,
+            "row_min": 677,
+            "column_max": 1354,
+            "row_max": 715,
+            "width": 179,
+            "height": 38
+        },
+        {
+            "id": 22,
+            "content": "٥٥٨٧ m٤١١٥t",
+            "column_min": 1195,
+            "row_min": 713,
+            "column_max": 1334,
+            "row_max": 731,
+            "width": 139,
+            "height": 18
+        },
+        {
+            "id": 23,
+            "content": "اعلام شعب كشيك بانك ملت در روز ينج شنبه",
+            "column_min": 220,
+            "row_min": 1185,
+            "column_max": 473,
+            "row_max": 1204,
+            "width": 253,
+            "height": 19
+        },
+        {
+            "id": 24,
+            "content": "ذرل ذرذروى راردت با",
+            "column_min": 787,
+            "row_min": 1189,
+            "column_max": 865,
+            "row_max": 1198,
+            "width": 78,
+            "height": 9
+        },
+        {
+            "id": 25,
+            "content": "مردادمان 1404",
+            "column_min": 300,
+            "row_min": 1207,
+            "column_max": 384,
+            "row_max": 1222,
+            "width": 84,
+            "height": 15
+        },
+        {
+            "id": 26,
+            "content": "کالنی سازچ حصاب ب صوون",
+            "column_min": 567,
+            "row_min": 1209,
+            "column_max": 665,
+            "row_max": 1222,
+            "width": 98,
+            "height": 13
+        },
+        {
+            "id": 27,
+            "content": "حساب وكالتى دربانك ملت",
+            "column_min": 704,
+            "row_min": 1202,
+            "column_max": 868,
+            "row_max": 1222,
+            "width": 164,
+            "height": 20
+        },
+        {
+            "id": 28,
+            "content": "ذ ورد ذرع وغمه جف",
+            "column_min": 582,
+            "row_min": 1221,
+            "column_max": 664,
+            "row_max": 1228,
+            "width": 82,
+            "height": 7
+        },
+        {
+            "id": 29,
+            "content": "در مسخوار- الکن ونسک",
+            "column_min": 589,
+            "row_min": 1230,
+            "column_max": 662,
+            "row_max": 1239,
+            "width": 73,
+            "height": 9
+        },
+        {
+            "id": 30,
+            "content": "املاك مازاد بانك 111 فقره عذوعن برکزاری مزایده",
+            "column_min": 199,
+            "row_min": 1266,
+            "column_max": 482,
+            "row_max": 1286,
+            "width": 283,
+            "height": 20
+        },
+        {
+            "id": 31,
+            "content": "ولر ٠تر",
+            "column_min": 326,
+            "row_min": 1290,
+            "column_max": 351,
+            "row_max": 1299,
+            "width": 25,
+            "height": 9
+        },
+        {
+            "id": 32,
+            "content": "ارائه خدمت حساب وكالتى دربانك ملت براى ثبت نام دور جديد",
+            "column_min": 547,
+            "row_min": 1318,
+            "column_max": 896,
+            "row_max": 1336,
+            "width": 349,
+            "height": 18
+        },
+        {
+            "id": 33,
+            "content": "عرضه خودروهاى وارداتى",
+            "column_min": 652,
+            "row_min": 1339,
+            "column_max": 788,
+            "row_max": 1357,
+            "width": 136,
+            "height": 18
+        },
+        {
+            "id": 34,
+            "content": "وكالتى بانك ملت براى دور جديد اراته خدمت حاربا",
+            "column_min": 197,
+            "row_min": 1348,
+            "column_max": 485,
+            "row_max": 1368,
+            "width": 288,
+            "height": 20
+        },
+        {
+            "id": 35,
+            "content": "فروش محصولات ايران خودرو",
+            "column_min": 257,
+            "row_min": 1371,
+            "column_max": 423,
+            "row_max": 1389,
+            "width": 166,
+            "height": 18
+        },
+        {
+            "id": 36,
+            "content": "١ا و٧ارن- .",
+            "column_min": 548,
+            "row_min": 1372,
+            "column_max": 598,
+            "row_max": 1379,
+            "width": 50,
+            "height": 7
+        },
+        {
+            "id": 37,
+            "content": "اا",
+            "column_min": 630,
+            "row_min": 1372,
+            "column_max": 659,
+            "row_max": 1379,
+            "width": 29,
+            "height": 7
+        },
+        {
+            "id": 38,
+            "content": "ونم",
+            "column_min": 730,
+            "row_min": 1370,
+            "column_max": 755,
+            "row_max": 1379,
+            "width": 25,
+            "height": 9
+        },
+        {
+            "id": 39,
+            "content": "199 و تا",
+            "column_min": 762,
+            "row_min": 1372,
+            "column_max": 854,
+            "row_max": 1381,
+            "width": 92,
+            "height": 9
+        },
+        {
+            "id": 40,
+            "content": "١ ١٧٧",
+            "column_min": 570,
+            "row_min": 1411,
+            "column_max": 596,
+            "row_max": 1418,
+            "width": 26,
+            "height": 7
+        },
+        {
+            "id": 41,
+            "content": "جايكاه نخست تراز عملياتى تجميعى بائك",
+            "column_min": 250,
+            "row_min": 1420,
+            "column_max": 475,
+            "row_max": 1441,
+            "width": 225,
+            "height": 21
+        },
+        {
+            "id": 42,
+            "content": "رقم چشمگیر 866000 میلیارد ببن بانك هاى بورسى",
+            "column_min": 195,
+            "row_min": 1442,
+            "column_max": 487,
+            "row_max": 1460,
+            "width": 292,
+            "height": 18
+        },
+        {
+            "id": 43,
+            "content": "ربال",
+            "column_min": 327,
+            "row_min": 1465,
+            "column_max": 354,
+            "row_max": 1480,
+            "width": 27,
+            "height": 15
+        },
+        {
+            "id": 44,
+            "content": "شنبه",
+            "column_min": 220,
+            "row_min": 1515,
+            "column_max": 252,
+            "row_max": 1528,
+            "width": 32,
+            "height": 13
+        },
+        {
+            "id": 45,
+            "content": "اعلام شعب كشيك بانك ملت درروز پنج",
+            "column_min": 250,
+            "row_min": 1513,
+            "column_max": 473,
+            "row_max": 1534,
+            "width": 223,
+            "height": 21
+        },
+        {
+            "id": 46,
+            "content": "موافقت سهامداران کشور بورسی و بانك ملت بزرگ ترين بانك",
+            "column_min": 560,
+            "row_min": 1518,
+            "column_max": 895,
+            "row_max": 1542,
+            "width": 335,
+            "height": 24
+        },
+        {
+            "id": 47,
+            "content": "فرشيد فرخ نژاد درمجمع عمومى ساليانه: بانك ملت درسال",
+            "column_min": 937,
+            "row_min": 1522,
+            "column_max": 1266,
+            "row_max": 1542,
+            "width": 329,
+            "height": 20
+        },
+        {
+            "id": 48,
+            "content": "مردادماه 1404",
+            "column_min": 298,
+            "row_min": 1533,
+            "column_max": 382,
+            "row_max": 1551,
+            "width": 84,
+            "height": 18
+        },
+        {
+            "id": 49,
+            "content": "افزايش سرمايه 96٠6 درصدى",
+            "column_min": 640,
+            "row_min": 1542,
+            "column_max": 802,
+            "row_max": 1560,
+            "width": 162,
+            "height": 18
+        },
+        {
+            "id": 50,
+            "content": "1403 ركوردهاى جديدى را درشاخص هآى مختلف ثبت كرد",
+            "column_min": 939,
+            "row_min": 1540,
+            "column_max": 1261,
+            "row_max": 1561,
+            "width": 322,
+            "height": 21
+        },
+        {
+            "id": 51,
+            "content": "حساب وكالتى",
+            "column_min": 411,
+            "row_min": 1754,
+            "column_max": 536,
+            "row_max": 1783,
+            "width": 125,
+            "height": 29
+        },
+        {
+            "id": 52,
+            "content": "براى شركت درطرح فروش ايران خودرو",
+            "column_min": 351,
+            "row_min": 1786,
+            "column_max": 598,
+            "row_max": 1813,
+            "width": 247,
+            "height": 27
+        },
+        {
+            "id": 53,
+            "content": "غیر حضوری ( اعضوری |",
+            "column_min": 412,
+            "row_min": 1811,
+            "column_max": 538,
+            "row_max": 1833,
+            "width": 126,
+            "height": 22
+        },
+        {
+            "id": 54,
+            "content": "بانك ملت  ما",
+            "column_min": 435,
+            "row_min": 1880,
+            "column_max": 514,
+            "row_max": 1904,
+            "width": 79,
+            "height": 24
+        },
+        {
+            "id": 55,
+            "content": "٢ ٤١٤٠ ٥٢٦ ٢ ٤ ٦٨٠٨١٥",
+            "column_min": 431,
+            "row_min": 1925,
+            "column_max": 516,
+            "row_max": 1934,
+            "width": 85,
+            "height": 9
+        },
+        {
+            "id": 56,
+            "content": "شركت هاى وابسته",
+            "column_min": 637,
+            "row_min": 2098,
+            "column_max": 789,
+            "row_max": 2125,
+            "width": 152,
+            "height": 27
+        },
+        {
+            "id": 57,
+            "content": "واسيارى ملت ٥ ٣ ٥اا ٥",
+            "column_min": 229,
+            "row_min": 2211,
+            "column_max": 318,
+            "row_max": 2235,
+            "width": 89,
+            "height": 24
+        },
+        {
+            "id": 58,
+            "content": "کا رکزاری بانک ملت",
+            "column_min": 412,
+            "row_min": 2211,
+            "column_max": 507,
+            "row_max": 2229,
+            "width": 95,
+            "height": 18
+        },
+        {
+            "id": 59,
+            "content": "واو٥",
+            "column_min": 596,
+            "row_min": 2215,
+            "column_max": 634,
+            "row_max": 2221,
+            "width": 38,
+            "height": 6
+        },
+        {
+            "id": 60,
+            "content": "ام ذماتذ",
+            "column_min": 634,
+            "row_min": 2215,
+            "column_max": 691,
+            "row_max": 2224,
+            "width": 57,
+            "height": 9
+        },
+        {
+            "id": 61,
+            "content": "سرکت صرافی ملت mellol suchongs",
+            "column_min": 789,
+            "row_min": 2211,
+            "column_max": 889,
+            "row_max": 2237,
+            "width": 100,
+            "height": 26
+        },
+        {
+            "id": 62,
+            "content": "به یرداخت ملت bءhpر٥ Joباhi وىlوا",
+            "column_min": 979,
+            "row_min": 2205,
+            "column_max": 1080,
+            "row_max": 2235,
+            "width": 101,
+            "height": 30
+        },
+        {
+            "id": 63,
+            "content": "٧ بیچبءچ",
+            "column_min": 1163,
+            "row_min": 2208,
+            "column_max": 1264,
+            "row_max": 2239,
+            "width": 101,
+            "height": 31
+        },
+        {
+            "id": 64,
+            "content": "ادامة",
+            "column_min": 229,
+            "row_min": 2296,
+            "column_max": 261,
+            "row_max": 2311,
+            "width": 32,
+            "height": 15
+        },
+        {
+            "id": 65,
+            "content": "ادام",
+            "column_min": 421,
+            "row_min": 2296,
+            "column_max": 453,
+            "row_max": 2311,
+            "width": 32,
+            "height": 15
+        },
+        {
+            "id": 66,
+            "content": "ادامة",
+            "column_min": 611,
+            "row_min": 2296,
+            "column_max": 642,
+            "row_max": 2311,
+            "width": 31,
+            "height": 15
+        },
+        {
+            "id": 67,
+            "content": "١ ٦ ١م ٥",
+            "column_min": 801,
+            "row_min": 2297,
+            "column_max": 828,
+            "row_max": 2306,
+            "width": 27,
+            "height": 9
+        },
+        {
+            "id": 68,
+            "content": "ادامه",
+            "column_min": 990,
+            "row_min": 2296,
+            "column_max": 1021,
+            "row_max": 2309,
+            "width": 31,
+            "height": 13
+        },
+        {
+            "id": 69,
+            "content": "ادامة",
+            "column_min": 1179,
+            "row_min": 2296,
+            "column_max": 1211,
+            "row_max": 2311,
+            "width": 32,
+            "height": 15
+        },
+        {
+            "id": 70,
+            "content": "سامانه های ملت",
+            "column_min": 314,
+            "row_min": 2426,
+            "column_max": 416,
+            "row_max": 2444,
+            "width": 102,
+            "height": 18
+        },
+        {
+            "id": 71,
+            "content": "درباره ملت",
+            "column_min": 1218,
+            "row_min": 2426,
+            "column_max": 1282,
+            "row_max": 2444,
+            "width": 64,
+            "height": 18
+        },
+        {
+            "id": 72,
+            "content": "همراه بانك - امضاى ديجيتال",
+            "column_min": 259,
+            "row_min": 2469,
+            "column_max": 421,
+            "row_max": 2490,
+            "width": 162,
+            "height": 21
+        },
+        {
+            "id": 73,
+            "content": "اينترنتى",
+            "column_min": 510,
+            "row_min": 2472,
+            "column_max": 555,
+            "row_max": 2487,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 74,
+            "content": "توصيه هاى امنيتى بائكدارى",
+            "column_min": 554,
+            "row_min": 2467,
+            "column_max": 712,
+            "row_max": 2491,
+            "width": 158,
+            "height": 24
+        },
+        {
+            "id": 75,
+            "content": "فدمات ويژ",
+            "column_min": 926,
+            "row_min": 2472,
+            "column_max": 998,
+            "row_max": 2487,
+            "width": 72,
+            "height": 15
+        },
+        {
+            "id": 76,
+            "content": "دستاورد ها",
+            "column_min": 1147,
+            "row_min": 2472,
+            "column_max": 1211,
+            "row_max": 2490,
+            "width": 64,
+            "height": 18
+        },
+        {
+            "id": 77,
+            "content": "موققیت",
+            "column_min": 1236,
+            "row_min": 2472,
+            "column_max": 1288,
+            "row_max": 2487,
+            "width": 52,
+            "height": 15
+        },
+        {
+            "id": 78,
+            "content": "مگابانک",
+            "column_min": 373,
+            "row_min": 2510,
+            "column_max": 421,
+            "row_max": 2528,
+            "width": 48,
+            "height": 18
+        },
+        {
+            "id": 79,
+            "content": "توصيه هاى امنيتى همراه بآنك",
+            "column_min": 538,
+            "row_min": 2508,
+            "column_max": 711,
+            "row_max": 2531,
+            "width": 173,
+            "height": 23
+        },
+        {
+            "id": 80,
+            "content": "رسيدگی به شكايات",
+            "column_min": 887,
+            "row_min": 2508,
+            "column_max": 999,
+            "row_max": 2532,
+            "width": 112,
+            "height": 24
+        },
+        {
+            "id": 81,
+            "content": "مسئوليت هاى اجتماعى",
+            "column_min": 1154,
+            "row_min": 2510,
+            "column_max": 1288,
+            "row_max": 2528,
+            "width": 134,
+            "height": 18
+        },
+        {
+            "id": 82,
+            "content": "رمزنگار",
+            "column_min": 382,
+            "row_min": 2552,
+            "column_max": 421,
+            "row_max": 2572,
+            "width": 39,
+            "height": 20
+        },
+        {
+            "id": 83,
+            "content": "توصيه هاى امنيتى",
+            "column_min": 604,
+            "row_min": 2554,
+            "column_max": 711,
+            "row_max": 2572,
+            "width": 107,
+            "height": 18
+        },
+        {
+            "id": 84,
+            "content": "حراست خبری",
+            "column_min": 891,
+            "row_min": 2552,
+            "column_max": 968,
+            "row_max": 2573,
+            "width": 77,
+            "height": 21
+        },
+        {
+            "id": 85,
+            "content": "ستال",
+            "column_min": 967,
+            "row_min": 2554,
+            "column_max": 998,
+            "row_max": 2567,
+            "width": 31,
+            "height": 13
+        },
+        {
+            "id": 86,
+            "content": "شفافیت مالى",
+            "column_min": 1209,
+            "row_min": 2554,
+            "column_max": 1288,
+            "row_max": 2572,
+            "width": 79,
+            "height": 18
+        },
+        {
+            "id": 87,
+            "content": "مباشر",
+            "column_min": 385,
+            "row_min": 2593,
+            "column_max": 422,
+            "row_max": 2614,
+            "width": 37,
+            "height": 21
+        },
+        {
+            "id": 88,
+            "content": "توصيه هاى امنيتى كآرت هاى بانكى",
+            "column_min": 515,
+            "row_min": 2595,
+            "column_max": 711,
+            "row_max": 2613,
+            "width": 196,
+            "height": 18
+        },
+        {
+            "id": 89,
+            "content": "ييشخوان الكترونيك",
+            "column_min": 885,
+            "row_min": 2595,
+            "column_max": 998,
+            "row_max": 2613,
+            "width": 113,
+            "height": 18
+        },
+        {
+            "id": 90,
+            "content": "ملت در بورس",
+            "column_min": 1209,
+            "row_min": 2597,
+            "column_max": 1286,
+            "row_max": 2613,
+            "width": 77,
+            "height": 16
+        },
+        {
+            "id": 91,
+            "content": "بانكيما : بانكداری باز",
+            "column_min": 314,
+            "row_min": 2636,
+            "column_max": 421,
+            "row_max": 2654,
+            "width": 107,
+            "height": 18
+        },
+        {
+            "id": 92,
+            "content": "توصيه هآى امنيتى مباشر",
+            "column_min": 572,
+            "row_min": 2636,
+            "column_max": 711,
+            "row_max": 2654,
+            "width": 139,
+            "height": 18
+        },
+        {
+            "id": 93,
+            "content": "نهادهای مالى سابر بانک ها",
+            "column_min": 837,
+            "row_min": 2636,
+            "column_max": 998,
+            "row_max": 2654,
+            "width": 161,
+            "height": 18
+        },
+        {
+            "id": 94,
+            "content": "مزاید٥ ها مناقصه ها",
+            "column_min": 1161,
+            "row_min": 2636,
+            "column_max": 1286,
+            "row_max": 2654,
+            "width": 125,
+            "height": 18
+        },
+        {
+            "id": 95,
+            "content": "باشكاه مشتريان ملت",
+            "column_min": 302,
+            "row_min": 2677,
+            "column_max": 421,
+            "row_max": 2697,
+            "width": 119,
+            "height": 20
+        },
+        {
+            "id": 96,
+            "content": "ارتباط باما",
+            "column_min": 937,
+            "row_min": 2677,
+            "column_max": 1001,
+            "row_max": 2695,
+            "width": 64,
+            "height": 18
+        },
+        {
+            "id": 97,
+            "content": "لوگوى استاندارد  بانک",
+            "column_min": 1163,
+            "row_min": 2675,
+            "column_max": 1288,
+            "row_max": 2696,
+            "width": 125,
+            "height": 21
+        },
+        {
+            "id": 98,
+            "content": "اين سايت براى بانك ملت محفوظ استء",
+            "column_min": 156,
+            "row_min": 2832,
+            "column_max": 361,
+            "row_max": 2850,
+            "width": 205,
+            "height": 18
+        },
+        {
+            "id": 99,
+            "content": "متعلق حفوق  تمامی",
+            "column_min": 373,
+            "row_min": 2828,
+            "column_max": 479,
+            "row_max": 2852,
+            "width": 106,
+            "height": 24
+        },
+        {
+            "id": 100,
+            "content": "بانك ملت",
+            "column_min": 629,
+            "row_min": 2817,
+            "column_max": 813,
+            "row_max": 2855,
+            "width": 184,
+            "height": 38
+        },
+        {
+            "id": 101,
+            "content": "٤١٥٥١٠٨ ٤٠ ١ ٩ ١ :٥ ١ بروزرسانى سآيت",
+            "column_min": 996,
+            "row_min": 2821,
+            "column_max": 1229,
+            "row_max": 2839,
+            "width": 233,
+            "height": 18
+        },
+        {
+            "id": 102,
+            "content": "5 = آخرین",
+            "column_min": 1227,
+            "row_min": 2816,
+            "column_max": 1286,
+            "row_max": 2841,
+            "width": 59,
+            "height": 25
+        },
+        {
+            "id": 103,
+            "content": "١ ٣٥٣٣٥٢",
+            "column_min": 1083,
+            "row_min": 2842,
+            "column_max": 1151,
+            "row_max": 2857,
+            "width": 68,
+            "height": 15
+        },
+        {
+            "id": 104,
+            "content": "9 آمار بازديد سايت",
+            "column_min": 1168,
+            "row_min": 2844,
+            "column_max": 1286,
+            "row_max": 2862,
+            "width": 118,
+            "height": 18
+        },
+        {
+            "id": 105,
+            "content": "tدااد طمدد",
+            "column_min": 652,
+            "row_min": 2853,
+            "column_max": 791,
+            "row_max": 2873,
+            "width": 139,
+            "height": 20
+        },
+        {
+            "id": 106,
+            "content": "روابط عم ومی",
+            "column_min": 664,
+            "row_min": 2895,
+            "column_max": 778,
+            "row_max": 2920,
+            "width": 114,
+            "height": 25
+        },
+        {
+            "id": 107,
+            "content": "رلت",
+            "column_min": 539,
+            "row_min": 1409,
+            "column_max": 567,
+            "row_max": 1423,
+            "width": 28,
+            "height": 14
+        },
+        {
+            "id": 108,
+            "content": "ملت",
+            "column_min": 219,
+            "row_min": 1420,
+            "column_max": 247,
+            "row_max": 1435,
+            "width": 28,
+            "height": 15
+        },
+        {
+            "id": 109,
+            "content": "دسترمو",
+            "column_min": 938,
+            "row_min": 2424,
+            "column_max": 991,
+            "row_max": 2442,
+            "width": 53,
+            "height": 18
+        },
+        {
+            "id": 110,
+            "content": "همکاران",
+            "column_min": 875,
+            "row_min": 2466,
+            "column_max": 926,
+            "row_max": 2490,
+            "width": 51,
+            "height": 24
+        },
+        {
+            "id": 111,
+            "content": "مکابانک",
+            "column_min": 554,
+            "row_min": 2550,
+            "column_max": 606,
+            "row_max": 2571,
+            "width": 52,
+            "height": 21
+        }
+    ]
+}

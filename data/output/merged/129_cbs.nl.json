@@ -1,0 +1,1303 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 13,
+            "width": 158,
+            "position": {
+                "column_min": 207,
+                "row_min": 26,
+                "column_max": 365,
+                "row_max": 39
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 45,
+            "width": 49,
+            "position": {
+                "column_min": 178,
+                "row_min": 56,
+                "column_max": 227,
+                "row_max": 101
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 45,
+            "width": 48,
+            "position": {
+                "column_min": 235,
+                "row_min": 56,
+                "column_max": 283,
+                "row_max": 101
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 45,
+            "width": 48,
+            "position": {
+                "column_min": 293,
+                "row_min": 56,
+                "column_max": 341,
+                "row_max": 101
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 45,
+            "width": 48,
+            "position": {
+                "column_min": 350,
+                "row_min": 56,
+                "column_max": 398,
+                "row_max": 101
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 45,
+            "width": 48,
+            "position": {
+                "column_min": 121,
+                "row_min": 56,
+                "column_max": 169,
+                "row_max": 101
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 45,
+            "width": 48,
+            "position": {
+                "column_min": 407,
+                "row_min": 56,
+                "column_max": 455,
+                "row_max": 101
+            }
+        },
+        {
+            "id": 7,
+            "class": "Block",
+            "height": 125,
+            "width": 249,
+            "position": {
+                "column_min": 121,
+                "row_min": 115,
+                "column_max": 370,
+                "row_max": 240
+            },
+            "children": [
+                30
+            ]
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 30,
+            "width": 6,
+            "position": {
+                "column_min": 568,
+                "row_min": 148,
+                "column_max": 574,
+                "row_max": 178
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 74,
+            "width": 80,
+            "position": {
+                "column_min": 121,
+                "row_min": 271,
+                "column_max": 201,
+                "row_max": 345
+            }
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 68,
+            "width": 81,
+            "position": {
+                "column_min": 205,
+                "row_min": 271,
+                "column_max": 286,
+                "row_max": 339
+            }
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "height": 68,
+            "width": 81,
+            "position": {
+                "column_min": 289,
+                "row_min": 271,
+                "column_max": 370,
+                "row_max": 339
+            }
+        },
+        {
+            "id": 12,
+            "class": "Compo",
+            "height": 10,
+            "width": 73,
+            "position": {
+                "column_min": 378,
+                "row_min": 284,
+                "column_max": 451,
+                "row_max": 294
+            }
+        },
+        {
+            "id": 13,
+            "class": "Compo",
+            "height": 67,
+            "width": 80,
+            "position": {
+                "column_min": 121,
+                "row_min": 363,
+                "column_max": 201,
+                "row_max": 430
+            }
+        },
+        {
+            "id": 14,
+            "class": "Compo",
+            "height": 67,
+            "width": 80,
+            "position": {
+                "column_min": 205,
+                "row_min": 363,
+                "column_max": 285,
+                "row_max": 430
+            }
+        },
+        {
+            "id": 15,
+            "class": "Compo",
+            "height": 67,
+            "width": 81,
+            "position": {
+                "column_min": 289,
+                "row_min": 363,
+                "column_max": 370,
+                "row_max": 430
+            }
+        },
+        {
+            "id": 16,
+            "class": "Compo",
+            "height": 43,
+            "width": 77,
+            "position": {
+                "column_min": 378,
+                "row_min": 363,
+                "column_max": 455,
+                "row_max": 406
+            }
+        },
+        {
+            "id": 17,
+            "class": "Compo",
+            "height": 52,
+            "width": 78,
+            "position": {
+                "column_min": 122,
+                "row_min": 531,
+                "column_max": 200,
+                "row_max": 583
+            }
+        },
+        {
+            "id": 18,
+            "class": "Compo",
+            "height": 17,
+            "width": 17,
+            "position": {
+                "column_min": 121,
+                "row_min": 755,
+                "column_max": 138,
+                "row_max": 772
+            }
+        },
+        {
+            "id": 19,
+            "class": "Compo",
+            "height": 17,
+            "width": 17,
+            "position": {
+                "column_min": 143,
+                "row_min": 755,
+                "column_max": 160,
+                "row_max": 772
+            }
+        },
+        {
+            "id": 20,
+            "class": "Compo",
+            "height": 18,
+            "width": 17,
+            "position": {
+                "column_min": 165,
+                "row_min": 755,
+                "column_max": 182,
+                "row_max": 773
+            }
+        },
+        {
+            "id": 21,
+            "class": "Compo",
+            "height": 17,
+            "width": 17,
+            "position": {
+                "column_min": 210,
+                "row_min": 755,
+                "column_max": 227,
+                "row_max": 772
+            }
+        },
+        {
+            "id": 22,
+            "class": "Compo",
+            "height": 17,
+            "width": 17,
+            "position": {
+                "column_min": 232,
+                "row_min": 755,
+                "column_max": 249,
+                "row_max": 772
+            }
+        },
+        {
+            "id": 23,
+            "class": "Text",
+            "height": 5,
+            "width": 15,
+            "position": {
+                "column_min": 140,
+                "row_min": 10,
+                "column_max": 155,
+                "row_max": 15
+            },
+            "text_content": "Cijfers"
+        },
+        {
+            "id": 24,
+            "class": "Text",
+            "height": 5,
+            "width": 42,
+            "position": {
+                "column_min": 163,
+                "row_min": 10,
+                "column_max": 205,
+                "row_max": 15
+            },
+            "text_content": "Arbeid en inkomen"
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 5,
+            "width": 22,
+            "position": {
+                "column_min": 213,
+                "row_min": 10,
+                "column_max": 235,
+                "row_max": 15
+            },
+            "text_content": "Economie"
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 6,
+            "width": 31,
+            "position": {
+                "column_min": 244,
+                "row_min": 10,
+                "column_max": 275,
+                "row_max": 16
+            },
+            "text_content": "Maatschappij"
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 5,
+            "width": 40,
+            "position": {
+                "column_min": 283,
+                "row_min": 10,
+                "column_max": 323,
+                "row_max": 15
+            },
+            "text_content": "Regio Corporate"
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 5,
+            "width": 17,
+            "position": {
+                "column_min": 440,
+                "row_min": 10,
+                "column_max": 457,
+                "row_max": 15
+            },
+            "text_content": "English"
+        },
+        {
+            "id": 29,
+            "class": "Text",
+            "height": 9,
+            "width": 38,
+            "position": {
+                "column_min": 378,
+                "row_min": 114,
+                "column_max": 416,
+                "row_max": 123
+            },
+            "text_content": "Verwacht"
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 8,
+            "width": 16,
+            "position": {
+                "column_min": 122,
+                "row_min": 121,
+                "column_max": 138,
+                "row_max": 129
+            },
+            "text_content": "Mal",
+            "parent": 7
+        },
+        {
+            "id": 31,
+            "class": "Text",
+            "height": 12,
+            "width": 66,
+            "position": {
+                "column_min": 378,
+                "row_min": 127,
+                "column_max": 444,
+                "row_max": 139
+            },
+            "text_content": "Trend vogels van het stedelijk gebied"
+        },
+        {
+            "id": 32,
+            "class": "Text",
+            "height": 4,
+            "width": 29,
+            "position": {
+                "column_min": 379,
+                "row_min": 141,
+                "column_max": 408,
+                "row_max": 145
+            },
+            "text_content": "24-6-2022 00:00"
+        },
+        {
+            "id": 33,
+            "class": "Text",
+            "height": 7,
+            "width": 73,
+            "position": {
+                "column_min": 379,
+                "row_min": 153,
+                "column_max": 452,
+                "row_max": 160
+            },
+            "text_content": "Economische groei Ze berekening"
+        },
+        {
+            "id": 34,
+            "class": "Text",
+            "height": 4,
+            "width": 29,
+            "position": {
+                "column_min": 379,
+                "row_min": 162,
+                "column_max": 408,
+                "row_max": 166
+            },
+            "text_content": "24-6-2022 06:30"
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 6,
+            "width": 49,
+            "position": {
+                "column_min": 379,
+                "row_min": 174,
+                "column_max": 428,
+                "row_max": 180
+            },
+            "text_content": "Financien huishoudens"
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 4,
+            "width": 29,
+            "position": {
+                "column_min": 379,
+                "row_min": 183,
+                "column_max": 408,
+                "row_max": 187
+            },
+            "text_content": "24-6-2022 06:30"
+        },
+        {
+            "id": 37,
+            "class": "Text",
+            "height": 6,
+            "width": 57,
+            "position": {
+                "column_min": 379,
+                "row_min": 195,
+                "column_max": 436,
+                "row_max": 201
+            },
+            "text_content": "Financien ondernemingen"
+        },
+        {
+            "id": 38,
+            "class": "Text",
+            "height": 5,
+            "width": 29,
+            "position": {
+                "column_min": 379,
+                "row_min": 203,
+                "column_max": 408,
+                "row_max": 208
+            },
+            "text_content": "24- 2022 06:30"
+        },
+        {
+            "id": 39,
+            "class": "Text",
+            "height": 10,
+            "width": 40,
+            "position": {
+                "column_min": 378,
+                "row_min": 223,
+                "column_max": 418,
+                "row_max": 233
+            },
+            "text_content": "Uitgelicht"
+        },
+        {
+            "id": 40,
+            "class": "Text",
+            "height": 5,
+            "width": 35,
+            "position": {
+                "column_min": 379,
+                "row_min": 236,
+                "column_max": 414,
+                "row_max": 241
+            },
+            "text_content": "Dossier stikstof"
+        },
+        {
+            "id": 41,
+            "class": "Text",
+            "height": 11,
+            "width": 174,
+            "position": {
+                "column_min": 120,
+                "row_min": 243,
+                "column_max": 294,
+                "row_max": 254
+            },
+            "text_content": "Meer mensen wisselden van beroep in 2021"
+        },
+        {
+            "id": 42,
+            "class": "Text",
+            "height": 5,
+            "width": 30,
+            "position": {
+                "column_min": 121,
+                "row_min": 258,
+                "column_max": 151,
+                "row_max": 263
+            },
+            "text_content": "23-6-2022 00:00"
+        },
+        {
+            "id": 43,
+            "class": "Text",
+            "height": 5,
+            "width": 68,
+            "position": {
+                "column_min": 379,
+                "row_min": 270,
+                "column_max": 447,
+                "row_max": 275
+            },
+            "text_content": "Monitor online platformen 20Z1"
+        },
+        {
+            "id": 44,
+            "class": "Text",
+            "height": 5,
+            "width": 57,
+            "position": {
+                "column_min": 379,
+                "row_min": 303,
+                "column_max": 436,
+                "row_max": 308
+            },
+            "text_content": "Dossier Rusland Oekraine"
+        },
+        {
+            "id": 45,
+            "class": "Text",
+            "height": 4,
+            "width": 30,
+            "position": {
+                "column_min": 205,
+                "row_min": 343,
+                "column_max": 235,
+                "row_max": 347
+            },
+            "text_content": "23-6-2022 00:00"
+        },
+        {
+            "id": 46,
+            "class": "Text",
+            "height": 4,
+            "width": 30,
+            "position": {
+                "column_min": 290,
+                "row_min": 343,
+                "column_max": 320,
+                "row_max": 347
+            },
+            "text_content": "22-6-2022 06:30"
+        },
+        {
+            "id": 47,
+            "class": "Text",
+            "height": 9,
+            "width": 40,
+            "position": {
+                "column_min": 378,
+                "row_min": 342,
+                "column_max": 418,
+                "row_max": 351
+            },
+            "text_content": "CBS-video"
+        },
+        {
+            "id": 48,
+            "class": "Text",
+            "height": 5,
+            "width": 20,
+            "position": {
+                "column_min": 131,
+                "row_min": 349,
+                "column_max": 151,
+                "row_max": 354
+            },
+            "text_content": "2022 00:00"
+        },
+        {
+            "id": 49,
+            "class": "Text",
+            "height": 5,
+            "width": 61,
+            "position": {
+                "column_min": 379,
+                "row_min": 355,
+                "column_max": 440,
+                "row_max": 360
+            },
+            "text_content": "Hoe meet je Brede Welvaart"
+        },
+        {
+            "id": 50,
+            "class": "Text",
+            "height": 5,
+            "width": 29,
+            "position": {
+                "column_min": 122,
+                "row_min": 434,
+                "column_max": 151,
+                "row_max": 439
+            },
+            "text_content": "22-6-2022 06:30"
+        },
+        {
+            "id": 51,
+            "class": "Text",
+            "height": 5,
+            "width": 29,
+            "position": {
+                "column_min": 206,
+                "row_min": 434,
+                "column_max": 235,
+                "row_max": 439
+            },
+            "text_content": "22-6-2022 06:30"
+        },
+        {
+            "id": 52,
+            "class": "Text",
+            "height": 5,
+            "width": 30,
+            "position": {
+                "column_min": 290,
+                "row_min": 434,
+                "column_max": 320,
+                "row_max": 439
+            },
+            "text_content": "22-6-2022 00:00"
+        },
+        {
+            "id": 53,
+            "class": "Text",
+            "height": 14,
+            "width": 72,
+            "position": {
+                "column_min": 120,
+                "row_min": 494,
+                "column_max": 192,
+                "row_max": 508
+            },
+            "text_content": "Inhaalslag arbeidsdeelname jonge mannen"
+        },
+        {
+            "id": 54,
+            "class": "Text",
+            "height": 13,
+            "width": 76,
+            "position": {
+                "column_min": 289,
+                "row_min": 500,
+                "column_max": 365,
+                "row_max": 513
+            },
+            "text_content": "minder mensen opgenomen in het ziekenhuis"
+        },
+        {
+            "id": 55,
+            "class": "Text",
+            "height": 5,
+            "width": 30,
+            "position": {
+                "column_min": 121,
+                "row_min": 511,
+                "column_max": 151,
+                "row_max": 516
+            },
+            "text_content": "16-6-2022 06:30"
+        },
+        {
+            "id": 56,
+            "class": "Text",
+            "height": 5,
+            "width": 30,
+            "position": {
+                "column_min": 205,
+                "row_min": 511,
+                "column_max": 235,
+                "row_max": 516
+            },
+            "text_content": "16٠٤ .2022 06:30"
+        },
+        {
+            "id": 57,
+            "class": "Text",
+            "height": 4,
+            "width": 30,
+            "position": {
+                "column_min": 290,
+                "row_min": 517,
+                "column_max": 320,
+                "row_max": 521
+            },
+            "text_content": "15-5-2022 00:00"
+        },
+        {
+            "id": 58,
+            "class": "Text",
+            "height": 15,
+            "width": 81,
+            "position": {
+                "column_min": 204,
+                "row_min": 576,
+                "column_max": 285,
+                "row_max": 591
+            },
+            "text_content": "Export groeit met bijna 3 procent in april"
+        },
+        {
+            "id": 59,
+            "class": "Text",
+            "height": 6,
+            "width": 68,
+            "position": {
+                "column_min": 290,
+                "row_min": 577,
+                "column_max": 358,
+                "row_max": 583
+            },
+            "text_content": "Meer faillissementen in mei"
+        },
+        {
+            "id": 60,
+            "class": "Text",
+            "height": 19,
+            "width": 79,
+            "position": {
+                "column_min": 121,
+                "row_min": 585,
+                "column_max": 200,
+                "row_max": 604
+            },
+            "text_content": "Uitstoot broeikasgassen 11 procent lager in eerste kwartaal 2022"
+        },
+        {
+            "id": 61,
+            "class": "Text",
+            "height": 5,
+            "width": 30,
+            "position": {
+                "column_min": 290,
+                "row_min": 588,
+                "column_max": 320,
+                "row_max": 593
+            },
+            "text_content": "13- 2022 06:30"
+        },
+        {
+            "id": 62,
+            "class": "Text",
+            "height": 5,
+            "width": 30,
+            "position": {
+                "column_min": 205,
+                "row_min": 594,
+                "column_max": 235,
+                "row_max": 599
+            },
+            "text_content": "14-6-2022 06:30"
+        },
+        {
+            "id": 63,
+            "class": "Text",
+            "height": 5,
+            "width": 20,
+            "position": {
+                "column_min": 131,
+                "row_min": 608,
+                "column_max": 151,
+                "row_max": 613
+            },
+            "text_content": "2022 00:00"
+        },
+        {
+            "id": 64,
+            "class": "Text",
+            "height": 5,
+            "width": 32,
+            "position": {
+                "column_min": 121,
+                "row_min": 655,
+                "column_max": 153,
+                "row_max": 660
+            },
+            "text_content": "Onze diensten"
+        },
+        {
+            "id": 65,
+            "class": "Text",
+            "height": 6,
+            "width": 59,
+            "position": {
+                "column_min": 207,
+                "row_min": 655,
+                "column_max": 266,
+                "row_max": 661
+            },
+            "text_content": "Voor deelnemers enquetes"
+        },
+        {
+            "id": 66,
+            "class": "Text",
+            "height": 4,
+            "width": 20,
+            "position": {
+                "column_min": 293,
+                "row_min": 656,
+                "column_max": 313,
+                "row_max": 660
+            },
+            "text_content": "Uver ons"
+        },
+        {
+            "id": 67,
+            "class": "Text",
+            "height": 5,
+            "width": 31,
+            "position": {
+                "column_min": 379,
+                "row_min": 655,
+                "column_max": 410,
+                "row_max": 660
+            },
+            "text_content": "over deze site"
+        },
+        {
+            "id": 68,
+            "class": "Text",
+            "height": 5,
+            "width": 30,
+            "position": {
+                "column_min": 121,
+                "row_min": 667,
+                "column_max": 151,
+                "row_max": 672
+            },
+            "text_content": "Cijfgrs/ StatLin٤"
+        },
+        {
+            "id": 69,
+            "class": "Text",
+            "height": 5,
+            "width": 19,
+            "position": {
+                "column_min": 207,
+                "row_min": 667,
+                "column_max": 226,
+                "row_max": 672
+            },
+            "text_content": "٥٤٥٢ij٧٤٨١"
+        },
+        {
+            "id": 70,
+            "class": "Text",
+            "height": 4,
+            "width": 15,
+            "position": {
+                "column_min": 293,
+                "row_min": 667,
+                "column_max": 308,
+                "row_max": 671
+            },
+            "text_content": "funitatt"
+        },
+        {
+            "id": 71,
+            "class": "Text",
+            "height": 4,
+            "width": 12,
+            "position": {
+                "column_min": 379,
+                "row_min": 667,
+                "column_max": 391,
+                "row_max": 671
+            },
+            "text_content": "HuI٤"
+        },
+        {
+            "id": 72,
+            "class": "Text",
+            "height": 6,
+            "width": 45,
+            "position": {
+                "column_min": 121,
+                "row_min": 675,
+                "column_max": 166,
+                "row_max": 681
+            },
+            "text_content": "Ber٤k٤٨i huurvgrhoging"
+        },
+        {
+            "id": 73,
+            "class": "Text",
+            "height": 5,
+            "width": 34,
+            "position": {
+                "column_min": 207,
+                "row_min": 675,
+                "column_max": 241,
+                "row_max": 680
+            },
+            "text_content": "tenitral٥ ٤v٤٢h٤i٥"
+        },
+        {
+            "id": 74,
+            "class": "Text",
+            "height": 5,
+            "width": 8,
+            "position": {
+                "column_min": 293,
+                "row_min": 675,
+                "column_max": 301,
+                "row_max": 680
+            },
+            "text_content": "٢٤٢5"
+        },
+        {
+            "id": 75,
+            "class": "Text",
+            "height": 6,
+            "width": 19,
+            "position": {
+                "column_min": 379,
+                "row_min": 675,
+                "column_max": 398,
+                "row_max": 681
+            },
+            "text_content": "Copyright"
+        },
+        {
+            "id": 76,
+            "class": "Text",
+            "height": 5,
+            "width": 20,
+            "position": {
+                "column_min": 121,
+                "row_min": 684,
+                "column_max": 141,
+                "row_max": 689
+            },
+            "text_content": "٥٥٤٨١ ata"
+        },
+        {
+            "id": 77,
+            "class": "Text",
+            "height": 5,
+            "width": 43,
+            "position": {
+                "column_min": 207,
+                "row_min": 684,
+                "column_max": 250,
+                "row_max": 689
+            },
+            "text_content": "D٤t٤٨t٥٧٤٢٨٤٥٤٨١ ٢٥١٤"
+        },
+        {
+            "id": 78,
+            "class": "Text",
+            "height": 5,
+            "width": 22,
+            "position": {
+                "column_min": 293,
+                "row_min": 684,
+                "column_max": 315,
+                "row_max": 689
+            },
+            "text_content": "Urgani5ati٤"
+        },
+        {
+            "id": 79,
+            "class": "Text",
+            "height": 5,
+            "width": 15,
+            "position": {
+                "column_min": 378,
+                "row_min": 684,
+                "column_max": 393,
+                "row_max": 689
+            },
+            "text_content": "Privay"
+        },
+        {
+            "id": 80,
+            "class": "Text",
+            "height": 5,
+            "width": 20,
+            "position": {
+                "column_min": 121,
+                "row_min": 692,
+                "column_max": 141,
+                "row_max": 697
+            },
+            "text_content": "Mitrudata"
+        },
+        {
+            "id": 81,
+            "class": "Text",
+            "height": 4,
+            "width": 18,
+            "position": {
+                "column_min": 207,
+                "row_min": 693,
+                "column_max": 225,
+                "row_max": 697
+            },
+            "text_content": "٥٨١٤٨؟٢٤٢"
+        },
+        {
+            "id": 82,
+            "class": "Text",
+            "height": 5,
+            "width": 19,
+            "position": {
+                "column_min": 293,
+                "row_min": 692,
+                "column_max": 312,
+                "row_max": 697
+            },
+            "text_content": "Innovati٤"
+        },
+        {
+            "id": 83,
+            "class": "Text",
+            "height": 5,
+            "width": 15,
+            "position": {
+                "column_min": 379,
+                "row_min": 692,
+                "column_max": 394,
+                "row_max": 697
+            },
+            "text_content": "Cuukigs"
+        },
+        {
+            "id": 84,
+            "class": "Text",
+            "height": 4,
+            "width": 63,
+            "position": {
+                "column_min": 121,
+                "row_min": 701,
+                "column_max": 184,
+                "row_max": 705
+            },
+            "text_content": "Aafivullgn٥ statistisch ٥٨U٤٢Z٥٤k"
+        },
+        {
+            "id": 85,
+            "class": "Text",
+            "height": 5,
+            "width": 14,
+            "position": {
+                "column_min": 207,
+                "row_min": 701,
+                "column_max": 221,
+                "row_max": 706
+            },
+            "text_content": "P٢iv٥t٧"
+        },
+        {
+            "id": 86,
+            "class": "Text",
+            "height": 5,
+            "width": 21,
+            "position": {
+                "column_min": 293,
+                "row_min": 701,
+                "column_max": 314,
+                "row_max": 706
+            },
+            "text_content": "W٤٢kا ٤٨iز"
+        },
+        {
+            "id": 87,
+            "class": "Text",
+            "height": 5,
+            "width": 32,
+            "position": {
+                "column_min": 379,
+                "row_min": 701,
+                "column_max": 411,
+                "row_max": 706
+            },
+            "text_content": "Toggankglijkhgid"
+        },
+        {
+            "id": 88,
+            "class": "Text",
+            "height": 4,
+            "width": 37,
+            "position": {
+                "column_min": 121,
+                "row_min": 710,
+                "column_max": 158,
+                "row_max": 714
+            },
+            "text_content": "٥٥ ٧٢٥٥٨t٤٤٨٤٤٢ ٥5"
+        },
+        {
+            "id": 89,
+            "class": "Text",
+            "height": 6,
+            "width": 23,
+            "position": {
+                "column_min": 207,
+                "row_min": 709,
+                "column_max": 230,
+                "row_max": 715
+            },
+            "text_content": "Bloningen"
+        },
+        {
+            "id": 90,
+            "class": "Text",
+            "height": 5,
+            "width": 35,
+            "position": {
+                "column_min": 293,
+                "row_min": 709,
+                "column_max": 328,
+                "row_max": 714
+            },
+            "text_content": "L٨٤١ ٤٢٤٨١ h٤t ،٥5"
+        },
+        {
+            "id": 91,
+            "class": "Text",
+            "height": 5,
+            "width": 44,
+            "position": {
+                "column_min": 379,
+                "row_min": 709,
+                "column_max": 423,
+                "row_max": 714
+            },
+            "text_content": "Kwvgtsbaarhgid m٤ld٤ni"
+        },
+        {
+            "id": 92,
+            "class": "Text",
+            "height": 4,
+            "width": 21,
+            "position": {
+                "column_min": 121,
+                "row_min": 718,
+                "column_max": 142,
+                "row_max": 722
+            },
+            "text_content": "Publitatigs"
+        },
+        {
+            "id": 93,
+            "class": "Text",
+            "height": 4,
+            "width": 14,
+            "position": {
+                "column_min": 379,
+                "row_min": 718,
+                "column_max": 393,
+                "row_max": 722
+            },
+            "text_content": "Arthigf"
+        },
+        {
+            "id": 94,
+            "class": "Text",
+            "height": 4,
+            "width": 20,
+            "position": {
+                "column_min": 121,
+                "row_min": 726,
+                "column_max": 141,
+                "row_max": 730
+            },
+            "text_content": "٨٤٧٨٥٥٤٨"
+        },
+        {
+            "id": 95,
+            "class": "Text",
+            "height": 5,
+            "width": 12,
+            "position": {
+                "column_min": 121,
+                "row_min": 734,
+                "column_max": 133,
+                "row_max": 739
+            },
+            "text_content": "Blai5٤"
+        },
+        {
+            "id": 96,
+            "class": "Text",
+            "height": 16,
+            "width": 14,
+            "position": {
+                "column_min": 189,
+                "row_min": 754,
+                "column_max": 203,
+                "row_max": 770
+            },
+            "text_content": "٧٥٧ ube"
+        },
+        {
+            "id": 97,
+            "class": "Text",
+            "height": 8,
+            "width": 47,
+            "position": {
+                "column_min": 367,
+                "row_min": 764,
+                "column_max": 414,
+                "row_max": 772
+            },
+            "text_content": "Publicatieplanning"
+        },
+        {
+            "id": 98,
+            "class": "Text",
+            "height": 6,
+            "width": 39,
+            "position": {
+                "column_min": 418,
+                "row_min": 765,
+                "column_max": 457,
+                "row_max": 771
+            },
+            "text_content": "Abonnementen"
+        },
+        {
+            "id": 99,
+            "class": "Text",
+            "height": 11,
+            "width": 96,
+            "position": {
+                "column_min": 120,
+                "row_min": 782,
+                "column_max": 216,
+                "row_max": 793
+            },
+            "text_content": "Voor wat er feitelijk gebeurt"
+        },
+        {
+            "id": 100,
+            "class": "Text",
+            "height": 7,
+            "width": 26,
+            "position": {
+                "column_min": 431,
+                "row_min": 785,
+                "column_max": 457,
+                "row_max": 792
+            },
+            "text_content": "[B5 2022"
+        }
+    ],
+    "img_shape": [
+        800,
+        578,
+        3
+    ]
+}

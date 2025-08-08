@@ -1,0 +1,1510 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 49,
+            "width": 66,
+            "position": {
+                "column_min": 31,
+                "row_min": 53,
+                "column_max": 97,
+                "row_max": 102
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 51,
+            "width": 89,
+            "position": {
+                "column_min": 144,
+                "row_min": 53,
+                "column_max": 233,
+                "row_max": 104
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 42,
+            "width": 97,
+            "position": {
+                "column_min": 287,
+                "row_min": 53,
+                "column_max": 384,
+                "row_max": 95
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 50,
+            "width": 89,
+            "position": {
+                "column_min": 6,
+                "row_min": 179,
+                "column_max": 95,
+                "row_max": 229
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 51,
+            "width": 89,
+            "position": {
+                "column_min": 144,
+                "row_min": 179,
+                "column_max": 233,
+                "row_max": 230
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 52,
+            "width": 68,
+            "position": {
+                "column_min": 295,
+                "row_min": 182,
+                "column_max": 363,
+                "row_max": 234
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 51,
+            "width": 87,
+            "position": {
+                "column_min": 6,
+                "row_min": 304,
+                "column_max": 93,
+                "row_max": 355
+            }
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 50,
+            "width": 89,
+            "position": {
+                "column_min": 144,
+                "row_min": 304,
+                "column_max": 233,
+                "row_max": 354
+            }
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 48,
+            "width": 77,
+            "position": {
+                "column_min": 283,
+                "row_min": 304,
+                "column_max": 360,
+                "row_max": 352
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 42,
+            "width": 98,
+            "position": {
+                "column_min": 10,
+                "row_min": 425,
+                "column_max": 108,
+                "row_max": 467
+            }
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 50,
+            "width": 89,
+            "position": {
+                "column_min": 144,
+                "row_min": 425,
+                "column_max": 233,
+                "row_max": 475
+            }
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "height": 49,
+            "width": 78,
+            "position": {
+                "column_min": 282,
+                "row_min": 425,
+                "column_max": 360,
+                "row_max": 474
+            }
+        },
+        {
+            "id": 12,
+            "class": "Compo",
+            "height": 48,
+            "width": 73,
+            "position": {
+                "column_min": 11,
+                "row_min": 545,
+                "column_max": 84,
+                "row_max": 593
+            }
+        },
+        {
+            "id": 13,
+            "class": "Compo",
+            "height": 50,
+            "width": 89,
+            "position": {
+                "column_min": 144,
+                "row_min": 544,
+                "column_max": 233,
+                "row_max": 594
+            }
+        },
+        {
+            "id": 14,
+            "class": "Compo",
+            "height": 55,
+            "width": 81,
+            "position": {
+                "column_min": 282,
+                "row_min": 544,
+                "column_max": 363,
+                "row_max": 599
+            }
+        },
+        {
+            "id": 15,
+            "class": "Compo",
+            "height": 29,
+            "width": 6,
+            "position": {
+                "column_min": 92,
+                "row_min": 548,
+                "column_max": 98,
+                "row_max": 577
+            }
+        },
+        {
+            "id": 16,
+            "class": "Compo",
+            "height": 51,
+            "width": 89,
+            "position": {
+                "column_min": 6,
+                "row_min": 662,
+                "column_max": 95,
+                "row_max": 713
+            }
+        },
+        {
+            "id": 17,
+            "class": "Compo",
+            "height": 44,
+            "width": 102,
+            "position": {
+                "column_min": 144,
+                "row_min": 662,
+                "column_max": 246,
+                "row_max": 706
+            }
+        },
+        {
+            "id": 18,
+            "class": "Compo",
+            "height": 52,
+            "width": 69,
+            "position": {
+                "column_min": 294,
+                "row_min": 665,
+                "column_max": 363,
+                "row_max": 717
+            }
+        },
+        {
+            "id": 19,
+            "class": "Compo",
+            "height": 13,
+            "width": 10,
+            "position": {
+                "column_min": 175,
+                "row_min": 773,
+                "column_max": 185,
+                "row_max": 786
+            }
+        },
+        {
+            "id": 20,
+            "class": "Text",
+            "height": 7,
+            "width": 49,
+            "position": {
+                "column_min": 3,
+                "row_min": 17,
+                "column_max": 52,
+                "row_max": 24
+            },
+            "text_content": "wOIE٨, beauty perfect"
+        },
+        {
+            "id": 21,
+            "class": "Text",
+            "height": 5,
+            "width": 14,
+            "position": {
+                "column_min": 3,
+                "row_min": 35,
+                "column_max": 17,
+                "row_max": 40
+            },
+            "text_content": "H٥m٤"
+        },
+        {
+            "id": 22,
+            "class": "Text",
+            "height": 6,
+            "width": 41,
+            "position": {
+                "column_min": 24,
+                "row_min": 35,
+                "column_max": 65,
+                "row_max": 41
+            },
+            "text_content": "Women And Beauty"
+        },
+        {
+            "id": 23,
+            "class": "Text",
+            "height": 6,
+            "width": 29,
+            "position": {
+                "column_min": 73,
+                "row_min": 35,
+                "column_max": 102,
+                "row_max": 41
+            },
+            "text_content": "Privacy Policy"
+        },
+        {
+            "id": 24,
+            "class": "Text",
+            "height": 5,
+            "width": 23,
+            "position": {
+                "column_min": 110,
+                "row_min": 35,
+                "column_max": 133,
+                "row_max": 40
+            },
+            "text_content": "Contact Us"
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 11,
+            "width": 134,
+            "position": {
+                "column_min": 281,
+                "row_min": 97,
+                "column_max": 415,
+                "row_max": 108
+            },
+            "text_content": "Livingstone Central Africa Travel Adventure"
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 10,
+            "width": 107,
+            "position": {
+                "column_min": 5,
+                "row_min": 105,
+                "column_max": 112,
+                "row_max": 115
+            },
+            "text_content": "National Geographic Secrets Parks"
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 8,
+            "width": 120,
+            "position": {
+                "column_min": 144,
+                "row_min": 106,
+                "column_max": 264,
+                "row_max": 114
+            },
+            "text_content": "Man Who Swam Amazon Deadliest PDF"
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 7,
+            "width": 49,
+            "position": {
+                "column_min": 282,
+                "row_min": 109,
+                "column_max": 331,
+                "row_max": 116
+            },
+            "text_content": "PDF 71891315f"
+        },
+        {
+            "id": 29,
+            "class": "Text",
+            "height": 8,
+            "width": 87,
+            "position": {
+                "column_min": 6,
+                "row_min": 116,
+                "column_max": 93,
+                "row_max": 124
+            },
+            "text_content": "Experiences PDF 77Z5c39SO"
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 8,
+            "width": 36,
+            "position": {
+                "column_min": 144,
+                "row_min": 117,
+                "column_max": 180,
+                "row_max": 125
+            },
+            "text_content": "E29736350"
+        },
+        {
+            "id": 31,
+            "class": "Text",
+            "height": 5,
+            "width": 39,
+            "position": {
+                "column_min": 282,
+                "row_min": 120,
+                "column_max": 321,
+                "row_max": 125
+            },
+            "text_content": "٢٥5٤ ؛٥ J٧/٤ 23, 2022"
+        },
+        {
+            "id": 32,
+            "class": "Text",
+            "height": 4,
+            "width": 39,
+            "position": {
+                "column_min": 6,
+                "row_min": 128,
+                "column_max": 45,
+                "row_max": 132
+            },
+            "text_content": "byrose J٧|1٤ 23 2022"
+        },
+        {
+            "id": 33,
+            "class": "Text",
+            "height": 4,
+            "width": 39,
+            "position": {
+                "column_min": 144,
+                "row_min": 129,
+                "column_max": 183,
+                "row_max": 133
+            },
+            "text_content": "٢٥5٤ ؛٥ J٧n1٤ 23, 2022"
+        },
+        {
+            "id": 34,
+            "class": "Text",
+            "height": 5,
+            "width": 78,
+            "position": {
+                "column_min": 283,
+                "row_min": 130,
+                "column_max": 361,
+                "row_max": 135
+            },
+            "text_content": "Rcad Onlinc a٨٥ Download Eb٥k How"
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 6,
+            "width": 43,
+            "position": {
+                "column_min": 363,
+                "row_min": 130,
+                "column_max": 406,
+                "row_max": 136
+            },
+            "text_content": "Found Livingstone in"
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 6,
+            "width": 131,
+            "position": {
+                "column_min": 7,
+                "row_min": 137,
+                "column_max": 138,
+                "row_max": 143
+            },
+            "text_content": "Rcad Online an٥ Download Ebook National Gcographic Secrets 0f"
+        },
+        {
+            "id": 37,
+            "class": "Text",
+            "height": 6,
+            "width": 128,
+            "position": {
+                "column_min": 283,
+                "row_min": 136,
+                "column_max": 411,
+                "row_max": 142
+            },
+            "text_content": "Central Africa DovEr Books on Travel Aoventure PDF file Irom"
+        },
+        {
+            "id": 38,
+            "class": "Text",
+            "height": 5,
+            "width": 35,
+            "position": {
+                "column_min": 283,
+                "row_min": 144,
+                "column_max": 318,
+                "row_max": 149
+            },
+            "text_content": "OUF onlinc librar ٧"
+        },
+        {
+            "id": 39,
+            "class": "Text",
+            "height": 15,
+            "width": 124,
+            "position": {
+                "column_min": 6,
+                "row_min": 150,
+                "column_max": 130,
+                "row_max": 165
+            },
+            "text_content": "Beyond the Tourist Trail INational Geographics Secrets of the Parksl PDF file from OUr online library Naticna"
+        },
+        {
+            "id": 40,
+            "class": "Text",
+            "height": 7,
+            "width": 36,
+            "position": {
+                "column_min": 144,
+                "row_min": 152,
+                "column_max": 180,
+                "row_max": 159
+            },
+            "text_content": "OUI online library"
+        },
+        {
+            "id": 41,
+            "class": "Text",
+            "height": 10,
+            "width": 105,
+            "position": {
+                "column_min": 5,
+                "row_min": 232,
+                "column_max": 110,
+                "row_max": 242
+            },
+            "text_content": "Where Late Sweet Birds Sang PDF"
+        },
+        {
+            "id": 42,
+            "class": "Text",
+            "height": 8,
+            "width": 133,
+            "position": {
+                "column_min": 144,
+                "row_min": 233,
+                "column_max": 277,
+                "row_max": 241
+            },
+            "text_content": "GIRLBOSS Sophia Amoruso PDF 719512a7d"
+        },
+        {
+            "id": 43,
+            "class": "Text",
+            "height": 8,
+            "width": 126,
+            "position": {
+                "column_min": 282,
+                "row_min": 237,
+                "column_max": 408,
+                "row_max": 245
+            },
+            "text_content": "Barefoot Sisters Southbound Adventures"
+        },
+        {
+            "id": 44,
+            "class": "Text",
+            "height": 7,
+            "width": 34,
+            "position": {
+                "column_min": 6,
+                "row_min": 243,
+                "column_max": 40,
+                "row_max": 250
+            },
+            "text_content": "Df70cc489"
+        },
+        {
+            "id": 45,
+            "class": "Text",
+            "height": 4,
+            "width": 39,
+            "position": {
+                "column_min": 144,
+                "row_min": 245,
+                "column_max": 183,
+                "row_max": 249
+            },
+            "text_content": "٢٥5٤ ؛٥ J٧٨1٤ 21, 2022"
+        },
+        {
+            "id": 46,
+            "class": "Text",
+            "height": 10,
+            "width": 86,
+            "position": {
+                "column_min": 282,
+                "row_min": 247,
+                "column_max": 368,
+                "row_max": 257
+            },
+            "text_content": "Appalachian PDF 44Zf8O3f3"
+        },
+        {
+            "id": 47,
+            "class": "Text",
+            "height": 5,
+            "width": 39,
+            "position": {
+                "column_min": 6,
+                "row_min": 255,
+                "column_max": 45,
+                "row_max": 260
+            },
+            "text_content": "٥yrose J٧|1٤ 22, 2022"
+        },
+        {
+            "id": 48,
+            "class": "Text",
+            "height": 5,
+            "width": 128,
+            "position": {
+                "column_min": 145,
+                "row_min": 253,
+                "column_max": 273,
+                "row_max": 258
+            },
+            "text_content": "Read Online and Downlcad Ebcok HGIRLBOSS PDF tile Irom OUf"
+        },
+        {
+            "id": 49,
+            "class": "Text",
+            "height": 5,
+            "width": 38,
+            "position": {
+                "column_min": 283,
+                "row_min": 259,
+                "column_max": 321,
+                "row_max": 264
+            },
+            "text_content": "٢٥5٤ ؛٧ J٧٨٤ 21, 2022"
+        },
+        {
+            "id": 50,
+            "class": "Text",
+            "height": 6,
+            "width": 126,
+            "position": {
+                "column_min": 7,
+                "row_min": 263,
+                "column_max": 133,
+                "row_max": 269
+            },
+            "text_content": "Read Online and Download Ebook Where Late The Swcet Birds"
+        },
+        {
+            "id": 51,
+            "class": "Text",
+            "height": 5,
+            "width": 128,
+            "position": {
+                "column_min": 283,
+                "row_min": 268,
+                "column_max": 411,
+                "row_max": 273
+            },
+            "text_content": "Rcad Onlinc and Download Ebock BarcIoot Sisters S٥Uthb٥٧٨٥"
+        },
+        {
+            "id": 52,
+            "class": "Text",
+            "height": 6,
+            "width": 93,
+            "position": {
+                "column_min": 6,
+                "row_min": 271,
+                "column_max": 99,
+                "row_max": 277
+            },
+            "text_content": "5ang Novel PDF tile Irom OUF online librar y"
+        },
+        {
+            "id": 53,
+            "class": "Text",
+            "height": 6,
+            "width": 114,
+            "position": {
+                "column_min": 282,
+                "row_min": 275,
+                "column_max": 396,
+                "row_max": 281
+            },
+            "text_content": "The IAdventurs on the Appalachian Traill PDF file ٨٣٥٨"
+        },
+        {
+            "id": 54,
+            "class": "Text",
+            "height": 6,
+            "width": 27,
+            "position": {
+                "column_min": 283,
+                "row_min": 283,
+                "column_max": 310,
+                "row_max": 289
+            },
+            "text_content": "online librar ٧"
+        },
+        {
+            "id": 55,
+            "class": "Text",
+            "height": 12,
+            "width": 123,
+            "position": {
+                "column_min": 6,
+                "row_min": 356,
+                "column_max": 129,
+                "row_max": 368
+            },
+            "text_content": "Basic Illustrated Winter Hiking Camping"
+        },
+        {
+            "id": 56,
+            "class": "Text",
+            "height": 11,
+            "width": 127,
+            "position": {
+                "column_min": 144,
+                "row_min": 356,
+                "column_max": 271,
+                "row_max": 367
+            },
+            "text_content": "Best Easy Da٧ Hikes Cape PDF 267d419c4"
+        },
+        {
+            "id": 57,
+            "class": "Text",
+            "height": 8,
+            "width": 133,
+            "position": {
+                "column_min": 282,
+                "row_min": 356,
+                "column_max": 415,
+                "row_max": 364
+            },
+            "text_content": "Route 66 Backroads Scenic Adventures PDF"
+        },
+        {
+            "id": 58,
+            "class": "Text",
+            "height": 8,
+            "width": 49,
+            "position": {
+                "column_min": 6,
+                "row_min": 369,
+                "column_max": 55,
+                "row_max": 377
+            },
+            "text_content": "PDF C4bB6bZbc"
+        },
+        {
+            "id": 59,
+            "class": "Text",
+            "height": 4,
+            "width": 39,
+            "position": {
+                "column_min": 144,
+                "row_min": 369,
+                "column_max": 183,
+                "row_max": 373
+            },
+            "text_content": "٢٥5٤ ؛٥ J٧٨1٤ 21. 2022"
+        },
+        {
+            "id": 60,
+            "class": "Text",
+            "height": 8,
+            "width": 34,
+            "position": {
+                "column_min": 283,
+                "row_min": 366,
+                "column_max": 317,
+                "row_max": 374
+            },
+            "text_content": "135a0afb6"
+        },
+        {
+            "id": 61,
+            "class": "Text",
+            "height": 5,
+            "width": 39,
+            "position": {
+                "column_min": 6,
+                "row_min": 380,
+                "column_max": 45,
+                "row_max": 385
+            },
+            "text_content": "Uy rose J٧٧1٤ 21, 2022"
+        },
+        {
+            "id": 62,
+            "class": "Text",
+            "height": 5,
+            "width": 39,
+            "position": {
+                "column_min": 282,
+                "row_min": 378,
+                "column_max": 321,
+                "row_max": 383
+            },
+            "text_content": "٢05٤ ؛٧ J٧٢1٤ 21, 2022"
+        },
+        {
+            "id": 63,
+            "class": "Text",
+            "height": 5,
+            "width": 133,
+            "position": {
+                "column_min": 283,
+                "row_min": 387,
+                "column_max": 416,
+                "row_max": 392
+            },
+            "text_content": "Rcad Onlinc and Download Ebook Route 66 Backroads YoUr Guide"
+        },
+        {
+            "id": 64,
+            "class": "Text",
+            "height": 8,
+            "width": 131,
+            "position": {
+                "column_min": 7,
+                "row_min": 388,
+                "column_max": 138,
+                "row_max": 396
+            },
+            "text_content": "Read Online and Download Ebok Basic Illustrated Wintcr  Hiking"
+        },
+        {
+            "id": 65,
+            "class": "Text",
+            "height": 4,
+            "width": 9,
+            "position": {
+                "column_min": 6,
+                "row_min": 397,
+                "column_max": 15,
+                "row_max": 401
+            },
+            "text_content": "٥٨٥"
+        },
+        {
+            "id": 66,
+            "class": "Text",
+            "height": 7,
+            "width": 118,
+            "position": {
+                "column_min": 14,
+                "row_min": 396,
+                "column_max": 132,
+                "row_max": 403
+            },
+            "text_content": "Camping |Basic Illustrated Seriesl PDF file from OUF online"
+        },
+        {
+            "id": 67,
+            "class": "Text",
+            "height": 7,
+            "width": 115,
+            "position": {
+                "column_min": 282,
+                "row_min": 393,
+                "column_max": 397,
+                "row_max": 400
+            },
+            "text_content": "to Scenic Side Trips & Aoventures from the Mother Road"
+        },
+        {
+            "id": 68,
+            "class": "Text",
+            "height": 6,
+            "width": 99,
+            "position": {
+                "column_min": 282,
+                "row_min": 401,
+                "column_max": 381,
+                "row_max": 407
+            },
+            "text_content": "IBackroads ٥f .٠) PDF file from OUF online librar V"
+        },
+        {
+            "id": 69,
+            "class": "Text",
+            "height": 6,
+            "width": 14,
+            "position": {
+                "column_min": 6,
+                "row_min": 404,
+                "column_max": 20,
+                "row_max": 410
+            },
+            "text_content": "librar ٧"
+        },
+        {
+            "id": 70,
+            "class": "Text",
+            "height": 9,
+            "width": 131,
+            "position": {
+                "column_min": 6,
+                "row_min": 470,
+                "column_max": 137,
+                "row_max": 479
+            },
+            "text_content": "Scuba Divers Travel Companion Falcon PDF"
+        },
+        {
+            "id": 71,
+            "class": "Text",
+            "height": 7,
+            "width": 35,
+            "position": {
+                "column_min": 6,
+                "row_min": 481,
+                "column_max": 41,
+                "row_max": 488
+            },
+            "text_content": "(7b437<58"
+        },
+        {
+            "id": 72,
+            "class": "Text",
+            "height": 11,
+            "width": 105,
+            "position": {
+                "column_min": 143,
+                "row_min": 477,
+                "column_max": 248,
+                "row_max": 488
+            },
+            "text_content": "Courting Diamond Sow Forbidden"
+        },
+        {
+            "id": 73,
+            "class": "Text",
+            "height": 11,
+            "width": 121,
+            "position": {
+                "column_min": 281,
+                "row_min": 476,
+                "column_max": 402,
+                "row_max": 487
+            },
+            "text_content": "Stranger Harlan Coben PDF 479d461ao"
+        },
+        {
+            "id": 74,
+            "class": "Text",
+            "height": 8,
+            "width": 83,
+            "position": {
+                "column_min": 144,
+                "row_min": 489,
+                "column_max": 227,
+                "row_max": 497
+            },
+            "text_content": "Adventure PDF D543bc295"
+        },
+        {
+            "id": 75,
+            "class": "Text",
+            "height": 5,
+            "width": 39,
+            "position": {
+                "column_min": 282,
+                "row_min": 489,
+                "column_max": 321,
+                "row_max": 494
+            },
+            "text_content": "٧y ٢05٤ J٧٨٤ 19، 2022"
+        },
+        {
+            "id": 76,
+            "class": "Text",
+            "height": 5,
+            "width": 39,
+            "position": {
+                "column_min": 6,
+                "row_min": 492,
+                "column_max": 45,
+                "row_max": 497
+            },
+            "text_content": "by rose J٧/٤ 2٥, 2022"
+        },
+        {
+            "id": 77,
+            "class": "Text",
+            "height": 7,
+            "width": 131,
+            "position": {
+                "column_min": 283,
+                "row_min": 497,
+                "column_max": 414,
+                "row_max": 504
+            },
+            "text_content": "Read Online and Download Ebook The Stranger PDF file from OUI"
+        },
+        {
+            "id": 78,
+            "class": "Text",
+            "height": 5,
+            "width": 132,
+            "position": {
+                "column_min": 7,
+                "row_min": 501,
+                "column_max": 139,
+                "row_max": 506
+            },
+            "text_content": "Rcad Online and Download Ebook Scuba Diver 5 Travel Compani٥n"
+        },
+        {
+            "id": 79,
+            "class": "Text",
+            "height": 5,
+            "width": 39,
+            "position": {
+                "column_min": 144,
+                "row_min": 500,
+                "column_max": 183,
+                "row_max": 505
+            },
+            "text_content": "٢٥5٤ ؛٧ J٧٨٤ 19, 2022"
+        },
+        {
+            "id": 80,
+            "class": "Text",
+            "height": 7,
+            "width": 27,
+            "position": {
+                "column_min": 283,
+                "row_min": 504,
+                "column_max": 310,
+                "row_max": 511
+            },
+            "text_content": "online librarV"
+        },
+        {
+            "id": 81,
+            "class": "Text",
+            "height": 6,
+            "width": 93,
+            "position": {
+                "column_min": 6,
+                "row_min": 508,
+                "column_max": 99,
+                "row_max": 514
+            },
+            "text_content": "fFalcon Guidel PDF file trom OUr online library"
+        },
+        {
+            "id": 82,
+            "class": "Text",
+            "height": 6,
+            "width": 54,
+            "position": {
+                "column_min": 144,
+                "row_min": 523,
+                "column_max": 198,
+                "row_max": 529
+            },
+            "text_content": "file Irom OUr online librar٧"
+        },
+        {
+            "id": 83,
+            "class": "Text",
+            "height": 11,
+            "width": 107,
+            "position": {
+                "column_min": 5,
+                "row_min": 596,
+                "column_max": 112,
+                "row_max": 607
+            },
+            "text_content": "True History Kelly Gang Novel PDF"
+        },
+        {
+            "id": 84,
+            "class": "Text",
+            "height": 9,
+            "width": 110,
+            "position": {
+                "column_min": 144,
+                "row_min": 598,
+                "column_max": 254,
+                "row_max": 607
+            },
+            "text_content": "High Crimes Fate Everest Greed PDF"
+        },
+        {
+            "id": 85,
+            "class": "Text",
+            "height": 10,
+            "width": 117,
+            "position": {
+                "column_min": 282,
+                "row_min": 602,
+                "column_max": 399,
+                "row_max": 612
+            },
+            "text_content": "Midnights Children Everymans Library"
+        },
+        {
+            "id": 86,
+            "class": "Text",
+            "height": 8,
+            "width": 35,
+            "position": {
+                "column_min": 6,
+                "row_min": 607,
+                "column_max": 41,
+                "row_max": 615
+            },
+            "text_content": "A03abf045"
+        },
+        {
+            "id": 87,
+            "class": "Text",
+            "height": 8,
+            "width": 35,
+            "position": {
+                "column_min": 144,
+                "row_min": 608,
+                "column_max": 179,
+                "row_max": 616
+            },
+            "text_content": "[107608f0"
+        },
+        {
+            "id": 88,
+            "class": "Text",
+            "height": 8,
+            "width": 75,
+            "position": {
+                "column_min": 282,
+                "row_min": 613,
+                "column_max": 357,
+                "row_max": 621
+            },
+            "text_content": "Rushdie PDF 9J01 Zf660"
+        },
+        {
+            "id": 89,
+            "class": "Text",
+            "height": 4,
+            "width": 39,
+            "position": {
+                "column_min": 6,
+                "row_min": 619,
+                "column_max": 45,
+                "row_max": 623
+            },
+            "text_content": "٢٥٤ ؛٥ J٤//٧ 19, 2022"
+        },
+        {
+            "id": 90,
+            "class": "Text",
+            "height": 5,
+            "width": 39,
+            "position": {
+                "column_min": 144,
+                "row_min": 620,
+                "column_max": 183,
+                "row_max": 625
+            },
+            "text_content": "٥y ٢٥5٤ J٧/1٤ 19, 2022"
+        },
+        {
+            "id": 91,
+            "class": "Text",
+            "height": 5,
+            "width": 39,
+            "position": {
+                "column_min": 282,
+                "row_min": 625,
+                "column_max": 321,
+                "row_max": 630
+            },
+            "text_content": "by rose J٤|٧ 18, 2022"
+        },
+        {
+            "id": 92,
+            "class": "Text",
+            "height": 8,
+            "width": 132,
+            "position": {
+                "column_min": 6,
+                "row_min": 627,
+                "column_max": 138,
+                "row_max": 635
+            },
+            "text_content": "Read Online and Download Ebook True History of the Kelly Gang"
+        },
+        {
+            "id": 93,
+            "class": "Text",
+            "height": 8,
+            "width": 119,
+            "position": {
+                "column_min": 144,
+                "row_min": 628,
+                "column_max": 263,
+                "row_max": 636
+            },
+            "text_content": "Read Online and Download Ebook High Crimes: The Fate of"
+        },
+        {
+            "id": 94,
+            "class": "Text",
+            "height": 8,
+            "width": 77,
+            "position": {
+                "column_min": 10,
+                "row_min": 634,
+                "column_max": 87,
+                "row_max": 642
+            },
+            "text_content": "Novel PDF file from DUr online library"
+        },
+        {
+            "id": 95,
+            "class": "Text",
+            "height": 6,
+            "width": 27,
+            "position": {
+                "column_min": 145,
+                "row_min": 636,
+                "column_max": 172,
+                "row_max": 642
+            },
+            "text_content": "EvcrcSt i٨ a٨"
+        },
+        {
+            "id": 96,
+            "class": "Text",
+            "height": 7,
+            "width": 92,
+            "position": {
+                "column_min": 171,
+                "row_min": 636,
+                "column_max": 263,
+                "row_max": 643
+            },
+            "text_content": "Age of Greed PDF file from Dur online library"
+        },
+        {
+            "id": 97,
+            "class": "Text",
+            "height": 8,
+            "width": 134,
+            "position": {
+                "column_min": 283,
+                "row_min": 633,
+                "column_max": 417,
+                "row_max": 641
+            },
+            "text_content": "Read Online and Download Ebook Midnights Children Everyman 5"
+        },
+        {
+            "id": 98,
+            "class": "Text",
+            "height": 8,
+            "width": 80,
+            "position": {
+                "column_min": 283,
+                "row_min": 640,
+                "column_max": 363,
+                "row_max": 648
+            },
+            "text_content": "Libraryl PDF file from OUr online library"
+        },
+        {
+            "id": 99,
+            "class": "Text",
+            "height": 12,
+            "width": 130,
+            "position": {
+                "column_min": 144,
+                "row_min": 707,
+                "column_max": 274,
+                "row_max": 719
+            },
+            "text_content": "Love Chance Drowning Torre DeRoche PDF"
+        },
+        {
+            "id": 100,
+            "class": "Text",
+            "height": 11,
+            "width": 112,
+            "position": {
+                "column_min": 5,
+                "row_min": 715,
+                "column_max": 117,
+                "row_max": 726
+            },
+            "text_content": "Day Crayons Quit Drew Daywalt PDF"
+        },
+        {
+            "id": 101,
+            "class": "Text",
+            "height": 8,
+            "width": 36,
+            "position": {
+                "column_min": 144,
+                "row_min": 720,
+                "column_max": 180,
+                "row_max": 728
+            },
+            "text_content": "778572ab9"
+        },
+        {
+            "id": 102,
+            "class": "Text",
+            "height": 9,
+            "width": 124,
+            "position": {
+                "column_min": 282,
+                "row_min": 720,
+                "column_max": 406,
+                "row_max": 729
+            },
+            "text_content": "Sailing Alone Around Joshua Slocum PDF"
+        },
+        {
+            "id": 103,
+            "class": "Text",
+            "height": 8,
+            "width": 35,
+            "position": {
+                "column_min": 6,
+                "row_min": 726,
+                "column_max": 41,
+                "row_max": 734
+            },
+            "text_content": "Eceeb3e93"
+        },
+        {
+            "id": 104,
+            "class": "Text",
+            "height": 5,
+            "width": 39,
+            "position": {
+                "column_min": 144,
+                "row_min": 732,
+                "column_max": 183,
+                "row_max": 737
+            },
+            "text_content": "٢٥5٤ ؛٥ J٧٨1٤ 17, 2022"
+        },
+        {
+            "id": 105,
+            "class": "Text",
+            "height": 8,
+            "width": 36,
+            "position": {
+                "column_min": 282,
+                "row_min": 731,
+                "column_max": 318,
+                "row_max": 739
+            },
+            "text_content": "5ba04e3b4"
+        },
+        {
+            "id": 106,
+            "class": "Text",
+            "height": 5,
+            "width": 39,
+            "position": {
+                "column_min": 6,
+                "row_min": 738,
+                "column_max": 45,
+                "row_max": 743
+            },
+            "text_content": "by IDSE J٧01& 17, 2022"
+        },
+        {
+            "id": 107,
+            "class": "Text",
+            "height": 6,
+            "width": 113,
+            "position": {
+                "column_min": 145,
+                "row_min": 740,
+                "column_max": 258,
+                "row_max": 746
+            },
+            "text_content": "Read Online and Download Ebook Love with Chance 0f"
+        },
+        {
+            "id": 108,
+            "class": "Text",
+            "height": 4,
+            "width": 39,
+            "position": {
+                "column_min": 282,
+                "row_min": 743,
+                "column_max": 321,
+                "row_max": 747
+            },
+            "text_content": "٢05٤ ؛٥ J٧/1& 15, 2022"
+        },
+        {
+            "id": 109,
+            "class": "Text",
+            "height": 6,
+            "width": 130,
+            "position": {
+                "column_min": 7,
+                "row_min": 747,
+                "column_max": 137,
+                "row_max": 753
+            },
+            "text_content": "Rcad Online and Download Ebook The Dav the Cravons Quit PDF"
+        },
+        {
+            "id": 110,
+            "class": "Text",
+            "height": 8,
+            "width": 85,
+            "position": {
+                "column_min": 144,
+                "row_min": 746,
+                "column_max": 229,
+                "row_max": 754
+            },
+            "text_content": "Drowning PDF file from our online library"
+        },
+        {
+            "id": 111,
+            "class": "Text",
+            "height": 7,
+            "width": 133,
+            "position": {
+                "column_min": 283,
+                "row_min": 751,
+                "column_max": 416,
+                "row_max": 758
+            },
+            "text_content": "Read Online and Download Ebook Sailing Alone Around the World"
+        },
+        {
+            "id": 112,
+            "class": "Text",
+            "height": 6,
+            "width": 54,
+            "position": {
+                "column_min": 6,
+                "row_min": 754,
+                "column_max": 60,
+                "row_max": 760
+            },
+            "text_content": "ti٥٧ ٦٣٥٨ ١٥r ٥٨٨i٨٥ |ibra٧ ٢"
+        },
+        {
+            "id": 113,
+            "class": "Text",
+            "height": 6,
+            "width": 63,
+            "position": {
+                "column_min": 283,
+                "row_min": 758,
+                "column_max": 346,
+                "row_max": 764
+            },
+            "text_content": "PDF tilc IroI OUF o٨li٨e |I٥r 3rV"
+        },
+        {
+            "id": 114,
+            "class": "Text",
+            "height": 5,
+            "width": 11,
+            "position": {
+                "column_min": 233,
+                "row_min": 776,
+                "column_max": 244,
+                "row_max": 781
+            },
+            "text_content": "Next"
+        },
+        {
+            "id": 115,
+            "class": "Text",
+            "height": 8,
+            "width": 66,
+            "position": {
+                "column_min": 249,
+                "row_min": 789,
+                "column_max": 315,
+                "row_max": 797
+            },
+            "text_content": "Copyright 0 2022 Oursen P05e"
+        },
+        {
+            "id": 116,
+            "class": "Text",
+            "height": 7,
+            "width": 16,
+            "position": {
+                "column_min": 157,
+                "row_min": 260,
+                "column_max": 173,
+                "row_max": 267
+            },
+            "text_content": "library"
+        }
+    ],
+    "img_shape": [
+        800,
+        564,
+        3
+    ]
+}

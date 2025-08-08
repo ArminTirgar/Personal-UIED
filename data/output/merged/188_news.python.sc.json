@@ -1,0 +1,216 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 39,
+            "width": 146,
+            "position": {
+                "column_min": 641,
+                "row_min": 399,
+                "column_max": 787,
+                "row_max": 438
+            }
+        },
+        {
+            "id": 1,
+            "class": "Text",
+            "height": 8,
+            "width": 163,
+            "position": {
+                "column_min": 79,
+                "row_min": 20,
+                "column_max": 242,
+                "row_max": 28
+            },
+            "text_content": "Python might get 5 times faster in the next 4 years [bas codes"
+        },
+        {
+            "id": 2,
+            "class": "Text",
+            "height": 5,
+            "width": 24,
+            "position": {
+                "column_min": 62,
+                "row_min": 65,
+                "column_max": 86,
+                "row_max": 70
+            },
+            "text_content": "Pyth ٥٨i٧٧٤ ٤"
+        },
+        {
+            "id": 3,
+            "class": "Text",
+            "height": 4,
+            "width": 23,
+            "position": {
+                "column_min": 100,
+                "row_min": 66,
+                "column_max": 123,
+                "row_max": 70
+            },
+            "text_content": "٨٢ ٧ ٨ ٢ ٥ ٠"
+        },
+        {
+            "id": 4,
+            "class": "Text",
+            "height": 5,
+            "width": 39,
+            "position": {
+                "column_min": 128,
+                "row_min": 65,
+                "column_max": 167,
+                "row_max": 70
+            },
+            "text_content": "di5c٧55 ٧٤٢t٨i٨g"
+        },
+        {
+            "id": 5,
+            "class": "Text",
+            "height": 3,
+            "width": 11,
+            "position": {
+                "column_min": 170,
+                "row_min": 66,
+                "column_max": 181,
+                "row_max": 69
+            },
+            "text_content": "٢ ٢ ٢٥"
+        },
+        {
+            "id": 6,
+            "class": "Text",
+            "height": 4,
+            "width": 34,
+            "position": {
+                "column_min": 218,
+                "row_min": 66,
+                "column_max": 252,
+                "row_max": 70
+            },
+            "text_content": "٥ ٨  ٨ ٨ ٧  ٨ ٤3 ٤ ٥"
+        },
+        {
+            "id": 7,
+            "class": "Text",
+            "height": 4,
+            "width": 21,
+            "position": {
+                "column_min": 265,
+                "row_min": 66,
+                "column_max": 286,
+                "row_max": 70
+            },
+            "text_content": "٧٨١٢ ٤٥٢٨٨"
+        },
+        {
+            "id": 8,
+            "class": "Text",
+            "height": 5,
+            "width": 19,
+            "position": {
+                "column_min": 299,
+                "row_min": 65,
+                "column_max": 318,
+                "row_max": 70
+            },
+            "text_content": "afiliat٤d"
+        },
+        {
+            "id": 9,
+            "class": "Text",
+            "height": 5,
+            "width": 14,
+            "position": {
+                "column_min": 336,
+                "row_min": 65,
+                "column_max": 350,
+                "row_max": 70
+            },
+            "text_content": "Python"
+        },
+        {
+            "id": 10,
+            "class": "Text",
+            "height": 4,
+            "width": 43,
+            "position": {
+                "column_min": 351,
+                "row_min": 65,
+                "column_max": 394,
+                "row_max": 69
+            },
+            "text_content": "٢ ٤٢i٥ ٧٢٥ ٠٤٦ ٤٢٤؛ ٥٦؟"
+        },
+        {
+            "id": 11,
+            "class": "Text",
+            "height": 4,
+            "width": 25,
+            "position": {
+                "column_min": 62,
+                "row_min": 70,
+                "column_max": 87,
+                "row_max": 74
+            },
+            "text_content": "٤ ٥ ٥ ،٤؟٧٢ ٥ 5"
+        },
+        {
+            "id": 12,
+            "class": "Text",
+            "height": 5,
+            "width": 22,
+            "position": {
+                "column_min": 92,
+                "row_min": 70,
+                "column_max": 114,
+                "row_max": 75
+            },
+            "text_content": "٥ ٥٨t٧g"
+        },
+        {
+            "id": 13,
+            "class": "Text",
+            "height": 4,
+            "width": 13,
+            "position": {
+                "column_min": 117,
+                "row_min": 70,
+                "column_max": 130,
+                "row_max": 74
+            },
+            "text_content": "٤٥٥ "
+        },
+        {
+            "id": 14,
+            "class": "Text",
+            "height": 4,
+            "width": 12,
+            "position": {
+                "column_min": 143,
+                "row_min": 70,
+                "column_max": 155,
+                "row_max": 74
+            },
+            "text_content": "٢٧tI٤"
+        },
+        {
+            "id": 15,
+            "class": "Text",
+            "height": 5,
+            "width": 25,
+            "position": {
+                "column_min": 190,
+                "row_min": 65,
+                "column_max": 215,
+                "row_max": 70
+            },
+            "text_content": "٥ ٥ ٥٨ ٤ ٥٢٥ 9"
+        }
+    ],
+    "img_shape": [
+        450,
+        800,
+        3
+    ]
+}

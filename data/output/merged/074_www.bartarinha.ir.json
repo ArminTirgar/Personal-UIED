@@ -1,0 +1,2931 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 81,
+            "width": 20,
+            "position": {
+                "column_min": 10,
+                "row_min": 21,
+                "column_max": 30,
+                "row_max": 102
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 318,
+            "width": 20,
+            "position": {
+                "column_min": 141,
+                "row_min": 21,
+                "column_max": 161,
+                "row_max": 339
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 5,
+            "width": 25,
+            "position": {
+                "column_min": 86,
+                "row_min": 152,
+                "column_max": 111,
+                "row_max": 157
+            }
+        },
+        {
+            "id": 3,
+            "class": "Block",
+            "height": 201,
+            "width": 65,
+            "position": {
+                "column_min": 73,
+                "row_min": 364,
+                "column_max": 138,
+                "row_max": 565
+            },
+            "children": [
+                7,
+                8,
+                9
+            ]
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 4,
+            "width": 22,
+            "position": {
+                "column_min": 36,
+                "row_min": 601,
+                "column_max": 58,
+                "row_max": 605
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 30,
+            "width": 14,
+            "position": {
+                "column_min": 44,
+                "row_min": 693,
+                "column_max": 58,
+                "row_max": 723
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 5,
+            "width": 22,
+            "position": {
+                "column_min": 14,
+                "row_min": 793,
+                "column_max": 36,
+                "row_max": 798
+            }
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 65,
+            "width": 63,
+            "position": {
+                "column_min": 74,
+                "row_min": 364,
+                "column_max": 137,
+                "row_max": 429
+            },
+            "parent": 3
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 64,
+            "width": 63,
+            "position": {
+                "column_min": 74,
+                "row_min": 432,
+                "column_max": 137,
+                "row_max": 496
+            },
+            "parent": 3
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 65,
+            "width": 63,
+            "position": {
+                "column_min": 74,
+                "row_min": 499,
+                "column_max": 137,
+                "row_max": 564
+            },
+            "parent": 3
+        },
+        {
+            "id": 10,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 36,
+                "row_min": 25,
+                "column_max": 46,
+                "row_max": 28
+            },
+            "text_content": "سممکک"
+        },
+        {
+            "id": 11,
+            "class": "Text",
+            "height": 5,
+            "width": 40,
+            "position": {
+                "column_min": 46,
+                "row_min": 25,
+                "column_max": 86,
+                "row_max": 30
+            },
+            "text_content": "خدمات / تعمیرات کارانتى"
+        },
+        {
+            "id": 12,
+            "class": "Text",
+            "height": 4,
+            "width": 19,
+            "position": {
+                "column_min": 91,
+                "row_min": 27,
+                "column_max": 110,
+                "row_max": 31
+            },
+            "text_content": "٥٢١٠٢٢٩٠٩٢١٦"
+        },
+        {
+            "id": 13,
+            "class": "Text",
+            "height": 4,
+            "width": 17,
+            "position": {
+                "column_min": 111,
+                "row_min": 25,
+                "column_max": 128,
+                "row_max": 29
+            },
+            "text_content": "سمعد برتر"
+        },
+        {
+            "id": 14,
+            "class": "Text",
+            "height": 2,
+            "width": 12,
+            "position": {
+                "column_min": 116,
+                "row_min": 30,
+                "column_max": 128,
+                "row_max": 32
+            },
+            "text_content": "طلاعان بیشن"
+        },
+        {
+            "id": 15,
+            "class": "Text",
+            "height": 9,
+            "width": 49,
+            "position": {
+                "column_min": 39,
+                "row_min": 38,
+                "column_max": 88,
+                "row_max": 47
+            },
+            "text_content": "هه % تخفیف ویژه"
+        },
+        {
+            "id": 16,
+            "class": "Text",
+            "height": 6,
+            "width": 13,
+            "position": {
+                "column_min": 91,
+                "row_min": 40,
+                "column_max": 104,
+                "row_max": 46
+            },
+            "text_content": "1443"
+        },
+        {
+            "id": 17,
+            "class": "Text",
+            "height": 14,
+            "width": 72,
+            "position": {
+                "column_min": 43,
+                "row_min": 50,
+                "column_max": 115,
+                "row_max": 64
+            },
+            "text_content": "٤٧٠٤-٠٢١ اطلاعات بیشتر م   با سابقه مجهز منظ ٢o% تخفیف سفارش آنلاین"
+        },
+        {
+            "id": 18,
+            "class": "Text",
+            "height": 2,
+            "width": 11,
+            "position": {
+                "column_min": 38,
+                "row_min": 70,
+                "column_max": 49,
+                "row_max": 72
+            },
+            "text_content": "ائيل خواهد رسید"
+        },
+        {
+            "id": 19,
+            "class": "Text",
+            "height": 2,
+            "width": 15,
+            "position": {
+                "column_min": 53,
+                "row_min": 70,
+                "column_max": 68,
+                "row_max": 72
+            },
+            "text_content": "محسن رضايى: روز انتقاد"
+        },
+        {
+            "id": 20,
+            "class": "Text",
+            "height": 2,
+            "width": 13,
+            "position": {
+                "column_min": 51,
+                "row_min": 74,
+                "column_max": 64,
+                "row_max": 76
+            },
+            "text_content": "بالاخره بازيكن خريد"
+        },
+        {
+            "id": 21,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 42,
+                "row_min": 78,
+                "column_max": 49,
+                "row_max": 80
+            },
+            "text_content": " تحريم كرد"
+        },
+        {
+            "id": 22,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 63,
+                "row_min": 77,
+                "column_max": 69,
+                "row_max": 80
+            },
+            "text_content": "آمریکاء پر"
+        },
+        {
+            "id": 23,
+            "class": "Text",
+            "height": 3,
+            "width": 31,
+            "position": {
+                "column_min": 38,
+                "row_min": 82,
+                "column_max": 69,
+                "row_max": 85
+            },
+            "text_content": "اسرائیل زمان ورود بازرسان آژائس به ايران را اعلام"
+        },
+        {
+            "id": 24,
+            "class": "Text",
+            "height": 2,
+            "width": 5,
+            "position": {
+                "column_min": 63,
+                "row_min": 88,
+                "column_max": 68,
+                "row_max": 90
+            },
+            "text_content": "در ترکیه"
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 61,
+                "row_min": 98,
+                "column_max": 68,
+                "row_max": 100
+            },
+            "text_content": "قاب خاص"
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 40,
+                "row_min": 102,
+                "column_max": 48,
+                "row_max": 104
+            },
+            "text_content": "وهاى دو نوبته"
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 3,
+            "width": 16,
+            "position": {
+                "column_min": 82,
+                "row_min": 102,
+                "column_max": 98,
+                "row_max": 105
+            },
+            "text_content": "اعصاب فعال شدإ"
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 3,
+            "width": 28,
+            "position": {
+                "column_min": 100,
+                "row_min": 102,
+                "column_max": 128,
+                "row_max": 105
+            },
+            "text_content": "سافران ' پشن ویژه تپسی برای"
+        },
+        {
+            "id": 29,
+            "class": "Text",
+            "height": 3,
+            "width": 25,
+            "position": {
+                "column_min": 40,
+                "row_min": 115,
+                "column_max": 65,
+                "row_max": 118
+            },
+            "text_content": "دوشنبه ها ٨ شب درفیلم نت"
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 5,
+            "width": 10,
+            "position": {
+                "column_min": 79,
+                "row_min": 122,
+                "column_max": 89,
+                "row_max": 127
+            },
+            "text_content": "٥4 ٥٨"
+        },
+        {
+            "id": 31,
+            "class": "Text",
+            "height": 7,
+            "width": 15,
+            "position": {
+                "column_min": 91,
+                "row_min": 131,
+                "column_max": 106,
+                "row_max": 138
+            },
+            "text_content": "٢bR"
+        },
+        {
+            "id": 32,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 107,
+                "row_min": 133,
+                "column_max": 122,
+                "row_max": 136
+            },
+            "text_content": "بازی کن وبرندهشو "
+        },
+        {
+            "id": 33,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 75,
+                "row_min": 142,
+                "column_max": 85,
+                "row_max": 144
+            },
+            "text_content": "مطالب بيشقر <"
+        },
+        {
+            "id": 34,
+            "class": "Text",
+            "height": 3,
+            "width": 5,
+            "position": {
+                "column_min": 132,
+                "row_min": 142,
+                "column_max": 137,
+                "row_max": 145
+            },
+            "text_content": "[ سبک"
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 3,
+            "width": 12,
+            "position": {
+                "column_min": 111,
+                "row_min": 147,
+                "column_max": 123,
+                "row_max": 150
+            },
+            "text_content": "مسافران بیاعصاب ;"
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 3,
+            "width": 11,
+            "position": {
+                "column_min": 126,
+                "row_min": 147,
+                "column_max": 137,
+                "row_max": 150
+            },
+            "text_content": "آپشن ویژه تپسی ?"
+        },
+        {
+            "id": 37,
+            "class": "Text",
+            "height": 10,
+            "width": 26,
+            "position": {
+                "column_min": 40,
+                "row_min": 146,
+                "column_max": 66,
+                "row_max": 156
+            },
+            "text_content": "اذیلا افته"
+        },
+        {
+            "id": 38,
+            "class": "Text",
+            "height": 3,
+            "width": 38,
+            "position": {
+                "column_min": 98,
+                "row_min": 165,
+                "column_max": 136,
+                "row_max": 168
+            },
+            "text_content": "پدرو پاسكال 9 ونسا كربى; صميميتى كه نامتعارف جلوه مىكند"
+        },
+        {
+            "id": 39,
+            "class": "Text",
+            "height": 3,
+            "width": 32,
+            "position": {
+                "column_min": 103,
+                "row_min": 169,
+                "column_max": 135,
+                "row_max": 172
+            },
+            "text_content": "زنگ خطر تعیین جنسیت قبل ازبارداری به صدا درآمد"
+        },
+        {
+            "id": 40,
+            "class": "Text",
+            "height": 3,
+            "width": 14,
+            "position": {
+                "column_min": 102,
+                "row_min": 172,
+                "column_max": 116,
+                "row_max": 175
+            },
+            "text_content": "حال مردم ایران را گرفت"
+        },
+        {
+            "id": 41,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 120,
+                "row_min": 172,
+                "column_max": 135,
+                "row_max": 175
+            },
+            "text_content": "بک اسکرب شات دراين ٧"
+        },
+        {
+            "id": 42,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 106,
+                "row_min": 176,
+                "column_max": 113,
+                "row_max": 178
+            },
+            "text_content": "خط و خش !"
+        },
+        {
+            "id": 43,
+            "class": "Text",
+            "height": 3,
+            "width": 22,
+            "position": {
+                "column_min": 113,
+                "row_min": 176,
+                "column_max": 135,
+                "row_max": 179
+            },
+            "text_content": "فرهاد ومائده: سى سال رابطهء بدون ."
+        },
+        {
+            "id": 44,
+            "class": "Text",
+            "height": 4,
+            "width": 33,
+            "position": {
+                "column_min": 102,
+                "row_min": 179,
+                "column_max": 135,
+                "row_max": 183
+            },
+            "text_content": "قطعى طولانىمدت آب درتهران; تابستانِ خيلى سخت !"
+        },
+        {
+            "id": 45,
+            "class": "Text",
+            "height": 2,
+            "width": 20,
+            "position": {
+                "column_min": 115,
+                "row_min": 184,
+                "column_max": 135,
+                "row_max": 186
+            },
+            "text_content": "جربه خريد لباس ١ز شابينوا وقتى"
+        },
+        {
+            "id": 46,
+            "class": "Text",
+            "height": 8,
+            "width": 11,
+            "position": {
+                "column_min": 53,
+                "row_min": 183,
+                "column_max": 64,
+                "row_max": 191
+            },
+            "text_content": "کلینیک آئیل کلیک کفید <"
+        },
+        {
+            "id": 47,
+            "class": "Text",
+            "height": 3,
+            "width": 17,
+            "position": {
+                "column_min": 103,
+                "row_min": 187,
+                "column_max": 120,
+                "row_max": 190
+            },
+            "text_content": "كثيف دريك منطقه آز تهران"
+        },
+        {
+            "id": 48,
+            "class": "Text",
+            "height": 3,
+            "width": 12,
+            "position": {
+                "column_min": 124,
+                "row_min": 187,
+                "column_max": 136,
+                "row_max": 190
+            },
+            "text_content": "بادشاهی سلاطبن"
+        },
+        {
+            "id": 49,
+            "class": "Text",
+            "height": 3,
+            "width": 28,
+            "position": {
+                "column_min": 107,
+                "row_min": 191,
+                "column_max": 135,
+                "row_max": 194
+            },
+            "text_content": "زمزم های پنهان مردم درباره تعطیلی چهارشنبه"
+        },
+        {
+            "id": 50,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 63,
+                "row_min": 195,
+                "column_max": 71,
+                "row_max": 198
+            },
+            "text_content": "٥ پیشخوار"
+        },
+        {
+            "id": 51,
+            "class": "Text",
+            "height": 2,
+            "width": 5,
+            "position": {
+                "column_min": 109,
+                "row_min": 195,
+                "column_max": 114,
+                "row_max": 197
+            },
+            "text_content": "کنسرت"
+        },
+        {
+            "id": 52,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 126,
+                "row_min": 195,
+                "column_max": 135,
+                "row_max": 197
+            },
+            "text_content": "جذئیات جهانی"
+        },
+        {
+            "id": 53,
+            "class": "Text",
+            "height": 2,
+            "width": 23,
+            "position": {
+                "column_min": 112,
+                "row_min": 199,
+                "column_max": 135,
+                "row_max": 201
+            },
+            "text_content": "شهركهاى صنعتى اطراف تهران متروكه"
+        },
+        {
+            "id": 54,
+            "class": "Text",
+            "height": 10,
+            "width": 22,
+            "position": {
+                "column_min": 38,
+                "row_min": 199,
+                "column_max": 60,
+                "row_max": 209
+            },
+            "text_content": "هژشبح تبعات بایان یَکَمَهُمانی برحاشیه"
+        },
+        {
+            "id": 55,
+            "class": "Text",
+            "height": 3,
+            "width": 29,
+            "position": {
+                "column_min": 106,
+                "row_min": 202,
+                "column_max": 135,
+                "row_max": 205
+            },
+            "text_content": "كفكير درميان | صديقى درنماز جمعه! ياى كت"
+        },
+        {
+            "id": 56,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 75,
+                "row_min": 219,
+                "column_max": 84,
+                "row_max": 221
+            },
+            "text_content": "طالب بلشق <"
+        },
+        {
+            "id": 57,
+            "class": "Text",
+            "height": 2,
+            "width": 12,
+            "position": {
+                "column_min": 59,
+                "row_min": 225,
+                "column_max": 71,
+                "row_max": 227
+            },
+            "text_content": "عناوین - رورنامه - های"
+        },
+        {
+            "id": 58,
+            "class": "Text",
+            "height": 2,
+            "width": 11,
+            "position": {
+                "column_min": 105,
+                "row_min": 225,
+                "column_max": 116,
+                "row_max": 227
+            },
+            "text_content": "ضیاء دقيقا چه خبرا"
+        },
+        {
+            "id": 59,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 124,
+                "row_min": 225,
+                "column_max": 131,
+                "row_max": 227
+            },
+            "text_content": "شق ابدی "
+        },
+        {
+            "id": 60,
+            "class": "Text",
+            "height": 3,
+            "width": 32,
+            "position": {
+                "column_min": 78,
+                "row_min": 229,
+                "column_max": 110,
+                "row_max": 232
+            },
+            "text_content": "ائتشار تصويری ازرضا رشیدپور درکنار برخی شرکت کنندگان",
+            "children": [
+                61
+            ]
+        },
+        {
+            "id": 61,
+            "class": "Text",
+            "height": 2,
+            "width": 20,
+            "position": {
+                "column_min": 89,
+                "row_min": 232,
+                "column_max": 109,
+                "row_max": 234
+            },
+            "text_content": "عشق آبدى \" برخى شايعات را درباره |",
+            "parent": 60
+        },
+        {
+            "id": 62,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 51,
+                "row_min": 239,
+                "column_max": 60,
+                "row_max": 241
+            },
+            "text_content": " قتل پدر توسط"
+        },
+        {
+            "id": 63,
+            "class": "Text",
+            "height": 2,
+            "width": 15,
+            "position": {
+                "column_min": 120,
+                "row_min": 243,
+                "column_max": 135,
+                "row_max": 245
+            },
+            "text_content": "يك محمدرضا ازاصفهان"
+        },
+        {
+            "id": 64,
+            "class": "Text",
+            "height": 2,
+            "width": 13,
+            "position": {
+                "column_min": 97,
+                "row_min": 247,
+                "column_max": 110,
+                "row_max": 249
+            },
+            "text_content": "به ٢٥ سال قبل فرستاد"
+        },
+        {
+            "id": 65,
+            "class": "Text",
+            "height": 2,
+            "width": 5,
+            "position": {
+                "column_min": 116,
+                "row_min": 247,
+                "column_max": 121,
+                "row_max": 249
+            },
+            "text_content": "شاه نقش"
+        },
+        {
+            "id": 66,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 125,
+                "row_min": 246,
+                "column_max": 135,
+                "row_max": 249
+            },
+            "text_content": "آقای پورشیرازی"
+        },
+        {
+            "id": 67,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 127,
+                "row_min": 251,
+                "column_max": 135,
+                "row_max": 253
+            },
+            "text_content": "خواب تازهای"
+        },
+        {
+            "id": 68,
+            "class": "Text",
+            "height": 3,
+            "width": 36,
+            "position": {
+                "column_min": 99,
+                "row_min": 254,
+                "column_max": 135,
+                "row_max": 257
+            },
+            "text_content": "شبى که پیكر دختر آقای شمس در سعادت آباد به خاک افتاد"
+        },
+        {
+            "id": 69,
+            "class": "Text",
+            "height": 3,
+            "width": 17,
+            "position": {
+                "column_min": 100,
+                "row_min": 257,
+                "column_max": 117,
+                "row_max": 260
+            },
+            "text_content": "ضعف بزرگ کار دستت داد "
+        },
+        {
+            "id": 70,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 126,
+                "row_min": 257,
+                "column_max": 135,
+                "row_max": 260
+            },
+            "text_content": "خداحافظ آقاى ,"
+        },
+        {
+            "id": 71,
+            "class": "Text",
+            "height": 2,
+            "width": 11,
+            "position": {
+                "column_min": 104,
+                "row_min": 262,
+                "column_max": 115,
+                "row_max": 264
+            },
+            "text_content": "صدر خبرهاست `"
+        },
+        {
+            "id": 72,
+            "class": "Text",
+            "height": 3,
+            "width": 19,
+            "position": {
+                "column_min": 116,
+                "row_min": 261,
+                "column_max": 135,
+                "row_max": 264
+            },
+            "text_content": "طى ساعات اخير علىاكبر ولايتى"
+        },
+        {
+            "id": 73,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 44,
+                "row_min": 263,
+                "column_max": 50,
+                "row_max": 265
+            },
+            "text_content": "_درِ مشهد"
+        },
+        {
+            "id": 74,
+            "class": "Text",
+            "height": 3,
+            "width": 11,
+            "position": {
+                "column_min": 102,
+                "row_min": 265,
+                "column_max": 113,
+                "row_max": 268
+            },
+            "text_content": "مال اين آقاست !"
+        },
+        {
+            "id": 75,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 128,
+                "row_min": 266,
+                "column_max": 135,
+                "row_max": 268
+            },
+            "text_content": "خبرسازترین"
+        },
+        {
+            "id": 76,
+            "class": "Text",
+            "height": 3,
+            "width": 34,
+            "position": {
+                "column_min": 101,
+                "row_min": 269,
+                "column_max": 135,
+                "row_max": 272
+            },
+            "text_content": "خانم عقيق جنگ عليه يك قهودخانه دررشت را علنى کرد"
+        },
+        {
+            "id": 77,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 39,
+                "row_min": 272,
+                "column_max": 48,
+                "row_max": 274
+            },
+            "text_content": "بربيننده ترين"
+        },
+        {
+            "id": 78,
+            "class": "Text",
+            "height": 3,
+            "width": 30,
+            "position": {
+                "column_min": 105,
+                "row_min": 272,
+                "column_max": 135,
+                "row_max": 275
+            },
+            "text_content": "لامين يامال يا وقتى جنبه پول زياد را اصلا ندارى!  "
+        },
+        {
+            "id": 79,
+            "class": "Text",
+            "height": 3,
+            "width": 23,
+            "position": {
+                "column_min": 112,
+                "row_min": 276,
+                "column_max": 135,
+                "row_max": 279
+            },
+            "text_content": "برقرارى آتشبس ششماهه ميان سحر"
+        },
+        {
+            "id": 80,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 103,
+                "row_min": 280,
+                "column_max": 110,
+                "row_max": 282
+            },
+            "text_content": "و ما باشىد"
+        },
+        {
+            "id": 81,
+            "class": "Text",
+            "height": 3,
+            "width": 12,
+            "position": {
+                "column_min": 123,
+                "row_min": 280,
+                "column_max": 135,
+                "row_max": 283
+            },
+            "text_content": "آقا محمدجواد وآقا ,"
+        },
+        {
+            "id": 82,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 50,
+                "row_min": 284,
+                "column_max": 58,
+                "row_max": 286
+            },
+            "text_content": "شعله ور خواهد"
+        },
+        {
+            "id": 83,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 75,
+                "row_min": 287,
+                "column_max": 85,
+                "row_max": 289
+            },
+            "text_content": "مطالب للشق <"
+        },
+        {
+            "id": 84,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 130,
+                "row_min": 287,
+                "column_max": 137,
+                "row_max": 290
+            },
+            "text_content": "٦ سلامت"
+        },
+        {
+            "id": 85,
+            "class": "Text",
+            "height": 3,
+            "width": 22,
+            "position": {
+                "column_min": 46,
+                "row_min": 291,
+                "column_max": 68,
+                "row_max": 294
+            },
+            "text_content": "محسن رضایی : روز انتقام از اسرائیل"
+        },
+        {
+            "id": 86,
+            "class": "Text",
+            "height": 3,
+            "width": 11,
+            "position": {
+                "column_min": 114,
+                "row_min": 292,
+                "column_max": 125,
+                "row_max": 295
+            },
+            "text_content": "كه كاهش وزن را )"
+        },
+        {
+            "id": 87,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 44,
+                "row_min": 296,
+                "column_max": 53,
+                "row_max": 298
+            },
+            "text_content": "در ژاپن زندکی"
+        },
+        {
+            "id": 88,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 61,
+                "row_min": 296,
+                "column_max": 68,
+                "row_max": 298
+            },
+            "text_content": "امزهترین ."
+        },
+        {
+            "id": 89,
+            "class": "Text",
+            "height": 7,
+            "width": 19,
+            "position": {
+                "column_min": 119,
+                "row_min": 295,
+                "column_max": 138,
+                "row_max": 302
+            },
+            "text_content": "خوراكی ضداشتها كه  ١٤ ٠ کاهش وزن را راحت ترمی کنند!"
+        },
+        {
+            "id": 90,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 59,
+                "row_min": 299,
+                "column_max": 69,
+                "row_max": 301
+            },
+            "text_content": "ارتباط گرماء شد"
+        },
+        {
+            "id": 91,
+            "class": "Text",
+            "height": 2,
+            "width": 11,
+            "position": {
+                "column_min": 42,
+                "row_min": 304,
+                "column_max": 53,
+                "row_max": 306
+            },
+            "text_content": "مناطق صادر شد"
+        },
+        {
+            "id": 92,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 109,
+                "row_min": 311,
+                "column_max": 117,
+                "row_max": 313
+            },
+            "text_content": "شروع نکنیدا ."
+        },
+        {
+            "id": 93,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 129,
+                "row_min": 311,
+                "column_max": 135,
+                "row_max": 313
+            },
+            "text_content": "صبح کود"
+        },
+        {
+            "id": 94,
+            "class": "Text",
+            "height": 2,
+            "width": 15,
+            "position": {
+                "column_min": 54,
+                "row_min": 315,
+                "column_max": 69,
+                "row_max": 317
+            },
+            "text_content": "قتل عجیب در تهران به"
+        },
+        {
+            "id": 95,
+            "class": "Text",
+            "height": 2,
+            "width": 12,
+            "position": {
+                "column_min": 101,
+                "row_min": 314,
+                "column_max": 113,
+                "row_max": 316
+            },
+            "text_content": "كاشت مودر تهران  "
+        },
+        {
+            "id": 96,
+            "class": "Text",
+            "height": 2,
+            "width": 17,
+            "position": {
+                "column_min": 120,
+                "row_min": 314,
+                "column_max": 137,
+                "row_max": 316
+            },
+            "text_content": "لیست ١٥ مورد از بهترين 5"
+        },
+        {
+            "id": 97,
+            "class": "Text",
+            "height": 2,
+            "width": 17,
+            "position": {
+                "column_min": 51,
+                "row_min": 319,
+                "column_max": 68,
+                "row_max": 321
+            },
+            "text_content": "عكس »مژگان « سريال بجه "
+        },
+        {
+            "id": 98,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 102,
+                "row_min": 318,
+                "column_max": 110,
+                "row_max": 320
+            },
+            "text_content": "صدا درآمد `"
+        },
+        {
+            "id": 99,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 129,
+                "row_min": 318,
+                "column_max": 136,
+                "row_max": 320
+            },
+            "text_content": "زنک خطرت"
+        },
+        {
+            "id": 100,
+            "class": "Text",
+            "height": 2,
+            "width": 24,
+            "position": {
+                "column_min": 103,
+                "row_min": 322,
+                "column_max": 127,
+                "row_max": 324
+            },
+            "text_content": "وشيدنىهايى كه بدنتان را خنك مىكنند"
+        },
+        {
+            "id": 101,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 129,
+                "row_min": 322,
+                "column_max": 135,
+                "row_max": 324
+            },
+            "text_content": "خوردنی ها ,"
+        },
+        {
+            "id": 102,
+            "class": "Text",
+            "height": 2,
+            "width": 12,
+            "position": {
+                "column_min": 53,
+                "row_min": 325,
+                "column_max": 65,
+                "row_max": 327
+            },
+            "text_content": "گرمای هوا در تهران"
+        },
+        {
+            "id": 103,
+            "class": "Text",
+            "height": 2,
+            "width": 14,
+            "position": {
+                "column_min": 92,
+                "row_min": 326,
+                "column_max": 106,
+                "row_max": 328
+            },
+            "text_content": "جراحى 9 بدون جراحى"
+        },
+        {
+            "id": 104,
+            "class": "Text",
+            "height": 2,
+            "width": 5,
+            "position": {
+                "column_min": 112,
+                "row_min": 326,
+                "column_max": 117,
+                "row_max": 328
+            },
+            "text_content": "وش های"
+        },
+        {
+            "id": 105,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 122,
+                "row_min": 325,
+                "column_max": 135,
+                "row_max": 328
+            },
+            "text_content": "علت وعلائم افتادكى"
+        },
+        {
+            "id": 106,
+            "class": "Text",
+            "height": 2,
+            "width": 5,
+            "position": {
+                "column_min": 51,
+                "row_min": 329,
+                "column_max": 56,
+                "row_max": 331
+            },
+            "text_content": "تعرف  ها ر"
+        },
+        {
+            "id": 107,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 61,
+                "row_min": 329,
+                "column_max": 69,
+                "row_max": 331
+            },
+            "text_content": "واكنش تند |"
+        },
+        {
+            "id": 108,
+            "class": "Text",
+            "height": 2,
+            "width": 22,
+            "position": {
+                "column_min": 100,
+                "row_min": 329,
+                "column_max": 122,
+                "row_max": 331
+            },
+            "text_content": "خونريزى + روش هاء مزايا و معايب "
+        },
+        {
+            "id": 109,
+            "class": "Text",
+            "height": 2,
+            "width": 13,
+            "position": {
+                "column_min": 109,
+                "row_min": 333,
+                "column_max": 122,
+                "row_max": 335
+            },
+            "text_content": "ممه بايد مصرف كنند `"
+        },
+        {
+            "id": 110,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 129,
+                "row_min": 332,
+                "column_max": 135,
+                "row_max": 335
+            },
+            "text_content": "ننها مكمل ,"
+        },
+        {
+            "id": 111,
+            "class": "Text",
+            "height": 2,
+            "width": 12,
+            "position": {
+                "column_min": 46,
+                "row_min": 339,
+                "column_max": 58,
+                "row_max": 341
+            },
+            "text_content": "حلى اوجى براى تولد"
+        },
+        {
+            "id": 112,
+            "class": "Text",
+            "height": 3,
+            "width": 26,
+            "position": {
+                "column_min": 109,
+                "row_min": 340,
+                "column_max": 135,
+                "row_max": 343
+            },
+            "text_content": "تخممرغ از آنچه فکر میکردیم مفیدتر است"
+        },
+        {
+            "id": 113,
+            "class": "Text",
+            "height": 2,
+            "width": 18,
+            "position": {
+                "column_min": 50,
+                "row_min": 343,
+                "column_max": 68,
+                "row_max": 345
+            },
+            "text_content": "عكس دو بازيكر مشهورايران :"
+        },
+        {
+            "id": 114,
+            "class": "Text",
+            "height": 3,
+            "width": 38,
+            "position": {
+                "column_min": 97,
+                "row_min": 344,
+                "column_max": 135,
+                "row_max": 347
+            },
+            "text_content": "٦ كارى كه بعد ازساعت 0 عصرقند خون شما را بههم مىريزدا -"
+        },
+        {
+            "id": 115,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 51,
+                "row_min": 347,
+                "column_max": 61,
+                "row_max": 349
+            },
+            "text_content": "باران در اردبیل ,"
+        },
+        {
+            "id": 116,
+            "class": "Text",
+            "height": 3,
+            "width": 25,
+            "position": {
+                "column_min": 111,
+                "row_min": 347,
+                "column_max": 136,
+                "row_max": 350
+            },
+            "text_content": "٨ خوراكی برتر براى بهبود كيفيت خواب ."
+        },
+        {
+            "id": 117,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 63,
+                "row_min": 351,
+                "column_max": 69,
+                "row_max": 353
+            },
+            "text_content": "تبلیغ صار"
+        },
+        {
+            "id": 118,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 131,
+                "row_min": 353,
+                "column_max": 138,
+                "row_max": 356
+            },
+            "text_content": " آویتا _0-"
+        },
+        {
+            "id": 119,
+            "class": "Text",
+            "height": 2,
+            "width": 4,
+            "position": {
+                "column_min": 64,
+                "row_min": 359,
+                "column_max": 68,
+                "row_max": 361
+            },
+            "text_content": "مین گیر"
+        },
+        {
+            "id": 120,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 42,
+                "row_min": 362,
+                "column_max": 49,
+                "row_max": 365
+            },
+            "text_content": " تحریم كرد"
+        },
+        {
+            "id": 121,
+            "class": "Text",
+            "height": 3,
+            "width": 17,
+            "position": {
+                "column_min": 51,
+                "row_min": 362,
+                "column_max": 68,
+                "row_max": 365
+            },
+            "text_content": "آمريكاء يسرعلى شمخانى را "
+        },
+        {
+            "id": 122,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 62,
+                "row_min": 371,
+                "column_max": 68,
+                "row_max": 373
+            },
+            "text_content": "اظهارات .",
+            "parent": 123
+        },
+        {
+            "id": 123,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 61,
+                "row_min": 373,
+                "column_max": 68,
+                "row_max": 375
+            },
+            "text_content": "حسین نژاد",
+            "children": [
+                122
+            ]
+        },
+        {
+            "id": 124,
+            "class": "Text",
+            "height": 2,
+            "width": 12,
+            "position": {
+                "column_min": 51,
+                "row_min": 377,
+                "column_max": 63,
+                "row_max": 379
+            },
+            "text_content": "توجه برانکیز ازبارش"
+        },
+        {
+            "id": 125,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 36,
+                "row_min": 381,
+                "column_max": 46,
+                "row_max": 383
+            },
+            "text_content": "ايران را اعلام كرد"
+        },
+        {
+            "id": 126,
+            "class": "Text",
+            "height": 2,
+            "width": 16,
+            "position": {
+                "column_min": 48,
+                "row_min": 381,
+                "column_max": 64,
+                "row_max": 383
+            },
+            "text_content": "زمان ورود بازرسان آژائس"
+        },
+        {
+            "id": 127,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 61,
+                "row_min": 392,
+                "column_max": 69,
+                "row_max": 395
+            },
+            "text_content": "»زن 9 بچه «."
+        },
+        {
+            "id": 128,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 64,
+                "row_min": 397,
+                "column_max": 71,
+                "row_max": 400
+            },
+            "text_content": "م ابزارهاع"
+        },
+        {
+            "id": 129,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 38,
+                "row_min": 402,
+                "column_max": 46,
+                "row_max": 405
+            },
+            "text_content": "طلاء سکه  ارز"
+        },
+        {
+            "id": 130,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 60,
+                "row_min": 407,
+                "column_max": 68,
+                "row_max": 409
+            },
+            "text_content": "قیمت خودرو"
+        },
+        {
+            "id": 131,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 42,
+                "row_min": 415,
+                "column_max": 52,
+                "row_max": 418
+            },
+            "text_content": " جدول پخش"
+        },
+        {
+            "id": 132,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 60,
+                "row_min": 422,
+                "column_max": 68,
+                "row_max": 425
+            },
+            "text_content": "اخبار ورزشى "
+        },
+        {
+            "id": 133,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 57,
+                "row_min": 433,
+                "column_max": 63,
+                "row_max": 435
+            },
+            "text_content": "ماشميان '"
+        },
+        {
+            "id": 134,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 60,
+                "row_min": 436,
+                "column_max": 67,
+                "row_max": 438
+            },
+            "text_content": "رسیولیس '"
+        },
+        {
+            "id": 135,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 39,
+                "row_min": 443,
+                "column_max": 45,
+                "row_max": 445
+            },
+            "text_content": "بیاخواب -"
+        },
+        {
+            "id": 136,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 45,
+                "row_min": 447,
+                "column_max": 55,
+                "row_max": 450
+            },
+            "text_content": "به لامين يامال"
+        },
+        {
+            "id": 137,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 59,
+                "row_min": 447,
+                "column_max": 68,
+                "row_max": 449
+            },
+            "text_content": "فام اسطعرن "
+        },
+        {
+            "id": 138,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 43,
+                "row_min": 450,
+                "column_max": 58,
+                "row_max": 453
+            },
+            "text_content": "درباع فردوس کتک خور"
+        },
+        {
+            "id": 139,
+            "class": "Text",
+            "height": 2,
+            "width": 14,
+            "position": {
+                "column_min": 53,
+                "row_min": 459,
+                "column_max": 67,
+                "row_max": 461
+            },
+            "text_content": "اكنقر, بازيك  استقلال"
+        },
+        {
+            "id": 140,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 39,
+                "row_min": 463,
+                "column_max": 48,
+                "row_max": 465
+            },
+            "text_content": "اشكاه استقلالا"
+        },
+        {
+            "id": 141,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 55,
+                "row_min": 471,
+                "column_max": 61,
+                "row_max": 473
+            },
+            "text_content": "يانو رونالد"
+        },
+        {
+            "id": 142,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 42,
+                "row_min": 475,
+                "column_max": 51,
+                "row_max": 477
+            },
+            "text_content": "قهرمانان ارويا"
+        },
+        {
+            "id": 143,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 57,
+                "row_min": 475,
+                "column_max": 67,
+                "row_max": 477
+            },
+            "text_content": "ونمايى ازتوب ."
+        },
+        {
+            "id": 144,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 58,
+                "row_min": 482,
+                "column_max": 68,
+                "row_max": 484
+            },
+            "text_content": "سرنوشت ساز در"
+        },
+        {
+            "id": 145,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 41,
+                "row_min": 486,
+                "column_max": 50,
+                "row_max": 488
+            },
+            "text_content": "مشخص شدند"
+        },
+        {
+            "id": 146,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 55,
+                "row_min": 486,
+                "column_max": 62,
+                "row_max": 488
+            },
+            "text_content": "تدارکاتی پرد"
+        },
+        {
+            "id": 147,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 50,
+                "row_min": 489,
+                "column_max": 56,
+                "row_max": 491
+            },
+            "text_content": "چپ کردن"
+        },
+        {
+            "id": 148,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 61,
+                "row_min": 489,
+                "column_max": 70,
+                "row_max": 492
+            },
+            "text_content": "ه  بازی پیکان"
+        },
+        {
+            "id": 149,
+            "class": "Text",
+            "height": 2,
+            "width": 5,
+            "position": {
+                "column_min": 62,
+                "row_min": 496,
+                "column_max": 67,
+                "row_max": 498
+            },
+            "text_content": "کادهد",
+            "parent": 150
+        },
+        {
+            "id": 150,
+            "class": "Text",
+            "height": 4,
+            "width": 15,
+            "position": {
+                "column_min": 53,
+                "row_min": 498,
+                "column_max": 68,
+                "row_max": 502
+            },
+            "text_content": "پیشنهاد غیرمنتظره برای ,",
+            "children": [
+                149
+            ]
+        },
+        {
+            "id": 151,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 62,
+                "row_min": 503,
+                "column_max": 68,
+                "row_max": 505
+            },
+            "text_content": "تصویری `"
+        },
+        {
+            "id": 152,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 60,
+                "row_min": 507,
+                "column_max": 67,
+                "row_max": 509
+            },
+            "text_content": "ساپینتو مچ"
+        },
+        {
+            "id": 153,
+            "class": "Text",
+            "height": 3,
+            "width": 31,
+            "position": {
+                "column_min": 37,
+                "row_min": 510,
+                "column_max": 68,
+                "row_max": 513
+            },
+            "text_content": "ساپینتو از مشکلات  ویرانگر استقلال پرده برداشت !"
+        },
+        {
+            "id": 154,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 60,
+                "row_min": 519,
+                "column_max": 68,
+                "row_max": 521
+            },
+            "text_content": "توافق استقلاا"
+        },
+        {
+            "id": 155,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 40,
+                "row_min": 526,
+                "column_max": 53,
+                "row_max": 529
+            },
+            "text_content": "شیفته سپاهان شدا -"
+        },
+        {
+            "id": 156,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 55,
+                "row_min": 526,
+                "column_max": 68,
+                "row_max": 529
+            },
+            "text_content": "كاپيتان استقلال دور"
+        },
+        {
+            "id": 157,
+            "class": "Text",
+            "height": 2,
+            "width": 21,
+            "position": {
+                "column_min": 47,
+                "row_min": 531,
+                "column_max": 68,
+                "row_max": 533
+            },
+            "text_content": "حمله تراكتوربه صداوسيما ; خيابانی"
+        },
+        {
+            "id": 158,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 36,
+                "row_min": 578,
+                "column_max": 42,
+                "row_max": 580
+            },
+            "text_content": "ب ببشتر <"
+        },
+        {
+            "id": 159,
+            "class": "Text",
+            "height": 2,
+            "width": 12,
+            "position": {
+                "column_min": 146,
+                "row_min": 579,
+                "column_max": 158,
+                "row_max": 581
+            },
+            "text_content": "محتوای حمايت شده"
+        },
+        {
+            "id": 160,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 72,
+                "row_min": 599,
+                "column_max": 85,
+                "row_max": 602
+            },
+            "text_content": "راهنمای خرید کاشی"
+        },
+        {
+            "id": 161,
+            "class": "Text",
+            "height": 5,
+            "width": 13,
+            "position": {
+                "column_min": 112,
+                "row_min": 600,
+                "column_max": 125,
+                "row_max": 605
+            },
+            "text_content": "ژل لب ست 10 پزشک برتر"
+        },
+        {
+            "id": 162,
+            "class": "Text",
+            "height": 3,
+            "width": 11,
+            "position": {
+                "column_min": 99,
+                "row_min": 602,
+                "column_max": 110,
+                "row_max": 605
+            },
+            "text_content": "ویژکی هايی دارد؟"
+        },
+        {
+            "id": 163,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 130,
+                "row_min": 602,
+                "column_max": 136,
+                "row_max": 605
+            },
+            "text_content": "تهران کي"
+        },
+        {
+            "id": 164,
+            "class": "Text",
+            "height": 3,
+            "width": 23,
+            "position": {
+                "column_min": 62,
+                "row_min": 623,
+                "column_max": 85,
+                "row_max": 626
+            },
+            "text_content": "بهترین مراکز ماموگرافی شمال تهران"
+        },
+        {
+            "id": 165,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 88,
+                "row_min": 623,
+                "column_max": 98,
+                "row_max": 625
+            },
+            "text_content": "برق و الكتروذيك"
+        },
+        {
+            "id": 166,
+            "class": "Text",
+            "height": 5,
+            "width": 17,
+            "position": {
+                "column_min": 114,
+                "row_min": 623,
+                "column_max": 131,
+                "row_max": 628
+            },
+            "text_content": "جراحان لينى 0 1 تاری - استخوانی در`"
+        },
+        {
+            "id": 167,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 153,
+                "row_min": 624,
+                "column_max": 161,
+                "row_max": 626
+            },
+            "text_content": "هترين جراح"
+        },
+        {
+            "id": 168,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 36,
+                "row_min": 632,
+                "column_max": 45,
+                "row_max": 635
+            },
+            "text_content": "مطالب ببشتر <"
+        },
+        {
+            "id": 169,
+            "class": "Text",
+            "height": 3,
+            "width": 12,
+            "position": {
+                "column_min": 149,
+                "row_min": 632,
+                "column_max": 161,
+                "row_max": 635
+            },
+            "text_content": "ن جالب ترین ها -"
+        },
+        {
+            "id": 170,
+            "class": "Text",
+            "height": 4,
+            "width": 18,
+            "position": {
+                "column_min": 37,
+                "row_min": 653,
+                "column_max": 55,
+                "row_max": 657
+            },
+            "text_content": " به اختراعاتى كه نام مخترعان )"
+        },
+        {
+            "id": 171,
+            "class": "Text",
+            "height": 4,
+            "width": 9,
+            "position": {
+                "column_min": 65,
+                "row_min": 653,
+                "column_max": 74,
+                "row_max": 657
+            },
+            "text_content": "شکار گربه های )"
+        },
+        {
+            "id": 172,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 87,
+                "row_min": 654,
+                "column_max": 100,
+                "row_max": 657
+            },
+            "text_content": "که جهان را دگرگون"
+        },
+        {
+            "id": 173,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 114,
+                "row_min": 654,
+                "column_max": 122,
+                "row_max": 656
+            },
+            "text_content": "شحصیت ما"
+        },
+        {
+            "id": 174,
+            "class": "Text",
+            "height": 6,
+            "width": 11,
+            "position": {
+                "column_min": 125,
+                "row_min": 654,
+                "column_max": 136,
+                "row_max": 660
+            },
+            "text_content": "آيا واقعاً روز تولد , ناثیرگذار است ؟-"
+        },
+        {
+            "id": 175,
+            "class": "Text",
+            "height": 3,
+            "width": 18,
+            "position": {
+                "column_min": 137,
+                "row_min": 654,
+                "column_max": 155,
+                "row_max": 657
+            },
+            "text_content": "ينجشنبه ٩ مرداد IF٠٤ | فال"
+        },
+        {
+            "id": 176,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 50,
+                "row_min": 657,
+                "column_max": 59,
+                "row_max": 659
+            },
+            "text_content": "جاودانه کردند `"
+        },
+        {
+            "id": 177,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 76,
+                "row_min": 657,
+                "column_max": 85,
+                "row_max": 659
+            },
+            "text_content": "استانبول رفت "
+        },
+        {
+            "id": 178,
+            "class": "Text",
+            "height": 2,
+            "width": 14,
+            "position": {
+                "column_min": 147,
+                "row_min": 657,
+                "column_max": 161,
+                "row_max": 659
+            },
+            "text_content": ". Daily Omen مروزا"
+        },
+        {
+            "id": 179,
+            "class": "Text",
+            "height": 2,
+            "width": 18,
+            "position": {
+                "column_min": 92,
+                "row_min": 678,
+                "column_max": 110,
+                "row_max": 680
+            },
+            "text_content": "باهوش هاء يك معما درانتظار"
+        },
+        {
+            "id": 180,
+            "class": "Text",
+            "height": 2,
+            "width": 18,
+            "position": {
+                "column_min": 117,
+                "row_min": 678,
+                "column_max": 135,
+                "row_max": 680
+            },
+            "text_content": "دشهر ساحلى ارواح « كه زمانى"
+        },
+        {
+            "id": 181,
+            "class": "Text",
+            "height": 3,
+            "width": 16,
+            "position": {
+                "column_min": 142,
+                "row_min": 677,
+                "column_max": 158,
+                "row_max": 680
+            },
+            "text_content": "معروف در نمایشگاه هنری ,"
+        },
+        {
+            "id": 182,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 49,
+                "row_min": 680,
+                "column_max": 59,
+                "row_max": 682
+            },
+            "text_content": "گهشتا ٠. نخد ده |"
+        },
+        {
+            "id": 183,
+            "class": "Text",
+            "height": 4,
+            "width": 16,
+            "position": {
+                "column_min": 143,
+                "row_min": 686,
+                "column_max": 159,
+                "row_max": 690
+            },
+            "text_content": "نانک اطلاعات , مشاعل تهرا"
+        },
+        {
+            "id": 184,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 76,
+                "row_min": 692,
+                "column_max": 85,
+                "row_max": 694
+            },
+            "text_content": "كالرى يوشاک"
+        },
+        {
+            "id": 185,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 150,
+                "row_min": 692,
+                "column_max": 158,
+                "row_max": 694
+            },
+            "text_content": "های آرایش"
+        },
+        {
+            "id": 186,
+            "class": "Text",
+            "height": 2,
+            "width": 13,
+            "position": {
+                "column_min": 72,
+                "row_min": 695,
+                "column_max": 85,
+                "row_max": 697
+            },
+            "text_content": "مزون 9 شوى لباس ."
+        },
+        {
+            "id": 187,
+            "class": "Text",
+            "height": 2,
+            "width": 15,
+            "position": {
+                "column_min": 70,
+                "row_min": 698,
+                "column_max": 85,
+                "row_max": 700
+            },
+            "text_content": "طلا 9 جواهر و زیورآلات "
+        },
+        {
+            "id": 188,
+            "class": "Text",
+            "height": 2,
+            "width": 15,
+            "position": {
+                "column_min": 146,
+                "row_min": 698,
+                "column_max": 161,
+                "row_max": 700
+            },
+            "text_content": "خدمات آرايشى 9 زیبابى"
+        },
+        {
+            "id": 189,
+            "class": "Text",
+            "height": 2,
+            "width": 11,
+            "position": {
+                "column_min": 144,
+                "row_min": 701,
+                "column_max": 155,
+                "row_max": 703
+            },
+            "text_content": "آرایش 9 زببایی -"
+        },
+        {
+            "id": 190,
+            "class": "Text",
+            "height": 2,
+            "width": 14,
+            "position": {
+                "column_min": 71,
+                "row_min": 704,
+                "column_max": 85,
+                "row_max": 706
+            },
+            "text_content": "تعمیرات مبل در تهران"
+        },
+        {
+            "id": 191,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 152,
+                "row_min": 704,
+                "column_max": 161,
+                "row_max": 706
+            },
+            "text_content": "عراكز درمائی  "
+        },
+        {
+            "id": 192,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 75,
+                "row_min": 707,
+                "column_max": 85,
+                "row_max": 710
+            },
+            "text_content": "سرويس خواب"
+        },
+        {
+            "id": 193,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 97,
+                "row_min": 707,
+                "column_max": 105,
+                "row_max": 710
+            },
+            "text_content": "دهاى تهران"
+        },
+        {
+            "id": 194,
+            "class": "Text",
+            "height": 3,
+            "width": 12,
+            "position": {
+                "column_min": 124,
+                "row_min": 707,
+                "column_max": 136,
+                "row_max": 710
+            },
+            "text_content": "باشگاه هاى 9رزشی"
+        },
+        {
+            "id": 195,
+            "class": "Text",
+            "height": 3,
+            "width": 11,
+            "position": {
+                "column_min": 150,
+                "row_min": 707,
+                "column_max": 161,
+                "row_max": 710
+            },
+            "text_content": "نرشكان متحصص"
+        },
+        {
+            "id": 196,
+            "class": "Text",
+            "height": 2,
+            "width": 11,
+            "position": {
+                "column_min": 74,
+                "row_min": 711,
+                "column_max": 85,
+                "row_max": 713
+            },
+            "text_content": "دکوراسیون داخلی"
+        },
+        {
+            "id": 197,
+            "class": "Text",
+            "height": 2,
+            "width": 11,
+            "position": {
+                "column_min": 99,
+                "row_min": 711,
+                "column_max": 110,
+                "row_max": 713
+            },
+            "text_content": "كافى شاب و سفرد"
+        },
+        {
+            "id": 198,
+            "class": "Text",
+            "height": 2,
+            "width": 16,
+            "position": {
+                "column_min": 119,
+                "row_min": 711,
+                "column_max": 135,
+                "row_max": 713
+            },
+            "text_content": "فروشكاه ها 9 لوازم ورزشى"
+        },
+        {
+            "id": 199,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 149,
+                "row_min": 711,
+                "column_max": 158,
+                "row_max": 713
+            },
+            "text_content": "رنان در تهران ."
+        },
+        {
+            "id": 200,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 101,
+                "row_min": 714,
+                "column_max": 110,
+                "row_max": 716
+            },
+            "text_content": "صنایع غذابی -"
+        },
+        {
+            "id": 201,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 129,
+                "row_min": 714,
+                "column_max": 135,
+                "row_max": 716
+            },
+            "text_content": "موزشکاه ,"
+        },
+        {
+            "id": 202,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 154,
+                "row_min": 714,
+                "column_max": 161,
+                "row_max": 716
+            },
+            "text_content": "دندانیزشکان"
+        },
+        {
+            "id": 203,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 97,
+                "row_min": 717,
+                "column_max": 105,
+                "row_max": 719
+            },
+            "text_content": "9 موسسه !"
+        },
+        {
+            "id": 204,
+            "class": "Text",
+            "height": 2,
+            "width": 14,
+            "position": {
+                "column_min": 121,
+                "row_min": 717,
+                "column_max": 135,
+                "row_max": 719
+            },
+            "text_content": "موزشكاه زبان درتهران"
+        },
+        {
+            "id": 205,
+            "class": "Text",
+            "height": 2,
+            "width": 12,
+            "position": {
+                "column_min": 149,
+                "row_min": 717,
+                "column_max": 161,
+                "row_max": 719
+            },
+            "text_content": "دندانیزشکی کودک"
+        },
+        {
+            "id": 206,
+            "class": "Text",
+            "height": 2,
+            "width": 13,
+            "position": {
+                "column_min": 72,
+                "row_min": 720,
+                "column_max": 85,
+                "row_max": 722
+            },
+            "text_content": "قاليشوبى درتهران  "
+        },
+        {
+            "id": 207,
+            "class": "Text",
+            "height": 2,
+            "width": 11,
+            "position": {
+                "column_min": 124,
+                "row_min": 720,
+                "column_max": 135,
+                "row_max": 722
+            },
+            "text_content": "موزشكاه موسیقی"
+        },
+        {
+            "id": 208,
+            "class": "Text",
+            "height": 2,
+            "width": 15,
+            "position": {
+                "column_min": 146,
+                "row_min": 720,
+                "column_max": 161,
+                "row_max": 722
+            },
+            "text_content": "كرشكان زيبابى 9 لاغرى  "
+        },
+        {
+            "id": 209,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 70,
+                "row_min": 723,
+                "column_max": 80,
+                "row_max": 725
+            },
+            "text_content": "مسافرتى 9 هتل "
+        },
+        {
+            "id": 210,
+            "class": "Text",
+            "height": 2,
+            "width": 4,
+            "position": {
+                "column_min": 131,
+                "row_min": 723,
+                "column_max": 135,
+                "row_max": 725
+            },
+            "text_content": "موزشکا"
+        },
+        {
+            "id": 211,
+            "class": "Text",
+            "height": 2,
+            "width": 14,
+            "position": {
+                "column_min": 147,
+                "row_min": 723,
+                "column_max": 161,
+                "row_max": 725
+            },
+            "text_content": "جراحى بينى 9 زيبايى  "
+        },
+        {
+            "id": 212,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 66,
+                "row_min": 772,
+                "column_max": 74,
+                "row_max": 774
+            },
+            "text_content": "ن برترين ها"
+        },
+        {
+            "id": 213,
+            "class": "Text",
+            "height": 2,
+            "width": 11,
+            "position": {
+                "column_min": 73,
+                "row_min": 786,
+                "column_max": 84,
+                "row_max": 788
+            },
+            "text_content": "جستجوى ييشرفته"
+        },
+        {
+            "id": 214,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 86,
+                "row_min": 786,
+                "column_max": 93,
+                "row_max": 788
+            },
+            "text_content": "كهى دولتى ."
+        },
+        {
+            "id": 215,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 95,
+                "row_min": 786,
+                "column_max": 105,
+                "row_max": 788
+            },
+            "text_content": "بليغ دربرترين ها"
+        },
+        {
+            "id": 216,
+            "class": "Text",
+            "height": 2,
+            "width": 15,
+            "position": {
+                "column_min": 111,
+                "row_min": 786,
+                "column_max": 126,
+                "row_max": 788
+            },
+            "text_content": "فرصت های ماس با ما "
+        },
+        {
+            "id": 217,
+            "class": "Text",
+            "height": 2,
+            "width": 5,
+            "position": {
+                "column_min": 129,
+                "row_min": 786,
+                "column_max": 134,
+                "row_max": 788
+            },
+            "text_content": "رباره ما -"
+        },
+        {
+            "id": 218,
+            "class": "Text",
+            "height": 2,
+            "width": 14,
+            "position": {
+                "column_min": 137,
+                "row_min": 786,
+                "column_max": 151,
+                "row_max": 788
+            },
+            "text_content": "فبار ورزشى اخبار روز |"
+        },
+        {
+            "id": 219,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 63,
+                "row_min": 238,
+                "column_max": 71,
+                "row_max": 241
+            },
+            "text_content": "بازساری '"
+        },
+        {
+            "id": 220,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 129,
+                "row_min": 329,
+                "column_max": 136,
+                "row_max": 331
+            },
+            "text_content": "کاشت موا"
+        },
+        {
+            "id": 221,
+            "class": "Text",
+            "height": 3,
+            "width": 12,
+            "position": {
+                "column_min": 123,
+                "row_min": 336,
+                "column_max": 135,
+                "row_max": 339
+            },
+            "text_content": "تاثیریک سردنوش"
+        },
+        {
+            "id": 222,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 59,
+                "row_min": 411,
+                "column_max": 67,
+                "row_max": 414
+            },
+            "text_content": "رافیک تهران "
+        },
+        {
+            "id": 223,
+            "class": "Text",
+            "height": 4,
+            "width": 8,
+            "position": {
+                "column_min": 43,
+                "row_min": 478,
+                "column_max": 51,
+                "row_max": 482
+            },
+            "text_content": "آستانه   بازی"
+        }
+    ],
+    "img_shape": [
+        800,
+        173,
+        3
+    ]
+}

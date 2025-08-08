@@ -1,0 +1,139 @@
+{
+    "img_shape": [
+        1080,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "allegro",
+            "column_min": 106,
+            "row_min": 12,
+            "column_max": 244,
+            "row_max": 64,
+            "width": 138,
+            "height": 52
+        },
+        {
+            "id": 1,
+            "content": "You have been blocked",
+            "column_min": 678,
+            "row_min": 108,
+            "column_max": 922,
+            "row_max": 134,
+            "width": 244,
+            "height": 26
+        },
+        {
+            "id": 2,
+            "content": "Why this blocking? Something about the behaviour of the browser has caught our",
+            "column_min": 679,
+            "row_min": 147,
+            "column_max": 1241,
+            "row_max": 167,
+            "width": 562,
+            "height": 20
+        },
+        {
+            "id": 3,
+            "content": "aItenti٥8.",
+            "column_min": 679,
+            "row_min": 169,
+            "column_max": 749,
+            "row_max": 183,
+            "width": 70,
+            "height": 14
+        },
+        {
+            "id": 4,
+            "content": "There are various possible explanations for this:",
+            "column_min": 679,
+            "row_min": 204,
+            "column_max": 1007,
+            "row_max": 223,
+            "width": 328,
+            "height": 19
+        },
+        {
+            "id": 5,
+            "content": "you are browsing and clicking at speed much faster than expected of",
+            "column_min": 725,
+            "row_min": 223,
+            "column_max": 1229,
+            "row_max": 243,
+            "width": 504,
+            "height": 20
+        },
+        {
+            "id": 6,
+            "content": "numan being",
+            "column_min": 719,
+            "row_min": 245,
+            "column_max": 813,
+            "row_max": 263,
+            "width": 94,
+            "height": 18
+        },
+        {
+            "id": 7,
+            "content": "something is preventing Javascript from working on your computer",
+            "column_min": 723,
+            "row_min": 261,
+            "column_max": 1177,
+            "row_max": 281,
+            "width": 454,
+            "height": 20
+        },
+        {
+            "id": 8,
+            "content": "there is robot on the same network IP 3.101143.25) as you something does not work please ٧ ٤٢5 ٥٧٧ ٨٨،",
+            "column_min": 691,
+            "row_min": 279,
+            "column_max": 1135,
+            "row_max": 322,
+            "width": 444,
+            "height": 43
+        },
+        {
+            "id": 9,
+            "content": "|0: 21a092~3-9f94-4a00-9085-~13700048{~3",
+            "column_min": 679,
+            "row_min": 335,
+            "column_max": 977,
+            "row_max": 353,
+            "width": 298,
+            "height": 18
+        },
+        {
+            "id": 10,
+            "content": "|0: 213092-3-9f94-4300-9085-~13700048f~3",
+            "column_min": 813,
+            "row_min": 949,
+            "column_max": 1109,
+            "row_max": 965,
+            "width": 296,
+            "height": 16
+        },
+        {
+            "id": 11,
+            "content": "By using our site, ycu confirm that you accept Allegro User Agreement",
+            "column_min": 118,
+            "row_min": 1026,
+            "column_max": 596,
+            "row_max": 1050,
+            "width": 478,
+            "height": 24
+        },
+        {
+            "id": 12,
+            "content": "allegro",
+            "column_min": 1679,
+            "row_min": 1009,
+            "column_max": 1807,
+            "row_max": 1066,
+            "width": 128,
+            "height": 57
+        }
+    ]
+}

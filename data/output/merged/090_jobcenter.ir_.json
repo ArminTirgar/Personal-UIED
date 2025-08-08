@@ -1,0 +1,1211 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 84,
+            "width": 219,
+            "position": {
+                "column_min": 27,
+                "row_min": 17,
+                "column_max": 246,
+                "row_max": 101
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 69,
+            "width": 26,
+            "position": {
+                "column_min": 0,
+                "row_min": 32,
+                "column_max": 26,
+                "row_max": 101
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 57,
+            "width": 86,
+            "position": {
+                "column_min": 16,
+                "row_min": 127,
+                "column_max": 102,
+                "row_max": 184
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 7,
+            "width": 8,
+            "position": {
+                "column_min": 118,
+                "row_min": 383,
+                "column_max": 126,
+                "row_max": 390
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 9,
+            "width": 8,
+            "position": {
+                "column_min": 191,
+                "row_min": 382,
+                "column_max": 199,
+                "row_max": 391
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 6,
+            "width": 29,
+            "position": {
+                "column_min": 108,
+                "row_min": 581,
+                "column_max": 137,
+                "row_max": 587
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 6,
+            "width": 13,
+            "position": {
+                "column_min": 161,
+                "row_min": 765,
+                "column_max": 174,
+                "row_max": 771
+            }
+        },
+        {
+            "id": 7,
+            "class": "Text",
+            "height": 8,
+            "width": 53,
+            "position": {
+                "column_min": 97,
+                "row_min": 106,
+                "column_max": 150,
+                "row_max": 114
+            },
+            "text_content": "مرکزکارایران ) جاب سنتر"
+        },
+        {
+            "id": 8,
+            "class": "Text",
+            "height": 4,
+            "width": 25,
+            "position": {
+                "column_min": 110,
+                "row_min": 127,
+                "column_max": 135,
+                "row_max": 131
+            },
+            "text_content": "عزام نیروى کاربه خارج از"
+        },
+        {
+            "id": 9,
+            "class": "Text",
+            "height": 3,
+            "width": 51,
+            "position": {
+                "column_min": 137,
+                "row_min": 127,
+                "column_max": 188,
+                "row_max": 130
+            },
+            "text_content": "عُلی داخلی. کاریابی داخلی در زمینه آموزش. مشاورا "
+        },
+        {
+            "id": 10,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 194,
+                "row_min": 127,
+                "column_max": 201,
+                "row_max": 130
+            },
+            "text_content": "رررا مازد "
+        },
+        {
+            "id": 11,
+            "class": "Text",
+            "height": 3,
+            "width": 25,
+            "position": {
+                "column_min": 205,
+                "row_min": 127,
+                "column_max": 230,
+                "row_max": 130
+            },
+            "text_content": "مركز کارايران ) جاب سنترا"
+        },
+        {
+            "id": 12,
+            "class": "Text",
+            "height": 5,
+            "width": 55,
+            "position": {
+                "column_min": 109,
+                "row_min": 132,
+                "column_max": 164,
+                "row_max": 137
+            },
+            "text_content": "اين سامانه تحت مدیریت مرکز شرکتهای داخل کشور است ."
+        },
+        {
+            "id": 13,
+            "class": "Text",
+            "height": 4,
+            "width": 40,
+            "position": {
+                "column_min": 169,
+                "row_min": 132,
+                "column_max": 209,
+                "row_max": 136
+            },
+            "text_content": "متخصص خارج ازكشور براى کاردر سازمان "
+        },
+        {
+            "id": 14,
+            "class": "Text",
+            "height": 5,
+            "width": 21,
+            "position": {
+                "column_min": 209,
+                "row_min": 132,
+                "column_max": 230,
+                "row_max": 137
+            },
+            "text_content": "کشور و جذب | ابرانيان"
+        },
+        {
+            "id": 15,
+            "class": "Text",
+            "height": 4,
+            "width": 52,
+            "position": {
+                "column_min": 178,
+                "row_min": 138,
+                "column_max": 230,
+                "row_max": 142
+            },
+            "text_content": "كارايران 9مورد تاييد وزارت تعاون كارورفاه | اجتماعی |"
+        },
+        {
+            "id": 16,
+            "class": "Text",
+            "height": 4,
+            "width": 25,
+            "position": {
+                "column_min": 205,
+                "row_min": 143,
+                "column_max": 230,
+                "row_max": 147
+            },
+            "text_content": "تخصصى مشاوره اشتغال"
+        },
+        {
+            "id": 17,
+            "class": "Text",
+            "height": 3,
+            "width": 29,
+            "position": {
+                "column_min": 114,
+                "row_min": 149,
+                "column_max": 143,
+                "row_max": 152
+            },
+            "text_content": "ظله العال اوبادر نظر كرفتن"
+        },
+        {
+            "id": 18,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 147,
+                "row_min": 149,
+                "column_max": 160,
+                "row_max": 152
+            },
+            "text_content": "معظم رهبى"
+        },
+        {
+            "id": 19,
+            "class": "Text",
+            "height": 3,
+            "width": 59,
+            "position": {
+                "column_min": 171,
+                "row_min": 149,
+                "column_max": 230,
+                "row_max": 152
+            },
+            "text_content": "ادران در راستاء اجراب کردن سباستماء ک اشتغال , ابلاغ  از"
+        },
+        {
+            "id": 20,
+            "class": "Text",
+            "height": 3,
+            "width": 35,
+            "position": {
+                "column_min": 110,
+                "row_min": 155,
+                "column_max": 145,
+                "row_max": 158
+            },
+            "text_content": "طى برنامه به خارج ازكشور راه اندازی"
+        },
+        {
+            "id": 21,
+            "class": "Text",
+            "height": 3,
+            "width": 12,
+            "position": {
+                "column_min": 148,
+                "row_min": 155,
+                "column_max": 160,
+                "row_max": 158
+            },
+            "text_content": "اعزام نیروی"
+        },
+        {
+            "id": 22,
+            "class": "Text",
+            "height": 3,
+            "width": 20,
+            "position": {
+                "column_min": 165,
+                "row_min": 155,
+                "column_max": 185,
+                "row_max": 158
+            },
+            "text_content": "منظور تحقق اعداف"
+        },
+        {
+            "id": 23,
+            "class": "Text",
+            "height": 3,
+            "width": 42,
+            "position": {
+                "column_min": 188,
+                "row_min": 155,
+                "column_max": 230,
+                "row_max": 158
+            },
+            "text_content": "فرابخشى توسعه اشتعال وكاهش بيكارى"
+        },
+        {
+            "id": 24,
+            "class": "Text",
+            "height": 3,
+            "width": 11,
+            "position": {
+                "column_min": 219,
+                "row_min": 160,
+                "column_max": 230,
+                "row_max": 163
+            },
+            "text_content": "شدد است ."
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 5,
+            "width": 21,
+            "position": {
+                "column_min": 113,
+                "row_min": 188,
+                "column_max": 134,
+                "row_max": 193
+            },
+            "text_content": "آخرین مطالب"
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 4,
+            "width": 48,
+            "position": {
+                "column_min": 104,
+                "row_min": 243,
+                "column_max": 152,
+                "row_max": 247
+            },
+            "text_content": "رونمایی سامانه اعزام 9 جذب نیروی کار"
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 5,
+            "width": 19,
+            "position": {
+                "column_min": 172,
+                "row_min": 242,
+                "column_max": 191,
+                "row_max": 247
+            },
+            "text_content": "اعزام 9 مشاوره."
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 8,
+            "width": 34,
+            "position": {
+                "column_min": 191,
+                "row_min": 243,
+                "column_max": 225,
+                "row_max": 251
+            },
+            "text_content": "سامانة سراسری رونمایی جذب نیروی کار متخصص"
+        },
+        {
+            "id": 29,
+            "class": "Text",
+            "height": 2,
+            "width": 4,
+            "position": {
+                "column_min": 136,
+                "row_min": 249,
+                "column_max": 140,
+                "row_max": 251
+            },
+            "text_content": "بدون"
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 141,
+                "row_min": 249,
+                "column_max": 151,
+                "row_max": 251
+            },
+            "text_content": "١ ٠F٨ا آبان ٥٥"
+        },
+        {
+            "id": 31,
+            "class": "Text",
+            "height": 3,
+            "width": 5,
+            "position": {
+                "column_min": 63,
+                "row_min": 253,
+                "column_max": 68,
+                "row_max": 256
+            },
+            "text_content": "بدون"
+        },
+        {
+            "id": 32,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 69,
+                "row_min": 253,
+                "column_max": 78,
+                "row_max": 255
+            },
+            "text_content": "٠ ٥٥|١ L٨رآ"
+        },
+        {
+            "id": 33,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 205,
+                "row_min": 253,
+                "column_max": 213,
+                "row_max": 256
+            },
+            "text_content": "بدون دبد"
+        },
+        {
+            "id": 34,
+            "class": "Text",
+            "height": 3,
+            "width": 5,
+            "position": {
+                "column_min": 218,
+                "row_min": 252,
+                "column_max": 223,
+                "row_max": 255
+            },
+            "text_content": "٨ا آنا ٠"
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 3,
+            "width": 17,
+            "position": {
+                "column_min": 134,
+                "row_min": 275,
+                "column_max": 151,
+                "row_max": 278
+            },
+            "text_content": "ندضبحات بدشتر"
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 68,
+                "row_min": 279,
+                "column_max": 78,
+                "row_max": 282
+            },
+            "text_content": "توضیحات ,"
+        },
+        {
+            "id": 37,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 214,
+                "row_min": 279,
+                "column_max": 223,
+                "row_max": 282
+            },
+            "text_content": "نوضیحات"
+        },
+        {
+            "id": 38,
+            "class": "Text",
+            "height": 3,
+            "width": 23,
+            "position": {
+                "column_min": 112,
+                "row_min": 292,
+                "column_max": 135,
+                "row_max": 295
+            },
+            "text_content": "مشاهده مطالب بيشتر"
+        },
+        {
+            "id": 39,
+            "class": "Text",
+            "height": 8,
+            "width": 87,
+            "position": {
+                "column_min": 80,
+                "row_min": 304,
+                "column_max": 167,
+                "row_max": 312
+            },
+            "text_content": "درسامانه کشور فرايند مشاوره واعزام به خارج ازد"
+        },
+        {
+            "id": 40,
+            "class": "Text",
+            "height": 6,
+            "width": 39,
+            "position": {
+                "column_min": 31,
+                "row_min": 341,
+                "column_max": 70,
+                "row_max": 347
+            },
+            "text_content": "موسسات پیشنهادات از دررافت"
+        },
+        {
+            "id": 41,
+            "class": "Text",
+            "height": 3,
+            "width": 33,
+            "position": {
+                "column_min": 107,
+                "row_min": 342,
+                "column_max": 140,
+                "row_max": 345
+            },
+            "text_content": "استعلام از موسسات اعزام"
+        },
+        {
+            "id": 42,
+            "class": "Text",
+            "height": 3,
+            "width": 12,
+            "position": {
+                "column_min": 184,
+                "row_min": 342,
+                "column_max": 196,
+                "row_max": 345
+            },
+            "text_content": "در سامانه"
+        },
+        {
+            "id": 43,
+            "class": "Text",
+            "height": 4,
+            "width": 11,
+            "position": {
+                "column_min": 197,
+                "row_min": 342,
+                "column_max": 208,
+                "row_max": 346
+            },
+            "text_content": "ثبت نام"
+        },
+        {
+            "id": 44,
+            "class": "Text",
+            "height": 4,
+            "width": 19,
+            "position": {
+                "column_min": 132,
+                "row_min": 347,
+                "column_max": 151,
+                "row_max": 351
+            },
+            "text_content": "سیس اطلاعات شما"
+        },
+        {
+            "id": 45,
+            "class": "Text",
+            "height": 3,
+            "width": 51,
+            "position": {
+                "column_min": 26,
+                "row_min": 352,
+                "column_max": 77,
+                "row_max": 355
+            },
+            "text_content": "درقالب گزارش , ارزيار  اولية باى شما ارسال , م_ شود"
+        },
+        {
+            "id": 46,
+            "class": "Text",
+            "height": 12,
+            "width": 12,
+            "position": {
+                "column_min": 45,
+                "row_min": 380,
+                "column_max": 57,
+                "row_max": 392
+            },
+            "text_content": "89"
+        },
+        {
+            "id": 47,
+            "class": "Text",
+            "height": 4,
+            "width": 15,
+            "position": {
+                "column_min": 115,
+                "row_min": 397,
+                "column_max": 130,
+                "row_max": 401
+            },
+            "text_content": "عقد قرارداد"
+        },
+        {
+            "id": 48,
+            "class": "Text",
+            "height": 5,
+            "width": 25,
+            "position": {
+                "column_min": 183,
+                "row_min": 397,
+                "column_max": 208,
+                "row_max": 402
+            },
+            "text_content": "معرفی به موسسات"
+        },
+        {
+            "id": 49,
+            "class": "Text",
+            "height": 7,
+            "width": 92,
+            "position": {
+                "column_min": 60,
+                "row_min": 438,
+                "column_max": 152,
+                "row_max": 445
+            },
+            "text_content": " ایران اسلامی  سیمای جمهوری اخبار سراسری صدا _ خبرگزاری ها در ."
+        },
+        {
+            "id": 50,
+            "class": "Text",
+            "height": 5,
+            "width": 35,
+            "position": {
+                "column_min": 152,
+                "row_min": 439,
+                "column_max": 187,
+                "row_max": 444
+            },
+            "text_content": "رونمایى ازسامانه بازتار"
+        },
+        {
+            "id": 51,
+            "class": "Text",
+            "height": 11,
+            "width": 56,
+            "position": {
+                "column_min": 99,
+                "row_min": 492,
+                "column_max": 155,
+                "row_max": 503
+            },
+            "text_content": "دكتر مسعودىء معاون امور نوآوری پارک دانشگاه شهید بهشتی فناوری مصاحبة"
+        },
+        {
+            "id": 52,
+            "class": "Text",
+            "height": 9,
+            "width": 63,
+            "position": {
+                "column_min": 165,
+                "row_min": 493,
+                "column_max": 228,
+                "row_max": 502
+            },
+            "text_content": "سیمای جمهوری اسلامی ایران از اعزام مراسم رونمايى سامانه سراسرى مشاوره خبری گزارش"
+        },
+        {
+            "id": 53,
+            "class": "Text",
+            "height": 3,
+            "width": 17,
+            "position": {
+                "column_min": 65,
+                "row_min": 503,
+                "column_max": 82,
+                "row_max": 506
+            },
+            "text_content": "توضبحات بیشتر `"
+        },
+        {
+            "id": 54,
+            "class": "Text",
+            "height": 3,
+            "width": 17,
+            "position": {
+                "column_min": 138,
+                "row_min": 503,
+                "column_max": 155,
+                "row_max": 506
+            },
+            "text_content": "توضبحات بیشتر"
+        },
+        {
+            "id": 55,
+            "class": "Text",
+            "height": 3,
+            "width": 17,
+            "position": {
+                "column_min": 210,
+                "row_min": 503,
+                "column_max": 227,
+                "row_max": 506
+            },
+            "text_content": "توضبحات بیشتر `"
+        },
+        {
+            "id": 56,
+            "class": "Text",
+            "height": 5,
+            "width": 60,
+            "position": {
+                "column_min": 22,
+                "row_min": 558,
+                "column_max": 82,
+                "row_max": 563
+            },
+            "text_content": "خبرگزاری رونمایی سامانه اعزام 9 جذب نیروی کار ."
+        },
+        {
+            "id": 57,
+            "class": "Text",
+            "height": 10,
+            "width": 57,
+            "position": {
+                "column_min": 98,
+                "row_min": 558,
+                "column_max": 155,
+                "row_max": 568
+            },
+            "text_content": "جذب نیروی کار- پایگاه  دانشگاه شهید بهشتی خبری  رونمایی سامانه اعزام "
+        },
+        {
+            "id": 58,
+            "class": "Text",
+            "height": 4,
+            "width": 6,
+            "position": {
+                "column_min": 77,
+                "row_min": 563,
+                "column_max": 83,
+                "row_max": 567
+            },
+            "text_content": "ایرنا"
+        },
+        {
+            "id": 59,
+            "class": "Text",
+            "height": 2,
+            "width": 17,
+            "position": {
+                "column_min": 65,
+                "row_min": 569,
+                "column_max": 82,
+                "row_max": 571
+            },
+            "text_content": "توضيحات بیشتر"
+        },
+        {
+            "id": 60,
+            "class": "Text",
+            "height": 2,
+            "width": 18,
+            "position": {
+                "column_min": 137,
+                "row_min": 569,
+                "column_max": 155,
+                "row_max": 571
+            },
+            "text_content": "تدفسحات ررثت `"
+        },
+        {
+            "id": 61,
+            "class": "Text",
+            "height": 5,
+            "width": 31,
+            "position": {
+                "column_min": 108,
+                "row_min": 604,
+                "column_max": 139,
+                "row_max": 609
+            },
+            "text_content": " مهاجرت اخبار اعزام"
+        },
+        {
+            "id": 62,
+            "class": "Text",
+            "height": 4,
+            "width": 32,
+            "position": {
+                "column_min": 23,
+                "row_min": 658,
+                "column_max": 55,
+                "row_max": 662
+            },
+            "text_content": "درخواست شفلی درکانادا"
+        },
+        {
+            "id": 63,
+            "class": "Text",
+            "height": 5,
+            "width": 23,
+            "position": {
+                "column_min": 55,
+                "row_min": 658,
+                "column_max": 78,
+                "row_max": 663
+            },
+            "text_content": "جستجوی کارو ارائه"
+        },
+        {
+            "id": 64,
+            "class": "Text",
+            "height": 5,
+            "width": 56,
+            "position": {
+                "column_min": 95,
+                "row_min": 658,
+                "column_max": 151,
+                "row_max": 663
+            },
+            "text_content": "جستجوى كاروارائه درخواست شغلى دركانادا"
+        },
+        {
+            "id": 65,
+            "class": "Text",
+            "height": 5,
+            "width": 56,
+            "position": {
+                "column_min": 168,
+                "row_min": 658,
+                "column_max": 224,
+                "row_max": 663
+            },
+            "text_content": "جستجوى كاروارائه درخواست شغلى دركانادا"
+        },
+        {
+            "id": 66,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 56,
+                "row_min": 664,
+                "column_max": 66,
+                "row_max": 666
+            },
+            "text_content": "بذو ٠ دبدكان"
+        },
+        {
+            "id": 67,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 71,
+                "row_min": 664,
+                "column_max": 78,
+                "row_max": 666
+            },
+            "text_content": "؟٢ ٥د داذ|"
+        },
+        {
+            "id": 68,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 129,
+                "row_min": 664,
+                "column_max": 139,
+                "row_max": 666
+            },
+            "text_content": "دو ن دىدگان"
+        },
+        {
+            "id": 69,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 144,
+                "row_min": 664,
+                "column_max": 151,
+                "row_max": 666
+            },
+            "text_content": "؟٢ ٥د داذ|"
+        },
+        {
+            "id": 70,
+            "class": "Text",
+            "height": 2,
+            "width": 11,
+            "position": {
+                "column_min": 201,
+                "row_min": 664,
+                "column_max": 212,
+                "row_max": 666
+            },
+            "text_content": "حذو ن دىدگان"
+        },
+        {
+            "id": 71,
+            "class": "Text",
+            "height": 3,
+            "width": 16,
+            "position": {
+                "column_min": 62,
+                "row_min": 690,
+                "column_max": 78,
+                "row_max": 693
+            },
+            "text_content": "نوضيحات بیشتر"
+        },
+        {
+            "id": 72,
+            "class": "Text",
+            "height": 3,
+            "width": 17,
+            "position": {
+                "column_min": 134,
+                "row_min": 690,
+                "column_max": 151,
+                "row_max": 693
+            },
+            "text_content": "نوضيحات بیشتر"
+        },
+        {
+            "id": 73,
+            "class": "Text",
+            "height": 3,
+            "width": 16,
+            "position": {
+                "column_min": 207,
+                "row_min": 690,
+                "column_max": 223,
+                "row_max": 693
+            },
+            "text_content": "نوضيحات بیشتر"
+        },
+        {
+            "id": 74,
+            "class": "Text",
+            "height": 4,
+            "width": 24,
+            "position": {
+                "column_min": 111,
+                "row_min": 703,
+                "column_max": 135,
+                "row_max": 707
+            },
+            "text_content": "مشاهده مطالب بیشتر"
+        },
+        {
+            "id": 75,
+            "class": "Text",
+            "height": 5,
+            "width": 26,
+            "position": {
+                "column_min": 26,
+                "row_min": 731,
+                "column_max": 52,
+                "row_max": 736
+            },
+            "text_content": "نماد الكترونيكى"
+        },
+        {
+            "id": 76,
+            "class": "Text",
+            "height": 6,
+            "width": 23,
+            "position": {
+                "column_min": 81,
+                "row_min": 731,
+                "column_max": 104,
+                "row_max": 737
+            },
+            "text_content": "دسترسی سریع"
+        },
+        {
+            "id": 77,
+            "class": "Text",
+            "height": 4,
+            "width": 36,
+            "position": {
+                "column_min": 68,
+                "row_min": 739,
+                "column_max": 104,
+                "row_max": 743
+            },
+            "text_content": "وسسات ( درخواست همکاری ) ویژه"
+        },
+        {
+            "id": 78,
+            "class": "Text",
+            "height": 3,
+            "width": 63,
+            "position": {
+                "column_min": 112,
+                "row_min": 740,
+                "column_max": 175,
+                "row_max": 743
+            },
+            "text_content": "دفتر ونك : خيابان وليعصر بالاتراز ميدان ونكء يلاك ٠٢٤٧٥ واحد ٨"
+        },
+        {
+            "id": 79,
+            "class": "Text",
+            "height": 2,
+            "width": 13,
+            "position": {
+                "column_min": 90,
+                "row_min": 746,
+                "column_max": 103,
+                "row_max": 748
+            },
+            "text_content": "خذ نمانندگ ,"
+        },
+        {
+            "id": 80,
+            "class": "Text",
+            "height": 3,
+            "width": 28,
+            "position": {
+                "column_min": 147,
+                "row_min": 748,
+                "column_max": 175,
+                "row_max": 751
+            },
+            "text_content": "infofatikariran org : ايصل"
+        },
+        {
+            "id": 81,
+            "class": "Text",
+            "height": 4,
+            "width": 22,
+            "position": {
+                "column_min": 82,
+                "row_min": 751,
+                "column_max": 104,
+                "row_max": 755
+            },
+            "text_content": "شرایط عمومی ثبت نام"
+        },
+        {
+            "id": 82,
+            "class": "Text",
+            "height": 3,
+            "width": 26,
+            "position": {
+                "column_min": 149,
+                "row_min": 756,
+                "column_max": 175,
+                "row_max": 759
+            },
+            "text_content": "تلفن تماس ٠: ٥١F٨٦؟٥٢١٨٨"
+        },
+        {
+            "id": 83,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 89,
+                "row_min": 757,
+                "column_max": 104,
+                "row_max": 760
+            },
+            "text_content": "سوالات متداول"
+        },
+        {
+            "id": 84,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 87,
+                "row_min": 764,
+                "column_max": 95,
+                "row_max": 766
+            },
+            "text_content": "قررات"
+        },
+        {
+            "id": 85,
+            "class": "Text",
+            "height": 3,
+            "width": 18,
+            "position": {
+                "column_min": 86,
+                "row_min": 769,
+                "column_max": 104,
+                "row_max": 772
+            },
+            "text_content": "ثبت نام در سامانة"
+        },
+        {
+            "id": 86,
+            "class": "Text",
+            "height": 2,
+            "width": 5,
+            "position": {
+                "column_min": 80,
+                "row_min": 791,
+                "column_max": 85,
+                "row_max": 793
+            },
+            "text_content": "باشد"
+        },
+        {
+            "id": 87,
+            "class": "Text",
+            "height": 3,
+            "width": 25,
+            "position": {
+                "column_min": 89,
+                "row_min": 791,
+                "column_max": 114,
+                "row_max": 794
+            },
+            "text_content": "مطالب باذكر مذبع بلامانع"
+        },
+        {
+            "id": 88,
+            "class": "Text",
+            "height": 2,
+            "width": 41,
+            "position": {
+                "column_min": 126,
+                "row_min": 791,
+                "column_max": 167,
+                "row_max": 793
+            },
+            "text_content": "معنوی سايت محفوط | کلیه حقوق مادی"
+        },
+        {
+            "id": 89,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 129,
+                "row_min": 248,
+                "column_max": 135,
+                "row_max": 251
+            },
+            "text_content": "دیدکان ."
+        },
+        {
+            "id": 90,
+            "class": "Text",
+            "height": 4,
+            "width": 8,
+            "position": {
+                "column_min": 61,
+                "row_min": 347,
+                "column_max": 69,
+                "row_max": 351
+            },
+            "text_content": "شعلی "
+        },
+        {
+            "id": 91,
+            "class": "Text",
+            "height": 6,
+            "width": 12,
+            "position": {
+                "column_min": 165,
+                "row_min": 731,
+                "column_max": 177,
+                "row_max": 737
+            },
+            "text_content": "آدرس"
+        },
+        {
+            "id": 92,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 96,
+                "row_min": 763,
+                "column_max": 104,
+                "row_max": 766
+            },
+            "text_content": "قوانین ;"
+        }
+    ],
+    "img_shape": [
+        800,
+        247,
+        3
+    ]
+}

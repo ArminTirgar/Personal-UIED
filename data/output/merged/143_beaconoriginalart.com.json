@@ -1,0 +1,509 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 32,
+            "width": 36,
+            "position": {
+                "column_min": 435,
+                "row_min": 14,
+                "column_max": 471,
+                "row_max": 46
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 95,
+            "width": 96,
+            "position": {
+                "column_min": 210,
+                "row_min": 167,
+                "column_max": 306,
+                "row_max": 262
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 22,
+            "width": 28,
+            "position": {
+                "column_min": 214,
+                "row_min": 270,
+                "column_max": 242,
+                "row_max": 292
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 22,
+            "width": 21,
+            "position": {
+                "column_min": 244,
+                "row_min": 283,
+                "column_max": 265,
+                "row_max": 305
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 10,
+            "width": 38,
+            "position": {
+                "column_min": 267,
+                "row_min": 288,
+                "column_max": 305,
+                "row_max": 298
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 8,
+            "width": 40,
+            "position": {
+                "column_min": 262,
+                "row_min": 306,
+                "column_max": 302,
+                "row_max": 314
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 62,
+            "width": 91,
+            "position": {
+                "column_min": 213,
+                "row_min": 325,
+                "column_max": 304,
+                "row_max": 387
+            }
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 64,
+            "width": 79,
+            "position": {
+                "column_min": 219,
+                "row_min": 395,
+                "column_max": 298,
+                "row_max": 459
+            }
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 70,
+            "width": 95,
+            "position": {
+                "column_min": 211,
+                "row_min": 464,
+                "column_max": 306,
+                "row_max": 534
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 88,
+            "width": 95,
+            "position": {
+                "column_min": 210,
+                "row_min": 539,
+                "column_max": 305,
+                "row_max": 627
+            }
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 59,
+            "width": 94,
+            "position": {
+                "column_min": 211,
+                "row_min": 638,
+                "column_max": 305,
+                "row_max": 697
+            }
+        },
+        {
+            "id": 11,
+            "class": "Text",
+            "height": 17,
+            "width": 135,
+            "position": {
+                "column_min": 210,
+                "row_min": 28,
+                "column_max": 345,
+                "row_max": 45
+            },
+            "text_content": "Beacon Original Art"
+        },
+        {
+            "id": 12,
+            "class": "Text",
+            "height": 10,
+            "width": 44,
+            "position": {
+                "column_min": 210,
+                "row_min": 62,
+                "column_max": 254,
+                "row_max": 72
+            },
+            "text_content": "Partners"
+        },
+        {
+            "id": 13,
+            "class": "Text",
+            "height": 7,
+            "width": 19,
+            "position": {
+                "column_min": 430,
+                "row_min": 75,
+                "column_max": 449,
+                "row_max": 82
+            },
+            "text_content": "Homne"
+        },
+        {
+            "id": 14,
+            "class": "Text",
+            "height": 24,
+            "width": 203,
+            "position": {
+                "column_min": 209,
+                "row_min": 77,
+                "column_max": 412,
+                "row_max": 101
+            },
+            "text_content": "Beacon Orignal Art strongly believes in celebrating the arts and community spirit in Calgary We appreciate the efforts of the following organizations who share our vision building"
+        },
+        {
+            "id": 15,
+            "class": "Text",
+            "height": 7,
+            "width": 19,
+            "position": {
+                "column_min": 430,
+                "row_min": 85,
+                "column_max": 449,
+                "row_max": 92
+            },
+            "text_content": "About"
+        },
+        {
+            "id": 16,
+            "class": "Text",
+            "height": 9,
+            "width": 50,
+            "position": {
+                "column_min": 429,
+                "row_min": 94,
+                "column_max": 479,
+                "row_max": 103
+            },
+            "text_content": "Upcoming Show"
+        },
+        {
+            "id": 17,
+            "class": "Text",
+            "height": 7,
+            "width": 55,
+            "position": {
+                "column_min": 430,
+                "row_min": 105,
+                "column_max": 485,
+                "row_max": 112
+            },
+            "text_content": "Artist Submissions"
+        },
+        {
+            "id": 18,
+            "class": "Text",
+            "height": 7,
+            "width": 41,
+            "position": {
+                "column_min": 430,
+                "row_min": 115,
+                "column_max": 471,
+                "row_max": 122
+            },
+            "text_content": "Exhibitor Info"
+        },
+        {
+            "id": 19,
+            "class": "Text",
+            "height": 7,
+            "width": 44,
+            "position": {
+                "column_min": 430,
+                "row_min": 125,
+                "column_max": 474,
+                "row_max": 132
+            },
+            "text_content": "Beacon Artists"
+        },
+        {
+            "id": 20,
+            "class": "Text",
+            "height": 25,
+            "width": 81,
+            "position": {
+                "column_min": 217,
+                "row_min": 129,
+                "column_max": 298,
+                "row_max": 154
+            },
+            "text_content": "QBRCA BRIDGELAND RIVERSIDE COHMUNITY ASSOCIATION"
+        },
+        {
+            "id": 21,
+            "class": "Text",
+            "height": 11,
+            "width": 96,
+            "position": {
+                "column_min": 315,
+                "row_min": 135,
+                "column_max": 411,
+                "row_max": 146
+            },
+            "text_content": "It was great to see some new artists. Mary S mix of old favourites &"
+        },
+        {
+            "id": 22,
+            "class": "Text",
+            "height": 7,
+            "width": 26,
+            "position": {
+                "column_min": 430,
+                "row_min": 135,
+                "column_max": 456,
+                "row_max": 142
+            },
+            "text_content": "Partners"
+        },
+        {
+            "id": 23,
+            "class": "Text",
+            "height": 7,
+            "width": 33,
+            "position": {
+                "column_min": 430,
+                "row_min": 145,
+                "column_max": 463,
+                "row_max": 152
+            },
+            "text_content": "Contact Us"
+        },
+        {
+            "id": 24,
+            "class": "Text",
+            "height": 11,
+            "width": 86,
+            "position": {
+                "column_min": 314,
+                "row_min": 190,
+                "column_max": 400,
+                "row_max": 201
+            },
+            "text_content": "Your passion for art really shows in the organization of the event Dean"
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 15,
+            "width": 97,
+            "position": {
+                "column_min": 315,
+                "row_min": 233,
+                "column_max": 412,
+                "row_max": 248
+            },
+            "text_content": "٦٥u hav٤ beautiful space & how up system there told me this was their favourite show can't tell yoU many artists perfectly set"
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 6,
+            "width": 66,
+            "position": {
+                "column_min": 315,
+                "row_min": 248,
+                "column_max": 381,
+                "row_max": 254
+            },
+            "text_content": "to display at cf them all. Keith"
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 16,
+            "width": 95,
+            "position": {
+                "column_min": 315,
+                "row_min": 256,
+                "column_max": 410,
+                "row_max": 272
+            },
+            "text_content": "Many thanks for including me in the show great experience & very proressionally done met lots cf wonderful It wa5"
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 6,
+            "width": 54,
+            "position": {
+                "column_min": 250,
+                "row_min": 268,
+                "column_max": 304,
+                "row_max": 274
+            },
+            "text_content": "٧^٥n RICA EAFE",
+            "children": [
+                29
+            ]
+        },
+        {
+            "id": 29,
+            "class": "Text",
+            "height": 2,
+            "width": 52,
+            "position": {
+                "column_min": 251,
+                "row_min": 274,
+                "column_max": 303,
+                "row_max": 276
+            },
+            "text_content": "٢٥  ٢ E R٢٦١٠ ٠١ ٢١٠",
+            "parent": 28
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 5,
+            "width": 15,
+            "position": {
+                "column_min": 315,
+                "row_min": 272,
+                "column_max": 330,
+                "row_max": 277
+            },
+            "text_content": "people"
+        },
+        {
+            "id": 31,
+            "class": "Text",
+            "height": 5,
+            "width": 55,
+            "position": {
+                "column_min": 336,
+                "row_min": 272,
+                "column_max": 391,
+                "row_max": 277
+            },
+            "text_content": "enjoyed the day Chester"
+        },
+        {
+            "id": 32,
+            "class": "Text",
+            "height": 7,
+            "width": 88,
+            "position": {
+                "column_min": 315,
+                "row_min": 279,
+                "column_max": 403,
+                "row_max": 286
+            },
+            "text_content": "Love the variety quality See you next"
+        },
+        {
+            "id": 33,
+            "class": "Text",
+            "height": 5,
+            "width": 33,
+            "position": {
+                "column_min": 315,
+                "row_min": 285,
+                "column_max": 348,
+                "row_max": 290
+            },
+            "text_content": "showl Laura M"
+        },
+        {
+            "id": 34,
+            "class": "Text",
+            "height": 16,
+            "width": 91,
+            "position": {
+                "column_min": 314,
+                "row_min": 294,
+                "column_max": 405,
+                "row_max": 310
+            },
+            "text_content": "Thank you for ancther excellent & well organized show! The energy at Beacon is always very positive inclusive & the"
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 5,
+            "width": 82,
+            "position": {
+                "column_min": 315,
+                "row_min": 309,
+                "column_max": 397,
+                "row_max": 314
+            },
+            "text_content": "calibre of talent is wonderful Vania B"
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 11,
+            "width": 54,
+            "position": {
+                "column_min": 315,
+                "row_min": 318,
+                "column_max": 369,
+                "row_max": 329
+            },
+            "text_content": "You both create lovely inclusion & respect Eve"
+        },
+        {
+            "id": 37,
+            "class": "Text",
+            "height": 5,
+            "width": 36,
+            "position": {
+                "column_min": 369,
+                "row_min": 318,
+                "column_max": 405,
+                "row_max": 323
+            },
+            "text_content": "warm feeling of"
+        },
+        {
+            "id": 38,
+            "class": "Text",
+            "height": 37,
+            "width": 95,
+            "position": {
+                "column_min": 314,
+                "row_min": 331,
+                "column_max": 409,
+                "row_max": 368
+            },
+            "text_content": "Thank you for the opportunity thought g000 well curated show with variety of styles meeting many new contacts You were wonderful organizers who really made thing 5 mediums & enjoyed run smoothly welcome ١٤lani٤ ٤٤١ ٨٤ ٨٥٥٤ 1٧45 ٢٤٥"
+        }
+    ],
+    "img_shape": [
+        800,
+        690,
+        3
+    ]
+}

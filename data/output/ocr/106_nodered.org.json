@@ -1,0 +1,1909 @@
+{
+    "img_shape": [
+        4200,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Node- RED",
+            "column_min": 395,
+            "row_min": 17,
+            "column_max": 500,
+            "row_max": 41,
+            "width": 105,
+            "height": 24
+        },
+        {
+            "id": 1,
+            "content": "holn g",
+            "column_min": 917,
+            "row_min": 18,
+            "column_max": 965,
+            "row_max": 33,
+            "width": 48,
+            "height": 15
+        },
+        {
+            "id": 2,
+            "content": "about",
+            "column_min": 999,
+            "row_min": 18,
+            "column_max": 1051,
+            "row_max": 37,
+            "width": 52,
+            "height": 19
+        },
+        {
+            "id": 3,
+            "content": "blog",
+            "column_min": 1074,
+            "row_min": 17,
+            "column_max": 1117,
+            "row_max": 41,
+            "width": 43,
+            "height": 24
+        },
+        {
+            "id": 4,
+            "content": "documentation",
+            "column_min": 1147,
+            "row_min": 18,
+            "column_max": 1274,
+            "row_max": 33,
+            "width": 127,
+            "height": 15
+        },
+        {
+            "id": 5,
+            "content": "101111",
+            "column_min": 1304,
+            "row_min": 18,
+            "column_max": 1356,
+            "row_max": 33,
+            "width": 52,
+            "height": 15
+        },
+        {
+            "id": 6,
+            "content": "flowS",
+            "column_min": 1386,
+            "row_min": 18,
+            "column_max": 1441,
+            "row_max": 37,
+            "width": 55,
+            "height": 19
+        },
+        {
+            "id": 7,
+            "content": "github",
+            "column_min": 1464,
+            "row_min": 17,
+            "column_max": 1527,
+            "row_max": 41,
+            "width": 63,
+            "height": 24
+        },
+        {
+            "id": 8,
+            "content": "Node- RED",
+            "column_min": 852,
+            "row_min": 153,
+            "column_max": 1060,
+            "row_max": 204,
+            "width": 208,
+            "height": 51
+        },
+        {
+            "id": 9,
+            "content": "Lowcode programming for event driven applications",
+            "column_min": 700,
+            "row_min": 213,
+            "column_max": 1216,
+            "row_max": 244,
+            "width": 516,
+            "height": 31
+        },
+        {
+            "id": 10,
+            "content": "Latest version: v22 2 (npm)",
+            "column_min": 858,
+            "row_min": 258,
+            "column_max": 1067,
+            "row_max": 279,
+            "width": 209,
+            "height": 21
+        },
+        {
+            "id": 11,
+            "content": "N٥d٤-RED",
+            "column_min": 455,
+            "row_min": 445,
+            "column_max": 539,
+            "row_max": 463,
+            "width": 84,
+            "height": 18
+        },
+        {
+            "id": 12,
+            "content": "programming tool for ٧١٢١٨٤ togeth٤",
+            "column_min": 566,
+            "row_min": 441,
+            "column_max": 850,
+            "row_max": 467,
+            "width": 284,
+            "height": 26
+        },
+        {
+            "id": 13,
+            "content": "،١3٣٥٣3٣٤",
+            "column_min": 858,
+            "row_min": 445,
+            "column_max": 932,
+            "row_max": 460,
+            "width": 74,
+            "height": 15
+        },
+        {
+            "id": 14,
+            "content": "I٨t٢٥٥٧ctIo٨ - N٥٥٤ LRED Essentials",
+            "column_min": 1055,
+            "row_min": 434,
+            "column_max": 1337,
+            "row_max": 458,
+            "width": 282,
+            "height": 24
+        },
+        {
+            "id": 15,
+            "content": "؟٥٤٧١٢٤ ١٢٥ ١ ٥؟ ٥٥١٥٤ ٤٥٥ ؟٥١ ٥،",
+            "column_min": 455,
+            "row_min": 471,
+            "column_max": 693,
+            "row_max": 486,
+            "width": 238,
+            "height": 15
+        },
+        {
+            "id": 16,
+            "content": "،١٨٢٤ ٩٨٥ ٥٥١",
+            "column_min": 717,
+            "row_min": 471,
+            "column_max": 818,
+            "row_max": 486,
+            "width": 101,
+            "height": 15
+        },
+        {
+            "id": 17,
+            "content": "esting ways",
+            "column_min": 821,
+            "row_min": 469,
+            "column_max": 913,
+            "row_max": 490,
+            "width": 92,
+            "height": 21
+        },
+        {
+            "id": 18,
+            "content": "Node- RED Essentials",
+            "column_min": 1002,
+            "row_min": 490,
+            "column_max": 1212,
+            "row_max": 517,
+            "width": 210,
+            "height": 27
+        },
+        {
+            "id": 19,
+            "content": "|t ٥r٥٧١d٤5 brOWSEr-based editor that Iak٤s ٤35٧",
+            "column_min": 455,
+            "row_min": 514,
+            "column_max": 860,
+            "row_max": 529,
+            "width": 405,
+            "height": 15
+        },
+        {
+            "id": 20,
+            "content": "٧١٢٤",
+            "column_min": 878,
+            "row_min": 514,
+            "column_max": 913,
+            "row_max": 529,
+            "width": 35,
+            "height": 15
+        },
+        {
+            "id": 21,
+            "content": "tog٤th٤",
+            "column_min": 455,
+            "row_min": 540,
+            "column_max": 519,
+            "row_max": 558,
+            "width": 64,
+            "height": 18
+        },
+        {
+            "id": 22,
+            "content": "flows using the wide ange",
+            "column_min": 526,
+            "row_min": 536,
+            "column_max": 733,
+            "row_max": 563,
+            "width": 207,
+            "height": 27
+        },
+        {
+            "id": 23,
+            "content": "nodes in the palette that",
+            "column_min": 753,
+            "row_min": 537,
+            "column_max": 942,
+            "row_max": 558,
+            "width": 189,
+            "height": 21
+        },
+        {
+            "id": 24,
+            "content": "Introductic",
+            "column_min": 995,
+            "row_min": 521,
+            "column_max": 1202,
+            "row_max": 573,
+            "width": 207,
+            "height": 52
+        },
+        {
+            "id": 25,
+            "content": "٥ ٢٤",
+            "column_min": 455,
+            "row_min": 566,
+            "column_max": 483,
+            "row_max": 578,
+            "width": 28,
+            "height": 12
+        },
+        {
+            "id": 26,
+            "content": "٥ ٥٤ ١١٥٧٤٥",
+            "column_min": 507,
+            "row_min": 562,
+            "column_max": 579,
+            "row_max": 582,
+            "width": 72,
+            "height": 20
+        },
+        {
+            "id": 27,
+            "content": "٣٧٥٢١٦٤",
+            "column_min": 622,
+            "row_min": 563,
+            "column_max": 683,
+            "row_max": 578,
+            "width": 61,
+            "height": 15
+        },
+        {
+            "id": 28,
+            "content": "٩ ١٨ 5١٨٤",
+            "column_min": 688,
+            "row_min": 566,
+            "column_max": 752,
+            "row_max": 581,
+            "width": 64,
+            "height": 15
+        },
+        {
+            "id": 29,
+            "content": "- Click",
+            "column_min": 763,
+            "row_min": 563,
+            "column_max": 808,
+            "row_max": 581,
+            "width": 45,
+            "height": 18
+        },
+        {
+            "id": 30,
+            "content": "٣٤ ٤٢١ ٤٥<",
+            "column_min": 546,
+            "row_min": 612,
+            "column_max": 604,
+            "row_max": 624,
+            "width": 58,
+            "height": 12
+        },
+        {
+            "id": 31,
+            "content": "٦٢٤٢٤٥ ٢٦٤٢",
+            "column_min": 651,
+            "row_min": 612,
+            "column_max": 729,
+            "row_max": 624,
+            "width": 78,
+            "height": 12
+        },
+        {
+            "id": 32,
+            "content": "CoITITunitV",
+            "column_min": 776,
+            "row_min": 612,
+            "column_max": 854,
+            "row_max": 627,
+            "width": 78,
+            "height": 15
+        },
+        {
+            "id": 33,
+            "content": "Browser  based flow editing",
+            "column_min": 968,
+            "row_min": 787,
+            "column_max": 1306,
+            "row_max": 824,
+            "width": 338,
+            "height": 37
+        },
+        {
+            "id": 34,
+            "content": "Node-RED provides",
+            "column_min": 971,
+            "row_min": 830,
+            "column_max": 1124,
+            "row_max": 855,
+            "width": 153,
+            "height": 25
+        },
+        {
+            "id": 35,
+            "content": "0r0\"5٤",
+            "column_min": 1140,
+            "row_min": 835,
+            "column_max": 1198,
+            "row_max": 850,
+            "width": 58,
+            "height": 15
+        },
+        {
+            "id": 36,
+            "content": "-based flow editor that makes",
+            "column_min": 1205,
+            "row_min": 831,
+            "column_max": 1432,
+            "row_max": 855,
+            "width": 227,
+            "height": 24
+        },
+        {
+            "id": 37,
+            "content": " ٧؟٥٦",
+            "column_min": 976,
+            "row_min": 861,
+            "column_max": 1011,
+            "row_max": 873,
+            "width": 35,
+            "height": 12
+        },
+        {
+            "id": 38,
+            "content": "٧١٣٤",
+            "column_min": 1032,
+            "row_min": 858,
+            "column_max": 1067,
+            "row_max": 873,
+            "width": 35,
+            "height": 15
+        },
+        {
+            "id": 39,
+            "content": "٢١٥٧5",
+            "column_min": 1140,
+            "row_min": 858,
+            "column_max": 1182,
+            "row_max": 873,
+            "width": 42,
+            "height": 15
+        },
+        {
+            "id": 40,
+            "content": "using the wide range of nodes",
+            "column_min": 1182,
+            "row_min": 857,
+            "column_max": 1412,
+            "row_max": 881,
+            "width": 230,
+            "height": 24
+        },
+        {
+            "id": 41,
+            "content": "th٤",
+            "column_min": 1432,
+            "row_min": 858,
+            "column_max": 1464,
+            "row_max": 877,
+            "width": 32,
+            "height": 19
+        },
+        {
+            "id": 42,
+            "content": "palette Flows can be then deployed",
+            "column_min": 975,
+            "row_min": 883,
+            "column_max": 1248,
+            "row_max": 907,
+            "width": 273,
+            "height": 24
+        },
+        {
+            "id": 43,
+            "content": "the runtimn٤",
+            "column_min": 1265,
+            "row_min": 884,
+            "column_max": 1356,
+            "row_max": 903,
+            "width": 91,
+            "height": 19
+        },
+        {
+            "id": 44,
+            "content": "٥ s١٨g١٤",
+            "column_min": 1377,
+            "row_min": 884,
+            "column_max": 1438,
+            "row_max": 903,
+            "width": 61,
+            "height": 19
+        },
+        {
+            "id": 45,
+            "content": "C١١ck",
+            "column_min": 973,
+            "row_min": 911,
+            "column_max": 1011,
+            "row_max": 926,
+            "width": 38,
+            "height": 15
+        },
+        {
+            "id": 46,
+            "content": "JavaScript functions can be created within the",
+            "column_min": 972,
+            "row_min": 949,
+            "column_max": 1317,
+            "row_max": 973,
+            "width": 345,
+            "height": 24
+        },
+        {
+            "id": 47,
+            "content": "٤d١t٥٢",
+            "column_min": 1321,
+            "row_min": 953,
+            "column_max": 1369,
+            "row_max": 968,
+            "width": 48,
+            "height": 15
+        },
+        {
+            "id": 48,
+            "content": "using rich",
+            "column_min": 1369,
+            "row_min": 949,
+            "column_max": 1465,
+            "row_max": 976,
+            "width": 96,
+            "height": 27
+        },
+        {
+            "id": 49,
+            "content": "t٤٨t",
+            "column_min": 973,
+            "row_min": 980,
+            "column_max": 1008,
+            "row_max": 995,
+            "width": 35,
+            "height": 15
+        },
+        {
+            "id": 50,
+            "content": "editor",
+            "column_min": 1008,
+            "row_min": 975,
+            "column_max": 1061,
+            "row_max": 999,
+            "width": 53,
+            "height": 24
+        },
+        {
+            "id": 51,
+            "content": "built-١n |library allows you to save useful functions, templates",
+            "column_min": 989,
+            "row_min": 1015,
+            "column_max": 1449,
+            "row_max": 1043,
+            "width": 460,
+            "height": 28
+        },
+        {
+            "id": 52,
+            "content": "flowS for r٤-uSe",
+            "column_min": 996,
+            "row_min": 1045,
+            "column_max": 1116,
+            "row_max": 1064,
+            "width": 120,
+            "height": 19
+        },
+        {
+            "id": 53,
+            "content": "Built on Node js",
+            "column_min": 446,
+            "row_min": 1197,
+            "column_max": 639,
+            "row_max": 1233,
+            "width": 193,
+            "height": 36
+        },
+        {
+            "id": 54,
+            "content": "The light weight runtime built on Nodejs, taking full -blocking ٨٥٥ model This makes ٥٢٢٧٤٨ ٠ advantage of Its ٤٧٤٨~",
+            "column_min": 455,
+            "row_min": 1244,
+            "column_max": 933,
+            "row_max": 1295,
+            "width": 478,
+            "height": 51
+        },
+        {
+            "id": 55,
+            "content": "،١٨٥",
+            "column_min": 455,
+            "row_min": 1298,
+            "column_max": 489,
+            "row_max": 1310,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 56,
+            "content": "| to FUn",
+            "column_min": 487,
+            "row_min": 1295,
+            "column_max": 545,
+            "row_max": 1313,
+            "width": 58,
+            "height": 18
+        },
+        {
+            "id": 57,
+            "content": "+٦٤",
+            "column_min": 566,
+            "row_min": 1298,
+            "column_max": 591,
+            "row_max": 1310,
+            "width": 25,
+            "height": 12
+        },
+        {
+            "id": 58,
+            "content": "edg٤ of the network on OWcost hardware",
+            "column_min": 596,
+            "row_min": 1295,
+            "column_max": 916,
+            "row_max": 1316,
+            "width": 320,
+            "height": 21
+        },
+        {
+            "id": 59,
+            "content": "5٧Ch",
+            "column_min": 455,
+            "row_min": 1321,
+            "column_max": 496,
+            "row_max": 1336,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 60,
+            "content": "the Raspberry ا",
+            "column_min": 516,
+            "row_min": 1320,
+            "column_max": 632,
+            "row_max": 1344,
+            "width": 116,
+            "height": 24
+        },
+        {
+            "id": 61,
+            "content": "٧٤١١ 45",
+            "column_min": 665,
+            "row_min": 1321,
+            "column_max": 719,
+            "row_max": 1336,
+            "width": 54,
+            "height": 15
+        },
+        {
+            "id": 62,
+            "content": "th٤ cloud",
+            "column_min": 737,
+            "row_min": 1321,
+            "column_max": 811,
+            "row_max": 1339,
+            "width": 74,
+            "height": 18
+        },
+        {
+            "id": 63,
+            "content": "With over 225,OOO modules",
+            "column_min": 454,
+            "row_min": 1359,
+            "column_max": 661,
+            "row_max": 1383,
+            "width": 207,
+            "height": 24
+        },
+        {
+            "id": 64,
+            "content": "N٥d٤' package ٤pository, It I5",
+            "column_min": 681,
+            "row_min": 1364,
+            "column_max": 923,
+            "row_max": 1385,
+            "width": 242,
+            "height": 21
+        },
+        {
+            "id": 65,
+            "content": "٤45٧",
+            "column_min": 455,
+            "row_min": 1390,
+            "column_max": 493,
+            "row_max": 1405,
+            "width": 38,
+            "height": 15
+        },
+        {
+            "id": 66,
+            "content": "٤xt٤٨٥ th٢٥٨٤٤ ٤",
+            "column_min": 514,
+            "row_min": 1390,
+            "column_max": 644,
+            "row_max": 1408,
+            "width": 130,
+            "height": 18
+        },
+        {
+            "id": 67,
+            "content": "٥٩١٤tt٨٥٥٤ ٤5",
+            "column_min": 668,
+            "row_min": 1390,
+            "column_max": 772,
+            "row_max": 1405,
+            "width": 104,
+            "height": 15
+        },
+        {
+            "id": 68,
+            "content": "ad٨٤٧ ٥",
+            "column_min": 793,
+            "row_min": 1390,
+            "column_max": 863,
+            "row_max": 1408,
+            "width": 70,
+            "height": 18
+        },
+        {
+            "id": 69,
+            "content": "capabilities",
+            "column_min": 455,
+            "row_min": 1413,
+            "column_max": 542,
+            "row_max": 1431,
+            "width": 87,
+            "height": 18
+        },
+        {
+            "id": 70,
+            "content": "Social Development",
+            "column_min": 969,
+            "row_min": 1579,
+            "column_max": 1212,
+            "row_max": 1609,
+            "width": 243,
+            "height": 30
+        },
+        {
+            "id": 71,
+            "content": "The flows created in Node-RED are stored using JSON which can",
+            "column_min": 975,
+            "row_min": 1618,
+            "column_max": 1462,
+            "row_max": 1645,
+            "width": 487,
+            "height": 27
+        },
+        {
+            "id": 72,
+            "content": "easily imported and exported for sharing with others",
+            "column_min": 999,
+            "row_min": 1649,
+            "column_max": 1398,
+            "row_max": 1667,
+            "width": 399,
+            "height": 18
+        },
+        {
+            "id": 73,
+            "content": "،٢١٥٧ ٥٥٧٨٤ ٨ ٥",
+            "column_min": 973,
+            "row_min": 1688,
+            "column_max": 1083,
+            "row_max": 1703,
+            "width": 110,
+            "height": 15
+        },
+        {
+            "id": 74,
+            "content": " library allows you",
+            "column_min": 1082,
+            "row_min": 1686,
+            "column_max": 1222,
+            "row_max": 1712,
+            "width": 140,
+            "height": 26
+        },
+        {
+            "id": 75,
+            "content": "share vour best flows with",
+            "column_min": 1239,
+            "row_min": 1688,
+            "column_max": 1441,
+            "row_max": 1707,
+            "width": 202,
+            "height": 19
+        },
+        {
+            "id": 76,
+            "content": "th٤ w٥r١d",
+            "column_min": 973,
+            "row_min": 1715,
+            "column_max": 1054,
+            "row_max": 1733,
+            "width": 81,
+            "height": 18
+        },
+        {
+            "id": 77,
+            "content": "Get Started",
+            "column_min": 549,
+            "row_min": 1956,
+            "column_max": 684,
+            "row_max": 1983,
+            "width": 135,
+            "height": 27
+        },
+        {
+            "id": 78,
+            "content": "Node-RED",
+            "column_min": 555,
+            "row_min": 1999,
+            "column_max": 638,
+            "row_max": 2023,
+            "width": 83,
+            "height": 24
+        },
+        {
+            "id": 79,
+            "content": "built 0 ٨",
+            "column_min": 655,
+            "row_min": 2003,
+            "column_max": 716,
+            "row_max": 2018,
+            "width": 61,
+            "height": 15
+        },
+        {
+            "id": 80,
+            "content": "Node js, taking full advantage of its event driven non blocking model This makes",
+            "column_min": 716,
+            "row_min": 1999,
+            "column_max": 1337,
+            "row_max": 2026,
+            "width": 621,
+            "height": 27
+        },
+        {
+            "id": 81,
+            "content": "|٥٤a",
+            "column_min": 556,
+            "row_min": 2030,
+            "column_max": 591,
+            "row_max": 2048,
+            "width": 35,
+            "height": 18
+        },
+        {
+            "id": 82,
+            "content": "١٨ ٣١",
+            "column_min": 616,
+            "row_min": 2031,
+            "column_max": 646,
+            "row_max": 2040,
+            "width": 30,
+            "height": 9
+        },
+        {
+            "id": 83,
+            "content": "at the edge of the network on lowcost hardware such as the Raspberry Pi as well as",
+            "column_min": 644,
+            "row_min": 2025,
+            "column_max": 1281,
+            "row_max": 2049,
+            "width": 637,
+            "height": 24
+        },
+        {
+            "id": 84,
+            "content": "t٨٤",
+            "column_min": 1298,
+            "row_min": 2030,
+            "column_max": 1329,
+            "row_max": 2048,
+            "width": 31,
+            "height": 18
+        },
+        {
+            "id": 85,
+            "content": "cloud",
+            "column_min": 555,
+            "row_min": 2052,
+            "column_max": 602,
+            "row_max": 2073,
+            "width": 47,
+            "height": 21
+        },
+        {
+            "id": 86,
+            "content": "Run locally",
+            "column_min": 559,
+            "row_min": 2353,
+            "column_max": 677,
+            "row_max": 2380,
+            "width": 118,
+            "height": 27
+        },
+        {
+            "id": 87,
+            "content": "On device",
+            "column_min": 901,
+            "row_min": 2358,
+            "column_max": 1021,
+            "row_max": 2379,
+            "width": 120,
+            "height": 21
+        },
+        {
+            "id": 88,
+            "content": "In the cloud",
+            "column_min": 1241,
+            "row_min": 2353,
+            "column_max": 1367,
+            "row_max": 2380,
+            "width": 126,
+            "height": 27
+        },
+        {
+            "id": 89,
+            "content": "Getting started",
+            "column_min": 496,
+            "row_min": 2399,
+            "column_max": 618,
+            "row_max": 2423,
+            "width": 122,
+            "height": 24
+        },
+        {
+            "id": 90,
+            "content": "Raspberry ",
+            "column_min": 847,
+            "row_min": 2399,
+            "column_max": 933,
+            "row_max": 2423,
+            "width": 86,
+            "height": 24
+        },
+        {
+            "id": 91,
+            "content": "BM Cloud",
+            "column_min": 1186,
+            "row_min": 2400,
+            "column_max": 1264,
+            "row_max": 2419,
+            "width": 78,
+            "height": 19
+        },
+        {
+            "id": 92,
+            "content": "Docker",
+            "column_min": 496,
+            "row_min": 2422,
+            "column_max": 556,
+            "row_max": 2446,
+            "width": 60,
+            "height": 24
+        },
+        {
+            "id": 93,
+            "content": "BeagleBone Black",
+            "column_min": 847,
+            "row_min": 2422,
+            "column_max": 992,
+            "row_max": 2446,
+            "width": 145,
+            "height": 24
+        },
+        {
+            "id": 94,
+            "content": "Sense Tecnic FRED",
+            "column_min": 1179,
+            "row_min": 2422,
+            "column_max": 1324,
+            "row_max": 2446,
+            "width": 145,
+            "height": 24
+        },
+        {
+            "id": 95,
+            "content": "Interacting with Arduino",
+            "column_min": 845,
+            "row_min": 2449,
+            "column_max": 1032,
+            "row_max": 2468,
+            "width": 187,
+            "height": 19
+        },
+        {
+            "id": 96,
+            "content": "Amazon iv٤b 5٤rc25",
+            "column_min": 1183,
+            "row_min": 2450,
+            "column_max": 1349,
+            "row_max": 2468,
+            "width": 166,
+            "height": 18
+        },
+        {
+            "id": 97,
+            "content": "A٨٥٣0١٥",
+            "column_min": 848,
+            "row_min": 2476,
+            "column_max": 913,
+            "row_max": 2494,
+            "width": 65,
+            "height": 18
+        },
+        {
+            "id": 98,
+            "content": "MicrOSOft AZuUr٤",
+            "column_min": 1183,
+            "row_min": 2476,
+            "column_max": 1310,
+            "row_max": 2494,
+            "width": 127,
+            "height": 18
+        },
+        {
+            "id": 99,
+            "content": "Who's using Node-RED?",
+            "column_min": 807,
+            "row_min": 2631,
+            "column_max": 1105,
+            "row_max": 2668,
+            "width": 298,
+            "height": 37
+        },
+        {
+            "id": 100,
+            "content": "0?٤N/^?",
+            "column_min": 497,
+            "row_min": 2742,
+            "column_max": 585,
+            "row_max": 2760,
+            "width": 88,
+            "height": 18
+        },
+        {
+            "id": 101,
+            "content": "Plat Home",
+            "column_min": 618,
+            "row_min": 2734,
+            "column_max": 704,
+            "row_max": 2758,
+            "width": 86,
+            "height": 24
+        },
+        {
+            "id": 102,
+            "content": "و راو رم بار",
+            "column_min": 754,
+            "row_min": 2743,
+            "column_max": 803,
+            "row_max": 2752,
+            "width": 49,
+            "height": 9
+        },
+        {
+            "id": 103,
+            "content": "InSpiTE AhCHI",
+            "column_min": 1340,
+            "row_min": 2731,
+            "column_max": 1426,
+            "row_max": 2761,
+            "width": 86,
+            "height": 30
+        },
+        {
+            "id": 104,
+            "content": "Spirit -",
+            "column_min": 500,
+            "row_min": 2872,
+            "column_max": 582,
+            "row_max": 2902,
+            "width": 82,
+            "height": 30
+        },
+        {
+            "id": 105,
+            "content": "gecne",
+            "column_min": 643,
+            "row_min": 2861,
+            "column_max": 701,
+            "row_max": 2900,
+            "width": 58,
+            "height": 39
+        },
+        {
+            "id": 106,
+            "content": "٨٧LTT٤٤H",
+            "column_min": 858,
+            "row_min": 2876,
+            "column_max": 926,
+            "row_max": 2888,
+            "width": 68,
+            "height": 12
+        },
+        {
+            "id": 107,
+            "content": "Vigilent",
+            "column_min": 974,
+            "row_min": 2865,
+            "column_max": 1066,
+            "row_max": 2898,
+            "width": 92,
+            "height": 33
+        },
+        {
+            "id": 108,
+            "content": "42",
+            "column_min": 1230,
+            "row_min": 2854,
+            "column_max": 1292,
+            "row_max": 2893,
+            "width": 62,
+            "height": 39
+        },
+        {
+            "id": 109,
+            "content": " ٤٦ ١٤ ،٥",
+            "column_min": 753,
+            "row_min": 2889,
+            "column_max": 804,
+            "row_max": 2901,
+            "width": 51,
+            "height": 12
+        },
+        {
+            "id": 110,
+            "content": "VERITONE",
+            "column_min": 1340,
+            "row_min": 2888,
+            "column_max": 1422,
+            "row_max": 2912,
+            "width": 82,
+            "height": 24
+        },
+        {
+            "id": 111,
+            "content": "TULIP",
+            "column_min": 526,
+            "row_min": 2970,
+            "column_max": 586,
+            "row_max": 2994,
+            "width": 60,
+            "height": 24
+        },
+        {
+            "id": 112,
+            "content": "ignite",
+            "column_min": 612,
+            "row_min": 2961,
+            "column_max": 706,
+            "row_max": 3003,
+            "width": 94,
+            "height": 42
+        },
+        {
+            "id": 113,
+            "content": "Ihبngitraci",
+            "column_min": 861,
+            "row_min": 2975,
+            "column_max": 929,
+            "row_max": 2990,
+            "width": 68,
+            "height": 15
+        },
+        {
+            "id": 114,
+            "content": "٥4B٤٤",
+            "column_min": 1131,
+            "row_min": 2975,
+            "column_max": 1178,
+            "row_max": 2993,
+            "width": 47,
+            "height": 18
+        },
+        {
+            "id": 115,
+            "content": "٦ LITMUs",
+            "column_min": 1219,
+            "row_min": 2975,
+            "column_max": 1303,
+            "row_max": 2993,
+            "width": 84,
+            "height": 18
+        },
+        {
+            "id": 116,
+            "content": "0٦٢ ٣ 0 722",
+            "column_min": 1337,
+            "row_min": 2981,
+            "column_max": 1418,
+            "row_max": 2993,
+            "width": 81,
+            "height": 12
+        },
+        {
+            "id": 117,
+            "content": "SII0c0",
+            "column_min": 737,
+            "row_min": 3070,
+            "column_max": 824,
+            "row_max": 3091,
+            "width": 87,
+            "height": 21
+        },
+        {
+            "id": 118,
+            "content": "enebulor",
+            "column_min": 993,
+            "row_min": 3080,
+            "column_max": 1060,
+            "row_max": 3095,
+            "width": 67,
+            "height": 15
+        },
+        {
+            "id": 119,
+            "content": "G0-|0آ",
+            "column_min": 647,
+            "row_min": 3079,
+            "column_max": 704,
+            "row_max": 3106,
+            "width": 57,
+            "height": 27
+        },
+        {
+            "id": 120,
+            "content": "UNITED",
+            "column_min": 1215,
+            "row_min": 3088,
+            "column_max": 1304,
+            "row_max": 3115,
+            "width": 89,
+            "height": 27
+        },
+        {
+            "id": 121,
+            "content": "Zenzium",
+            "column_min": 857,
+            "row_min": 3105,
+            "column_max": 943,
+            "row_max": 3129,
+            "width": 86,
+            "height": 24
+        },
+        {
+            "id": 122,
+            "content": "LOUOH٤ق",
+            "column_min": 1337,
+            "row_min": 3103,
+            "column_max": 1425,
+            "row_max": 3124,
+            "width": 88,
+            "height": 21
+        },
+        {
+            "id": 123,
+            "content": "| KUnLFUn",
+            "column_min": 638,
+            "row_min": 3204,
+            "column_max": 693,
+            "row_max": 3219,
+            "width": 55,
+            "height": 15
+        },
+        {
+            "id": 124,
+            "content": "0dialog",
+            "column_min": 1103,
+            "row_min": 3198,
+            "column_max": 1181,
+            "row_max": 3231,
+            "width": 78,
+            "height": 33
+        },
+        {
+            "id": 125,
+            "content": "C٥S٨٥",
+            "column_min": 739,
+            "row_min": 3207,
+            "column_max": 819,
+            "row_max": 3240,
+            "width": 80,
+            "height": 33
+        },
+        {
+            "id": 126,
+            "content": "5T-0nc",
+            "column_min": 875,
+            "row_min": 3227,
+            "column_max": 923,
+            "row_max": 3242,
+            "width": 48,
+            "height": 15
+        },
+        {
+            "id": 127,
+            "content": "9 bUmbrelc",
+            "column_min": 976,
+            "row_min": 3224,
+            "column_max": 1060,
+            "row_max": 3239,
+            "width": 84,
+            "height": 15
+        },
+        {
+            "id": 128,
+            "content": "Want ",
+            "column_min": 824,
+            "row_min": 3298,
+            "column_max": 874,
+            "row_max": 3322,
+            "width": 50,
+            "height": 24
+        },
+        {
+            "id": 129,
+            "content": "٤٥٩٢٧٣٤",
+            "column_min": 891,
+            "row_min": 3299,
+            "column_max": 949,
+            "row_max": 3315,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 130,
+            "content": "Let us know here?",
+            "column_min": 948,
+            "row_min": 3298,
+            "column_max": 1095,
+            "row_max": 3322,
+            "width": 147,
+            "height": 24
+        },
+        {
+            "id": 131,
+            "content": "vدظ /ق",
+            "column_min": 1140,
+            "row_min": 3339,
+            "column_max": 1165,
+            "row_max": 3351,
+            "width": 25,
+            "height": 12
+        },
+        {
+            "id": 132,
+            "content": " ofaniof th٥ ٤rJucts",
+            "column_min": 858,
+            "row_min": 3349,
+            "column_max": 959,
+            "row_max": 3361,
+            "width": 101,
+            "height": 12
+        },
+        {
+            "id": 133,
+            "content": "، ٥ ٥٥٢٨3 ٢",
+            "column_min": 1075,
+            "row_min": 3349,
+            "column_max": 1113,
+            "row_max": 3361,
+            "width": 38,
+            "height": 12
+        },
+        {
+            "id": 134,
+            "content": "Community",
+            "column_min": 449,
+            "row_min": 3481,
+            "column_max": 597,
+            "row_max": 3517,
+            "width": 148,
+            "height": 36
+        },
+        {
+            "id": 135,
+            "content": "IOre",
+            "column_min": 638,
+            "row_min": 3493,
+            "column_max": 680,
+            "row_max": 3508,
+            "width": 42,
+            "height": 15
+        },
+        {
+            "id": 136,
+            "content": "On the blog",
+            "column_min": 964,
+            "row_min": 3478,
+            "column_max": 1112,
+            "row_max": 3517,
+            "width": 148,
+            "height": 39
+        },
+        {
+            "id": 137,
+            "content": "IIOre",
+            "column_min": 1154,
+            "row_min": 3493,
+            "column_max": 1195,
+            "row_max": 3508,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 138,
+            "content": "Introducing the Node 5corecard",
+            "column_min": 980,
+            "row_min": 3546,
+            "column_max": 1188,
+            "row_max": 3561,
+            "width": 208,
+            "height": 15
+        },
+        {
+            "id": 139,
+            "content": " 31 ]3n1 202",
+            "column_min": 1396,
+            "row_min": 3546,
+            "column_max": 1457,
+            "row_max": 3561,
+            "width": 61,
+            "height": 15
+        },
+        {
+            "id": 140,
+            "content": "Version 2 2 released",
+            "column_min": 980,
+            "row_min": 3591,
+            "column_max": 1113,
+            "row_max": 3610,
+            "width": 133,
+            "height": 19
+        },
+        {
+            "id": 141,
+            "content": "2022 2د1 27_",
+            "column_min": 1396,
+            "row_min": 3591,
+            "column_max": 1461,
+            "row_max": 3603,
+            "width": 65,
+            "height": 12
+        },
+        {
+            "id": 142,
+            "content": "FOrUI",
+            "column_min": 553,
+            "row_min": 3614,
+            "column_max": 598,
+            "row_max": 3630,
+            "width": 45,
+            "height": 16
+        },
+        {
+            "id": 143,
+            "content": "Slack teamn",
+            "column_min": 779,
+            "row_min": 3614,
+            "column_max": 854,
+            "row_max": 3630,
+            "width": 75,
+            "height": 16
+        },
+        {
+            "id": 144,
+            "content": "Version 2 1 released",
+            "column_min": 980,
+            "row_min": 3637,
+            "column_max": 1113,
+            "row_max": 3653,
+            "width": 133,
+            "height": 16
+        },
+        {
+            "id": 145,
+            "content": "21 Oct 2021",
+            "column_min": 1393,
+            "row_min": 3637,
+            "column_max": 1457,
+            "row_max": 3653,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 146,
+            "content": "٢ ١٨ ٢٤ ٥ ٨",
+            "column_min": 981,
+            "row_min": 3688,
+            "column_max": 1030,
+            "row_max": 3697,
+            "width": 49,
+            "height": 9
+        },
+        {
+            "id": 147,
+            "content": "20 released",
+            "column_min": 1032,
+            "row_min": 3683,
+            "column_max": 1113,
+            "row_max": 3702,
+            "width": 81,
+            "height": 19
+        },
+        {
+            "id": 148,
+            "content": "رج ٨ج",
+            "column_min": 1433,
+            "row_min": 3688,
+            "column_max": 1456,
+            "row_max": 3697,
+            "width": 23,
+            "height": 9
+        },
+        {
+            "id": 149,
+            "content": "i٥٥؟٤٣ ١",
+            "column_min": 980,
+            "row_min": 3729,
+            "column_max": 1031,
+            "row_max": 3744,
+            "width": 51,
+            "height": 15
+        },
+        {
+            "id": 150,
+            "content": "٥٦٤٥٢ ٢٥",
+            "column_min": 1056,
+            "row_min": 3734,
+            "column_max": 1112,
+            "row_max": 3743,
+            "width": 56,
+            "height": 9
+        },
+        {
+            "id": 151,
+            "content": "،٦ ٦٦ ٢ ٦ ٠ ٨٤",
+            "column_min": 1394,
+            "row_min": 3734,
+            "column_max": 1456,
+            "row_max": 3743,
+            "width": 62,
+            "height": 9
+        },
+        {
+            "id": 152,
+            "content": "٤٣٥٧ ٥ ٢3٢١؟",
+            "column_min": 527,
+            "row_min": 3752,
+            "column_max": 627,
+            "row_max": 3767,
+            "width": 100,
+            "height": 15
+        },
+        {
+            "id": 153,
+            "content": "Git H٧b",
+            "column_min": 793,
+            "row_min": 3752,
+            "column_max": 841,
+            "row_max": 3767,
+            "width": 48,
+            "height": 15
+        },
+        {
+            "id": 154,
+            "content": "Node-RED: Low-code",
+            "column_min": 455,
+            "row_min": 3893,
+            "column_max": 627,
+            "row_max": 3912,
+            "width": 172,
+            "height": 19
+        },
+        {
+            "id": 155,
+            "content": "GitHub",
+            "column_min": 740,
+            "row_min": 3893,
+            "column_max": 798,
+            "row_max": 3912,
+            "width": 58,
+            "height": 19
+        },
+        {
+            "id": 156,
+            "content": "Flow Library",
+            "column_min": 988,
+            "row_min": 3891,
+            "column_max": 1095,
+            "row_max": 3917,
+            "width": 107,
+            "height": 26
+        },
+        {
+            "id": 157,
+            "content": "0/00r4/11/11in0 f0/ ٤٧٤٨٢-",
+            "column_min": 455,
+            "row_min": 3920,
+            "column_max": 653,
+            "row_max": 3935,
+            "width": 198,
+            "height": 15
+        },
+        {
+            "id": 158,
+            "content": "٥١ ٨",
+            "column_min": 737,
+            "row_min": 3920,
+            "column_max": 775,
+            "row_max": 3935,
+            "width": 38,
+            "height": 15
+        },
+        {
+            "id": 159,
+            "content": "About",
+            "column_min": 989,
+            "row_min": 3920,
+            "column_max": 1041,
+            "row_max": 3935,
+            "width": 52,
+            "height": 15
+        },
+        {
+            "id": 160,
+            "content": "Titter",
+            "column_min": 1242,
+            "row_min": 3920,
+            "column_max": 1297,
+            "row_max": 3935,
+            "width": 55,
+            "height": 15
+        },
+        {
+            "id": 161,
+            "content": "driven applications",
+            "column_min": 455,
+            "row_min": 3946,
+            "column_max": 611,
+            "row_max": 3964,
+            "width": 156,
+            "height": 18
+        },
+        {
+            "id": 162,
+            "content": "Docunnentation",
+            "column_min": 740,
+            "row_min": 3946,
+            "column_max": 863,
+            "row_max": 3961,
+            "width": 123,
+            "height": 15
+        },
+        {
+            "id": 163,
+            "content": "Cod٤",
+            "column_min": 989,
+            "row_min": 3946,
+            "column_max": 1031,
+            "row_max": 3961,
+            "width": 42,
+            "height": 15
+        },
+        {
+            "id": 164,
+            "content": "Conduct",
+            "column_min": 1058,
+            "row_min": 3946,
+            "column_max": 1126,
+            "row_max": 3961,
+            "width": 68,
+            "height": 15
+        },
+        {
+            "id": 165,
+            "content": "FOrUI",
+            "column_min": 1239,
+            "row_min": 3946,
+            "column_max": 1293,
+            "row_max": 3961,
+            "width": 54,
+            "height": 15
+        },
+        {
+            "id": 166,
+            "content": "APIs",
+            "column_min": 736,
+            "row_min": 3968,
+            "column_max": 779,
+            "row_max": 3992,
+            "width": 43,
+            "height": 24
+        },
+        {
+            "id": 167,
+            "content": "Communit",
+            "column_min": 989,
+            "row_min": 3969,
+            "column_max": 1083,
+            "row_max": 3987,
+            "width": 94,
+            "height": 18
+        },
+        {
+            "id": 168,
+            "content": "Slack",
+            "column_min": 1238,
+            "row_min": 3968,
+            "column_max": 1291,
+            "row_max": 3992,
+            "width": 53,
+            "height": 24
+        },
+        {
+            "id": 169,
+            "content": "CopyU9",
+            "column_min": 724,
+            "row_min": 4034,
+            "column_max": 781,
+            "row_max": 4050,
+            "width": 57,
+            "height": 16
+        },
+        {
+            "id": 170,
+            "content": "OnenlS Foundation and Nodea HEL Contributors",
+            "column_min": 793,
+            "row_min": 4031,
+            "column_max": 1096,
+            "row_max": 4046,
+            "width": 303,
+            "height": 15
+        },
+        {
+            "id": 171,
+            "content": "ts reservedذigس",
+            "column_min": 1121,
+            "row_min": 4034,
+            "column_max": 1224,
+            "row_max": 4050,
+            "width": 103,
+            "height": 16
+        },
+        {
+            "id": 172,
+            "content": "T؟٥٥٤٨١ ٦٤ Foundation has",
+            "column_min": 1229,
+            "row_min": 4031,
+            "column_max": 1408,
+            "row_max": 4046,
+            "width": 179,
+            "height": 15
+        },
+        {
+            "id": 173,
+            "content": "Open JS Foundation",
+            "column_min": 512,
+            "row_min": 4026,
+            "column_max": 665,
+            "row_max": 4101,
+            "width": 153,
+            "height": 75
+        },
+        {
+            "id": 174,
+            "content": "reqistered trademarks and uses tradamarks. For list of tradamarks of the Openls Foundation ٥l٤a5٤ 5٤٤",
+            "column_min": 724,
+            "row_min": 4051,
+            "column_max": 1418,
+            "row_max": 4066,
+            "width": 694,
+            "height": 15
+        },
+        {
+            "id": 175,
+            "content": "Tademark Policy",
+            "column_min": 724,
+            "row_min": 4071,
+            "column_max": 837,
+            "row_max": 4086,
+            "width": 113,
+            "height": 15
+        },
+        {
+            "id": 176,
+            "content": "Tademark List Tademarks ann logos not indicated",
+            "column_min": 865,
+            "row_min": 4071,
+            "column_max": 1208,
+            "row_max": 4086,
+            "width": 343,
+            "height": 15
+        },
+        {
+            "id": 177,
+            "content": "١٢٤ ٨٦٤+",
+            "column_min": 1227,
+            "row_min": 4072,
+            "column_max": 1276,
+            "row_max": 4081,
+            "width": 49,
+            "height": 9
+        },
+        {
+            "id": 178,
+            "content": "OpenJS Founidation",
+            "column_min": 1295,
+            "row_min": 4071,
+            "column_max": 1418,
+            "row_max": 4086,
+            "width": 123,
+            "height": 15
+        },
+        {
+            "id": 179,
+            "content": "trademarks are trademarks",
+            "column_min": 724,
+            "row_min": 4087,
+            "column_max": 906,
+            "row_max": 4102,
+            "width": 182,
+            "height": 15
+        },
+        {
+            "id": 180,
+            "content": "gistered @ trademarks of tneir respective holders Use of them does not imply",
+            "column_min": 950,
+            "row_min": 4087,
+            "column_max": 1464,
+            "row_max": 4105,
+            "width": 514,
+            "height": 18
+        },
+        {
+            "id": 181,
+            "content": "١١٤٢ ٢٦٤٥٨ ٠٤",
+            "column_min": 751,
+            "row_min": 4108,
+            "column_max": 846,
+            "row_max": 4117,
+            "width": 95,
+            "height": 9
+        },
+        {
+            "id": 182,
+            "content": "٥٨٢ ٨٨ ؟٥٨٦٥٢",
+            "column_min": 869,
+            "row_min": 4108,
+            "column_max": 954,
+            "row_max": 4117,
+            "width": 85,
+            "height": 9
+        },
+        {
+            "id": 183,
+            "content": "٥٨٥٨،",
+            "column_min": 977,
+            "row_min": 4108,
+            "column_max": 1017,
+            "row_max": 4117,
+            "width": 40,
+            "height": 9
+        },
+        {
+            "id": 184,
+            "content": "The OuenlS Foundation Ter 0{ ٧5٤ Privacy Policy OnenlS Foundation Bulaws Tademark Policy",
+            "column_min": 724,
+            "row_min": 4133,
+            "column_max": 1385,
+            "row_max": 4148,
+            "width": 661,
+            "height": 15
+        },
+        {
+            "id": 185,
+            "content": "٦٤٢ ٢ ٣ ٤ ٥٢٨ ٦٢",
+            "column_min": 725,
+            "row_min": 4154,
+            "column_max": 823,
+            "row_max": 4163,
+            "width": 98,
+            "height": 9
+        },
+        {
+            "id": 186,
+            "content": "Cookie Policy",
+            "column_min": 832,
+            "row_min": 4153,
+            "column_max": 923,
+            "row_max": 4168,
+            "width": 91,
+            "height": 15
+        },
+        {
+            "id": 187,
+            "content": "togethe",
+            "column_min": 1066,
+            "row_min": 856,
+            "column_max": 1130,
+            "row_max": 879,
+            "width": 64,
+            "height": 23
+        },
+        {
+            "id": 188,
+            "content": "٥eligeniy",
+            "column_min": 495,
+            "row_min": 3074,
+            "column_max": 576,
+            "row_max": 3100,
+            "width": 81,
+            "height": 26
+        },
+        {
+            "id": 189,
+            "content": "8|09",
+            "column_min": 1236,
+            "row_min": 3890,
+            "column_max": 1282,
+            "row_max": 3916,
+            "width": 46,
+            "height": 26
+        }
+    ]
+}

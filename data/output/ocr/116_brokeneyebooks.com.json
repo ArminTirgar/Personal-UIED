@@ -1,0 +1,1019 @@
+{
+    "img_shape": [
+        3501,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "B00|570R٤",
+            "column_min": 647,
+            "row_min": 105,
+            "column_max": 731,
+            "row_max": 121,
+            "width": 84,
+            "height": 16
+        },
+        {
+            "id": 1,
+            "content": "PRL-ORDLPS",
+            "column_min": 756,
+            "row_min": 105,
+            "column_max": 840,
+            "row_max": 121,
+            "width": 84,
+            "height": 16
+        },
+        {
+            "id": 2,
+            "content": "N٤٧5",
+            "column_min": 866,
+            "row_min": 105,
+            "column_max": 911,
+            "row_max": 121,
+            "width": 45,
+            "height": 16
+        },
+        {
+            "id": 3,
+            "content": "SUBMISSIONS",
+            "column_min": 937,
+            "row_min": 105,
+            "column_max": 1032,
+            "row_max": 121,
+            "width": 95,
+            "height": 16
+        },
+        {
+            "id": 4,
+            "content": "CONAC Y",
+            "column_min": 1057,
+            "row_min": 105,
+            "column_max": 1122,
+            "row_max": 121,
+            "width": 65,
+            "height": 16
+        },
+        {
+            "id": 5,
+            "content": "CAR7 (0/",
+            "column_min": 1150,
+            "row_min": 105,
+            "column_max": 1207,
+            "row_max": 121,
+            "width": 57,
+            "height": 16
+        },
+        {
+            "id": 6,
+            "content": "L0G IN",
+            "column_min": 1229,
+            "row_min": 105,
+            "column_max": 1278,
+            "row_max": 121,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 7,
+            "content": "ANTHOLOGIES",
+            "column_min": 502,
+            "row_min": 198,
+            "column_max": 613,
+            "row_max": 217,
+            "width": 111,
+            "height": 19
+        },
+        {
+            "id": 8,
+            "content": "Anthologies",
+            "column_min": 719,
+            "row_min": 196,
+            "column_max": 880,
+            "row_max": 232,
+            "width": 161,
+            "height": 36
+        },
+        {
+            "id": 9,
+            "content": "B7 FAERIE LIGHT",
+            "column_min": 513,
+            "row_min": 228,
+            "column_max": 641,
+            "row_max": 247,
+            "width": 128,
+            "height": 19
+        },
+        {
+            "id": 10,
+            "content": "C00TES 5-0T REO٧IRED",
+            "column_min": 515,
+            "row_min": 258,
+            "column_max": 703,
+            "row_max": 277,
+            "width": 188,
+            "height": 19
+        },
+        {
+            "id": 11,
+            "content": "0HOST IN THE COGS",
+            "column_min": 515,
+            "row_min": 288,
+            "column_max": 668,
+            "row_max": 307,
+            "width": 153,
+            "height": 19
+        },
+        {
+            "id": 12,
+            "content": "[|SIMTINIG IIIIMISII",
+            "column_min": 1217,
+            "row_min": 271,
+            "column_max": 1402,
+            "row_max": 302,
+            "width": 185,
+            "height": 31
+        },
+        {
+            "id": 13,
+            "content": "MYMISKATONC",
+            "column_min": 515,
+            "row_min": 319,
+            "column_max": 638,
+            "row_max": 337,
+            "width": 123,
+            "height": 18
+        },
+        {
+            "id": 14,
+            "content": "NOWHEREVILLE",
+            "column_min": 513,
+            "row_min": 346,
+            "column_max": 638,
+            "row_max": 367,
+            "width": 125,
+            "height": 21
+        },
+        {
+            "id": 15,
+            "content": "RID٤ TH٧ ٢٩٩ ؟ ٤ND",
+            "column_min": 515,
+            "row_min": 379,
+            "column_max": 673,
+            "row_max": 397,
+            "width": 158,
+            "height": 18
+        },
+        {
+            "id": 16,
+            "content": "TOMORROWS CTHULHU",
+            "column_min": 513,
+            "row_min": 406,
+            "column_max": 698,
+            "row_max": 427,
+            "width": 185,
+            "height": 21
+        },
+        {
+            "id": 17,
+            "content": ".٥v f59i6, 9ight On Sale",
+            "column_min": 747,
+            "row_min": 410,
+            "column_max": 916,
+            "row_max": 561,
+            "width": 169,
+            "height": 151
+        },
+        {
+            "id": 18,
+            "content": "٦٤ ٢ ٧٤R CHANG٤",
+            "column_min": 513,
+            "row_min": 439,
+            "column_max": 662,
+            "row_max": 457,
+            "width": 149,
+            "height": 18
+        },
+        {
+            "id": 19,
+            "content": "NOVELS",
+            "column_min": 502,
+            "row_min": 466,
+            "column_max": 567,
+            "row_max": 487,
+            "width": 65,
+            "height": 21
+        },
+        {
+            "id": 20,
+            "content": "B0NES٤ 7 ٤٤٩٢٦٤R؟",
+            "column_min": 515,
+            "row_min": 499,
+            "column_max": 682,
+            "row_max": 517,
+            "width": 167,
+            "height": 18
+        },
+        {
+            "id": 21,
+            "content": "BUSTED SYNAPSES",
+            "column_min": 514,
+            "row_min": 525,
+            "column_max": 661,
+            "row_max": 550,
+            "width": 147,
+            "height": 25
+        },
+        {
+            "id": 22,
+            "content": "On Sale",
+            "column_min": 1038,
+            "row_min": 540,
+            "column_max": 1103,
+            "row_max": 561,
+            "width": 65,
+            "height": 21
+        },
+        {
+            "id": 23,
+            "content": "CATFISH LULLABY",
+            "column_min": 513,
+            "row_min": 556,
+            "column_max": 651,
+            "row_max": 575,
+            "width": 138,
+            "height": 19
+        },
+        {
+            "id": 24,
+            "content": "By Faerie Light Tates Of the",
+            "column_min": 723,
+            "row_min": 576,
+            "column_max": 941,
+            "row_max": 597,
+            "width": 218,
+            "height": 21
+        },
+        {
+            "id": 25,
+            "content": "Ghost in the Cogs Stear-",
+            "column_min": 959,
+            "row_min": 576,
+            "column_max": 1166,
+            "row_max": 597,
+            "width": 207,
+            "height": 21
+        },
+        {
+            "id": 26,
+            "content": "Camne frorn MisKatonic",
+            "column_min": 1210,
+            "row_min": 576,
+            "column_max": 1393,
+            "row_max": 594,
+            "width": 183,
+            "height": 18
+        },
+        {
+            "id": 27,
+            "content": "CROOKED",
+            "column_min": 513,
+            "row_min": 587,
+            "column_max": 591,
+            "row_max": 605,
+            "width": 78,
+            "height": 18
+        },
+        {
+            "id": 28,
+            "content": "Fair Fotk (paDerback)",
+            "column_min": 723,
+            "row_min": 595,
+            "column_max": 887,
+            "row_max": 616,
+            "width": 164,
+            "height": 21
+        },
+        {
+            "id": 29,
+            "content": "Povered GhOSI Storles",
+            "column_min": 959,
+            "row_min": 595,
+            "column_max": 1144,
+            "row_max": 613,
+            "width": 185,
+            "height": 18
+        },
+        {
+            "id": 30,
+            "content": "University ( paperback)",
+            "column_min": 1195,
+            "row_min": 593,
+            "column_max": 1378,
+            "row_max": 618,
+            "width": 183,
+            "height": 25
+        },
+        {
+            "id": 31,
+            "content": "|2?N4M^/'5 CH0ICE",
+            "column_min": 513,
+            "row_min": 617,
+            "column_max": 651,
+            "row_max": 635,
+            "width": 138,
+            "height": 18
+        },
+        {
+            "id": 32,
+            "content": "$19 99 $17.99",
+            "column_min": 719,
+            "row_min": 617,
+            "column_max": 837,
+            "row_max": 644,
+            "width": 118,
+            "height": 27
+        },
+        {
+            "id": 33,
+            "content": "(030erDaCK)",
+            "column_min": 959,
+            "row_min": 617,
+            "column_max": 1056,
+            "row_max": 635,
+            "width": 97,
+            "height": 18
+        },
+        {
+            "id": 34,
+            "content": "$19.99",
+            "column_min": 1194,
+            "row_min": 618,
+            "column_max": 1255,
+            "row_max": 644,
+            "width": 61,
+            "height": 26
+        },
+        {
+            "id": 35,
+            "content": "PRE / / Y MARYS ALL IN A ٦٥٧",
+            "column_min": 512,
+            "row_min": 647,
+            "column_max": 695,
+            "row_max": 680,
+            "width": 183,
+            "height": 33
+        },
+        {
+            "id": 36,
+            "content": "519 99  $1199",
+            "column_min": 959,
+            "row_min": 639,
+            "column_max": 1070,
+            "row_max": 660,
+            "width": 111,
+            "height": 21
+        },
+        {
+            "id": 37,
+            "content": "٥U٤٤N 0F N0 /OMORROWS",
+            "column_min": 513,
+            "row_min": 693,
+            "column_max": 621,
+            "row_max": 725,
+            "width": 108,
+            "height": 32
+        },
+        {
+            "id": 38,
+            "content": "SCOURGE OF THE REALM",
+            "column_min": 513,
+            "row_min": 737,
+            "column_max": 703,
+            "row_max": 758,
+            "width": 190,
+            "height": 21
+        },
+        {
+            "id": 39,
+            "content": "477=5{ 11933} N٥؟L I ؟٥٥٥٥٧٥٥",
+            "column_min": 1234,
+            "row_min": 739,
+            "column_max": 1406,
+            "row_max": 791,
+            "width": 172,
+            "height": 52
+        },
+        {
+            "id": 40,
+            "content": "٤٩١ ٢ RDERHOBO",
+            "column_min": 513,
+            "row_min": 767,
+            "column_max": 671,
+            "row_max": 785,
+            "width": 158,
+            "height": 18
+        },
+        {
+            "id": 41,
+            "content": "٦٤ S/RICREAT ",
+            "column_min": 509,
+            "row_min": 792,
+            "column_max": 602,
+            "row_max": 835,
+            "width": 93,
+            "height": 43
+        },
+        {
+            "id": 42,
+            "content": "٤٩٤٩١٤",
+            "column_min": 600,
+            "row_min": 797,
+            "column_max": 654,
+            "row_max": 816,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 43,
+            "content": "MHEMOHE TH٤ BEHIND",
+            "column_min": 508,
+            "row_min": 839,
+            "column_max": 651,
+            "row_max": 878,
+            "width": 143,
+            "height": 39
+        },
+        {
+            "id": 44,
+            "content": "ROYDEN POOLE S FIELD 257H G٧١٥٤ T٥ THE -0UR",
+            "column_min": 526,
+            "row_min": 887,
+            "column_max": 703,
+            "row_max": 936,
+            "width": 177,
+            "height": 49
+        },
+        {
+            "id": 45,
+            "content": "٢٤ PCK٤ ٩٥٤R٥M",
+            "column_min": 513,
+            "row_min": 948,
+            "column_max": 668,
+            "row_max": 966,
+            "width": 155,
+            "height": 18
+        },
+        {
+            "id": 46,
+            "content": "٥ESERTSHOR٤",
+            "column_min": 513,
+            "row_min": 964,
+            "column_max": 624,
+            "row_max": 982,
+            "width": 111,
+            "height": 18
+        },
+        {
+            "id": 47,
+            "content": "٥R٥ ٤RDER5",
+            "column_min": 502,
+            "row_min": 994,
+            "column_max": 602,
+            "row_max": 1010,
+            "width": 100,
+            "height": 16
+        },
+        {
+            "id": 48,
+            "content": "lisal BEB& Aatraق!",
+            "column_min": 1207,
+            "row_min": 980,
+            "column_max": 1346,
+            "row_max": 1021,
+            "width": 139,
+            "height": 41
+        },
+        {
+            "id": 49,
+            "content": "N٥W٨٤revtle Weird Is",
+            "column_min": 1196,
+            "row_min": 1062,
+            "column_max": 1376,
+            "row_max": 1081,
+            "width": 180,
+            "height": 19
+        },
+        {
+            "id": 50,
+            "content": "Other Peoole (paperback )",
+            "column_min": 1195,
+            "row_min": 1080,
+            "column_max": 1402,
+            "row_max": 1105,
+            "width": 207,
+            "height": 25
+        },
+        {
+            "id": 51,
+            "content": "$19.99",
+            "column_min": 1196,
+            "row_min": 1106,
+            "column_max": 1253,
+            "row_max": 1127,
+            "width": 57,
+            "height": 21
+        },
+        {
+            "id": 52,
+            "content": "?٥[ S[AR ٧٨",
+            "column_min": 769,
+            "row_min": 1210,
+            "column_max": 925,
+            "row_max": 1357,
+            "width": 156,
+            "height": 147
+        },
+        {
+            "id": 53,
+            "content": "||ISMITIIIL IIIIIISII|",
+            "column_min": 1217,
+            "row_min": 1239,
+            "column_max": 1410,
+            "row_max": 1271,
+            "width": 193,
+            "height": 32
+        },
+        {
+            "id": 54,
+            "content": "IUM٥RRIWS TIHUIHU",
+            "column_min": 1061,
+            "row_min": 1436,
+            "column_max": 1169,
+            "row_max": 1489,
+            "width": 108,
+            "height": 53
+        },
+        {
+            "id": 55,
+            "content": "Ride the Star Wind",
+            "column_min": 723,
+            "row_min": 1547,
+            "column_max": 878,
+            "row_max": 1565,
+            "width": 155,
+            "height": 18
+        },
+        {
+            "id": 56,
+            "content": "TomnOrOWS Cthuthu",
+            "column_min": 961,
+            "row_min": 1547,
+            "column_max": 1125,
+            "row_max": 1565,
+            "width": 164,
+            "height": 18
+        },
+        {
+            "id": 57,
+            "content": "Wetcomne to Miskatonic",
+            "column_min": 1196,
+            "row_min": 1547,
+            "column_max": 1387,
+            "row_max": 1565,
+            "width": 191,
+            "height": 18
+        },
+        {
+            "id": 58,
+            "content": "Cthuthu Space ODera anc",
+            "column_min": 723,
+            "row_min": 1568,
+            "column_max": 933,
+            "row_max": 1587,
+            "width": 210,
+            "height": 19
+        },
+        {
+            "id": 59,
+            "content": "Stories at the Dawn Of",
+            "column_min": 959,
+            "row_min": 1566,
+            "column_max": 1136,
+            "row_max": 1587,
+            "width": 177,
+            "height": 21
+        },
+        {
+            "id": 60,
+            "content": "UnIverSIty (DaDerback)",
+            "column_min": 1196,
+            "row_min": 1568,
+            "column_max": 1376,
+            "row_max": 1587,
+            "width": 180,
+            "height": 19
+        },
+        {
+            "id": 61,
+            "content": "the Cosmic Weird",
+            "column_min": 720,
+            "row_min": 1586,
+            "column_max": 866,
+            "row_max": 1612,
+            "width": 146,
+            "height": 26
+        },
+        {
+            "id": 62,
+            "content": "Posthumanity ( paperback)",
+            "column_min": 957,
+            "row_min": 1586,
+            "column_max": 1170,
+            "row_max": 1611,
+            "width": 213,
+            "height": 25
+        },
+        {
+            "id": 63,
+            "content": "$19.99",
+            "column_min": 1195,
+            "row_min": 1589,
+            "column_max": 1254,
+            "row_max": 1613,
+            "width": 59,
+            "height": 24
+        },
+        {
+            "id": 64,
+            "content": " paperbacki",
+            "column_min": 721,
+            "row_min": 1610,
+            "column_max": 818,
+            "row_max": 1628,
+            "width": 97,
+            "height": 18
+        },
+        {
+            "id": 65,
+            "content": "$19.99",
+            "column_min": 959,
+            "row_min": 1612,
+            "column_max": 1015,
+            "row_max": 1633,
+            "width": 56,
+            "height": 21
+        },
+        {
+            "id": 66,
+            "content": "$19.99",
+            "column_min": 719,
+            "row_min": 1630,
+            "column_max": 779,
+            "row_max": 1656,
+            "width": 60,
+            "height": 26
+        },
+        {
+            "id": 67,
+            "content": "IE * Chغnge",
+            "column_min": 1246,
+            "row_min": 1730,
+            "column_max": 1398,
+            "row_max": 1773,
+            "width": 152,
+            "height": 43
+        },
+        {
+            "id": 68,
+            "content": "Whether Change The",
+            "column_min": 1195,
+            "row_min": 2050,
+            "column_max": 1375,
+            "row_max": 2076,
+            "width": 180,
+            "height": 26
+        },
+        {
+            "id": 69,
+            "content": "Revolution WiLL Be Welrd",
+            "column_min": 1196,
+            "row_min": 2074,
+            "column_max": 1398,
+            "row_max": 2093,
+            "width": 202,
+            "height": 19
+        },
+        {
+            "id": 70,
+            "content": "(030erDaCK)",
+            "column_min": 1196,
+            "row_min": 2096,
+            "column_max": 1294,
+            "row_max": 2115,
+            "width": 98,
+            "height": 19
+        },
+        {
+            "id": 71,
+            "content": "$19.99",
+            "column_min": 1196,
+            "row_min": 2118,
+            "column_max": 1253,
+            "row_max": 2139,
+            "width": 57,
+            "height": 21
+        },
+        {
+            "id": 72,
+            "content": "dhonge",
+            "column_min": 787,
+            "row_min": 2247,
+            "column_max": 870,
+            "row_max": 2279,
+            "width": 83,
+            "height": 32
+        },
+        {
+            "id": 73,
+            "content": "30OU[3 S(٥T R?OUHID",
+            "column_min": 984,
+            "row_min": 2280,
+            "column_max": 1146,
+            "row_max": 2377,
+            "width": 162,
+            "height": 97
+        },
+        {
+            "id": 74,
+            "content": "3995 S?٥T R[QURD",
+            "column_min": 1214,
+            "row_min": 2280,
+            "column_max": 1384,
+            "row_max": 2374,
+            "width": 170,
+            "height": 94
+        },
+        {
+            "id": 75,
+            "content": "٥ ٧١ \"RE» Iha ",
+            "column_min": 1071,
+            "row_min": 2375,
+            "column_max": 1169,
+            "row_max": 2421,
+            "width": 98,
+            "height": 46
+        },
+        {
+            "id": 76,
+            "content": "٧٨٥٧&  «٣٨١٥٢55",
+            "column_min": 1309,
+            "row_min": 2377,
+            "column_max": 1395,
+            "row_max": 2419,
+            "width": 86,
+            "height": 42
+        },
+        {
+            "id": 77,
+            "content": "Whether Change The",
+            "column_min": 722,
+            "row_min": 2557,
+            "column_max": 901,
+            "row_max": 2582,
+            "width": 179,
+            "height": 25
+        },
+        {
+            "id": 78,
+            "content": "Cooties Shot Required There Are Things YOL Must Khow (paperback)",
+            "column_min": 958,
+            "row_min": 2557,
+            "column_max": 1172,
+            "row_max": 2623,
+            "width": 214,
+            "height": 66
+        },
+        {
+            "id": 79,
+            "content": "Cooties Shot Recuired There Are Things YOu Must",
+            "column_min": 1195,
+            "row_min": 2557,
+            "column_max": 1410,
+            "row_max": 2603,
+            "width": 215,
+            "height": 46
+        },
+        {
+            "id": 80,
+            "content": "Revolution WiIt Be Weird",
+            "column_min": 723,
+            "row_min": 2580,
+            "column_max": 922,
+            "row_max": 2599,
+            "width": 199,
+            "height": 19
+        },
+        {
+            "id": 81,
+            "content": "(٥٥٢٥C٥٧٤r",
+            "column_min": 721,
+            "row_min": 2602,
+            "column_max": 816,
+            "row_max": 2618,
+            "width": 95,
+            "height": 16
+        },
+        {
+            "id": 82,
+            "content": "KnOw :hardcoveri",
+            "column_min": 1196,
+            "row_min": 2602,
+            "column_max": 1341,
+            "row_max": 2618,
+            "width": 145,
+            "height": 16
+        },
+        {
+            "id": 83,
+            "content": "$34.99",
+            "column_min": 723,
+            "row_min": 2624,
+            "column_max": 780,
+            "row_max": 2643,
+            "width": 57,
+            "height": 19
+        },
+        {
+            "id": 84,
+            "content": "$19.99",
+            "column_min": 959,
+            "row_min": 2624,
+            "column_max": 1015,
+            "row_max": 2643,
+            "width": 56,
+            "height": 19
+        },
+        {
+            "id": 85,
+            "content": "$3499",
+            "column_min": 1196,
+            "row_min": 2624,
+            "column_max": 1253,
+            "row_max": 2643,
+            "width": 57,
+            "height": 19
+        },
+        {
+            "id": 86,
+            "content": "Cone",
+            "column_min": 785,
+            "row_min": 2756,
+            "column_max": 872,
+            "row_max": 2785,
+            "width": 87,
+            "height": 29
+        },
+        {
+            "id": 87,
+            "content": "3OCU 09|07[ R3QURO",
+            "column_min": 984,
+            "row_min": 2789,
+            "column_max": 1146,
+            "row_max": 2883,
+            "width": 162,
+            "height": 94
+        },
+        {
+            "id": 88,
+            "content": "،،٥ ١ ٧C؟٨١ ١ ٦٧٥١(",
+            "column_min": 1073,
+            "row_min": 2892,
+            "column_max": 1132,
+            "row_max": 2926,
+            "width": 59,
+            "height": 34
+        },
+        {
+            "id": 89,
+            "content": "Whether Change The Revolution Wilt Be Weird",
+            "column_min": 722,
+            "row_min": 3063,
+            "column_max": 922,
+            "row_max": 3105,
+            "width": 200,
+            "height": 42
+        },
+        {
+            "id": 90,
+            "content": "Cooties Shot Recuired Things You Must There Are",
+            "column_min": 959,
+            "row_min": 3065,
+            "column_max": 1172,
+            "row_max": 3110,
+            "width": 213,
+            "height": 45
+        },
+        {
+            "id": 91,
+            "content": "(4000k)",
+            "column_min": 721,
+            "row_min": 3108,
+            "column_max": 785,
+            "row_max": 3127,
+            "width": 64,
+            "height": 19
+        },
+        {
+            "id": 92,
+            "content": "KnOW (ebook)",
+            "column_min": 959,
+            "row_min": 3108,
+            "column_max": 1070,
+            "row_max": 3127,
+            "width": 111,
+            "height": 19
+        },
+        {
+            "id": 93,
+            "content": "$499",
+            "column_min": 718,
+            "row_min": 3128,
+            "column_max": 771,
+            "row_max": 3154,
+            "width": 53,
+            "height": 26
+        },
+        {
+            "id": 94,
+            "content": "$499",
+            "column_min": 959,
+            "row_min": 3130,
+            "column_max": 1007,
+            "row_max": 3151,
+            "width": 48,
+            "height": 21
+        },
+        {
+            "id": 95,
+            "content": "NEWS",
+            "column_min": 576,
+            "row_min": 3368,
+            "column_max": 635,
+            "row_max": 3389,
+            "width": 59,
+            "height": 21
+        },
+        {
+            "id": 96,
+            "content": "BOOKSTORE",
+            "column_min": 783,
+            "row_min": 3368,
+            "column_max": 900,
+            "row_max": 3389,
+            "width": 117,
+            "height": 21
+        },
+        {
+            "id": 97,
+            "content": "SUBMISSIONS",
+            "column_min": 1016,
+            "row_min": 3368,
+            "column_max": 1141,
+            "row_max": 3389,
+            "width": 125,
+            "height": 21
+        },
+        {
+            "id": 98,
+            "content": "CONTACT",
+            "column_min": 1270,
+            "row_min": 3368,
+            "column_max": 1360,
+            "row_max": 3389,
+            "width": 90,
+            "height": 21
+        },
+        {
+            "id": 99,
+            "content": "Copyright 2016",
+            "column_min": 901,
+            "row_min": 3412,
+            "column_max": 1021,
+            "row_max": 3430,
+            "width": 120,
+            "height": 18
+        },
+        {
+            "id": 100,
+            "content": "GN٥ST [06S",
+            "column_min": 984,
+            "row_min": 287,
+            "column_max": 1043,
+            "row_max": 360,
+            "width": 59,
+            "height": 73
+        }
+    ]
+}

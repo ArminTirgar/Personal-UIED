@@ -1,0 +1,1039 @@
+{
+    "img_shape": [
+        2434,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "٤N FA",
+            "column_min": 149,
+            "row_min": 11,
+            "column_max": 209,
+            "row_max": 29,
+            "width": 60,
+            "height": 18
+        },
+        {
+            "id": 1,
+            "content": "درباره ما",
+            "column_min": 406,
+            "row_min": 12,
+            "column_max": 457,
+            "row_max": 32,
+            "width": 51,
+            "height": 20
+        },
+        {
+            "id": 2,
+            "content": "بانكدارى سرمايه گذاری",
+            "column_min": 480,
+            "row_min": 11,
+            "column_max": 619,
+            "row_max": 32,
+            "width": 139,
+            "height": 21
+        },
+        {
+            "id": 3,
+            "content": "بانكدارى شركتى",
+            "column_min": 645,
+            "row_min": 13,
+            "column_max": 739,
+            "row_max": 31,
+            "width": 94,
+            "height": 18
+        },
+        {
+            "id": 4,
+            "content": "بانكدارى تجارى",
+            "column_min": 765,
+            "row_min": 13,
+            "column_max": 857,
+            "row_max": 31,
+            "width": 92,
+            "height": 18
+        },
+        {
+            "id": 5,
+            "content": "بانكدارى شخصى",
+            "column_min": 882,
+            "row_min": 13,
+            "column_max": 985,
+            "row_max": 31,
+            "width": 103,
+            "height": 18
+        },
+        {
+            "id": 6,
+            "content": "دسترسی سریع",
+            "column_min": 177,
+            "row_min": 54,
+            "column_max": 275,
+            "row_max": 75,
+            "width": 98,
+            "height": 21
+        },
+        {
+            "id": 7,
+            "content": "هایبانک",
+            "column_min": 201,
+            "row_min": 103,
+            "column_max": 257,
+            "row_max": 121,
+            "width": 56,
+            "height": 18
+        },
+        {
+            "id": 8,
+            "content": "خدمات بین الملل",
+            "column_min": 641,
+            "row_min": 101,
+            "column_max": 749,
+            "row_max": 121,
+            "width": 108,
+            "height": 20
+        },
+        {
+            "id": 9,
+            "content": "خدمات بانکی",
+            "column_min": 775,
+            "row_min": 103,
+            "column_max": 857,
+            "row_max": 121,
+            "width": 82,
+            "height": 18
+        },
+        {
+            "id": 10,
+            "content": "بانكداری الكترونيكى",
+            "column_min": 885,
+            "row_min": 103,
+            "column_max": 1001,
+            "row_max": 121,
+            "width": 116,
+            "height": 18
+        },
+        {
+            "id": 11,
+            "content": "بانک كارآفرين",
+            "column_min": 1160,
+            "row_min": 86,
+            "column_max": 1290,
+            "row_max": 114,
+            "width": 130,
+            "height": 28
+        },
+        {
+            "id": 12,
+            "content": "KARAFARIN B ANH",
+            "column_min": 1163,
+            "row_min": 115,
+            "column_max": 1289,
+            "row_max": 131,
+            "width": 126,
+            "height": 16
+        },
+        {
+            "id": 13,
+            "content": "کشیک بانک کارآفرین شنعب اعلام",
+            "column_min": 1056,
+            "row_min": 186,
+            "column_max": 1269,
+            "row_max": 210,
+            "width": 213,
+            "height": 24
+        },
+        {
+            "id": 14,
+            "content": "ملاده مومدما",
+            "column_min": 260,
+            "row_min": 222,
+            "column_max": 302,
+            "row_max": 230,
+            "width": 42,
+            "height": 8
+        },
+        {
+            "id": 15,
+            "content": "درروزنهم مردادماه",
+            "column_min": 1139,
+            "row_min": 215,
+            "column_max": 1267,
+            "row_max": 235,
+            "width": 128,
+            "height": 20
+        },
+        {
+            "id": 16,
+            "content": "10137",
+            "column_min": 250,
+            "row_min": 234,
+            "column_max": 278,
+            "row_max": 240,
+            "width": 28,
+            "height": 6
+        },
+        {
+            "id": 17,
+            "content": "درروزنهم  كارآفرىن کشیک بانک تدوب",
+            "column_min": 1063,
+            "row_min": 260,
+            "column_max": 1264,
+            "row_max": 281,
+            "width": 201,
+            "height": 21
+        },
+        {
+            "id": 18,
+            "content": "ثىدزد",
+            "column_min": 1141,
+            "row_min": 289,
+            "column_max": 1177,
+            "row_max": 301,
+            "width": 36,
+            "height": 12
+        },
+        {
+            "id": 19,
+            "content": "مردادماه معرف",
+            "column_min": 1185,
+            "row_min": 287,
+            "column_max": 1267,
+            "row_max": 305,
+            "width": 82,
+            "height": 18
+        },
+        {
+            "id": 20,
+            "content": "ادامه خبر",
+            "column_min": 1223,
+            "row_min": 321,
+            "column_max": 1267,
+            "row_max": 335,
+            "width": 44,
+            "height": 14
+        },
+        {
+            "id": 21,
+            "content": "07c>",
+            "column_min": 276,
+            "row_min": 348,
+            "column_max": 314,
+            "row_max": 356,
+            "width": 38,
+            "height": 8
+        },
+        {
+            "id": 22,
+            "content": "Hibank ir",
+            "column_min": 434,
+            "row_min": 320,
+            "column_max": 866,
+            "row_max": 422,
+            "width": 432,
+            "height": 102
+        },
+        {
+            "id": 23,
+            "content": "٩٠٢ پرداخت بیش از ع هزارو '",
+            "column_min": 1093,
+            "row_min": 363,
+            "column_max": 1269,
+            "row_max": 390,
+            "width": 176,
+            "height": 27
+        },
+        {
+            "id": 24,
+            "content": "ار",
+            "column_min": 248,
+            "row_min": 400,
+            "column_max": 270,
+            "row_max": 406,
+            "width": 22,
+            "height": 6
+        },
+        {
+            "id": 25,
+            "content": "میلیارد ریال تسهیلات ...",
+            "column_min": 1120,
+            "row_min": 390,
+            "column_max": 1268,
+            "row_max": 414,
+            "width": 148,
+            "height": 24
+        },
+        {
+            "id": 26,
+            "content": "پلتفرمدیجیتال بانک کارآفرین",
+            "column_min": 436,
+            "row_min": 420,
+            "column_max": 852,
+            "row_max": 470,
+            "width": 416,
+            "height": 50
+        },
+        {
+            "id": 27,
+            "content": "درراستای عمل به - كارآفرين بانک",
+            "column_min": 1093,
+            "row_min": 437,
+            "column_max": 1267,
+            "row_max": 459,
+            "width": 174,
+            "height": 22
+        },
+        {
+            "id": 28,
+            "content": "تعهدات خود به بانک مرئزی دربخش",
+            "column_min": 1067,
+            "row_min": 463,
+            "column_max": 1267,
+            "row_max": 484,
+            "width": 200,
+            "height": 21
+        },
+        {
+            "id": 29,
+            "content": "سلامی نوبه بانکداری دیجیتال",
+            "column_min": 508,
+            "row_min": 474,
+            "column_max": 784,
+            "row_max": 506,
+            "width": 276,
+            "height": 32
+        },
+        {
+            "id": 30,
+            "content": "خون",
+            "column_min": 1149,
+            "row_min": 493,
+            "column_max": 1173,
+            "row_max": 507,
+            "width": 24,
+            "height": 14
+        },
+        {
+            "id": 31,
+            "content": "تسهیلات  تکلیفی",
+            "column_min": 1172,
+            "row_min": 488,
+            "column_max": 1267,
+            "row_max": 509,
+            "width": 95,
+            "height": 21
+        },
+        {
+            "id": 32,
+            "content": "دادة - خبر",
+            "column_min": 1223,
+            "row_min": 523,
+            "column_max": 1263,
+            "row_max": 535,
+            "width": 40,
+            "height": 12
+        },
+        {
+            "id": 33,
+            "content": "قبوض برداخت",
+            "column_min": 201,
+            "row_min": 776,
+            "column_max": 292,
+            "row_max": 800,
+            "width": 91,
+            "height": 24
+        },
+        {
+            "id": 34,
+            "content": "چند رسانه",
+            "column_min": 412,
+            "row_min": 779,
+            "column_max": 473,
+            "row_max": 799,
+            "width": 61,
+            "height": 20
+        },
+        {
+            "id": 35,
+            "content": "سامانه یکپارچه مدیریت اعتبارات",
+            "column_min": 531,
+            "row_min": 781,
+            "column_max": 723,
+            "row_max": 799,
+            "width": 192,
+            "height": 18
+        },
+        {
+            "id": 36,
+            "content": "هی بانک",
+            "column_min": 789,
+            "row_min": 781,
+            "column_max": 843,
+            "row_max": 797,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 37,
+            "content": "شبا استعلام",
+            "column_min": 969,
+            "row_min": 777,
+            "column_max": 1043,
+            "row_max": 797,
+            "width": 74,
+            "height": 20
+        },
+        {
+            "id": 38,
+            "content": "محاسبه سود سیرد٥",
+            "column_min": 1135,
+            "row_min": 783,
+            "column_max": 1253,
+            "row_max": 797,
+            "width": 118,
+            "height": 14
+        },
+        {
+            "id": 39,
+            "content": "اخباربانک کارآفرین",
+            "column_min": 1101,
+            "row_min": 927,
+            "column_max": 1215,
+            "row_max": 945,
+            "width": 114,
+            "height": 18
+        },
+        {
+            "id": 40,
+            "content": "شعب بانک کارآفرین",
+            "column_min": 1095,
+            "row_min": 981,
+            "column_max": 1216,
+            "row_max": 1006,
+            "width": 121,
+            "height": 25
+        },
+        {
+            "id": 41,
+            "content": "بيش ازع هزارو ٩٠٢ میليارد ريال برداخت",
+            "column_min": 213,
+            "row_min": 1031,
+            "column_max": 424,
+            "row_max": 1053,
+            "width": 211,
+            "height": 22
+        },
+        {
+            "id": 42,
+            "content": "بوشهروقم بانك  کاری تفییر ساعت كارآفرین",
+            "column_min": 454,
+            "row_min": 1031,
+            "column_max": 695,
+            "row_max": 1054,
+            "width": 241,
+            "height": 23
+        },
+        {
+            "id": 43,
+            "content": "كشيک بانک كارآفرين درروزنهم",
+            "column_min": 733,
+            "row_min": 1033,
+            "column_max": 903,
+            "row_max": 1053,
+            "width": 170,
+            "height": 20
+        },
+        {
+            "id": 44,
+            "content": "اعلام",
+            "column_min": 935,
+            "row_min": 1035,
+            "column_max": 967,
+            "row_max": 1051,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 45,
+            "content": "نرخ روزانه ارز",
+            "column_min": 1137,
+            "row_min": 1045,
+            "column_max": 1215,
+            "row_max": 1063,
+            "width": 78,
+            "height": 18
+        },
+        {
+            "id": 46,
+            "content": "تسهیلات تکلیفی درد ماه",
+            "column_min": 288,
+            "row_min": 1061,
+            "column_max": 423,
+            "row_max": 1081,
+            "width": 135,
+            "height": 20
+        },
+        {
+            "id": 47,
+            "content": "مردادماه",
+            "column_min": 913,
+            "row_min": 1063,
+            "column_max": 967,
+            "row_max": 1079,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 48,
+            "content": "بانک كارآفرین درراستای عمل به تعهدات خود",
+            "column_min": 193,
+            "row_min": 1099,
+            "column_max": 423,
+            "row_max": 1117,
+            "width": 230,
+            "height": 18
+        },
+        {
+            "id": 49,
+            "content": "طبو اعلام استاندارى بوشهروكميسيون",
+            "column_min": 488,
+            "row_min": 1100,
+            "column_max": 695,
+            "row_max": 1117,
+            "width": 207,
+            "height": 17
+        },
+        {
+            "id": 50,
+            "content": "سعب کشیک بانک کارآفرین درروزنهم مردادمان",
+            "column_min": 725,
+            "row_min": 1099,
+            "column_max": 965,
+            "row_max": 1117,
+            "width": 240,
+            "height": 18
+        },
+        {
+            "id": 51,
+            "content": "گزارش ها وپژوهش ها",
+            "column_min": 1087,
+            "row_min": 1103,
+            "column_max": 1215,
+            "row_max": 1123,
+            "width": 128,
+            "height": 20
+        },
+        {
+            "id": 52,
+            "content": "بانک مرکزی دربخش تسهیلات تکلیفی خود",
+            "column_min": 203,
+            "row_min": 1127,
+            "column_max": 423,
+            "row_max": 1143,
+            "width": 220,
+            "height": 16
+        },
+        {
+            "id": 53,
+            "content": "بانک شعب آستان قم ساعت کاری سمامنک",
+            "column_min": 473,
+            "row_min": 1125,
+            "column_max": 695,
+            "row_max": 1143,
+            "width": 222,
+            "height": 18
+        },
+        {
+            "id": 54,
+            "content": "شدند معرف",
+            "column_min": 897,
+            "row_min": 1127,
+            "column_max": 967,
+            "row_max": 1141,
+            "width": 70,
+            "height": 14
+        },
+        {
+            "id": 55,
+            "content": "كارآفرین در   ",
+            "column_min": 624,
+            "row_min": 1151,
+            "column_max": 695,
+            "row_max": 1169,
+            "width": 71,
+            "height": 18
+        },
+        {
+            "id": 56,
+            "content": "بورس 9 سهام",
+            "column_min": 1135,
+            "row_min": 1163,
+            "column_max": 1215,
+            "row_max": 1181,
+            "width": 80,
+            "height": 18
+        },
+        {
+            "id": 57,
+            "content": "؟١٤٠٤/٠٥/٠ _ ؟٥؛٩",
+            "column_min": 313,
+            "row_min": 1183,
+            "column_max": 403,
+            "row_max": 1201,
+            "width": 90,
+            "height": 18
+        },
+        {
+            "id": 58,
+            "content": "٠٧ ١٤٠٤/٠٥ _ ٤١؛٧",
+            "column_min": 583,
+            "row_min": 1185,
+            "column_max": 675,
+            "row_max": 1201,
+            "width": 92,
+            "height": 16
+        },
+        {
+            "id": 59,
+            "content": "٠٥/٠٨ ١٤٠٤ _ ٥٨؛١٤",
+            "column_min": 847,
+            "row_min": 1185,
+            "column_max": 945,
+            "row_max": 1201,
+            "width": 98,
+            "height": 16
+        },
+        {
+            "id": 60,
+            "content": "اخباربیشتر",
+            "column_min": 179,
+            "row_min": 1215,
+            "column_max": 243,
+            "row_max": 1231,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 61,
+            "content": "پلتفرم دیجیتال",
+            "column_min": 1120,
+            "row_min": 1512,
+            "column_max": 1252,
+            "row_max": 1542,
+            "width": 132,
+            "height": 30
+        },
+        {
+            "id": 62,
+            "content": "طدح صبا",
+            "column_min": 212,
+            "row_min": 1538,
+            "column_max": 338,
+            "row_max": 1566,
+            "width": 126,
+            "height": 28
+        },
+        {
+            "id": 63,
+            "content": "بانک های ",
+            "column_min": 1126,
+            "row_min": 1540,
+            "column_max": 1252,
+            "row_max": 1574,
+            "width": 126,
+            "height": 34
+        },
+        {
+            "id": 64,
+            "content": "تسمیلات ا قصاطی باند تارافین",
+            "column_min": 211,
+            "row_min": 1575,
+            "column_max": 339,
+            "row_max": 1589,
+            "width": 128,
+            "height": 14
+        },
+        {
+            "id": 65,
+            "content": "سپرده ارزش بانک کارآفرین",
+            "column_min": 202,
+            "row_min": 1840,
+            "column_max": 416,
+            "row_max": 1868,
+            "width": 214,
+            "height": 28
+        },
+        {
+            "id": 66,
+            "content": "طرح تسهیلاتی کارا",
+            "column_min": 1096,
+            "row_min": 1848,
+            "column_max": 1260,
+            "row_max": 1876,
+            "width": 164,
+            "height": 28
+        },
+        {
+            "id": 67,
+            "content": "راعى تضمين شدد برای سرمایه گذاری",
+            "column_min": 207,
+            "row_min": 1875,
+            "column_max": 415,
+            "row_max": 1893,
+            "width": 208,
+            "height": 18
+        },
+        {
+            "id": 68,
+            "content": "ويژه مشتريان حقوقى",
+            "column_min": 1098,
+            "row_min": 1880,
+            "column_max": 1258,
+            "row_max": 1906,
+            "width": 160,
+            "height": 26
+        },
+        {
+            "id": 69,
+            "content": "ارتباط بابانک کارآفرین",
+            "column_min": 272,
+            "row_min": 2030,
+            "column_max": 416,
+            "row_max": 2054,
+            "width": 144,
+            "height": 24
+        },
+        {
+            "id": 70,
+            "content": "اطلاع رسانی",
+            "column_min": 625,
+            "row_min": 2029,
+            "column_max": 710,
+            "row_max": 2055,
+            "width": 85,
+            "height": 26
+        },
+        {
+            "id": 71,
+            "content": "دسترسی سربع",
+            "column_min": 903,
+            "row_min": 2034,
+            "column_max": 999,
+            "row_max": 2055,
+            "width": 96,
+            "height": 21
+        },
+        {
+            "id": 72,
+            "content": "درباره كارآفرین",
+            "column_min": 1197,
+            "row_min": 2030,
+            "column_max": 1293,
+            "row_max": 2054,
+            "width": 96,
+            "height": 24
+        },
+        {
+            "id": 73,
+            "content": "خيابان وليعصر روبه روى پارك ملت ",
+            "column_min": 189,
+            "row_min": 2083,
+            "column_max": 387,
+            "row_max": 2101,
+            "width": 198,
+            "height": 18
+        },
+        {
+            "id": 74,
+            "content": "همکاری با",
+            "column_min": 625,
+            "row_min": 2078,
+            "column_max": 690,
+            "row_max": 2103,
+            "width": 65,
+            "height": 25
+        },
+        {
+            "id": 75,
+            "content": "نقشه سايت",
+            "column_min": 909,
+            "row_min": 2083,
+            "column_max": 983,
+            "row_max": 2099,
+            "width": 74,
+            "height": 16
+        },
+        {
+            "id": 76,
+            "content": "ساختار سازمانى",
+            "column_min": 1177,
+            "row_min": 2076,
+            "column_max": 1276,
+            "row_max": 2102,
+            "width": 99,
+            "height": 26
+        },
+        {
+            "id": 77,
+            "content": "شماره ٩٧ عربیا خيابان ناهيد",
+            "column_min": 227,
+            "row_min": 2105,
+            "column_max": 387,
+            "row_max": 2126,
+            "width": 160,
+            "height": 21
+        },
+        {
+            "id": 78,
+            "content": "پورتال خبری بانک کارآفرین",
+            "column_min": 532,
+            "row_min": 2110,
+            "column_max": 690,
+            "row_max": 2134,
+            "width": 158,
+            "height": 24
+        },
+        {
+            "id": 79,
+            "content": "توصیهسای امنیتی",
+            "column_min": 873,
+            "row_min": 2115,
+            "column_max": 983,
+            "row_max": 2133,
+            "width": 110,
+            "height": 18
+        },
+        {
+            "id": 80,
+            "content": "گروه مالی کارآفرین",
+            "column_min": 1164,
+            "row_min": 2110,
+            "column_max": 1276,
+            "row_max": 2134,
+            "width": 112,
+            "height": 24
+        },
+        {
+            "id": 81,
+            "content": "مرکزارتباط : ٢٣٣٥٠",
+            "column_min": 279,
+            "row_min": 2141,
+            "column_max": 385,
+            "row_max": 2157,
+            "width": 106,
+            "height": 16
+        },
+        {
+            "id": 82,
+            "content": "سوالات متداول",
+            "column_min": 599,
+            "row_min": 2145,
+            "column_max": 689,
+            "row_max": 2163,
+            "width": 90,
+            "height": 18
+        },
+        {
+            "id": 83,
+            "content": "گزارش رخداد امنیتی",
+            "column_min": 861,
+            "row_min": 2142,
+            "column_max": 984,
+            "row_max": 2166,
+            "width": 123,
+            "height": 24
+        },
+        {
+            "id": 84,
+            "content": "منشور سا زمانی",
+            "column_min": 1179,
+            "row_min": 2147,
+            "column_max": 1275,
+            "row_max": 2165,
+            "width": 96,
+            "height": 18
+        },
+        {
+            "id": 85,
+            "content": "infofdlkarafarinbank.ir",
+            "column_min": 257,
+            "row_min": 2177,
+            "column_max": 385,
+            "row_max": 2193,
+            "width": 128,
+            "height": 16
+        },
+        {
+            "id": 86,
+            "content": "مناقصه ومزايده",
+            "column_min": 589,
+            "row_min": 2177,
+            "column_max": 689,
+            "row_max": 2195,
+            "width": 100,
+            "height": 18
+        },
+        {
+            "id": 87,
+            "content": "قراردادهای تسهیلات",
+            "column_min": 861,
+            "row_min": 2177,
+            "column_max": 983,
+            "row_max": 2195,
+            "width": 122,
+            "height": 18
+        },
+        {
+            "id": 88,
+            "content": "دستاوردها وافتخارات",
+            "column_min": 1147,
+            "row_min": 2177,
+            "column_max": 1275,
+            "row_max": 2195,
+            "width": 128,
+            "height": 18
+        },
+        {
+            "id": 89,
+            "content": "كد پستی : ٩١٤٤٧٥؟١٩٤",
+            "column_min": 257,
+            "row_min": 2213,
+            "column_max": 383,
+            "row_max": 2231,
+            "width": 126,
+            "height": 18
+        },
+        {
+            "id": 90,
+            "content": " پیشنهادات",
+            "column_min": 561,
+            "row_min": 2206,
+            "column_max": 632,
+            "row_max": 2230,
+            "width": 71,
+            "height": 24
+        },
+        {
+            "id": 91,
+            "content": "انتقادات",
+            "column_min": 639,
+            "row_min": 2211,
+            "column_max": 691,
+            "row_max": 2227,
+            "width": 52,
+            "height": 16
+        },
+        {
+            "id": 92,
+            "content": "پیوندهی مرتبط",
+            "column_min": 883,
+            "row_min": 2211,
+            "column_max": 983,
+            "row_max": 2229,
+            "width": 100,
+            "height": 18
+        },
+        {
+            "id": 93,
+            "content": "مسئولیت های اجتماعی",
+            "column_min": 1133,
+            "row_min": 2206,
+            "column_max": 1276,
+            "row_max": 2231,
+            "width": 143,
+            "height": 25
+        },
+        {
+            "id": 94,
+            "content": "i٥5 ويژه تاربران",
+            "column_min": 199,
+            "row_min": 2291,
+            "column_max": 277,
+            "row_max": 2307,
+            "width": 78,
+            "height": 16
+        },
+        {
+            "id": 95,
+            "content": "A٨ Ur٥id ويژه تاربران",
+            "column_min": 365,
+            "row_min": 2291,
+            "column_max": 467,
+            "row_max": 2307,
+            "width": 102,
+            "height": 16
+        },
+        {
+            "id": 96,
+            "content": "in",
+            "column_min": 1249,
+            "row_min": 2281,
+            "column_max": 1297,
+            "row_max": 2323,
+            "width": 48,
+            "height": 42
+        },
+        {
+            "id": 97,
+            "content": "Hibank",
+            "column_min": 231,
+            "row_min": 2311,
+            "column_max": 277,
+            "row_max": 2325,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 98,
+            "content": "Hibank",
+            "column_min": 421,
+            "row_min": 2311,
+            "column_max": 467,
+            "row_max": 2325,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 99,
+            "content": "مدتا ,",
+            "column_min": 538,
+            "row_min": 2410,
+            "column_max": 562,
+            "row_max": 2418,
+            "width": 24,
+            "height": 8
+        },
+        {
+            "id": 100,
+            "content": "معنوی آين وب سايت متعلق به بانک کارآفرین مادی تمامى حقوق",
+            "column_min": 567,
+            "row_min": 2404,
+            "column_max": 905,
+            "row_max": 2424,
+            "width": 338,
+            "height": 20
+        },
+        {
+            "id": 101,
+            "content": " aa re",
+            "column_min": 296,
+            "row_min": 355,
+            "column_max": 338,
+            "row_max": 367,
+            "width": 42,
+            "height": 12
+        },
+        {
+            "id": 102,
+            "content": "ندمب",
+            "column_min": 902,
+            "row_min": 1035,
+            "column_max": 934,
+            "row_max": 1048,
+            "width": 32,
+            "height": 13
+        }
+    ]
+}

@@ -1,0 +1,573 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 77,
+            "width": 80,
+            "position": {
+                "column_min": 342,
+                "row_min": 38,
+                "column_max": 422,
+                "row_max": 115
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 31,
+            "width": 62,
+            "position": {
+                "column_min": 344,
+                "row_min": 121,
+                "column_max": 406,
+                "row_max": 152
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 19,
+            "width": 57,
+            "position": {
+                "column_min": 161,
+                "row_min": 213,
+                "column_max": 218,
+                "row_max": 232
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 19,
+            "width": 57,
+            "position": {
+                "column_min": 280,
+                "row_min": 213,
+                "column_max": 337,
+                "row_max": 232
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 19,
+            "width": 57,
+            "position": {
+                "column_min": 448,
+                "row_min": 213,
+                "column_max": 505,
+                "row_max": 232
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 18,
+            "width": 57,
+            "position": {
+                "column_min": 161,
+                "row_min": 300,
+                "column_max": 218,
+                "row_max": 318
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 20,
+            "width": 57,
+            "position": {
+                "column_min": 280,
+                "row_min": 300,
+                "column_max": 337,
+                "row_max": 320
+            }
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 20,
+            "width": 56,
+            "position": {
+                "column_min": 448,
+                "row_min": 300,
+                "column_max": 504,
+                "row_max": 320
+            }
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 20,
+            "width": 56,
+            "position": {
+                "column_min": 161,
+                "row_min": 375,
+                "column_max": 217,
+                "row_max": 395
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 19,
+            "width": 56,
+            "position": {
+                "column_min": 280,
+                "row_min": 376,
+                "column_max": 336,
+                "row_max": 395
+            }
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 19,
+            "width": 56,
+            "position": {
+                "column_min": 448,
+                "row_min": 376,
+                "column_max": 504,
+                "row_max": 395
+            }
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "height": 19,
+            "width": 56,
+            "position": {
+                "column_min": 161,
+                "row_min": 449,
+                "column_max": 217,
+                "row_max": 468
+            }
+        },
+        {
+            "id": 12,
+            "class": "Compo",
+            "height": 20,
+            "width": 56,
+            "position": {
+                "column_min": 280,
+                "row_min": 447,
+                "column_max": 336,
+                "row_max": 467
+            }
+        },
+        {
+            "id": 13,
+            "class": "Compo",
+            "height": 19,
+            "width": 57,
+            "position": {
+                "column_min": 448,
+                "row_min": 449,
+                "column_max": 505,
+                "row_max": 468
+            }
+        },
+        {
+            "id": 14,
+            "class": "Compo",
+            "height": 19,
+            "width": 57,
+            "position": {
+                "column_min": 161,
+                "row_min": 524,
+                "column_max": 218,
+                "row_max": 543
+            }
+        },
+        {
+            "id": 15,
+            "class": "Compo",
+            "height": 21,
+            "width": 57,
+            "position": {
+                "column_min": 280,
+                "row_min": 524,
+                "column_max": 337,
+                "row_max": 545
+            }
+        },
+        {
+            "id": 16,
+            "class": "Compo",
+            "height": 19,
+            "width": 56,
+            "position": {
+                "column_min": 448,
+                "row_min": 524,
+                "column_max": 504,
+                "row_max": 543
+            }
+        },
+        {
+            "id": 17,
+            "class": "Compo",
+            "height": 18,
+            "width": 57,
+            "position": {
+                "column_min": 161,
+                "row_min": 600,
+                "column_max": 218,
+                "row_max": 618
+            }
+        },
+        {
+            "id": 18,
+            "class": "Compo",
+            "height": 18,
+            "width": 57,
+            "position": {
+                "column_min": 280,
+                "row_min": 600,
+                "column_max": 337,
+                "row_max": 618
+            }
+        },
+        {
+            "id": 19,
+            "class": "Compo",
+            "height": 18,
+            "width": 57,
+            "position": {
+                "column_min": 448,
+                "row_min": 600,
+                "column_max": 505,
+                "row_max": 618
+            }
+        },
+        {
+            "id": 20,
+            "class": "Compo",
+            "height": 17,
+            "width": 54,
+            "position": {
+                "column_min": 187,
+                "row_min": 681,
+                "column_max": 241,
+                "row_max": 698
+            }
+        },
+        {
+            "id": 21,
+            "class": "Text",
+            "height": 8,
+            "width": 473,
+            "position": {
+                "column_min": 140,
+                "row_min": 163,
+                "column_max": 613,
+                "row_max": 171
+            },
+            "text_content": "Little did Leonardo know what he had wrought with this little painting of his Who was this Mona woman? And what is she smirking about? W١١ ٤ n٤v٤r ٨٥٧٠ Click on the pictures"
+        },
+        {
+            "id": 22,
+            "class": "Text",
+            "height": 20,
+            "width": 106,
+            "position": {
+                "column_min": 161,
+                "row_min": 242,
+                "column_max": 267,
+                "row_max": 262
+            },
+            "text_content": "Frank , the manait's eerie how close the resemblance is It's her eyes and cheekbones but It somenow seemns to"
+        },
+        {
+            "id": 23,
+            "class": "Text",
+            "height": 15,
+            "width": 143,
+            "position": {
+                "column_min": 281,
+                "row_min": 242,
+                "column_max": 424,
+                "row_max": 257
+            },
+            "text_content": "wonderful collage by Paul Giovanopoulos from 1988 e to go to site and investigate his other worksفطkن"
+        },
+        {
+            "id": 24,
+            "class": "Text",
+            "height": 7,
+            "width": 145,
+            "position": {
+                "column_min": 448,
+                "row_min": 243,
+                "column_max": 593,
+                "row_max": 250
+            },
+            "text_content": "Here's an attempt to improve oni the original by Marcel"
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 7,
+            "width": 63,
+            "position": {
+                "column_min": 449,
+                "row_min": 249,
+                "column_max": 512,
+                "row_max": 256
+            },
+            "text_content": "Duchamp done in 1919."
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 8,
+            "width": 86,
+            "position": {
+                "column_min": 161,
+                "row_min": 330,
+                "column_max": 247,
+                "row_max": 338
+            },
+            "text_content": "You just can't pin this girl down  "
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 13,
+            "width": 144,
+            "position": {
+                "column_min": 280,
+                "row_min": 330,
+                "column_max": 424,
+                "row_max": 343
+            },
+            "text_content": "And of course our girl about town is internet ready and computer friendly"
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 6,
+            "width": 83,
+            "position": {
+                "column_min": 449,
+                "row_min": 331,
+                "column_max": 532,
+                "row_max": 337
+            },
+            "text_content": "From one cereal box or another"
+        },
+        {
+            "id": 29,
+            "class": "Text",
+            "height": 7,
+            "width": 106,
+            "position": {
+                "column_min": 161,
+                "row_min": 406,
+                "column_max": 267,
+                "row_max": 413
+            },
+            "text_content": "Ah, evolution what wonderful conicept"
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 7,
+            "width": 57,
+            "position": {
+                "column_min": 280,
+                "row_min": 406,
+                "column_max": 337,
+                "row_max": 413
+            },
+            "text_content": "Meow , meow, meow"
+        },
+        {
+            "id": 31,
+            "class": "Text",
+            "height": 8,
+            "width": 32,
+            "position": {
+                "column_min": 448,
+                "row_min": 406,
+                "column_max": 480,
+                "row_max": 414
+            },
+            "text_content": "٧٥٧٠٠٠٠ ٤٤٤ ١"
+        },
+        {
+            "id": 32,
+            "class": "Text",
+            "height": 8,
+            "width": 149,
+            "position": {
+                "column_min": 280,
+                "row_min": 478,
+                "column_max": 429,
+                "row_max": 486
+            },
+            "text_content": "Eve٨ the best of us can come down with meanl case of"
+        },
+        {
+            "id": 33,
+            "class": "Text",
+            "height": 15,
+            "width": 158,
+            "position": {
+                "column_min": 448,
+                "row_min": 477,
+                "column_max": 606,
+                "row_max": 492
+            },
+            "text_content": "Mona and her little known sisters get in a round of \"jacks or better between sittings."
+        },
+        {
+            "id": 34,
+            "class": "Text",
+            "height": 14,
+            "width": 104,
+            "position": {
+                "column_min": 161,
+                "row_min": 554,
+                "column_max": 265,
+                "row_max": 568
+            },
+            "text_content": "Mona the tart ready for a night on the maybe even her own TV show town. Or"
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 14,
+            "width": 100,
+            "position": {
+                "column_min": 280,
+                "row_min": 554,
+                "column_max": 380,
+                "row_max": 568
+            },
+            "text_content": "One of the scariest images Ive found would have just said no to Leonardo?"
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 7,
+            "width": 37,
+            "position": {
+                "column_min": 384,
+                "row_min": 554,
+                "column_max": 421,
+                "row_max": 561
+            },
+            "text_content": "wonder if she"
+        },
+        {
+            "id": 37,
+            "class": "Text",
+            "height": 17,
+            "width": 153,
+            "position": {
+                "column_min": 449,
+                "row_min": 552,
+                "column_max": 602,
+                "row_max": 569
+            },
+            "text_content": "Anid of courS٤ cell phone is % necetsealinh w٨٤٨ Yov rp posing for hours on end How about 0٧[ |!z23? Stuck"
+        },
+        {
+            "id": 38,
+            "class": "Text",
+            "height": 19,
+            "width": 106,
+            "position": {
+                "column_min": 159,
+                "row_min": 630,
+                "column_max": 265,
+                "row_max": 649
+            },
+            "text_content": "In a more relaxed mood Mona enjoys ghats she was hip before her time o- chianti. The shades go to show"
+        },
+        {
+            "id": 39,
+            "class": "Text",
+            "height": 7,
+            "width": 154,
+            "position": {
+                "column_min": 280,
+                "row_min": 630,
+                "column_max": 434,
+                "row_max": 637
+            },
+            "text_content": "A clever meld by artist ععneكق Stop by his site for more"
+        },
+        {
+            "id": 40,
+            "class": "Text",
+            "height": 7,
+            "width": 108,
+            "position": {
+                "column_min": 449,
+                "row_min": 630,
+                "column_max": 557,
+                "row_max": 637
+            },
+            "text_content": "To go where nobody aint gone afore ya٠ "
+        },
+        {
+            "id": 41,
+            "class": "Text",
+            "height": 13,
+            "width": 101,
+            "position": {
+                "column_min": 160,
+                "row_min": 709,
+                "column_max": 261,
+                "row_max": 722
+            },
+            "text_content": "Ever the party girl and always one for {un"
+        },
+        {
+            "id": 42,
+            "class": "Text",
+            "height": 6,
+            "width": 55,
+            "position": {
+                "column_min": 355,
+                "row_min": 756,
+                "column_max": 410,
+                "row_max": 762
+            },
+            "text_content": "Backto the ٤عشن"
+        },
+        {
+            "id": 43,
+            "class": "Text",
+            "height": 7,
+            "width": 111,
+            "position": {
+                "column_min": 2,
+                "row_min": 775,
+                "column_max": 113,
+                "row_max": 782
+            },
+            "text_content": "All images are @ their respective creators"
+        },
+        {
+            "id": 44,
+            "class": "Text",
+            "height": 8,
+            "width": 170,
+            "position": {
+                "column_min": 2,
+                "row_min": 786,
+                "column_max": 172,
+                "row_max": 794
+            },
+            "text_content": "Questions ? Comments? Email us at mailgtalfaz ةhسes"
+        }
+    ],
+    "img_shape": [
+        800,
+        766,
+        3
+    ]
+}

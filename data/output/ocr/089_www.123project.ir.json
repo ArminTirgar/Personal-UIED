@@ -1,0 +1,1509 @@
+{
+    "img_shape": [
+        4451,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "فرمشتاه 999",
+            "column_min": 451,
+            "row_min": 16,
+            "column_max": 533,
+            "row_max": 35,
+            "width": 82,
+            "height": 19
+        },
+        {
+            "id": 1,
+            "content": "ویژه محصولات آموزشی فروشگاه",
+            "column_min": 564,
+            "row_min": 11,
+            "column_max": 826,
+            "row_max": 40,
+            "width": 262,
+            "height": 29
+        },
+        {
+            "id": 2,
+            "content": "%30 بیش",
+            "column_min": 888,
+            "row_min": 11,
+            "column_max": 996,
+            "row_max": 40,
+            "width": 108,
+            "height": 29
+        },
+        {
+            "id": 3,
+            "content": "فروشناد",
+            "column_min": 204,
+            "row_min": 61,
+            "column_max": 240,
+            "row_max": 74,
+            "width": 36,
+            "height": 13
+        },
+        {
+            "id": 4,
+            "content": "سفارت -روتن",
+            "column_min": 315,
+            "row_min": 61,
+            "column_max": 376,
+            "row_max": 74,
+            "width": 61,
+            "height": 13
+        },
+        {
+            "id": 5,
+            "content": "ماس با 3 2",
+            "column_min": 485,
+            "row_min": 58,
+            "column_max": 543,
+            "row_max": 74,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 6,
+            "content": "عمكارى بايك دوسه يروژه",
+            "column_min": 614,
+            "row_min": 120,
+            "column_max": 755,
+            "row_max": 136,
+            "width": 141,
+            "height": 16
+        },
+        {
+            "id": 7,
+            "content": "طراحی 9 گرافیک",
+            "column_min": 857,
+            "row_min": 120,
+            "column_max": 946,
+            "row_max": 136,
+            "width": 89,
+            "height": 16
+        },
+        {
+            "id": 8,
+            "content": "ذرجمه و تؤليد محتوا",
+            "column_min": 969,
+            "row_min": 120,
+            "column_max": 1075,
+            "row_max": 136,
+            "width": 106,
+            "height": 16
+        },
+        {
+            "id": 9,
+            "content": "ذرم افزار بردامة نویسی ",
+            "column_min": 1097,
+            "row_min": 120,
+            "column_max": 1221,
+            "row_max": 136,
+            "width": 124,
+            "height": 16
+        },
+        {
+            "id": 10,
+            "content": "یک دو سه پروژه",
+            "column_min": 604,
+            "row_min": 343,
+            "column_max": 835,
+            "row_max": 393,
+            "width": 231,
+            "height": 50
+        },
+        {
+            "id": 11,
+            "content": "پروژه  وکار آنلاین  انجام با سابقه ترین سايت",
+            "column_min": 473,
+            "row_min": 393,
+            "column_max": 966,
+            "row_max": 438,
+            "width": 493,
+            "height": 45
+        },
+        {
+            "id": 12,
+            "content": "رايگان ثبت کنید با مهارتى كه داريد به عنوان فريلنسر و دوركار مشفول به كار آنلاین سفاش بشید خودتون رو بصورت",
+            "column_min": 406,
+            "row_min": 438,
+            "column_max": 1035,
+            "row_max": 517,
+            "width": 629,
+            "height": 79
+        },
+        {
+            "id": 13,
+            "content": "همکاری با ما -",
+            "column_min": 581,
+            "row_min": 556,
+            "column_max": 649,
+            "row_max": 582,
+            "width": 68,
+            "height": 26
+        },
+        {
+            "id": 14,
+            "content": "سفارش وبرون سيارى يروژه وترجمه",
+            "column_min": 722,
+            "row_min": 562,
+            "column_max": 898,
+            "row_max": 578,
+            "width": 176,
+            "height": 16
+        },
+        {
+            "id": 15,
+            "content": "+00000",
+            "column_min": 226,
+            "row_min": 821,
+            "column_max": 368,
+            "row_max": 865,
+            "width": 142,
+            "height": 44
+        },
+        {
+            "id": 16,
+            "content": "1+0000",
+            "column_min": 427,
+            "row_min": 819,
+            "column_max": 585,
+            "row_max": 872,
+            "width": 158,
+            "height": 53
+        },
+        {
+            "id": 17,
+            "content": "+00000",
+            "column_min": 664,
+            "row_min": 824,
+            "column_max": 802,
+            "row_max": 868,
+            "width": 138,
+            "height": 44
+        },
+        {
+            "id": 18,
+            "content": "+00",
+            "column_min": 921,
+            "row_min": 824,
+            "column_max": 994,
+            "row_max": 865,
+            "width": 73,
+            "height": 41
+        },
+        {
+            "id": 19,
+            "content": "ا 00/0",
+            "column_min": 1100,
+            "row_min": 818,
+            "column_max": 1229,
+            "row_max": 871,
+            "width": 129,
+            "height": 53
+        },
+        {
+            "id": 20,
+            "content": "شده",
+            "column_min": 214,
+            "row_min": 871,
+            "column_max": 240,
+            "row_max": 887,
+            "width": 26,
+            "height": 16
+        },
+        {
+            "id": 21,
+            "content": "پروژه آنلاین انجام موفق",
+            "column_min": 241,
+            "row_min": 870,
+            "column_max": 356,
+            "row_max": 908,
+            "width": 115,
+            "height": 38
+        },
+        {
+            "id": 22,
+            "content": "پروژه آموزشی صدها",
+            "column_min": 437,
+            "row_min": 871,
+            "column_max": 564,
+            "row_max": 891,
+            "width": 127,
+            "height": 20
+        },
+        {
+            "id": 23,
+            "content": "سال افتخار فعاليت",
+            "column_min": 889,
+            "row_min": 871,
+            "column_max": 1005,
+            "row_max": 891,
+            "width": 116,
+            "height": 20
+        },
+        {
+            "id": 24,
+            "content": "يشتيبانى واقعى 16 ساعت",
+            "column_min": 1076,
+            "row_min": 871,
+            "column_max": 1235,
+            "row_max": 891,
+            "width": 159,
+            "height": 20
+        },
+        {
+            "id": 25,
+            "content": "ساعت فيلم اموزشى",
+            "column_min": 440,
+            "row_min": 892,
+            "column_max": 564,
+            "row_max": 912,
+            "width": 124,
+            "height": 20
+        },
+        {
+            "id": 26,
+            "content": "حوزه فریلنسينک و آموزش",
+            "column_min": 857,
+            "row_min": 892,
+            "column_max": 1019,
+            "row_max": 912,
+            "width": 162,
+            "height": 20
+        },
+        {
+            "id": 27,
+            "content": "روز هفته",
+            "column_min": 1087,
+            "row_min": 892,
+            "column_max": 1141,
+            "row_max": 908,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 28,
+            "content": "ر9ر",
+            "column_min": 1153,
+            "row_min": 896,
+            "column_max": 1176,
+            "row_max": 908,
+            "width": 23,
+            "height": 12
+        },
+        {
+            "id": 29,
+            "content": "از شبانه",
+            "column_min": 1177,
+            "row_min": 892,
+            "column_max": 1228,
+            "row_max": 912,
+            "width": 51,
+            "height": 20
+        },
+        {
+            "id": 30,
+            "content": "هزاران صفحه اموزش",
+            "column_min": 437,
+            "row_min": 913,
+            "column_max": 567,
+            "row_max": 932,
+            "width": 130,
+            "height": 19
+        },
+        {
+            "id": 31,
+            "content": "شکتما",
+            "column_min": 861,
+            "row_min": 910,
+            "column_max": 901,
+            "row_max": 925,
+            "width": 40,
+            "height": 15
+        },
+        {
+            "id": 32,
+            "content": "خدمت رسانی",
+            "column_min": 920,
+            "row_min": 913,
+            "column_max": 1002,
+            "row_max": 929,
+            "width": 82,
+            "height": 16
+        },
+        {
+            "id": 33,
+            "content": "صنایع",
+            "column_min": 913,
+            "row_min": 930,
+            "column_max": 950,
+            "row_max": 950,
+            "width": 37,
+            "height": 20
+        },
+        {
+            "id": 34,
+            "content": "زمينه هاى فعالیت",
+            "column_min": 1093,
+            "row_min": 1002,
+            "column_max": 1239,
+            "row_max": 1027,
+            "width": 146,
+            "height": 25
+        },
+        {
+            "id": 35,
+            "content": "شركت ها توسط صدها متخصص برنامه نويس گرافیست",
+            "column_min": 275,
+            "row_min": 2079,
+            "column_max": 795,
+            "row_max": 2148,
+            "width": 520,
+            "height": 69
+        },
+        {
+            "id": 36,
+            "content": "ها",
+            "column_min": 818,
+            "row_min": 2084,
+            "column_max": 850,
+            "row_max": 2109,
+            "width": 32,
+            "height": 25
+        },
+        {
+            "id": 37,
+            "content": "سازمان صنایع , افراد  پروژه انجام",
+            "column_min": 848,
+            "row_min": 2073,
+            "column_max": 1215,
+            "row_max": 2122,
+            "width": 367,
+            "height": 49
+        },
+        {
+            "id": 38,
+            "content": "برخى ازنظرات ارزشمند مشتريان",
+            "column_min": 982,
+            "row_min": 2254,
+            "column_max": 1239,
+            "row_max": 2283,
+            "width": 257,
+            "height": 29
+        },
+        {
+            "id": 39,
+            "content": "قيمت مناسب",
+            "column_min": 308,
+            "row_min": 2311,
+            "column_max": 400,
+            "row_max": 2327,
+            "width": 92,
+            "height": 16
+        },
+        {
+            "id": 40,
+            "content": "حرفه ای وبا بصورت كدنويسى درنرم افزاراكسل را داشتم. اينكاررا امور شرکت نیاز تسریع براى سازماندهی",
+            "column_min": 401,
+            "row_min": 2309,
+            "column_max": 1135,
+            "row_max": 2336,
+            "width": 734,
+            "height": 27
+        },
+        {
+            "id": 41,
+            "content": "در زمان كم دریافت کردم .",
+            "column_min": 629,
+            "row_min": 2336,
+            "column_max": 801,
+            "row_max": 2363,
+            "width": 172,
+            "height": 27
+        },
+        {
+            "id": 42,
+            "content": "انوری",
+            "column_min": 679,
+            "row_min": 2414,
+            "column_max": 721,
+            "row_max": 2439,
+            "width": 42,
+            "height": 25
+        },
+        {
+            "id": 43,
+            "content": "حصولات آموزشى دانلودى فروشگاه اخرین",
+            "column_min": 895,
+            "row_min": 2571,
+            "column_max": 1234,
+            "row_max": 2604,
+            "width": 339,
+            "height": 33
+        },
+        {
+            "id": 44,
+            "content": "آموزشی اُفزْاژَه آ =وزش دانشكاه با مدیریت",
+            "column_min": 259,
+            "row_min": 2834,
+            "column_max": 361,
+            "row_max": 2890,
+            "width": 102,
+            "height": 56
+        },
+        {
+            "id": 45,
+            "content": "پروژه آموزشی",
+            "column_min": 492,
+            "row_min": 2839,
+            "column_max": 564,
+            "row_max": 2855,
+            "width": 72,
+            "height": 16
+        },
+        {
+            "id": 46,
+            "content": "بياده سازى الكوريتم",
+            "column_min": 670,
+            "row_min": 2839,
+            "column_max": 772,
+            "row_max": 2855,
+            "width": 102,
+            "height": 16
+        },
+        {
+            "id": 47,
+            "content": "بروژه آموزشی",
+            "column_min": 906,
+            "row_min": 2839,
+            "column_max": 978,
+            "row_max": 2855,
+            "width": 72,
+            "height": 16
+        },
+        {
+            "id": 48,
+            "content": "کاوی",
+            "column_min": 478,
+            "row_min": 2857,
+            "column_max": 508,
+            "row_max": 2873,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 49,
+            "content": "پادکیری",
+            "column_min": 729,
+            "row_min": 2857,
+            "column_max": 772,
+            "row_max": 2873,
+            "width": 43,
+            "height": 16
+        },
+        {
+            "id": 50,
+            "content": "برنامه سیستم اطلاعات بيمارستان ++C زبان",
+            "column_min": 881,
+            "row_min": 2857,
+            "column_max": 981,
+            "row_max": 2908,
+            "width": 100,
+            "height": 51
+        },
+        {
+            "id": 51,
+            "content": "فروشكاه آنلاين",
+            "column_min": 1108,
+            "row_min": 2857,
+            "column_max": 1186,
+            "row_max": 2873,
+            "width": 78,
+            "height": 16
+        },
+        {
+            "id": 52,
+            "content": "با تحليل يكى",
+            "column_min": 461,
+            "row_min": 2874,
+            "column_max": 533,
+            "row_max": 2890,
+            "width": 72,
+            "height": 16
+        },
+        {
+            "id": 53,
+            "content": "RANDOM",
+            "column_min": 708,
+            "row_min": 2871,
+            "column_max": 772,
+            "row_max": 2887,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 54,
+            "content": "فروش كنسول",
+            "column_min": 1115,
+            "row_min": 2874,
+            "column_max": 1186,
+            "row_max": 2890,
+            "width": 71,
+            "height": 16
+        },
+        {
+            "id": 55,
+            "content": "از الكوريتم هاى وب کاوی و ارائه جيت دهببد نطربه",
+            "column_min": 461,
+            "row_min": 2892,
+            "column_max": 566,
+            "row_max": 2940,
+            "width": 105,
+            "height": 48
+        },
+        {
+            "id": 56,
+            "content": "FOREST براى",
+            "column_min": 690,
+            "row_min": 2892,
+            "column_max": 772,
+            "row_max": 2908,
+            "width": 82,
+            "height": 16
+        },
+        {
+            "id": 57,
+            "content": "PHP وازم جانبى با",
+            "column_min": 1083,
+            "row_min": 2888,
+            "column_max": 1186,
+            "row_max": 2908,
+            "width": 103,
+            "height": 20
+        },
+        {
+            "id": 58,
+            "content": "تومان",
+            "column_min": 273,
+            "row_min": 2913,
+            "column_max": 310,
+            "row_max": 2932,
+            "width": 37,
+            "height": 19
+        },
+        {
+            "id": 59,
+            "content": "طبقه بندی انواع قارچ با پایتون",
+            "column_min": 687,
+            "row_min": 2909,
+            "column_max": 774,
+            "row_max": 2947,
+            "width": 87,
+            "height": 38
+        },
+        {
+            "id": 60,
+            "content": "تومان",
+            "column_min": 896,
+            "row_min": 2913,
+            "column_max": 932,
+            "row_max": 2932,
+            "width": 36,
+            "height": 19
+        },
+        {
+            "id": 61,
+            "content": "تومن",
+            "column_min": 1104,
+            "row_min": 2913,
+            "column_max": 1138,
+            "row_max": 2928,
+            "width": 34,
+            "height": 15
+        },
+        {
+            "id": 62,
+            "content": "٦٥٥ ٣٥٩ تومان",
+            "column_min": 266,
+            "row_min": 2933,
+            "column_max": 355,
+            "row_max": 2953,
+            "width": 89,
+            "height": 20
+        },
+        {
+            "id": 63,
+            "content": "سی شارب",
+            "column_min": 482,
+            "row_min": 2940,
+            "column_max": 536,
+            "row_max": 2956,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 64,
+            "content": "٢٢٤٦٥٠ تومان",
+            "column_min": 892,
+            "row_min": 2933,
+            "column_max": 978,
+            "row_max": 2953,
+            "width": 86,
+            "height": 20
+        },
+        {
+            "id": 65,
+            "content": "٦٥٥ ٤٧٩ تومان",
+            "column_min": 1101,
+            "row_min": 2933,
+            "column_max": 1190,
+            "row_max": 2953,
+            "width": 89,
+            "height": 20
+        },
+        {
+            "id": 66,
+            "content": "gآ",
+            "column_min": 687,
+            "row_min": 2947,
+            "column_max": 724,
+            "row_max": 2960,
+            "width": 37,
+            "height": 13
+        },
+        {
+            "id": 67,
+            "content": "bآ",
+            "column_min": 478,
+            "row_min": 2961,
+            "column_max": 515,
+            "row_max": 2977,
+            "width": 37,
+            "height": 16
+        },
+        {
+            "id": 68,
+            "content": "٦٥٥ ٣٥٩",
+            "column_min": 718,
+            "row_min": 2965,
+            "column_max": 772,
+            "row_max": 2981,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 69,
+            "content": "تومان",
+            "column_min": 684,
+            "row_min": 2968,
+            "column_max": 720,
+            "row_max": 2988,
+            "width": 36,
+            "height": 20
+        },
+        {
+            "id": 70,
+            "content": "اخزوز بدر",
+            "column_min": 294,
+            "row_min": 2986,
+            "column_max": 341,
+            "row_max": 2998,
+            "width": 47,
+            "height": 12
+        },
+        {
+            "id": 71,
+            "content": "٦٥٥ ٤٧٩ تومان",
+            "column_min": 478,
+            "row_min": 2986,
+            "column_max": 564,
+            "row_max": 3005,
+            "width": 86,
+            "height": 19
+        },
+        {
+            "id": 72,
+            "content": "ترور   رل بلللل",
+            "column_min": 1108,
+            "row_min": 2986,
+            "column_max": 1169,
+            "row_max": 2998,
+            "width": 61,
+            "height": 12
+        },
+        {
+            "id": 73,
+            "content": "٥نساِسُ",
+            "column_min": 298,
+            "row_min": 3006,
+            "column_max": 345,
+            "row_max": 3022,
+            "width": 47,
+            "height": 16
+        },
+        {
+            "id": 74,
+            "content": "٥ نسابسُ جزئی ت",
+            "column_min": 885,
+            "row_min": 3006,
+            "column_max": 967,
+            "row_max": 3022,
+            "width": 82,
+            "height": 16
+        },
+        {
+            "id": 75,
+            "content": "٥ نسابس ,",
+            "column_min": 1129,
+            "row_min": 3006,
+            "column_max": 1176,
+            "row_max": 3022,
+            "width": 47,
+            "height": 16
+        },
+        {
+            "id": 76,
+            "content": "؟ نخار هزئدت",
+            "column_min": 677,
+            "row_min": 3038,
+            "column_max": 762,
+            "row_max": 3054,
+            "width": 85,
+            "height": 16
+        },
+        {
+            "id": 77,
+            "content": "٨ بخابسر.",
+            "column_min": 506,
+            "row_min": 3055,
+            "column_max": 553,
+            "row_max": 3071,
+            "width": 47,
+            "height": 16
+        },
+        {
+            "id": 78,
+            "content": "ه چرا یک دو +10 سال سابقه با شما بودن پروژه؟",
+            "column_min": 549,
+            "row_min": 3213,
+            "column_max": 893,
+            "row_max": 3292,
+            "width": 344,
+            "height": 79
+        },
+        {
+            "id": 79,
+            "content": "ناذمل تبت اریلاه",
+            "column_min": 711,
+            "row_min": 3486,
+            "column_max": 779,
+            "row_max": 3499,
+            "width": 68,
+            "height": 13
+        },
+        {
+            "id": 80,
+            "content": "٨٢،٢٢ ٤ ٥ ٨ ٥ ٨٨ ٥ ؟",
+            "column_min": 673,
+            "row_min": 3504,
+            "column_max": 772,
+            "row_max": 3516,
+            "width": 99,
+            "height": 12
+        },
+        {
+            "id": 81,
+            "content": "پشتیبانی 16/7",
+            "column_min": 481,
+            "row_min": 3530,
+            "column_max": 596,
+            "row_max": 3559,
+            "width": 115,
+            "height": 29
+        },
+        {
+            "id": 82,
+            "content": "کشوری (",
+            "column_min": 773,
+            "row_min": 3548,
+            "column_max": 840,
+            "row_max": 3576,
+            "width": 67,
+            "height": 28
+        },
+        {
+            "id": 83,
+            "content": "دامند",
+            "column_min": 840,
+            "row_min": 3552,
+            "column_max": 873,
+            "row_max": 3565,
+            "width": 33,
+            "height": 13
+        },
+        {
+            "id": 84,
+            "content": ") مرکز ثبت ایرنیک دارنده دامنه IR نزد",
+            "column_min": 877,
+            "row_min": 3544,
+            "column_max": 1139,
+            "row_max": 3578,
+            "width": 262,
+            "height": 34
+        },
+        {
+            "id": 85,
+            "content": "آنلاينء ياسحکوی",
+            "column_min": 259,
+            "row_min": 3563,
+            "column_max": 352,
+            "row_max": 3579,
+            "width": 93,
+            "height": 16
+        },
+        {
+            "id": 86,
+            "content": "قمى 9 سيستم",
+            "column_min": 378,
+            "row_min": 3563,
+            "column_max": 453,
+            "row_max": 3579,
+            "width": 75,
+            "height": 16
+        },
+        {
+            "id": 87,
+            "content": "خطوط توسط",
+            "column_min": 524,
+            "row_min": 3561,
+            "column_max": 595,
+            "row_max": 3580,
+            "width": 71,
+            "height": 19
+        },
+        {
+            "id": 88,
+            "content": "بدون تعطيلى بصورت آنلاين سفارشات",
+            "column_min": 207,
+            "row_min": 3584,
+            "column_max": 404,
+            "row_max": 3600,
+            "width": 197,
+            "height": 16
+        },
+        {
+            "id": 89,
+            "content": "ساعت از شبانه  9 در 5 ٦ مستیم",
+            "column_min": 433,
+            "row_min": 3581,
+            "column_max": 592,
+            "row_max": 3604,
+            "width": 159,
+            "height": 23
+        },
+        {
+            "id": 90,
+            "content": "باسخ",
+            "column_min": 475,
+            "row_min": 3608,
+            "column_max": 505,
+            "row_max": 3620,
+            "width": 30,
+            "height": 12
+        },
+        {
+            "id": 91,
+            "content": "را بررسى نموده",
+            "column_min": 517,
+            "row_min": 3608,
+            "column_max": 595,
+            "row_max": 3624,
+            "width": 78,
+            "height": 16
+        },
+        {
+            "id": 92,
+            "content": "های رسانه",
+            "column_min": 787,
+            "row_min": 3622,
+            "column_max": 868,
+            "row_max": 3649,
+            "width": 81,
+            "height": 27
+        },
+        {
+            "id": 93,
+            "content": "داراى تاييديه ازمركز فناورى اطلاعات دیجیتال",
+            "column_min": 881,
+            "row_min": 3624,
+            "column_max": 1142,
+            "row_max": 3670,
+            "width": 261,
+            "height": 46
+        },
+        {
+            "id": 94,
+            "content": "يرداخت ضمانت",
+            "column_min": 478,
+            "row_min": 3674,
+            "column_max": 592,
+            "row_max": 3693,
+            "width": 114,
+            "height": 19
+        },
+        {
+            "id": 95,
+            "content": "برای",
+            "column_min": 204,
+            "row_min": 3705,
+            "column_max": 230,
+            "row_max": 3718,
+            "width": 26,
+            "height": 13
+        },
+        {
+            "id": 96,
+            "content": "درصورت تایید مبالغ پرداختی شما 48 ساعت پس از تحویل پروژه",
+            "column_min": 252,
+            "row_min": 3702,
+            "column_max": 595,
+            "row_max": 3721,
+            "width": 343,
+            "height": 19
+        },
+        {
+            "id": 97,
+            "content": "تبت",
+            "column_min": 990,
+            "row_min": 3702,
+            "column_max": 1023,
+            "row_max": 3718,
+            "width": 33,
+            "height": 16
+        },
+        {
+            "id": 98,
+            "content": "ملی نشان دارای",
+            "column_min": 1023,
+            "row_min": 3695,
+            "column_max": 1142,
+            "row_max": 3727,
+            "width": 119,
+            "height": 32
+        },
+        {
+            "id": 99,
+            "content": "مجرى 9 فريلنسركار واريز خواهد شد ,",
+            "column_min": 405,
+            "row_min": 3723,
+            "column_max": 595,
+            "row_max": 3742,
+            "width": 190,
+            "height": 19
+        },
+        {
+            "id": 100,
+            "content": "سايت ساماندهى وزارت فرهنك وارشاد",
+            "column_min": 764,
+            "row_min": 3730,
+            "column_max": 967,
+            "row_max": 3746,
+            "width": 203,
+            "height": 16
+        },
+        {
+            "id": 101,
+            "content": "دو سه پروژه ازبدو فعالیت",
+            "column_min": 983,
+            "row_min": 3730,
+            "column_max": 1117,
+            "row_max": 3746,
+            "width": 134,
+            "height": 16
+        },
+        {
+            "id": 102,
+            "content": "کسب نشان ملى ثبت",
+            "column_min": 784,
+            "row_min": 3751,
+            "column_max": 894,
+            "row_max": 3770,
+            "width": 110,
+            "height": 19
+        },
+        {
+            "id": 103,
+            "content": "اسلامى به ثبت رسيده است وهمجنين موفق",
+            "column_min": 910,
+            "row_min": 3751,
+            "column_max": 1141,
+            "row_max": 3766,
+            "width": 231,
+            "height": 15
+        },
+        {
+            "id": 104,
+            "content": "گردید6",
+            "column_min": 1101,
+            "row_min": 3768,
+            "column_max": 1141,
+            "row_max": 3787,
+            "width": 40,
+            "height": 19
+        },
+        {
+            "id": 105,
+            "content": "قیمتهای مناسب",
+            "column_min": 476,
+            "row_min": 3791,
+            "column_max": 596,
+            "row_max": 3816,
+            "width": 120,
+            "height": 25
+        },
+        {
+            "id": 106,
+            "content": "صورت",
+            "column_min": 235,
+            "row_min": 3824,
+            "column_max": 268,
+            "row_max": 3839,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 107,
+            "content": "قممتجا",
+            "column_min": 284,
+            "row_min": 3824,
+            "column_max": 317,
+            "row_max": 3836,
+            "width": 33,
+            "height": 12
+        },
+        {
+            "id": 108,
+            "content": "كليه پروژه هاى ارسالی براى كروه مجریان ارسال شده",
+            "column_min": 325,
+            "row_min": 3820,
+            "column_max": 595,
+            "row_max": 3839,
+            "width": 270,
+            "height": 19
+        },
+        {
+            "id": 109,
+            "content": "معقول 9 احتمال بهره مندى ازيك هزينه",
+            "column_min": 235,
+            "row_min": 3844,
+            "column_max": 442,
+            "row_max": 3860,
+            "width": 207,
+            "height": 16
+        },
+        {
+            "id": 110,
+            "content": "رقابتى تعيين ميكردد ,",
+            "column_min": 482,
+            "row_min": 3841,
+            "column_max": 592,
+            "row_max": 3860,
+            "width": 110,
+            "height": 19
+        },
+        {
+            "id": 111,
+            "content": "تجارت معدن صنعت",
+            "column_min": 777,
+            "row_min": 3841,
+            "column_max": 939,
+            "row_max": 3860,
+            "width": 162,
+            "height": 19
+        },
+        {
+            "id": 112,
+            "content": "وزارت",
+            "column_min": 943,
+            "row_min": 3840,
+            "column_max": 989,
+            "row_max": 3865,
+            "width": 46,
+            "height": 25
+        },
+        {
+            "id": 113,
+            "content": "فعالیت",
+            "column_min": 1003,
+            "row_min": 3841,
+            "column_max": 1054,
+            "row_max": 3857,
+            "width": 51,
+            "height": 16
+        },
+        {
+            "id": 114,
+            "content": "دارای مجوز",
+            "column_min": 1058,
+            "row_min": 3840,
+            "column_max": 1142,
+            "row_max": 3865,
+            "width": 84,
+            "height": 25
+        },
+        {
+            "id": 115,
+            "content": "را افزايش ميدهد مناسب",
+            "column_min": 464,
+            "row_min": 3863,
+            "column_max": 595,
+            "row_max": 3881,
+            "width": 131,
+            "height": 18
+        },
+        {
+            "id": 116,
+            "content": "،١٢ ٢ ٥ برای مشاهده مجوز",
+            "column_min": 1007,
+            "row_min": 3867,
+            "column_max": 1141,
+            "row_max": 3886,
+            "width": 134,
+            "height": 19
+        },
+        {
+            "id": 117,
+            "content": "اطلاع رسانی پیامكی",
+            "column_min": 203,
+            "row_min": 3930,
+            "column_max": 349,
+            "row_max": 3959,
+            "width": 146,
+            "height": 29
+        },
+        {
+            "id": 118,
+            "content": "سفا ر شات",
+            "column_min": 367,
+            "row_min": 3931,
+            "column_max": 432,
+            "row_max": 3947,
+            "width": 65,
+            "height": 16
+        },
+        {
+            "id": 119,
+            "content": "پیگیری سیستم ثبت",
+            "column_min": 436,
+            "row_min": 3930,
+            "column_max": 593,
+            "row_max": 3959,
+            "width": 157,
+            "height": 29
+        },
+        {
+            "id": 120,
+            "content": "بمنظور ارائه خدمات مطلوبتر وامكان ييكيرى بهتر سفارشات. كليه سفارش",
+            "column_min": 221,
+            "row_min": 3963,
+            "column_max": 592,
+            "row_max": 3979,
+            "width": 371,
+            "height": 16
+        },
+        {
+            "id": 121,
+            "content": "پروژه برابر",
+            "column_min": 787,
+            "row_min": 3955,
+            "column_max": 864,
+            "row_max": 3980,
+            "width": 77,
+            "height": 25
+        },
+        {
+            "id": 122,
+            "content": "كليه فعاليتهاى سايت يك يران جمهوری اسلامی قوانین تطبیق",
+            "column_min": 909,
+            "row_min": 3950,
+            "column_max": 1146,
+            "row_max": 4001,
+            "width": 237,
+            "height": 51
+        },
+        {
+            "id": 123,
+            "content": "صورت بروررسان وضعبت از",
+            "column_min": 228,
+            "row_min": 3984,
+            "column_max": 376,
+            "row_max": 3999,
+            "width": 148,
+            "height": 15
+        },
+        {
+            "id": 124,
+            "content": "سهجنیرن -",
+            "column_min": 384,
+            "row_min": 3987,
+            "column_max": 432,
+            "row_max": 3999,
+            "width": 48,
+            "height": 12
+        },
+        {
+            "id": 125,
+            "content": "پروژه ها در سیستم ثبت",
+            "column_min": 468,
+            "row_min": 3984,
+            "column_max": 595,
+            "row_max": 4003,
+            "width": 127,
+            "height": 19
+        },
+        {
+            "id": 126,
+            "content": "طريق بيامك مطلع خواهيد",
+            "column_min": 454,
+            "row_min": 4004,
+            "column_max": 592,
+            "row_max": 4020,
+            "width": 138,
+            "height": 16
+        },
+        {
+            "id": 127,
+            "content": "نذد",
+            "column_min": 788,
+            "row_min": 4046,
+            "column_max": 811,
+            "row_max": 4062,
+            "width": 23,
+            "height": 16
+        },
+        {
+            "id": 128,
+            "content": "پروژ",
+            "column_min": 815,
+            "row_min": 4045,
+            "column_max": 857,
+            "row_max": 4070,
+            "width": 42,
+            "height": 25
+        },
+        {
+            "id": 129,
+            "content": "نام یک دو دارنده درگاه بانکهای ملت سامان اختصاصی پارسیان",
+            "column_min": 881,
+            "row_min": 4040,
+            "column_max": 1143,
+            "row_max": 4092,
+            "width": 262,
+            "height": 52
+        },
+        {
+            "id": 130,
+            "content": "قسمت",
+            "column_min": 298,
+            "row_min": 4074,
+            "column_max": 348,
+            "row_max": 4090,
+            "width": 50,
+            "height": 16
+        },
+        {
+            "id": 131,
+            "content": "حصول آموزشى بیش از 5000",
+            "column_min": 370,
+            "row_min": 4073,
+            "column_max": 600,
+            "row_max": 4098,
+            "width": 230,
+            "height": 25
+        },
+        {
+            "id": 132,
+            "content": "شده اند . این",
+            "column_min": 228,
+            "row_min": 4102,
+            "column_max": 296,
+            "row_max": 4118,
+            "width": 68,
+            "height": 16
+        },
+        {
+            "id": 133,
+            "content": "فروشگاه قرار",
+            "column_min": 322,
+            "row_min": 4102,
+            "column_max": 386,
+            "row_max": 4121,
+            "width": 64,
+            "height": 19
+        },
+        {
+            "id": 134,
+            "content": "برخی ازیروژه هاى آموزشی توسط",
+            "column_min": 419,
+            "row_min": 4102,
+            "column_max": 595,
+            "row_max": 4118,
+            "width": 176,
+            "height": 16
+        },
+        {
+            "id": 135,
+            "content": "برنامه ` شامل کدنویسی , = مئ باشد ' افزاری گوناگون بوده که اغلب دارای 5000 اموزشی",
+            "column_min": 221,
+            "row_min": 4122,
+            "column_max": 473,
+            "row_max": 4163,
+            "width": 252,
+            "height": 41
+        },
+        {
+            "id": 136,
+            "content": "اكنون بيش",
+            "column_min": 482,
+            "row_min": 4126,
+            "column_max": 546,
+            "row_max": 4142,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 137,
+            "content": "تعداد",
+            "column_min": 562,
+            "row_min": 4123,
+            "column_max": 595,
+            "row_max": 4139,
+            "width": 33,
+            "height": 16
+        },
+        {
+            "id": 138,
+            "content": "ویسی 9 پروژه های",
+            "column_min": 489,
+            "row_min": 4147,
+            "column_max": 592,
+            "row_max": 4163,
+            "width": 103,
+            "height": 16
+        },
+        {
+            "id": 139,
+            "content": "منيت بيشتركاربران پروتكل HTTPS براى",
+            "column_min": 766,
+            "row_min": 4132,
+            "column_max": 1069,
+            "row_max": 4160,
+            "width": 303,
+            "height": 28
+        },
+        {
+            "id": 140,
+            "content": "تف ذه",
+            "column_min": 1083,
+            "row_min": 4137,
+            "column_max": 1134,
+            "row_max": 4149,
+            "width": 51,
+            "height": 12
+        },
+        {
+            "id": 141,
+            "content": "ويديومى باشند ,",
+            "column_min": 506,
+            "row_min": 4168,
+            "column_max": 595,
+            "row_max": 4184,
+            "width": 89,
+            "height": 16
+        },
+        {
+            "id": 142,
+            "content": "عركونه كيى يردارى ييكرد قانونى داردء 1391٠1404",
+            "column_min": 805,
+            "row_min": 4296,
+            "column_max": 1026,
+            "row_max": 4316,
+            "width": 221,
+            "height": 20
+        },
+        {
+            "id": 143,
+            "content": "محفوظ است ,",
+            "column_min": 1031,
+            "row_min": 4300,
+            "column_max": 1092,
+            "row_max": 4312,
+            "width": 61,
+            "height": 12
+        },
+        {
+            "id": 144,
+            "content": "حقوق براءيک دو سه",
+            "column_min": 1118,
+            "row_min": 4300,
+            "column_max": 1214,
+            "row_max": 4312,
+            "width": 96,
+            "height": 12
+        },
+        {
+            "id": 145,
+            "content": "تخفیفا",
+            "column_min": 824,
+            "row_min": 10,
+            "column_max": 885,
+            "row_max": 35,
+            "width": 61,
+            "height": 25
+        },
+        {
+            "id": 146,
+            "content": "مشتری",
+            "column_min": 695,
+            "row_min": 869,
+            "column_max": 742,
+            "row_max": 891,
+            "width": 47,
+            "height": 22
+        },
+        {
+            "id": 147,
+            "content": "سینا",
+            "column_min": 720,
+            "row_min": 2409,
+            "column_max": 760,
+            "row_max": 2436,
+            "width": 40,
+            "height": 27
+        },
+        {
+            "id": 148,
+            "content": "بروژه سايث",
+            "column_min": 1124,
+            "row_min": 2837,
+            "column_max": 1186,
+            "row_max": 2857,
+            "width": 62,
+            "height": 20
+        },
+        {
+            "id": 149,
+            "content": "فروشگاه",
+            "column_min": 231,
+            "row_min": 4066,
+            "column_max": 299,
+            "row_max": 4100,
+            "width": 68,
+            "height": 34
+        }
+    ]
+}

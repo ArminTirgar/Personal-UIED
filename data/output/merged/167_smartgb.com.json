@@ -1,0 +1,162 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 57,
+            "width": 254,
+            "position": {
+                "column_min": 272,
+                "row_min": 26,
+                "column_max": 526,
+                "row_max": 83
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 47,
+            "width": 109,
+            "position": {
+                "column_min": 273,
+                "row_min": 155,
+                "column_max": 382,
+                "row_max": 202
+            }
+        },
+        {
+            "id": 2,
+            "class": "Block",
+            "height": 84,
+            "width": 125,
+            "position": {
+                "column_min": 400,
+                "row_min": 154,
+                "column_max": 525,
+                "row_max": 238
+            },
+            "children": [
+                4
+            ]
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 31,
+            "width": 105,
+            "position": {
+                "column_min": 272,
+                "row_min": 209,
+                "column_max": 377,
+                "row_max": 240
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 11,
+            "width": 17,
+            "position": {
+                "column_min": 466,
+                "row_min": 222,
+                "column_max": 483,
+                "row_max": 233
+            },
+            "parent": 2
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 12,
+            "width": 80,
+            "position": {
+                "column_min": 272,
+                "row_min": 245,
+                "column_max": 352,
+                "row_max": 257
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 14,
+            "width": 254,
+            "position": {
+                "column_min": 272,
+                "row_min": 293,
+                "column_max": 526,
+                "row_max": 307
+            }
+        },
+        {
+            "id": 7,
+            "class": "Text",
+            "height": 6,
+            "width": 130,
+            "position": {
+                "column_min": 392,
+                "row_min": 16,
+                "column_max": 522,
+                "row_max": 22
+            },
+            "text_content": "Since w٤ switched to smartgb w٤ hav٤ had no 5pamn!\""
+        },
+        {
+            "id": 8,
+            "class": "Text",
+            "height": 17,
+            "width": 122,
+            "position": {
+                "column_min": 273,
+                "row_min": 84,
+                "column_max": 395,
+                "row_max": 101
+            },
+            "text_content": "Free Guestbook"
+        },
+        {
+            "id": 9,
+            "class": "Text",
+            "height": 13,
+            "width": 200,
+            "position": {
+                "column_min": 273,
+                "row_min": 109,
+                "column_max": 473,
+                "row_max": 122
+            },
+            "text_content": "Get guestbook for your website sign up for our high quality service today More information : It's easy It's quick! It's FREE!"
+        },
+        {
+            "id": 10,
+            "class": "Text",
+            "height": 11,
+            "width": 62,
+            "position": {
+                "column_min": 273,
+                "row_min": 134,
+                "column_max": 335,
+                "row_max": 145
+            },
+            "text_content": "Start here!"
+        },
+        {
+            "id": 11,
+            "class": "Text",
+            "height": 12,
+            "width": 194,
+            "position": {
+                "column_min": 273,
+                "row_min": 270,
+                "column_max": 467,
+                "row_max": 282
+            },
+            "text_content": "You can change any data above when Please view our ageement يعنعد_فقندفة before completing the registration ٧٥٧٢ guestbook has ueen activated"
+        }
+    ],
+    "img_shape": [
+        450,
+        800,
+        3
+    ]
+}

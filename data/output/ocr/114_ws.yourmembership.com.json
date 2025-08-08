@@ -1,0 +1,119 @@
+{
+    "img_shape": [
+        1081,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Linkedfn",
+            "column_min": 914,
+            "row_min": 82,
+            "column_max": 1004,
+            "row_max": 106,
+            "width": 90,
+            "height": 24
+        },
+        {
+            "id": 1,
+            "content": "Welcome Back",
+            "column_min": 862,
+            "row_min": 135,
+            "column_max": 1062,
+            "row_max": 167,
+            "width": 200,
+            "height": 32
+        },
+        {
+            "id": 2,
+            "content": "Don't miss your next opportunity Sign in to stay updated on your professional world",
+            "column_min": 620,
+            "row_min": 173,
+            "column_max": 1300,
+            "row_max": 198,
+            "width": 680,
+            "height": 25
+        },
+        {
+            "id": 3,
+            "content": "Email or Phone",
+            "column_min": 779,
+            "row_min": 237,
+            "column_max": 889,
+            "row_max": 253,
+            "width": 110,
+            "height": 16
+        },
+        {
+            "id": 4,
+            "content": "Password",
+            "column_min": 779,
+            "row_min": 310,
+            "column_max": 865,
+            "row_max": 330,
+            "width": 86,
+            "height": 20
+        },
+        {
+            "id": 5,
+            "content": "Show",
+            "column_min": 1097,
+            "row_min": 315,
+            "column_max": 1143,
+            "row_max": 331,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 6,
+            "content": "Cancel",
+            "column_min": 833,
+            "row_min": 383,
+            "column_max": 897,
+            "row_max": 403,
+            "width": 64,
+            "height": 20
+        },
+        {
+            "id": 7,
+            "content": "Sign in",
+            "column_min": 1022,
+            "row_min": 382,
+            "column_max": 1090,
+            "row_max": 406,
+            "width": 68,
+            "height": 24
+        },
+        {
+            "id": 8,
+            "content": "Forgot password?",
+            "column_min": 875,
+            "row_min": 451,
+            "column_max": 1044,
+            "row_max": 477,
+            "width": 169,
+            "height": 26
+        },
+        {
+            "id": 9,
+            "content": "New to Linkedln? Join now",
+            "column_min": 850,
+            "row_min": 492,
+            "column_max": 1072,
+            "row_max": 516,
+            "width": 222,
+            "height": 24
+        },
+        {
+            "id": 10,
+            "content": "Linkedi 5 2022 User Agreement Privacy Policy Community Guidelines Cookie Policy Copyright Policy Send Fegdback Language ",
+            "column_min": 467,
+            "row_min": 1035,
+            "column_max": 1441,
+            "row_max": 1054,
+            "width": 974,
+            "height": 19
+        }
+    ]
+}

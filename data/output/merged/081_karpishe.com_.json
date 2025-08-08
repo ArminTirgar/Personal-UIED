@@ -1,0 +1,161 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 39,
+            "width": 59,
+            "position": {
+                "column_min": 301,
+                "row_min": 288,
+                "column_max": 360,
+                "row_max": 327
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 17,
+            "width": 76,
+            "position": {
+                "column_min": 241,
+                "row_min": 409,
+                "column_max": 317,
+                "row_max": 426
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 18,
+            "width": 62,
+            "position": {
+                "column_min": 248,
+                "row_min": 496,
+                "column_max": 310,
+                "row_max": 514
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 13,
+            "width": 12,
+            "position": {
+                "column_min": 273,
+                "row_min": 782,
+                "column_max": 285,
+                "row_max": 795
+            }
+        },
+        {
+            "id": 4,
+            "class": "Text",
+            "height": 39,
+            "width": 104,
+            "position": {
+                "column_min": 194,
+                "row_min": 290,
+                "column_max": 298,
+                "row_max": 329
+            },
+            "text_content": "کارپیشه"
+        },
+        {
+            "id": 5,
+            "class": "Text",
+            "height": 15,
+            "width": 155,
+            "position": {
+                "column_min": 202,
+                "row_min": 332,
+                "column_max": 357,
+                "row_max": 347
+            },
+            "text_content": "موتور جستجوى فرصتهاى شغلى ايران"
+        },
+        {
+            "id": 6,
+            "class": "Text",
+            "height": 5,
+            "width": 12,
+            "position": {
+                "column_min": 264,
+                "row_min": 376,
+                "column_max": 276,
+                "row_max": 381
+            },
+            "text_content": "كفا؟"
+        },
+        {
+            "id": 7,
+            "class": "Text",
+            "height": 7,
+            "width": 23,
+            "position": {
+                "column_min": 376,
+                "row_min": 376,
+                "column_max": 399,
+                "row_max": 383
+            },
+            "text_content": "چه کاری ؟"
+        },
+        {
+            "id": 8,
+            "class": "Text",
+            "height": 9,
+            "width": 265,
+            "position": {
+                "column_min": 147,
+                "row_min": 393,
+                "column_max": 412,
+                "row_max": 402
+            },
+            "text_content": "اخبار استذ نرم افزار قالب فايل کتاب مقاله نمونه سوال دورهآ موزشی تبادل نظر کارام دیدا آمادا به استخدام"
+        },
+        {
+            "id": 9,
+            "class": "Text",
+            "height": 6,
+            "width": 10,
+            "position": {
+                "column_min": 226,
+                "row_min": 440,
+                "column_max": 236,
+                "row_max": 446
+            },
+            "text_content": "حیر"
+        },
+        {
+            "id": 10,
+            "class": "Text",
+            "height": 9,
+            "width": 96,
+            "position": {
+                "column_min": 238,
+                "row_min": 437,
+                "column_max": 334,
+                "row_max": 446
+            },
+            "text_content": "١٤٧،١٥٣ آگهى استخدام جديد در دو هفته"
+        },
+        {
+            "id": 11,
+            "class": "Text",
+            "height": 7,
+            "width": 110,
+            "position": {
+                "column_min": 225,
+                "row_min": 481,
+                "column_max": 335,
+                "row_max": 488
+            },
+            "text_content": "خدمات بررسى اوليه 9 جذب نيرو جهت استخدام"
+        }
+    ],
+    "img_shape": [
+        800,
+        560,
+        3
+    ]
+}

@@ -1,0 +1,299 @@
+{
+    "img_shape": [
+        450,
+        800,
+        3
+    ],
+    "compos": [
+        {
+            "id": 1,
+            "class": "Compo",
+            "column_min": 46,
+            "row_min": 7,
+            "column_max": 98,
+            "row_max": 25,
+            "width": 52,
+            "height": 18
+        },
+        {
+            "id": 2,
+            "class": "Block",
+            "column_min": 276,
+            "row_min": 38,
+            "column_max": 522,
+            "row_max": 158,
+            "width": 246,
+            "height": 120
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "column_min": 282,
+            "row_min": 47,
+            "column_max": 299,
+            "row_max": 55,
+            "width": 17,
+            "height": 8
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "column_min": 301,
+            "row_min": 46,
+            "column_max": 322,
+            "row_max": 54,
+            "width": 21,
+            "height": 8
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "column_min": 324,
+            "row_min": 46,
+            "column_max": 345,
+            "row_max": 55,
+            "width": 21,
+            "height": 9
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "column_min": 347,
+            "row_min": 46,
+            "column_max": 383,
+            "row_max": 55,
+            "width": 36,
+            "height": 9
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "column_min": 282,
+            "row_min": 62,
+            "column_max": 311,
+            "row_max": 75,
+            "width": 29,
+            "height": 13
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "column_min": 310,
+            "row_min": 62,
+            "column_max": 335,
+            "row_max": 69,
+            "width": 25,
+            "height": 7
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "column_min": 337,
+            "row_min": 62,
+            "column_max": 367,
+            "row_max": 69,
+            "width": 30,
+            "height": 7
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "column_min": 369,
+            "row_min": 62,
+            "column_max": 385,
+            "row_max": 68,
+            "width": 16,
+            "height": 6
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "column_min": 399,
+            "row_min": 62,
+            "column_max": 427,
+            "row_max": 68,
+            "width": 28,
+            "height": 6
+        },
+        {
+            "id": 12,
+            "class": "Compo",
+            "column_min": 429,
+            "row_min": 62,
+            "column_max": 445,
+            "row_max": 67,
+            "width": 16,
+            "height": 5
+        },
+        {
+            "id": 13,
+            "class": "Compo",
+            "column_min": 447,
+            "row_min": 62,
+            "column_max": 471,
+            "row_max": 68,
+            "width": 24,
+            "height": 6
+        },
+        {
+            "id": 14,
+            "class": "Compo",
+            "column_min": 484,
+            "row_min": 62,
+            "column_max": 504,
+            "row_max": 69,
+            "width": 20,
+            "height": 7
+        },
+        {
+            "id": 15,
+            "class": "Compo",
+            "column_min": 283,
+            "row_min": 86,
+            "column_max": 299,
+            "row_max": 92,
+            "width": 16,
+            "height": 6
+        },
+        {
+            "id": 16,
+            "class": "Compo",
+            "column_min": 300,
+            "row_min": 86,
+            "column_max": 502,
+            "row_max": 124,
+            "width": 202,
+            "height": 38
+        },
+        {
+            "id": 17,
+            "class": "Compo",
+            "column_min": 504,
+            "row_min": 94,
+            "column_max": 515,
+            "row_max": 100,
+            "width": 11,
+            "height": 6
+        },
+        {
+            "id": 18,
+            "class": "Compo",
+            "column_min": 283,
+            "row_min": 126,
+            "column_max": 333,
+            "row_max": 132,
+            "width": 50,
+            "height": 6
+        },
+        {
+            "id": 19,
+            "class": "Compo",
+            "column_min": 335,
+            "row_min": 126,
+            "column_max": 378,
+            "row_max": 132,
+            "width": 43,
+            "height": 6
+        },
+        {
+            "id": 20,
+            "class": "Compo",
+            "column_min": 380,
+            "row_min": 126,
+            "column_max": 395,
+            "row_max": 132,
+            "width": 15,
+            "height": 6
+        },
+        {
+            "id": 21,
+            "class": "Compo",
+            "column_min": 397,
+            "row_min": 126,
+            "column_max": 413,
+            "row_max": 132,
+            "width": 16,
+            "height": 6
+        },
+        {
+            "id": 22,
+            "class": "Compo",
+            "column_min": 350,
+            "row_min": 140,
+            "column_max": 406,
+            "row_max": 147,
+            "width": 56,
+            "height": 7
+        },
+        {
+            "id": 23,
+            "class": "Compo",
+            "column_min": 283,
+            "row_min": 140,
+            "column_max": 318,
+            "row_max": 147,
+            "width": 35,
+            "height": 7
+        },
+        {
+            "id": 24,
+            "class": "Compo",
+            "column_min": 320,
+            "row_min": 141,
+            "column_max": 348,
+            "row_max": 147,
+            "width": 28,
+            "height": 6
+        },
+        {
+            "id": 25,
+            "class": "Compo",
+            "column_min": 703,
+            "row_min": 424,
+            "column_max": 749,
+            "row_max": 440,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 26,
+            "class": "Compo",
+            "column_min": 58,
+            "row_min": 429,
+            "column_max": 84,
+            "row_max": 437,
+            "width": 26,
+            "height": 8
+        },
+        {
+            "id": 27,
+            "class": "Compo",
+            "column_min": 86,
+            "row_min": 429,
+            "column_max": 97,
+            "row_max": 435,
+            "width": 11,
+            "height": 6
+        },
+        {
+            "id": 28,
+            "class": "Compo",
+            "column_min": 111,
+            "row_min": 428,
+            "column_max": 198,
+            "row_max": 437,
+            "width": 87,
+            "height": 9
+        },
+        {
+            "id": 29,
+            "class": "Compo",
+            "column_min": 214,
+            "row_min": 430,
+            "column_max": 245,
+            "row_max": 436,
+            "width": 31,
+            "height": 6
+        }
+    ]
+}

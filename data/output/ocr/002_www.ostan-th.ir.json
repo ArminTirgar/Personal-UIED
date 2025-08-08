@@ -1,0 +1,1179 @@
+{
+    "img_shape": [
+        2522,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "١F٥F مرداد ينجشنیه",
+            "column_min": 327,
+            "row_min": 17,
+            "column_max": 421,
+            "row_max": 31,
+            "width": 94,
+            "height": 14
+        },
+        {
+            "id": 1,
+            "content": "پيشخوان ارباب رجوع",
+            "column_min": 313,
+            "row_min": 103,
+            "column_max": 439,
+            "row_max": 121,
+            "width": 126,
+            "height": 18
+        },
+        {
+            "id": 2,
+            "content": "جمنرری لسلامی ايران",
+            "column_min": 681,
+            "row_min": 105,
+            "column_max": 759,
+            "row_max": 119,
+            "width": 78,
+            "height": 14
+        },
+        {
+            "id": 3,
+            "content": "وزارت كشزر",
+            "column_min": 697,
+            "row_min": 119,
+            "column_max": 747,
+            "row_max": 133,
+            "width": 50,
+            "height": 14
+        },
+        {
+            "id": 4,
+            "content": "استانداوتران",
+            "column_min": 679,
+            "row_min": 133,
+            "column_max": 759,
+            "row_max": 169,
+            "width": 80,
+            "height": 36
+        },
+        {
+            "id": 5,
+            "content": "ادارات استان",
+            "column_min": 341,
+            "row_min": 341,
+            "column_max": 421,
+            "row_max": 357,
+            "width": 80,
+            "height": 16
+        },
+        {
+            "id": 6,
+            "content": "شهرداری",
+            "column_min": 498,
+            "row_min": 338,
+            "column_max": 553,
+            "row_max": 359,
+            "width": 55,
+            "height": 21
+        },
+        {
+            "id": 7,
+            "content": "بخشدارى ها",
+            "column_min": 615,
+            "row_min": 339,
+            "column_max": 691,
+            "row_max": 357,
+            "width": 76,
+            "height": 18
+        },
+        {
+            "id": 8,
+            "content": "فرماندارى ها",
+            "column_min": 751,
+            "row_min": 339,
+            "column_max": 827,
+            "row_max": 357,
+            "width": 76,
+            "height": 18
+        },
+        {
+            "id": 9,
+            "content": "استانداری",
+            "column_min": 879,
+            "row_min": 341,
+            "column_max": 939,
+            "row_max": 357,
+            "width": 60,
+            "height": 16
+        },
+        {
+            "id": 10,
+            "content": "استانداری",
+            "column_min": 1028,
+            "row_min": 334,
+            "column_max": 1094,
+            "row_max": 358,
+            "width": 66,
+            "height": 24
+        },
+        {
+            "id": 11,
+            "content": "تولید پروژه توسعه حملونقل كمآلاينده در اولويت مديريت استان; بازديد استاندار تهران",
+            "column_min": 353,
+            "row_min": 400,
+            "column_max": 916,
+            "row_max": 426,
+            "width": 563,
+            "height": 26
+        },
+        {
+            "id": 12,
+            "content": "شهرقدس خودروهاى هيبريدى",
+            "column_min": 707,
+            "row_min": 425,
+            "column_max": 913,
+            "row_max": 445,
+            "width": 206,
+            "height": 20
+        },
+        {
+            "id": 13,
+            "content": "حضور در شركت بهمنموتور در",
+            "column_min": 333,
+            "row_min": 447,
+            "column_max": 497,
+            "row_max": 463,
+            "width": 164,
+            "height": 16
+        },
+        {
+            "id": 14,
+            "content": "درادامه سيزدهمين سفر شهرستانىء محمدصادق معتمديان استاندار تهران",
+            "column_min": 511,
+            "row_min": 447,
+            "column_max": 913,
+            "row_max": 463,
+            "width": 402,
+            "height": 16
+        },
+        {
+            "id": 15,
+            "content": "بر ضرورت حمايت جدى تحقيقاتى اين واحد صنعتى بازديد از بخشهاى مختلف توليدى",
+            "column_min": 339,
+            "row_min": 465,
+            "column_max": 821,
+            "row_max": 483,
+            "width": 482,
+            "height": 18
+        },
+        {
+            "id": 16,
+            "content": "شهرستان فناوری های قدس ' پاک",
+            "column_min": 819,
+            "row_min": 464,
+            "column_max": 917,
+            "row_max": 505,
+            "width": 98,
+            "height": 41
+        },
+        {
+            "id": 17,
+            "content": "توليد خودروهاى هيبريدى تأكيد كرد",
+            "column_min": 619,
+            "row_min": 483,
+            "column_max": 819,
+            "row_max": 501,
+            "width": 200,
+            "height": 18
+        },
+        {
+            "id": 18,
+            "content": "٠٥٢٥٨ ١٤٠٤ ٥٣ ١٤ ",
+            "column_min": 801,
+            "row_min": 521,
+            "column_max": 915,
+            "row_max": 535,
+            "width": 114,
+            "height": 14
+        },
+        {
+            "id": 19,
+            "content": "میز خدمت استانداری",
+            "column_min": 626,
+            "row_min": 671,
+            "column_max": 812,
+            "row_max": 705,
+            "width": 186,
+            "height": 34
+        },
+        {
+            "id": 20,
+            "content": "99?",
+            "column_min": 1324,
+            "row_min": 712,
+            "column_max": 1370,
+            "row_max": 744,
+            "width": 46,
+            "height": 32
+        },
+        {
+            "id": 21,
+            "content": "ييشحوان ارباب رجوع",
+            "column_min": 41,
+            "row_min": 755,
+            "column_max": 141,
+            "row_max": 769,
+            "width": 100,
+            "height": 14
+        },
+        {
+            "id": 22,
+            "content": "سامارة نتماعت",
+            "column_min": 210,
+            "row_min": 756,
+            "column_max": 284,
+            "row_max": 764,
+            "width": 74,
+            "height": 8
+        },
+        {
+            "id": 23,
+            "content": "مقررات",
+            "column_min": 367,
+            "row_min": 755,
+            "column_max": 401,
+            "row_max": 769,
+            "width": 34,
+            "height": 14
+        },
+        {
+            "id": 24,
+            "content": "خدمت وزارت",
+            "column_min": 537,
+            "row_min": 755,
+            "column_max": 595,
+            "row_max": 769,
+            "width": 58,
+            "height": 14
+        },
+        {
+            "id": 25,
+            "content": "حد دئت",
+            "column_min": 718,
+            "row_min": 756,
+            "column_max": 746,
+            "row_max": 764,
+            "width": 28,
+            "height": 8
+        },
+        {
+            "id": 26,
+            "content": "ررجد التا",
+            "column_min": 836,
+            "row_min": 756,
+            "column_max": 880,
+            "row_max": 764,
+            "width": 44,
+            "height": 8
+        },
+        {
+            "id": 27,
+            "content": "مکاثبات",
+            "column_min": 891,
+            "row_min": 753,
+            "column_max": 931,
+            "row_max": 767,
+            "width": 40,
+            "height": 14
+        },
+        {
+            "id": 28,
+            "content": "سازمان عاى مردم نهاد",
+            "column_min": 1139,
+            "row_min": 755,
+            "column_max": 1243,
+            "row_max": 769,
+            "width": 104,
+            "height": 14
+        },
+        {
+            "id": 29,
+            "content": "نظام پیشنهاد",
+            "column_min": 1321,
+            "row_min": 753,
+            "column_max": 1387,
+            "row_max": 769,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 30,
+            "content": "الكترونيكى نشریه",
+            "column_min": 462,
+            "row_min": 829,
+            "column_max": 572,
+            "row_max": 851,
+            "width": 110,
+            "height": 22
+        },
+        {
+            "id": 31,
+            "content": "گزارش  عملکرد",
+            "column_min": 610,
+            "row_min": 826,
+            "column_max": 696,
+            "row_max": 850,
+            "width": 86,
+            "height": 24
+        },
+        {
+            "id": 32,
+            "content": "اطلاعیه ها",
+            "column_min": 757,
+            "row_min": 833,
+            "column_max": 821,
+            "row_max": 847,
+            "width": 64,
+            "height": 14
+        },
+        {
+            "id": 33,
+            "content": "چندرسانه",
+            "column_min": 904,
+            "row_min": 829,
+            "column_max": 963,
+            "row_max": 849,
+            "width": 59,
+            "height": 20
+        },
+        {
+            "id": 34,
+            "content": "تهران",
+            "column_min": 607,
+            "row_min": 905,
+            "column_max": 639,
+            "row_max": 921,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 35,
+            "content": "فر",
+            "column_min": 641,
+            "row_min": 895,
+            "column_max": 699,
+            "row_max": 931,
+            "width": 58,
+            "height": 36
+        },
+        {
+            "id": 36,
+            "content": "معاون استاندار تهران; اختصاص زمين براى اشتفال",
+            "column_min": 628,
+            "row_min": 1128,
+            "column_max": 945,
+            "row_max": 1149,
+            "width": 317,
+            "height": 21
+        },
+        {
+            "id": 37,
+            "content": "روستاپی در استان تهران",
+            "column_min": 789,
+            "row_min": 1151,
+            "column_max": 945,
+            "row_max": 1169,
+            "width": 156,
+            "height": 18
+        },
+        {
+            "id": 38,
+            "content": "استاندارى در شبكه هاى اجتماعى",
+            "column_min": 578,
+            "row_min": 1250,
+            "column_max": 862,
+            "row_max": 1278,
+            "width": 284,
+            "height": 28
+        },
+        {
+            "id": 39,
+            "content": "ها",
+            "column_min": 665,
+            "row_min": 1413,
+            "column_max": 689,
+            "row_max": 1431,
+            "width": 24,
+            "height": 18
+        },
+        {
+            "id": 40,
+            "content": "فرمانداری",
+            "column_min": 690,
+            "row_min": 1408,
+            "column_max": 776,
+            "row_max": 1436,
+            "width": 86,
+            "height": 28
+        },
+        {
+            "id": 41,
+            "content": "/r",
+            "column_min": 452,
+            "row_min": 1546,
+            "column_max": 492,
+            "row_max": 1570,
+            "width": 40,
+            "height": 24
+        },
+        {
+            "id": 42,
+            "content": "تان الی انان",
+            "column_min": 544,
+            "row_min": 1882,
+            "column_max": 584,
+            "row_max": 1890,
+            "width": 40,
+            "height": 8
+        },
+        {
+            "id": 43,
+            "content": "انی اج دابان",
+            "column_min": 797,
+            "row_min": 1885,
+            "column_max": 853,
+            "row_max": 1899,
+            "width": 56,
+            "height": 14
+        },
+        {
+            "id": 44,
+            "content": "پیسآ٤ ا",
+            "column_min": 438,
+            "row_min": 1884,
+            "column_max": 482,
+            "row_max": 1912,
+            "width": 44,
+            "height": 28
+        },
+        {
+            "id": 45,
+            "content": "بتی3",
+            "column_min": 539,
+            "row_min": 1893,
+            "column_max": 591,
+            "row_max": 1909,
+            "width": 52,
+            "height": 16
+        },
+        {
+            "id": 46,
+            "content": "٢ ٠٥، ٠ ؛",
+            "column_min": 892,
+            "row_min": 1900,
+            "column_max": 931,
+            "row_max": 1914,
+            "width": 39,
+            "height": 14
+        },
+        {
+            "id": 47,
+            "content": "باران",
+            "column_min": 161,
+            "row_min": 1975,
+            "column_max": 183,
+            "row_max": 1989,
+            "width": 22,
+            "height": 14
+        },
+        {
+            "id": 48,
+            "content": "وادا",
+            "column_min": 120,
+            "row_min": 2000,
+            "column_max": 144,
+            "row_max": 2008,
+            "width": 24,
+            "height": 8
+        },
+        {
+            "id": 49,
+            "content": "وسما ن",
+            "column_min": 542,
+            "row_min": 2026,
+            "column_max": 570,
+            "row_max": 2034,
+            "width": 28,
+            "height": 8
+        },
+        {
+            "id": 50,
+            "content": "استانداری تهران",
+            "column_min": 679,
+            "row_min": 2019,
+            "column_max": 763,
+            "row_max": 2035,
+            "width": 84,
+            "height": 16
+        },
+        {
+            "id": 51,
+            "content": "لررذران عدت برزگران",
+            "column_min": 889,
+            "row_min": 2031,
+            "column_max": 957,
+            "row_max": 2053,
+            "width": 68,
+            "height": 22
+        },
+        {
+            "id": 52,
+            "content": "عتر",
+            "column_min": 1078,
+            "row_min": 2032,
+            "column_max": 1110,
+            "row_max": 2040,
+            "width": 32,
+            "height": 8
+        },
+        {
+            "id": 53,
+            "content": "بزرنرع",
+            "column_min": 1115,
+            "row_min": 2031,
+            "column_max": 1145,
+            "row_max": 2043,
+            "width": 30,
+            "height": 12
+        },
+        {
+            "id": 54,
+            "content": "لذر",
+            "column_min": 862,
+            "row_min": 2042,
+            "column_max": 884,
+            "row_max": 2050,
+            "width": 22,
+            "height": 8
+        },
+        {
+            "id": 55,
+            "content": "؛ر _ 7",
+            "column_min": 1044,
+            "row_min": 2040,
+            "column_max": 1074,
+            "row_max": 2048,
+            "width": 30,
+            "height": 8
+        },
+        {
+            "id": 56,
+            "content": "بزرکراع",
+            "column_min": 1075,
+            "row_min": 2039,
+            "column_max": 1105,
+            "row_max": 2053,
+            "width": 30,
+            "height": 14
+        },
+        {
+            "id": 57,
+            "content": "175",
+            "column_min": 305,
+            "row_min": 2045,
+            "column_max": 327,
+            "row_max": 2059,
+            "width": 22,
+            "height": 14
+        },
+        {
+            "id": 58,
+            "content": "مد دد",
+            "column_min": 998,
+            "row_min": 2068,
+            "column_max": 1024,
+            "row_max": 2076,
+            "width": 26,
+            "height": 8
+        },
+        {
+            "id": 59,
+            "content": "أرارات",
+            "column_min": 13,
+            "row_min": 2087,
+            "column_max": 39,
+            "row_max": 2099,
+            "width": 26,
+            "height": 12
+        },
+        {
+            "id": 60,
+            "content": "بوستان نورور",
+            "column_min": 619,
+            "row_min": 2101,
+            "column_max": 659,
+            "row_max": 2131,
+            "width": 40,
+            "height": 30
+        },
+        {
+            "id": 61,
+            "content": "325",
+            "column_min": 477,
+            "row_min": 2115,
+            "column_max": 501,
+            "row_max": 2127,
+            "width": 24,
+            "height": 12
+        },
+        {
+            "id": 62,
+            "content": "جهما",
+            "column_min": 173,
+            "row_min": 2123,
+            "column_max": 195,
+            "row_max": 2135,
+            "width": 22,
+            "height": 12
+        },
+        {
+            "id": 63,
+            "content": "لر د دت .",
+            "column_min": 38,
+            "row_min": 2132,
+            "column_max": 64,
+            "row_max": 2140,
+            "width": 26,
+            "height": 8
+        },
+        {
+            "id": 64,
+            "content": "345",
+            "column_min": 363,
+            "row_min": 2149,
+            "column_max": 385,
+            "row_max": 2161,
+            "width": 22,
+            "height": 12
+        },
+        {
+            "id": 65,
+            "content": "٦ر٦٠،  مثر",
+            "column_min": 216,
+            "row_min": 2180,
+            "column_max": 252,
+            "row_max": 2188,
+            "width": 36,
+            "height": 8
+        },
+        {
+            "id": 66,
+            "content": "contributors استاندارى تهران",
+            "column_min": 1243,
+            "row_min": 2226,
+            "column_max": 1381,
+            "row_max": 2243,
+            "width": 138,
+            "height": 17
+        },
+        {
+            "id": 67,
+            "content": "Lcaflet",
+            "column_min": 1399,
+            "row_min": 2227,
+            "column_max": 1439,
+            "row_max": 2241,
+            "width": 40,
+            "height": 14
+        },
+        {
+            "id": 68,
+            "content": "سارت",
+            "column_min": 341,
+            "row_min": 2277,
+            "column_max": 381,
+            "row_max": 2289,
+            "width": 40,
+            "height": 12
+        },
+        {
+            "id": 69,
+            "content": "ميزان بازدید",
+            "column_min": 383,
+            "row_min": 2275,
+            "column_max": 467,
+            "row_max": 2295,
+            "width": 84,
+            "height": 20
+        },
+        {
+            "id": 70,
+            "content": "باما",
+            "column_min": 877,
+            "row_min": 2277,
+            "column_max": 903,
+            "row_max": 2293,
+            "width": 26,
+            "height": 16
+        },
+        {
+            "id": 71,
+            "content": "سریع",
+            "column_min": 1205,
+            "row_min": 2279,
+            "column_max": 1245,
+            "row_max": 2295,
+            "width": 40,
+            "height": 16
+        },
+        {
+            "id": 72,
+            "content": "١٤٤",
+            "column_min": 253,
+            "row_min": 2315,
+            "column_max": 277,
+            "row_max": 2329,
+            "width": 24,
+            "height": 14
+        },
+        {
+            "id": 73,
+            "content": "امروز",
+            "column_min": 434,
+            "row_min": 2316,
+            "column_max": 470,
+            "row_max": 2333,
+            "width": 36,
+            "height": 17
+        },
+        {
+            "id": 74,
+            "content": "تهران",
+            "column_min": 565,
+            "row_min": 2311,
+            "column_max": 597,
+            "row_max": 2327,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 75,
+            "content": "ميدان آرژانتين ابتداى آفريقاى شمالىء بلوار دادمان آدرس  استانداری",
+            "column_min": 595,
+            "row_min": 2307,
+            "column_max": 950,
+            "row_max": 2328,
+            "width": 355,
+            "height": 21
+        },
+        {
+            "id": 76,
+            "content": "بيانيه حفظ حريم  کاربران خمبوتدا",
+            "column_min": 1135,
+            "row_min": 2307,
+            "column_max": 1309,
+            "row_max": 2327,
+            "width": 174,
+            "height": 20
+        },
+        {
+            "id": 77,
+            "content": "١٢٧١٧٣",
+            "column_min": 253,
+            "row_min": 2343,
+            "column_max": 293,
+            "row_max": 2357,
+            "width": 40,
+            "height": 14
+        },
+        {
+            "id": 78,
+            "content": "٥٢١٨Fتماس : ٦٩٥ تافن",
+            "column_min": 833,
+            "row_min": 2334,
+            "column_max": 950,
+            "row_max": 2356,
+            "width": 117,
+            "height": 22
+        },
+        {
+            "id": 79,
+            "content": "خذمات",
+            "column_min": 1173,
+            "row_min": 2339,
+            "column_max": 1211,
+            "row_max": 2351,
+            "width": 38,
+            "height": 12
+        },
+        {
+            "id": 80,
+            "content": "بيانيه سطح توافق",
+            "column_min": 1213,
+            "row_min": 2337,
+            "column_max": 1309,
+            "row_max": 2355,
+            "width": 96,
+            "height": 18
+        },
+        {
+            "id": 81,
+            "content": "دیرور",
+            "column_min": 431,
+            "row_min": 2347,
+            "column_max": 467,
+            "row_max": 2361,
+            "width": 36,
+            "height": 14
+        },
+        {
+            "id": 82,
+            "content": "٢٢٤٣٧٠",
+            "column_min": 253,
+            "row_min": 2371,
+            "column_max": 299,
+            "row_max": 2385,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 83,
+            "content": "ماه جاری",
+            "column_min": 411,
+            "row_min": 2371,
+            "column_max": 467,
+            "row_max": 2387,
+            "width": 56,
+            "height": 16
+        },
+        {
+            "id": 84,
+            "content": "كد يستى: ٧٧١٣٩٩١؟١٥",
+            "column_min": 833,
+            "row_min": 2365,
+            "column_max": 949,
+            "row_max": 2381,
+            "width": 116,
+            "height": 16
+        },
+        {
+            "id": 85,
+            "content": "دستورالعمل بروز رسانى تارنماى استاندارى",
+            "column_min": 1100,
+            "row_min": 2363,
+            "column_max": 1307,
+            "row_max": 2381,
+            "width": 207,
+            "height": 18
+        },
+        {
+            "id": 86,
+            "content": "٧٤٣٧٤٨٤",
+            "column_min": 253,
+            "row_min": 2397,
+            "column_max": 309,
+            "row_max": 2411,
+            "width": 56,
+            "height": 14
+        },
+        {
+            "id": 87,
+            "content": "سال جارى",
+            "column_min": 405,
+            "row_min": 2399,
+            "column_max": 467,
+            "row_max": 2415,
+            "width": 62,
+            "height": 16
+        },
+        {
+            "id": 88,
+            "content": "پيامكى : ٥٠٥٥٢٤٩٢ شمار",
+            "column_min": 821,
+            "row_min": 2390,
+            "column_max": 947,
+            "row_max": 2409,
+            "width": 126,
+            "height": 19
+        },
+        {
+            "id": 89,
+            "content": "راهبرد مشارکت",
+            "column_min": 1231,
+            "row_min": 2391,
+            "column_max": 1309,
+            "row_max": 2409,
+            "width": 78,
+            "height": 18
+        },
+        {
+            "id": 90,
+            "content": "٣٩٧١٣؟٣٣",
+            "column_min": 253,
+            "row_min": 2425,
+            "column_max": 313,
+            "row_max": 2439,
+            "width": 60,
+            "height": 14
+        },
+        {
+            "id": 91,
+            "content": "کلی آمار",
+            "column_min": 413,
+            "row_min": 2420,
+            "column_max": 470,
+            "row_max": 2442,
+            "width": 57,
+            "height": 22
+        },
+        {
+            "id": 92,
+            "content": "٥؟٩٤٥؟٨٤ فکس شماره",
+            "column_min": 823,
+            "row_min": 2417,
+            "column_max": 947,
+            "row_max": 2435,
+            "width": 124,
+            "height": 18
+        },
+        {
+            "id": 93,
+            "content": "منشور حقوق شهروندى",
+            "column_min": 1191,
+            "row_min": 2419,
+            "column_max": 1309,
+            "row_max": 2435,
+            "width": 118,
+            "height": 16
+        },
+        {
+            "id": 94,
+            "content": "infocostan thءir : الكترونيكى آدرس",
+            "column_min": 763,
+            "row_min": 2444,
+            "column_max": 949,
+            "row_max": 2463,
+            "width": 186,
+            "height": 19
+        },
+        {
+            "id": 95,
+            "content": " لن",
+            "column_min": 804,
+            "row_min": 2502,
+            "column_max": 834,
+            "row_max": 2510,
+            "width": 30,
+            "height": 8
+        },
+        {
+            "id": 96,
+            "content": "از مطالب آن با ذكر منبع بلامانع",
+            "column_min": 837,
+            "row_min": 2497,
+            "column_max": 1019,
+            "row_max": 2517,
+            "width": 182,
+            "height": 20
+        },
+        {
+            "id": 97,
+            "content": "استفاده",
+            "column_min": 1023,
+            "row_min": 2499,
+            "column_max": 1073,
+            "row_max": 2513,
+            "width": 50,
+            "height": 14
+        },
+        {
+            "id": 98,
+            "content": "تهران بوده",
+            "column_min": 1085,
+            "row_min": 2499,
+            "column_max": 1147,
+            "row_max": 2517,
+            "width": 62,
+            "height": 18
+        },
+        {
+            "id": 99,
+            "content": "حقوق اين سايت متعلق به تمامی  استانداري",
+            "column_min": 1146,
+            "row_min": 2494,
+            "column_max": 1409,
+            "row_max": 2519,
+            "width": 263,
+            "height": 25
+        },
+        {
+            "id": 100,
+            "content": "دفاتر",
+            "column_min": 938,
+            "row_min": 336,
+            "column_max": 972,
+            "row_max": 357,
+            "width": 34,
+            "height": 21
+        },
+        {
+            "id": 101,
+            "content": "قوائین",
+            "column_min": 409,
+            "row_min": 752,
+            "column_max": 445,
+            "row_max": 769,
+            "width": 36,
+            "height": 17
+        },
+        {
+            "id": 102,
+            "content": " كتؤر",
+            "column_min": 504,
+            "row_min": 751,
+            "column_max": 537,
+            "row_max": 770,
+            "width": 33,
+            "height": 19
+        },
+        {
+            "id": 103,
+            "content": "اتانداری",
+            "column_min": 668,
+            "row_min": 750,
+            "column_max": 714,
+            "row_max": 767,
+            "width": 46,
+            "height": 17
+        },
+        {
+            "id": 104,
+            "content": "نظری تما",
+            "column_min": 1008,
+            "row_min": 751,
+            "column_max": 1054,
+            "row_max": 767,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 105,
+            "content": "پیوندها",
+            "column_min": 680,
+            "row_min": 1793,
+            "column_max": 759,
+            "row_max": 1832,
+            "width": 79,
+            "height": 39
+        },
+        {
+            "id": 106,
+            "content": " عرار",
+            "column_min": 1111,
+            "row_min": 1998,
+            "column_max": 1144,
+            "row_max": 2014,
+            "width": 33,
+            "height": 16
+        },
+        {
+            "id": 107,
+            "content": "رالبزراب",
+            "column_min": 400,
+            "row_min": 2023,
+            "column_max": 432,
+            "row_max": 2038,
+            "width": 32,
+            "height": 15
+        },
+        {
+            "id": 108,
+            "content": "سمربء .",
+            "column_min": 118,
+            "row_min": 2055,
+            "column_max": 147,
+            "row_max": 2073,
+            "width": 29,
+            "height": 18
+        },
+        {
+            "id": 109,
+            "content": "وممغلن",
+            "column_min": 83,
+            "row_min": 2150,
+            "column_max": 112,
+            "row_max": 2170,
+            "width": 29,
+            "height": 20
+        },
+        {
+            "id": 110,
+            "content": "٢س ماره",
+            "column_min": 124,
+            "row_min": 2156,
+            "column_max": 154,
+            "row_max": 2168,
+            "width": 30,
+            "height": 12
+        },
+        {
+            "id": 111,
+            "content": "تم ما",
+            "column_min": 28,
+            "row_min": 2160,
+            "column_max": 56,
+            "row_max": 2171,
+            "width": 28,
+            "height": 11
+        },
+        {
+            "id": 112,
+            "content": " گنجوی لظامی",
+            "column_min": 118,
+            "row_min": 2172,
+            "column_max": 191,
+            "row_max": 2196,
+            "width": 73,
+            "height": 24
+        },
+        {
+            "id": 113,
+            "content": "نمی",
+            "column_min": 316,
+            "row_min": 2175,
+            "column_max": 343,
+            "row_max": 2189,
+            "width": 27,
+            "height": 14
+        },
+        {
+            "id": 114,
+            "content": "لسعاا وهعتم",
+            "column_min": 18,
+            "row_min": 2209,
+            "column_max": 64,
+            "row_max": 2224,
+            "width": 46,
+            "height": 15
+        },
+        {
+            "id": 115,
+            "content": "تماس",
+            "column_min": 902,
+            "row_min": 2273,
+            "column_max": 950,
+            "row_max": 2295,
+            "width": 48,
+            "height": 22
+        },
+        {
+            "id": 116,
+            "content": "دسترسی",
+            "column_min": 1244,
+            "row_min": 2273,
+            "column_max": 1308,
+            "row_max": 2297,
+            "width": 64,
+            "height": 24
+        }
+    ]
+}

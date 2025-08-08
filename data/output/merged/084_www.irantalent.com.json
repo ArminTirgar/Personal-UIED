@@ -1,0 +1,2046 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 50,
+            "width": 156,
+            "position": {
+                "column_min": 33,
+                "row_min": 19,
+                "column_max": 189,
+                "row_max": 69
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 50,
+            "width": 34,
+            "position": {
+                "column_min": 188,
+                "row_min": 19,
+                "column_max": 222,
+                "row_max": 69
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 17,
+            "width": 22,
+            "position": {
+                "column_min": 152,
+                "row_min": 74,
+                "column_max": 174,
+                "row_max": 91
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 16,
+            "width": 13,
+            "position": {
+                "column_min": 38,
+                "row_min": 75,
+                "column_max": 51,
+                "row_max": 91
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 15,
+            "width": 18,
+            "position": {
+                "column_min": 73,
+                "row_min": 76,
+                "column_max": 91,
+                "row_max": 91
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 15,
+            "width": 16,
+            "position": {
+                "column_min": 113,
+                "row_min": 76,
+                "column_max": 129,
+                "row_max": 91
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 4,
+            "width": 17,
+            "position": {
+                "column_min": 85,
+                "row_min": 120,
+                "column_max": 102,
+                "row_max": 124
+            }
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 7,
+            "width": 23,
+            "position": {
+                "column_min": 150,
+                "row_min": 264,
+                "column_max": 173,
+                "row_max": 271
+            }
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 6,
+            "width": 19,
+            "position": {
+                "column_min": 178,
+                "row_min": 264,
+                "column_max": 197,
+                "row_max": 270
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 7,
+            "width": 19,
+            "position": {
+                "column_min": 199,
+                "row_min": 264,
+                "column_max": 218,
+                "row_max": 271
+            }
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 7,
+            "width": 42,
+            "position": {
+                "column_min": 109,
+                "row_min": 274,
+                "column_max": 151,
+                "row_max": 281
+            }
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "height": 7,
+            "width": 30,
+            "position": {
+                "column_min": 192,
+                "row_min": 274,
+                "column_max": 222,
+                "row_max": 281
+            }
+        },
+        {
+            "id": 12,
+            "class": "Compo",
+            "height": 6,
+            "width": 33,
+            "position": {
+                "column_min": 69,
+                "row_min": 284,
+                "column_max": 102,
+                "row_max": 290
+            }
+        },
+        {
+            "id": 13,
+            "class": "Compo",
+            "height": 6,
+            "width": 34,
+            "position": {
+                "column_min": 106,
+                "row_min": 284,
+                "column_max": 140,
+                "row_max": 290
+            }
+        },
+        {
+            "id": 14,
+            "class": "Compo",
+            "height": 6,
+            "width": 28,
+            "position": {
+                "column_min": 142,
+                "row_min": 284,
+                "column_max": 170,
+                "row_max": 290
+            }
+        },
+        {
+            "id": 15,
+            "class": "Compo",
+            "height": 6,
+            "width": 13,
+            "position": {
+                "column_min": 173,
+                "row_min": 284,
+                "column_max": 186,
+                "row_max": 290
+            }
+        },
+        {
+            "id": 16,
+            "class": "Compo",
+            "height": 34,
+            "width": 58,
+            "position": {
+                "column_min": 40,
+                "row_min": 348,
+                "column_max": 98,
+                "row_max": 382
+            }
+        },
+        {
+            "id": 17,
+            "class": "Compo",
+            "height": 34,
+            "width": 58,
+            "position": {
+                "column_min": 160,
+                "row_min": 348,
+                "column_max": 218,
+                "row_max": 382
+            }
+        },
+        {
+            "id": 18,
+            "class": "Compo",
+            "height": 8,
+            "width": 58,
+            "position": {
+                "column_min": 100,
+                "row_min": 374,
+                "column_max": 158,
+                "row_max": 382
+            }
+        },
+        {
+            "id": 19,
+            "class": "Compo",
+            "height": 34,
+            "width": 58,
+            "position": {
+                "column_min": 40,
+                "row_min": 387,
+                "column_max": 98,
+                "row_max": 421
+            }
+        },
+        {
+            "id": 20,
+            "class": "Compo",
+            "height": 34,
+            "width": 58,
+            "position": {
+                "column_min": 160,
+                "row_min": 387,
+                "column_max": 218,
+                "row_max": 421
+            }
+        },
+        {
+            "id": 21,
+            "class": "Compo",
+            "height": 13,
+            "width": 58,
+            "position": {
+                "column_min": 100,
+                "row_min": 408,
+                "column_max": 158,
+                "row_max": 421
+            }
+        },
+        {
+            "id": 22,
+            "class": "Compo",
+            "height": 70,
+            "width": 157,
+            "position": {
+                "column_min": 102,
+                "row_min": 481,
+                "column_max": 259,
+                "row_max": 551
+            }
+        },
+        {
+            "id": 23,
+            "class": "Compo",
+            "height": 48,
+            "width": 55,
+            "position": {
+                "column_min": 29,
+                "row_min": 486,
+                "column_max": 84,
+                "row_max": 534
+            }
+        },
+        {
+            "id": 24,
+            "class": "Compo",
+            "height": 10,
+            "width": 55,
+            "position": {
+                "column_min": 29,
+                "row_min": 537,
+                "column_max": 84,
+                "row_max": 547
+            }
+        },
+        {
+            "id": 25,
+            "class": "Compo",
+            "height": 12,
+            "width": 9,
+            "position": {
+                "column_min": 55,
+                "row_min": 595,
+                "column_max": 64,
+                "row_max": 607
+            }
+        },
+        {
+            "id": 26,
+            "class": "Compo",
+            "height": 15,
+            "width": 12,
+            "position": {
+                "column_min": 124,
+                "row_min": 594,
+                "column_max": 136,
+                "row_max": 609
+            }
+        },
+        {
+            "id": 27,
+            "class": "Compo",
+            "height": 10,
+            "width": 12,
+            "position": {
+                "column_min": 187,
+                "row_min": 596,
+                "column_max": 199,
+                "row_max": 606
+            }
+        },
+        {
+            "id": 28,
+            "class": "Compo",
+            "height": 12,
+            "width": 8,
+            "position": {
+                "column_min": 28,
+                "row_min": 755,
+                "column_max": 36,
+                "row_max": 767
+            }
+        },
+        {
+            "id": 29,
+            "class": "Compo",
+            "height": 11,
+            "width": 9,
+            "position": {
+                "column_min": 43,
+                "row_min": 755,
+                "column_max": 52,
+                "row_max": 766
+            }
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 4,
+            "width": 25,
+            "position": {
+                "column_min": 196,
+                "row_min": 87,
+                "column_max": 221,
+                "row_max": 91
+            },
+            "text_content": "Company Reviews"
+        },
+        {
+            "id": 31,
+            "class": "Text",
+            "height": 4,
+            "width": 12,
+            "position": {
+                "column_min": 58,
+                "row_min": 120,
+                "column_max": 70,
+                "row_max": 124
+            },
+            "text_content": "گلدان"
+        },
+        {
+            "id": 32,
+            "class": "Text",
+            "height": 7,
+            "width": 15,
+            "position": {
+                "column_min": 120,
+                "row_min": 118,
+                "column_max": 135,
+                "row_max": 125
+            },
+            "text_content": "Snopp! GroUD"
+        },
+        {
+            "id": 33,
+            "class": "Text",
+            "height": 5,
+            "width": 9,
+            "position": {
+                "column_min": 40,
+                "row_min": 128,
+                "column_max": 49,
+                "row_max": 133
+            },
+            "text_content": "Illeh)"
+        },
+        {
+            "id": 34,
+            "class": "Text",
+            "height": 3,
+            "width": 12,
+            "position": {
+                "column_min": 52,
+                "row_min": 129,
+                "column_max": 64,
+                "row_max": 132
+            },
+            "text_content": "Goldiran"
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 85,
+                "row_min": 129,
+                "column_max": 100,
+                "row_max": 132
+            },
+            "text_content": "Dakshoma"
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 3,
+            "width": 26,
+            "position": {
+                "column_min": 151,
+                "row_min": 129,
+                "column_max": 177,
+                "row_max": 132
+            },
+            "text_content": "Shila Fast Food Co."
+        },
+        {
+            "id": 37,
+            "class": "Text",
+            "height": 2,
+            "width": 13,
+            "position": {
+                "column_min": 60,
+                "row_min": 134,
+                "column_max": 73,
+                "row_max": 136
+            },
+            "text_content": "٥٥٥٥٨٧٨Ii٤5"
+        },
+        {
+            "id": 38,
+            "class": "Text",
+            "height": 2,
+            "width": 18,
+            "position": {
+                "column_min": 88,
+                "row_min": 134,
+                "column_max": 106,
+                "row_max": 136
+            },
+            "text_content": "Jo٥ DDDorffti٤5"
+        },
+        {
+            "id": 39,
+            "class": "Text",
+            "height": 2,
+            "width": 17,
+            "position": {
+                "column_min": 154,
+                "row_min": 134,
+                "column_max": 171,
+                "row_max": 136
+            },
+            "text_content": "Job 0٥DILniiE؟"
+        },
+        {
+            "id": 40,
+            "class": "Text",
+            "height": 2,
+            "width": 15,
+            "position": {
+                "column_min": 190,
+                "row_min": 134,
+                "column_max": 205,
+                "row_max": 136
+            },
+            "text_content": ", Dbborunities"
+        },
+        {
+            "id": 41,
+            "class": "Text",
+            "height": 7,
+            "width": 27,
+            "position": {
+                "column_min": 116,
+                "row_min": 150,
+                "column_max": 143,
+                "row_max": 157
+            },
+            "text_content": "Find Jobs"
+        },
+        {
+            "id": 42,
+            "class": "Text",
+            "height": 4,
+            "width": 25,
+            "position": {
+                "column_min": 33,
+                "row_min": 164,
+                "column_max": 58,
+                "row_max": 168
+            },
+            "text_content": "Popular Job Titles"
+        },
+        {
+            "id": 43,
+            "class": "Text",
+            "height": 4,
+            "width": 15,
+            "position": {
+                "column_min": 67,
+                "row_min": 164,
+                "column_max": 82,
+                "row_max": 168
+            },
+            "text_content": "Categories"
+        },
+        {
+            "id": 44,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 100,
+                "row_min": 164,
+                "column_max": 113,
+                "row_max": 167
+            },
+            "text_content": "|ocati0ns"
+        },
+        {
+            "id": 45,
+            "class": "Text",
+            "height": 3,
+            "width": 14,
+            "position": {
+                "column_min": 134,
+                "row_min": 165,
+                "column_max": 148,
+                "row_max": 168
+            },
+            "text_content": "Companies"
+        },
+        {
+            "id": 46,
+            "class": "Text",
+            "height": 4,
+            "width": 11,
+            "position": {
+                "column_min": 167,
+                "row_min": 164,
+                "column_max": 178,
+                "row_max": 168
+            },
+            "text_content": "Industry"
+        },
+        {
+            "id": 47,
+            "class": "Text",
+            "height": 4,
+            "width": 13,
+            "position": {
+                "column_min": 199,
+                "row_min": 164,
+                "column_max": 212,
+                "row_max": 168
+            },
+            "text_content": "Seniority"
+        },
+        {
+            "id": 48,
+            "class": "Text",
+            "height": 3,
+            "width": 16,
+            "position": {
+                "column_min": 29,
+                "row_min": 176,
+                "column_max": 45,
+                "row_max": 179
+            },
+            "text_content": "Sales Speci  ."
+        },
+        {
+            "id": 49,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 62,
+                "row_min": 176,
+                "column_max": 69,
+                "row_max": 179
+            },
+            "text_content": "Sales"
+        },
+        {
+            "id": 50,
+            "class": "Text",
+            "height": 3,
+            "width": 5,
+            "position": {
+                "column_min": 72,
+                "row_min": 176,
+                "column_max": 77,
+                "row_max": 179
+            },
+            "text_content": "Cus."
+        },
+        {
+            "id": 51,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 79,
+                "row_min": 176,
+                "column_max": 85,
+                "row_max": 178
+            },
+            "text_content": "`(555`"
+        },
+        {
+            "id": 52,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 96,
+                "row_min": 176,
+                "column_max": 104,
+                "row_max": 179
+            },
+            "text_content": "Tehran"
+        },
+        {
+            "id": 53,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 112,
+                "row_min": 176,
+                "column_max": 120,
+                "row_max": 178
+            },
+            "text_content": "(٦789 `"
+        },
+        {
+            "id": 54,
+            "class": "Text",
+            "height": 3,
+            "width": 14,
+            "position": {
+                "column_min": 129,
+                "row_min": 176,
+                "column_max": 143,
+                "row_max": 179
+            },
+            "text_content": "Taxi Maxim"
+        },
+        {
+            "id": 55,
+            "class": "Text",
+            "height": 2,
+            "width": 5,
+            "position": {
+                "column_min": 145,
+                "row_min": 176,
+                "column_max": 150,
+                "row_max": 178
+            },
+            "text_content": ",(52`"
+        },
+        {
+            "id": 56,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 162,
+                "row_min": 176,
+                "column_max": 177,
+                "row_max": 179
+            },
+            "text_content": "Manufacturi"
+        },
+        {
+            "id": 57,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 179,
+                "row_min": 176,
+                "column_max": 185,
+                "row_max": 178
+            },
+            "text_content": "٢4٥1١"
+        },
+        {
+            "id": 58,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 195,
+                "row_min": 176,
+                "column_max": 210,
+                "row_max": 179
+            },
+            "text_content": "Junior Profe"
+        },
+        {
+            "id": 59,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 212,
+                "row_min": 176,
+                "column_max": 220,
+                "row_max": 178
+            },
+            "text_content": "،٥ ٢٦21"
+        },
+        {
+            "id": 60,
+            "class": "Text",
+            "height": 3,
+            "width": 14,
+            "position": {
+                "column_min": 29,
+                "row_min": 182,
+                "column_max": 43,
+                "row_max": 185
+            },
+            "text_content": "Sales Mana"
+        },
+        {
+            "id": 61,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 62,
+                "row_min": 182,
+                "column_max": 75,
+                "row_max": 185
+            },
+            "text_content": "Marketind"
+        },
+        {
+            "id": 62,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 78,
+                "row_min": 182,
+                "column_max": 85,
+                "row_max": 185
+            },
+            "text_content": "..(450)"
+        },
+        {
+            "id": 63,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 95,
+                "row_min": 182,
+                "column_max": 110,
+                "row_max": 185
+            },
+            "text_content": "Khouzestan"
+        },
+        {
+            "id": 64,
+            "class": "Text",
+            "height": 3,
+            "width": 5,
+            "position": {
+                "column_min": 112,
+                "row_min": 182,
+                "column_max": 117,
+                "row_max": 185
+            },
+            "text_content": "(82)"
+        },
+        {
+            "id": 65,
+            "class": "Text",
+            "height": 3,
+            "width": 21,
+            "position": {
+                "column_min": 129,
+                "row_min": 182,
+                "column_max": 150,
+                "row_max": 185
+            },
+            "text_content": "Pooua Saze (58)"
+        },
+        {
+            "id": 66,
+            "class": "Text",
+            "height": 3,
+            "width": 12,
+            "position": {
+                "column_min": 162,
+                "row_min": 182,
+                "column_max": 174,
+                "row_max": 185
+            },
+            "text_content": "Customer"
+        },
+        {
+            "id": 67,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 179,
+                "row_min": 182,
+                "column_max": 185,
+                "row_max": 185
+            },
+            "text_content": "(307)"
+        },
+        {
+            "id": 68,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 195,
+                "row_min": 182,
+                "column_max": 210,
+                "row_max": 185
+            },
+            "text_content": "Experienced"
+        },
+        {
+            "id": 69,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 212,
+                "row_min": 182,
+                "column_max": 218,
+                "row_max": 184
+            },
+            "text_content": "، ٦ ٩ ٢٤٩"
+        },
+        {
+            "id": 70,
+            "class": "Text",
+            "height": 3,
+            "width": 16,
+            "position": {
+                "column_min": 29,
+                "row_min": 188,
+                "column_max": 45,
+                "row_max": 191
+            },
+            "text_content": "Sales Engin "
+        },
+        {
+            "id": 71,
+            "class": "Text",
+            "height": 4,
+            "width": 23,
+            "position": {
+                "column_min": 62,
+                "row_min": 187,
+                "column_max": 85,
+                "row_max": 191
+            },
+            "text_content": "Accounting (349)"
+        },
+        {
+            "id": 72,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 96,
+                "row_min": 187,
+                "column_max": 104,
+                "row_max": 190
+            },
+            "text_content": "Alborz"
+        },
+        {
+            "id": 73,
+            "class": "Text",
+            "height": 4,
+            "width": 6,
+            "position": {
+                "column_min": 112,
+                "row_min": 187,
+                "column_max": 118,
+                "row_max": 191
+            },
+            "text_content": "(70)"
+        },
+        {
+            "id": 74,
+            "class": "Text",
+            "height": 3,
+            "width": 22,
+            "position": {
+                "column_min": 129,
+                "row_min": 187,
+                "column_max": 151,
+                "row_max": 190
+            },
+            "text_content": "Ofoch Kooro...(41)"
+        },
+        {
+            "id": 75,
+            "class": "Text",
+            "height": 2,
+            "width": 16,
+            "position": {
+                "column_min": 162,
+                "row_min": 188,
+                "column_max": 178,
+                "row_max": 190
+            },
+            "text_content": "AccountancV"
+        },
+        {
+            "id": 76,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 179,
+                "row_min": 187,
+                "column_max": 185,
+                "row_max": 190
+            },
+            "text_content": "(302)"
+        },
+        {
+            "id": 77,
+            "class": "Text",
+            "height": 3,
+            "width": 11,
+            "position": {
+                "column_min": 195,
+                "row_min": 188,
+                "column_max": 206,
+                "row_max": 191
+            },
+            "text_content": "Manager"
+        },
+        {
+            "id": 78,
+            "class": "Text",
+            "height": 4,
+            "width": 7,
+            "position": {
+                "column_min": 212,
+                "row_min": 187,
+                "column_max": 219,
+                "row_max": 191
+            },
+            "text_content": "(362)"
+        },
+        {
+            "id": 79,
+            "class": "Text",
+            "height": 2,
+            "width": 15,
+            "position": {
+                "column_min": 29,
+                "row_min": 194,
+                "column_max": 44,
+                "row_max": 196
+            },
+            "text_content": "Medical Rep"
+        },
+        {
+            "id": 80,
+            "class": "Text",
+            "height": 2,
+            "width": 14,
+            "position": {
+                "column_min": 62,
+                "row_min": 194,
+                "column_max": 76,
+                "row_max": 196
+            },
+            "text_content": "Engineering"
+        },
+        {
+            "id": 81,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 79,
+                "row_min": 193,
+                "column_max": 85,
+                "row_max": 196
+            },
+            "text_content": "(283)"
+        },
+        {
+            "id": 82,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 95,
+                "row_min": 194,
+                "column_max": 105,
+                "row_max": 196
+            },
+            "text_content": "tahan؟|."
+        },
+        {
+            "id": 83,
+            "class": "Text",
+            "height": 3,
+            "width": 5,
+            "position": {
+                "column_min": 112,
+                "row_min": 193,
+                "column_max": 117,
+                "row_max": 196
+            },
+            "text_content": "(55)"
+        },
+        {
+            "id": 84,
+            "class": "Text",
+            "height": 2,
+            "width": 14,
+            "position": {
+                "column_min": 129,
+                "row_min": 194,
+                "column_max": 143,
+                "row_max": 196
+            },
+            "text_content": "Inf٨٢a٢ic؟"
+        },
+        {
+            "id": 85,
+            "class": "Text",
+            "height": 3,
+            "width": 5,
+            "position": {
+                "column_min": 145,
+                "row_min": 193,
+                "column_max": 150,
+                "row_max": 196
+            },
+            "text_content": "(40`"
+        },
+        {
+            "id": 86,
+            "class": "Text",
+            "height": 2,
+            "width": 20,
+            "position": {
+                "column_min": 165,
+                "row_min": 194,
+                "column_max": 185,
+                "row_max": 196
+            },
+            "text_content": "$0fw/?2...(302`"
+        },
+        {
+            "id": 87,
+            "class": "Text",
+            "height": 3,
+            "width": 23,
+            "position": {
+                "column_min": 195,
+                "row_min": 193,
+                "column_max": 218,
+                "row_max": 196
+            },
+            "text_content": "Top Manage.. (162)"
+        },
+        {
+            "id": 88,
+            "class": "Text",
+            "height": 3,
+            "width": 16,
+            "position": {
+                "column_min": 29,
+                "row_min": 199,
+                "column_max": 45,
+                "row_max": 202
+            },
+            "text_content": "Sales Assist"
+        },
+        {
+            "id": 89,
+            "class": "Text",
+            "height": 3,
+            "width": 23,
+            "position": {
+                "column_min": 62,
+                "row_min": 199,
+                "column_max": 85,
+                "row_max": 202
+            },
+            "text_content": "Production/ (261)"
+        },
+        {
+            "id": 90,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 95,
+                "row_min": 199,
+                "column_max": 102,
+                "row_max": 202
+            },
+            "text_content": "Fars"
+        },
+        {
+            "id": 91,
+            "class": "Text",
+            "height": 3,
+            "width": 5,
+            "position": {
+                "column_min": 112,
+                "row_min": 199,
+                "column_max": 117,
+                "row_max": 202
+            },
+            "text_content": "(51)"
+        },
+        {
+            "id": 92,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 129,
+                "row_min": 199,
+                "column_max": 138,
+                "row_max": 202
+            },
+            "text_content": "Irancell"
+        },
+        {
+            "id": 93,
+            "class": "Text",
+            "height": 3,
+            "width": 5,
+            "position": {
+                "column_min": 145,
+                "row_min": 199,
+                "column_max": 150,
+                "row_max": 202
+            },
+            "text_content": "(31)"
+        },
+        {
+            "id": 94,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 162,
+                "row_min": 199,
+                "column_max": 177,
+                "row_max": 202
+            },
+            "text_content": "ICT and Tele"
+        },
+        {
+            "id": 95,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 179,
+                "row_min": 199,
+                "column_max": 185,
+                "row_max": 201
+            },
+            "text_content": "(271`"
+        },
+        {
+            "id": 96,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 195,
+                "row_min": 199,
+                "column_max": 203,
+                "row_max": 202
+            },
+            "text_content": "Intern"
+        },
+        {
+            "id": 97,
+            "class": "Text",
+            "height": 3,
+            "width": 5,
+            "position": {
+                "column_min": 212,
+                "row_min": 199,
+                "column_max": 217,
+                "row_max": 202
+            },
+            "text_content": "(37)"
+        },
+        {
+            "id": 98,
+            "class": "Text",
+            "height": 2,
+            "width": 13,
+            "position": {
+                "column_min": 121,
+                "row_min": 216,
+                "column_max": 134,
+                "row_max": 218
+            },
+            "text_content": "٥٤ ؟ ،٢٥ ٧١٥"
+        },
+        {
+            "id": 99,
+            "class": "Text",
+            "height": 8,
+            "width": 49,
+            "position": {
+                "column_min": 105,
+                "row_min": 248,
+                "column_max": 154,
+                "row_max": 256
+            },
+            "text_content": "Top Job Searches"
+        },
+        {
+            "id": 100,
+            "class": "Text",
+            "height": 4,
+            "width": 38,
+            "position": {
+                "column_min": 40,
+                "row_min": 265,
+                "column_max": 78,
+                "row_max": 269
+            },
+            "text_content": "Business Intelligence Expert"
+        },
+        {
+            "id": 101,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 85,
+                "row_min": 265,
+                "column_max": 95,
+                "row_max": 268
+            },
+            "text_content": "Tehran"
+        },
+        {
+            "id": 102,
+            "class": "Text",
+            "height": 4,
+            "width": 17,
+            "position": {
+                "column_min": 128,
+                "row_min": 265,
+                "column_max": 145,
+                "row_max": 269
+            },
+            "text_content": "Programmer"
+        },
+        {
+            "id": 103,
+            "class": "Text",
+            "height": 3,
+            "width": 21,
+            "position": {
+                "column_min": 36,
+                "row_min": 275,
+                "column_max": 57,
+                "row_max": 278
+            },
+            "text_content": "Pharmaceutical"
+        },
+        {
+            "id": 104,
+            "class": "Text",
+            "height": 3,
+            "width": 16,
+            "position": {
+                "column_min": 65,
+                "row_min": 275,
+                "column_max": 81,
+                "row_max": 278
+            },
+            "text_content": "Oil and Gas"
+        },
+        {
+            "id": 105,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 89,
+                "row_min": 275,
+                "column_max": 104,
+                "row_max": 278
+            },
+            "text_content": "IT Network"
+        },
+        {
+            "id": 106,
+            "class": "Text",
+            "height": 3,
+            "width": 32,
+            "position": {
+                "column_min": 156,
+                "row_min": 275,
+                "column_max": 188,
+                "row_max": 278
+            },
+            "text_content": "Medical Representative"
+        },
+        {
+            "id": 107,
+            "class": "Text",
+            "height": 8,
+            "width": 66,
+            "position": {
+                "column_min": 96,
+                "row_min": 313,
+                "column_max": 162,
+                "row_max": 321
+            },
+            "text_content": "Latest Job Opportunities"
+        },
+        {
+            "id": 108,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 107,
+                "row_min": 335,
+                "column_max": 115,
+                "row_max": 338
+            },
+            "text_content": "Seleci"
+        },
+        {
+            "id": 109,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 119,
+                "row_min": 335,
+                "column_max": 132,
+                "row_max": 338
+            },
+            "text_content": "categories"
+        },
+        {
+            "id": 110,
+            "class": "Text",
+            "height": 5,
+            "width": 53,
+            "position": {
+                "column_min": 103,
+                "row_min": 349,
+                "column_max": 156,
+                "row_max": 354
+            },
+            "text_content": "Campaign Performance Senior Spe"
+        },
+        {
+            "id": 111,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 114,
+                "row_min": 357,
+                "column_max": 124,
+                "row_max": 360
+            },
+            "text_content": "Digikala"
+        },
+        {
+            "id": 112,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 114,
+                "row_min": 362,
+                "column_max": 123,
+                "row_max": 365
+            },
+            "text_content": "Tehran"
+        },
+        {
+            "id": 113,
+            "class": "Text",
+            "height": 4,
+            "width": 32,
+            "position": {
+                "column_min": 103,
+                "row_min": 389,
+                "column_max": 135,
+                "row_max": 393
+            },
+            "text_content": "Mechanical Engineer"
+        },
+        {
+            "id": 114,
+            "class": "Text",
+            "height": 3,
+            "width": 24,
+            "position": {
+                "column_min": 114,
+                "row_min": 395,
+                "column_max": 138,
+                "row_max": 398
+            },
+            "text_content": "Hami Faravar Alvand"
+        },
+        {
+            "id": 115,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 114,
+                "row_min": 400,
+                "column_max": 123,
+                "row_max": 403
+            },
+            "text_content": "Tehran"
+        },
+        {
+            "id": 116,
+            "class": "Text",
+            "height": 3,
+            "width": 21,
+            "position": {
+                "column_min": 119,
+                "row_min": 432,
+                "column_max": 140,
+                "row_max": 435
+            },
+            "text_content": "Set M٥re J05s"
+        },
+        {
+            "id": 117,
+            "class": "Text",
+            "height": 9,
+            "width": 65,
+            "position": {
+                "column_min": 97,
+                "row_min": 460,
+                "column_max": 162,
+                "row_max": 469
+            },
+            "text_content": "Change starts with you!"
+        },
+        {
+            "id": 118,
+            "class": "Text",
+            "height": 8,
+            "width": 86,
+            "position": {
+                "column_min": 87,
+                "row_min": 574,
+                "column_max": 173,
+                "row_max": 582
+            },
+            "text_content": "3 steps to find the job you love!"
+        },
+        {
+            "id": 119,
+            "class": "Text",
+            "height": 5,
+            "width": 17,
+            "position": {
+                "column_min": 55,
+                "row_min": 614,
+                "column_max": 72,
+                "row_max": 619
+            },
+            "text_content": "Register"
+        },
+        {
+            "id": 120,
+            "class": "Text",
+            "height": 6,
+            "width": 32,
+            "position": {
+                "column_min": 114,
+                "row_min": 611,
+                "column_max": 146,
+                "row_max": 617
+            },
+            "text_content": "Upload your CV"
+        },
+        {
+            "id": 121,
+            "class": "Text",
+            "height": 5,
+            "width": 28,
+            "position": {
+                "column_min": 182,
+                "row_min": 614,
+                "column_max": 210,
+                "row_max": 619
+            },
+            "text_content": "Apply for jobs"
+        },
+        {
+            "id": 122,
+            "class": "Text",
+            "height": 4,
+            "width": 8,
+            "position": {
+                "column_min": 29,
+                "row_min": 663,
+                "column_max": 37,
+                "row_max": 667
+            },
+            "text_content": "FAQ"
+        },
+        {
+            "id": 123,
+            "class": "Text",
+            "height": 2,
+            "width": 22,
+            "position": {
+                "column_min": 34,
+                "row_min": 673,
+                "column_max": 56,
+                "row_max": 675
+            },
+            "text_content": "٧ha١ ،٢ ١a٨٦a ١٤٨٢?"
+        },
+        {
+            "id": 124,
+            "class": "Text",
+            "height": 3,
+            "width": 20,
+            "position": {
+                "column_min": 34,
+                "row_min": 683,
+                "column_max": 54,
+                "row_max": 686
+            },
+            "text_content": "Which companies"
+        },
+        {
+            "id": 125,
+            "class": "Text",
+            "height": 3,
+            "width": 42,
+            "position": {
+                "column_min": 57,
+                "row_min": 683,
+                "column_max": 99,
+                "row_max": 686
+            },
+            "text_content": "I you work with and what kind of jobs"
+        },
+        {
+            "id": 126,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 102,
+                "row_min": 683,
+                "column_max": 115,
+                "row_max": 686
+            },
+            "text_content": "vou have?"
+        },
+        {
+            "id": 127,
+            "class": "Text",
+            "height": 3,
+            "width": 31,
+            "position": {
+                "column_min": 34,
+                "row_min": 693,
+                "column_max": 65,
+                "row_max": 696
+            },
+            "text_content": "How secure the personal"
+        },
+        {
+            "id": 128,
+            "class": "Text",
+            "height": 4,
+            "width": 6,
+            "position": {
+                "column_min": 65,
+                "row_min": 693,
+                "column_max": 71,
+                "row_max": 697
+            },
+            "text_content": "data"
+        },
+        {
+            "id": 129,
+            "class": "Text",
+            "height": 3,
+            "width": 24,
+            "position": {
+                "column_min": 72,
+                "row_min": 693,
+                "column_max": 96,
+                "row_max": 696
+            },
+            "text_content": "submit to IranTalent?"
+        },
+        {
+            "id": 130,
+            "class": "Text",
+            "height": 3,
+            "width": 11,
+            "position": {
+                "column_min": 34,
+                "row_min": 703,
+                "column_max": 45,
+                "row_max": 706
+            },
+            "text_content": "Do | need"
+        },
+        {
+            "id": 131,
+            "class": "Text",
+            "height": 3,
+            "width": 35,
+            "position": {
+                "column_min": 48,
+                "row_min": 703,
+                "column_max": 83,
+                "row_max": 706
+            },
+            "text_content": "Dav IranTalent for this service?"
+        },
+        {
+            "id": 132,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 71,
+                "row_min": 713,
+                "column_max": 84,
+                "row_max": 716
+            },
+            "text_content": "IranTalent?"
+        },
+        {
+            "id": 133,
+            "class": "Text",
+            "height": 5,
+            "width": 20,
+            "position": {
+                "column_min": 34,
+                "row_min": 731,
+                "column_max": 54,
+                "row_max": 736
+            },
+            "text_content": "IranTalent"
+        },
+        {
+            "id": 134,
+            "class": "Text",
+            "height": 4,
+            "width": 16,
+            "position": {
+                "column_min": 82,
+                "row_min": 731,
+                "column_max": 98,
+                "row_max": 735
+            },
+            "text_content": "Candidate"
+        },
+        {
+            "id": 135,
+            "class": "Text",
+            "height": 3,
+            "width": 14,
+            "position": {
+                "column_min": 123,
+                "row_min": 732,
+                "column_max": 137,
+                "row_max": 735
+            },
+            "text_content": "Irantalent"
+        },
+        {
+            "id": 136,
+            "class": "Text",
+            "height": 5,
+            "width": 14,
+            "position": {
+                "column_min": 138,
+                "row_min": 731,
+                "column_max": 152,
+                "row_max": 736
+            },
+            "text_content": "Products"
+        },
+        {
+            "id": 137,
+            "class": "Text",
+            "height": 4,
+            "width": 15,
+            "position": {
+                "column_min": 164,
+                "row_min": 731,
+                "column_max": 179,
+                "row_max": 735
+            },
+            "text_content": "Employer"
+        },
+        {
+            "id": 138,
+            "class": "Text",
+            "height": 5,
+            "width": 16,
+            "position": {
+                "column_min": 205,
+                "row_min": 731,
+                "column_max": 221,
+                "row_max": 736
+            },
+            "text_content": "Irantalent"
+        },
+        {
+            "id": 139,
+            "class": "Text",
+            "height": 3,
+            "width": 5,
+            "position": {
+                "column_min": 82,
+                "row_min": 739,
+                "column_max": 87,
+                "row_max": 742
+            },
+            "text_content": "Find"
+        },
+        {
+            "id": 140,
+            "class": "Text",
+            "height": 3,
+            "width": 5,
+            "position": {
+                "column_min": 88,
+                "row_min": 739,
+                "column_max": 93,
+                "row_max": 742
+            },
+            "text_content": "J0b"
+        },
+        {
+            "id": 141,
+            "class": "Text",
+            "height": 3,
+            "width": 19,
+            "position": {
+                "column_min": 122,
+                "row_min": 739,
+                "column_max": 141,
+                "row_max": 742
+            },
+            "text_content": "IranTalent Tests"
+        },
+        {
+            "id": 142,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 164,
+                "row_min": 739,
+                "column_max": 170,
+                "row_max": 742
+            },
+            "text_content": "Post"
+        },
+        {
+            "id": 143,
+            "class": "Text",
+            "height": 3,
+            "width": 5,
+            "position": {
+                "column_min": 172,
+                "row_min": 739,
+                "column_max": 177,
+                "row_max": 742
+            },
+            "text_content": "١٥7"
+        },
+        {
+            "id": 144,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 205,
+                "row_min": 739,
+                "column_max": 212,
+                "row_max": 742
+            },
+            "text_content": "Home"
+        },
+        {
+            "id": 145,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 57,
+                "row_min": 741,
+                "column_max": 65,
+                "row_max": 743
+            },
+            "text_content": "Ira٨ia"
+        },
+        {
+            "id": 146,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 82,
+                "row_min": 745,
+                "column_max": 90,
+                "row_max": 747
+            },
+            "text_content": ".CIPaIe"
+        },
+        {
+            "id": 147,
+            "class": "Text",
+            "height": 3,
+            "width": 21,
+            "position": {
+                "column_min": 122,
+                "row_min": 745,
+                "column_max": 143,
+                "row_max": 748
+            },
+            "text_content": "Salarv Dashboard"
+        },
+        {
+            "id": 148,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 164,
+                "row_min": 745,
+                "column_max": 177,
+                "row_max": 748
+            },
+            "text_content": "Search CV"
+        },
+        {
+            "id": 149,
+            "class": "Text",
+            "height": 3,
+            "width": 11,
+            "position": {
+                "column_min": 205,
+                "row_min": 745,
+                "column_max": 216,
+                "row_max": 748
+            },
+            "text_content": "About us"
+        },
+        {
+            "id": 150,
+            "class": "Text",
+            "height": 2,
+            "width": 20,
+            "position": {
+                "column_min": 82,
+                "row_min": 751,
+                "column_max": 102,
+                "row_max": 753
+            },
+            "text_content": "Companies Rate"
+        },
+        {
+            "id": 151,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 122,
+                "row_min": 751,
+                "column_max": 130,
+                "row_max": 754
+            },
+            "text_content": "Kardix"
+        },
+        {
+            "id": 152,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 205,
+                "row_min": 751,
+                "column_max": 215,
+                "row_max": 753
+            },
+            "text_content": "Contacl"
+        },
+        {
+            "id": 153,
+            "class": "Text",
+            "height": 3,
+            "width": 22,
+            "position": {
+                "column_min": 122,
+                "row_min": 757,
+                "column_max": 144,
+                "row_max": 760
+            },
+            "text_content": "Iran Talent Reports"
+        },
+        {
+            "id": 154,
+            "class": "Text",
+            "height": 3,
+            "width": 5,
+            "position": {
+                "column_min": 205,
+                "row_min": 756,
+                "column_max": 210,
+                "row_max": 759
+            },
+            "text_content": "FAO"
+        },
+        {
+            "id": 155,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 122,
+                "row_min": 763,
+                "column_max": 135,
+                "row_max": 766
+            },
+            "text_content": "MBTI Test"
+        },
+        {
+            "id": 156,
+            "class": "Text",
+            "height": 3,
+            "width": 5,
+            "position": {
+                "column_min": 205,
+                "row_min": 762,
+                "column_max": 210,
+                "row_max": 765
+            },
+            "text_content": "Blou"
+        },
+        {
+            "id": 157,
+            "class": "Text",
+            "height": 3,
+            "width": 114,
+            "position": {
+                "column_min": 29,
+                "row_min": 789,
+                "column_max": 143,
+                "row_max": 792
+            },
+            "text_content": "2025 IranTalent com All rights reserve٥ Tems ad Coaditioas Head Huting Iems & Conditions PivacLDolicy"
+        },
+        {
+            "id": 158,
+            "class": "Text",
+            "height": 4,
+            "width": 7,
+            "position": {
+                "column_min": 226,
+                "row_min": 788,
+                "column_max": 233,
+                "row_max": 792
+            },
+            "text_content": "فارس"
+        }
+    ],
+    "img_shape": [
+        800,
+        260,
+        3
+    ]
+}

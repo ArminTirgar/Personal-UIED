@@ -1,0 +1,359 @@
+{
+    "img_shape": [
+        1337,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Deno",
+            "column_min": 98,
+            "row_min": 26,
+            "column_max": 172,
+            "row_max": 52,
+            "width": 74,
+            "height": 26
+        },
+        {
+            "id": 1,
+            "content": "CL/ Blog Deploy",
+            "column_min": 1699,
+            "row_min": 26,
+            "column_max": 1868,
+            "row_max": 53,
+            "width": 169,
+            "height": 27
+        },
+        {
+            "id": 2,
+            "content": "Jobs",
+            "column_min": 578,
+            "row_min": 137,
+            "column_max": 715,
+            "row_max": 204,
+            "width": 137,
+            "height": 67
+        },
+        {
+            "id": 3,
+            "content": "UIUX Designer",
+            "column_min": 589,
+            "row_min": 253,
+            "column_max": 802,
+            "row_max": 296,
+            "width": 213,
+            "height": 43
+        },
+        {
+            "id": 4,
+            "content": "We are looking for a UIUX designer to help create design systems and ensure a consistent",
+            "column_min": 588,
+            "row_min": 304,
+            "column_max": 1321,
+            "row_max": 328,
+            "width": 733,
+            "height": 24
+        },
+        {
+            "id": 5,
+            "content": "visual language across the company Youlll be responsible for making every user interaction",
+            "column_min": 590,
+            "row_min": 328,
+            "column_max": 1328,
+            "row_max": 354,
+            "width": 738,
+            "height": 26
+        },
+        {
+            "id": 6,
+            "content": "special",
+            "column_min": 590,
+            "row_min": 355,
+            "column_max": 651,
+            "row_max": 375,
+            "width": 61,
+            "height": 20
+        },
+        {
+            "id": 7,
+            "content": "Software Engineer",
+            "column_min": 590,
+            "row_min": 444,
+            "column_max": 842,
+            "row_max": 474,
+            "width": 252,
+            "height": 30
+        },
+        {
+            "id": 8,
+            "content": "We are always looking for top-tier engineers",
+            "column_min": 588,
+            "row_min": 488,
+            "column_max": 950,
+            "row_max": 514,
+            "width": 362,
+            "height": 26
+        },
+        {
+            "id": 9,
+            "content": "Chief of Staff",
+            "column_min": 590,
+            "row_min": 580,
+            "column_max": 772,
+            "row_max": 610,
+            "width": 182,
+            "height": 30
+        },
+        {
+            "id": 10,
+            "content": "We are looking for an aspiring business leader to join the team as our first Chief of Staff In",
+            "column_min": 588,
+            "row_min": 626,
+            "column_max": 1322,
+            "row_max": 650,
+            "width": 734,
+            "height": 24
+        },
+        {
+            "id": 11,
+            "content": "this high visibility role, you will partner with the CEO and the executive team to ensure",
+            "column_min": 588,
+            "row_min": 650,
+            "column_max": 1284,
+            "row_max": 674,
+            "width": 696,
+            "height": 24
+        },
+        {
+            "id": 12,
+            "content": "effective decisionmaking  execution and communication strategies are deployed across",
+            "column_min": 588,
+            "row_min": 674,
+            "column_max": 1302,
+            "row_max": 698,
+            "width": 714,
+            "height": 24
+        },
+        {
+            "id": 13,
+            "content": "the company",
+            "column_min": 589,
+            "row_min": 701,
+            "column_max": 701,
+            "row_max": 721,
+            "width": 112,
+            "height": 20
+        },
+        {
+            "id": 14,
+            "content": "Account Executive",
+            "column_min": 592,
+            "row_min": 790,
+            "column_max": 842,
+            "row_max": 818,
+            "width": 250,
+            "height": 28
+        },
+        {
+            "id": 15,
+            "content": "We are looking for a competent Account Executive to find business opportunities and",
+            "column_min": 590,
+            "row_min": 834,
+            "column_max": 1276,
+            "row_max": 860,
+            "width": 686,
+            "height": 26
+        },
+        {
+            "id": 16,
+            "content": "manage customer relationships  You'll be directly responsible for the preservation and expansion of our customer base",
+            "column_min": 587,
+            "row_min": 859,
+            "column_max": 1284,
+            "row_max": 909,
+            "width": 697,
+            "height": 50
+        },
+        {
+            "id": 17,
+            "content": "Head of Growth",
+            "column_min": 590,
+            "row_min": 973,
+            "column_max": 802,
+            "row_max": 1004,
+            "width": 212,
+            "height": 31
+        },
+        {
+            "id": 18,
+            "content": "We are seeking a Head of Growth that is both analytical and creative a data driven person",
+            "column_min": 589,
+            "row_min": 1023,
+            "column_max": 1329,
+            "row_max": 1043,
+            "width": 740,
+            "height": 20
+        },
+        {
+            "id": 19,
+            "content": "that can use",
+            "column_min": 589,
+            "row_min": 1047,
+            "column_max": 693,
+            "row_max": 1065,
+            "width": 104,
+            "height": 18
+        },
+        {
+            "id": 20,
+            "content": "technology to build and manage a comprehensive marketing plan, while at the",
+            "column_min": 691,
+            "row_min": 1042,
+            "column_max": 1328,
+            "row_max": 1071,
+            "width": 637,
+            "height": 29
+        },
+        {
+            "id": 21,
+            "content": "same time leveraging their keen eye for design to become the custodian of everything that",
+            "column_min": 590,
+            "row_min": 1070,
+            "column_max": 1326,
+            "row_max": 1094,
+            "width": 736,
+            "height": 24
+        },
+        {
+            "id": 22,
+            "content": "makes Deno special",
+            "column_min": 590,
+            "row_min": 1092,
+            "column_max": 756,
+            "row_max": 1116,
+            "width": 166,
+            "height": 24
+        },
+        {
+            "id": 23,
+            "content": "Deno",
+            "column_min": 74,
+            "row_min": 1278,
+            "column_max": 138,
+            "row_max": 1302,
+            "width": 64,
+            "height": 24
+        },
+        {
+            "id": 24,
+            "content": "Deploy",
+            "column_min": 549,
+            "row_min": 1283,
+            "column_max": 609,
+            "row_max": 1303,
+            "width": 60,
+            "height": 20
+        },
+        {
+            "id": 25,
+            "content": "Subhosting",
+            "column_min": 634,
+            "row_min": 1282,
+            "column_max": 730,
+            "row_max": 1306,
+            "width": 96,
+            "height": 24
+        },
+        {
+            "id": 26,
+            "content": "|an1ua/",
+            "column_min": 759,
+            "row_min": 1285,
+            "column_max": 819,
+            "row_max": 1301,
+            "width": 60,
+            "height": 16
+        },
+        {
+            "id": 27,
+            "content": "Standard Library",
+            "column_min": 846,
+            "row_min": 1280,
+            "column_max": 986,
+            "row_max": 1305,
+            "width": 140,
+            "height": 25
+        },
+        {
+            "id": 28,
+            "content": "Third Party Modules",
+            "column_min": 1010,
+            "row_min": 1280,
+            "column_max": 1176,
+            "row_max": 1304,
+            "width": 166,
+            "height": 24
+        },
+        {
+            "id": 29,
+            "content": "Blog",
+            "column_min": 1200,
+            "row_min": 1282,
+            "column_max": 1242,
+            "row_max": 1306,
+            "width": 42,
+            "height": 24
+        },
+        {
+            "id": 30,
+            "content": "Company",
+            "column_min": 1270,
+            "row_min": 1284,
+            "column_max": 1349,
+            "row_max": 1304,
+            "width": 79,
+            "height": 20
+        },
+        {
+            "id": 31,
+            "content": "Jobs at Deno",
+            "column_min": 1375,
+            "row_min": 1283,
+            "column_max": 1483,
+            "row_max": 1303,
+            "width": 108,
+            "height": 20
+        },
+        {
+            "id": 32,
+            "content": "٥٤٨o News",
+            "column_min": 1511,
+            "row_min": 1285,
+            "column_max": 1605,
+            "row_max": 1301,
+            "width": 94,
+            "height": 16
+        },
+        {
+            "id": 33,
+            "content": "System Status",
+            "column_min": 1633,
+            "row_min": 1283,
+            "column_max": 1751,
+            "row_max": 1303,
+            "width": 118,
+            "height": 20
+        },
+        {
+            "id": 34,
+            "content": "Privacy Policy",
+            "column_min": 1778,
+            "row_min": 1283,
+            "column_max": 1891,
+            "row_max": 1304,
+            "width": 113,
+            "height": 21
+        }
+    ]
+}

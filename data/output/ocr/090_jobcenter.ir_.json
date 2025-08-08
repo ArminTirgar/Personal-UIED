@@ -1,0 +1,1969 @@
+{
+    "img_shape": [
+        4652,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "ثبت نام در سایت",
+            "column_min": 536,
+            "row_min": 35,
+            "column_max": 640,
+            "row_max": 51,
+            "width": 104,
+            "height": 16
+        },
+        {
+            "id": 1,
+            "content": "مطالب",
+            "column_min": 680,
+            "row_min": 32,
+            "column_max": 725,
+            "row_max": 52,
+            "width": 45,
+            "height": 20
+        },
+        {
+            "id": 2,
+            "content": "جاسا",
+            "column_min": 787,
+            "row_min": 38,
+            "column_max": 815,
+            "row_max": 51,
+            "width": 28,
+            "height": 13
+        },
+        {
+            "id": 3,
+            "content": "معرفی جاب ,",
+            "column_min": 916,
+            "row_min": 32,
+            "column_max": 994,
+            "row_max": 59,
+            "width": 78,
+            "height": 27
+        },
+        {
+            "id": 4,
+            "content": "صفحه املک[",
+            "column_min": 1023,
+            "row_min": 35,
+            "column_max": 1102,
+            "row_max": 51,
+            "width": 79,
+            "height": 16
+        },
+        {
+            "id": 5,
+            "content": "رز مارایان",
+            "column_min": 1178,
+            "row_min": 26,
+            "column_max": 1275,
+            "row_max": 68,
+            "width": 97,
+            "height": 42
+        },
+        {
+            "id": 6,
+            "content": "میر اطمینان از",
+            "column_min": 300,
+            "row_min": 397,
+            "column_max": 423,
+            "row_max": 423,
+            "width": 123,
+            "height": 26
+        },
+        {
+            "id": 7,
+            "content": "کاهش هزینه ها",
+            "column_min": 659,
+            "row_min": 397,
+            "column_max": 787,
+            "row_max": 423,
+            "width": 128,
+            "height": 26
+        },
+        {
+            "id": 8,
+            "content": "معتیر",
+            "column_min": 983,
+            "row_min": 402,
+            "column_max": 1029,
+            "row_max": 418,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 9,
+            "content": "فرصت هآى متنوع",
+            "column_min": 1042,
+            "row_min": 402,
+            "column_max": 1171,
+            "row_max": 422,
+            "width": 129,
+            "height": 20
+        },
+        {
+            "id": 10,
+            "content": "سامانه  ازموسسات دارای مجوز با",
+            "column_min": 213,
+            "row_min": 446,
+            "column_max": 382,
+            "row_max": 462,
+            "width": 169,
+            "height": 16
+        },
+        {
+            "id": 11,
+            "content": "تمامى موسسات",
+            "column_min": 420,
+            "row_min": 446,
+            "column_max": 502,
+            "row_max": 462,
+            "width": 82,
+            "height": 16
+        },
+        {
+            "id": 12,
+            "content": "فضای رعابتی کمترىن سزینه را برای",
+            "column_min": 573,
+            "row_min": 446,
+            "column_max": 746,
+            "row_max": 462,
+            "width": 173,
+            "height": 16
+        },
+        {
+            "id": 13,
+            "content": "همکا , موسسسان ",
+            "column_min": 776,
+            "row_min": 443,
+            "column_max": 865,
+            "row_max": 462,
+            "width": 89,
+            "height": 19
+        },
+        {
+            "id": 14,
+            "content": "بيش از٥ موسسه معتبربرونده اعزام شما را ارزبابی",
+            "column_min": 951,
+            "row_min": 446,
+            "column_max": 1207,
+            "row_max": 462,
+            "width": 256,
+            "height": 16
+        },
+        {
+            "id": 15,
+            "content": "ستند تنوع 9ز",
+            "column_min": 300,
+            "row_min": 467,
+            "column_max": 371,
+            "row_max": 484,
+            "width": 71,
+            "height": 17
+        },
+        {
+            "id": 16,
+            "content": "و داراى",
+            "column_min": 424,
+            "row_min": 467,
+            "column_max": 462,
+            "row_max": 484,
+            "width": 38,
+            "height": 17
+        },
+        {
+            "id": 17,
+            "content": "لاوه براينء سامانه عزينه اىاز",
+            "column_min": 573,
+            "row_min": 467,
+            "column_max": 727,
+            "row_max": 484,
+            "width": 154,
+            "height": 17
+        },
+        {
+            "id": 18,
+            "content": "برونده ثدما اعلام ١",
+            "column_min": 776,
+            "row_min": 467,
+            "column_max": 862,
+            "row_max": 484,
+            "width": 86,
+            "height": 17
+        },
+        {
+            "id": 19,
+            "content": "درهاء ,",
+            "column_min": 991,
+            "row_min": 467,
+            "column_max": 1033,
+            "row_max": 480,
+            "width": 42,
+            "height": 13
+        },
+        {
+            "id": 20,
+            "content": "کنند ویک گزارش کامل ازتمامی",
+            "column_min": 1041,
+            "row_min": 461,
+            "column_max": 1204,
+            "row_max": 485,
+            "width": 163,
+            "height": 24
+        },
+        {
+            "id": 21,
+            "content": "آمينه مشرد تخصنى ودقبق رونده شما را فراهم مى",
+            "column_min": 224,
+            "row_min": 489,
+            "column_max": 495,
+            "row_max": 502,
+            "width": 271,
+            "height": 13
+        },
+        {
+            "id": 22,
+            "content": "شما دابت برونده اعزام شما دربافت نم",
+            "column_min": 635,
+            "row_min": 486,
+            "column_max": 829,
+            "row_max": 502,
+            "width": 194,
+            "height": 16
+        },
+        {
+            "id": 23,
+            "content": "اجراببه شما ارانه م شود",
+            "column_min": 1009,
+            "row_min": 486,
+            "column_max": 1149,
+            "row_max": 502,
+            "width": 140,
+            "height": 16
+        },
+        {
+            "id": 24,
+            "content": "مرکزکارایران ) جاب سنتر",
+            "column_min": 567,
+            "row_min": 622,
+            "column_max": 875,
+            "row_max": 664,
+            "width": 308,
+            "height": 42
+        },
+        {
+            "id": 25,
+            "content": "عزام نیروى کاربه خارج از",
+            "column_min": 645,
+            "row_min": 744,
+            "column_max": 786,
+            "row_max": 764,
+            "width": 141,
+            "height": 20
+        },
+        {
+            "id": 26,
+            "content": "عُلی داخلی. کاریابی داخلی در زمینه آموزش. مشاورا ",
+            "column_min": 798,
+            "row_min": 744,
+            "column_max": 1098,
+            "row_max": 760,
+            "width": 300,
+            "height": 16
+        },
+        {
+            "id": 27,
+            "content": "رررا مازد ",
+            "column_min": 1129,
+            "row_min": 744,
+            "column_max": 1171,
+            "row_max": 756,
+            "width": 42,
+            "height": 12
+        },
+        {
+            "id": 28,
+            "content": "مركز کارايران ) جاب سنترا",
+            "column_min": 1194,
+            "row_min": 744,
+            "column_max": 1338,
+            "row_max": 760,
+            "width": 144,
+            "height": 16
+        },
+        {
+            "id": 29,
+            "content": "اين سامانه تحت مدیریت مرکز شرکتهای داخل کشور است .",
+            "column_min": 635,
+            "row_min": 771,
+            "column_max": 957,
+            "row_max": 797,
+            "width": 322,
+            "height": 26
+        },
+        {
+            "id": 30,
+            "content": "متخصص خارج ازكشور براى کاردر سازمان ",
+            "column_min": 983,
+            "row_min": 773,
+            "column_max": 1218,
+            "row_max": 793,
+            "width": 235,
+            "height": 20
+        },
+        {
+            "id": 31,
+            "content": "کشور و جذب | ابرانيان",
+            "column_min": 1217,
+            "row_min": 770,
+            "column_max": 1340,
+            "row_max": 797,
+            "width": 123,
+            "height": 27
+        },
+        {
+            "id": 32,
+            "content": "مهای",
+            "column_min": 689,
+            "row_min": 809,
+            "column_max": 727,
+            "row_max": 826,
+            "width": 38,
+            "height": 17
+        },
+        {
+            "id": 33,
+            "content": "ثیا9ره شامل دو مرکز",
+            "column_min": 747,
+            "row_min": 809,
+            "column_max": 873,
+            "row_max": 826,
+            "width": 126,
+            "height": 17
+        },
+        {
+            "id": 34,
+            "content": " اصلی رته این سامانه",
+            "column_min": 872,
+            "row_min": 802,
+            "column_max": 996,
+            "row_max": 830,
+            "width": 124,
+            "height": 28
+        },
+        {
+            "id": 35,
+            "content": "كارايران 9مورد تاييد وزارت تعاون كارورفاه | اجتماعی |",
+            "column_min": 1039,
+            "row_min": 804,
+            "column_max": 1338,
+            "row_max": 826,
+            "width": 299,
+            "height": 22
+        },
+        {
+            "id": 36,
+            "content": "همت مرکز کا",
+            "column_min": 638,
+            "row_min": 838,
+            "column_max": 713,
+            "row_max": 855,
+            "width": 75,
+            "height": 17
+        },
+        {
+            "id": 37,
+            "content": "سامانة",
+            "column_min": 729,
+            "row_min": 838,
+            "column_max": 771,
+            "row_max": 855,
+            "width": 42,
+            "height": 17
+        },
+        {
+            "id": 38,
+            "content": "است.",
+            "column_min": 794,
+            "row_min": 838,
+            "column_max": 829,
+            "row_max": 855,
+            "width": 35,
+            "height": 17
+        },
+        {
+            "id": 39,
+            "content": "سرمابد گذاری بدن",
+            "column_min": 863,
+            "row_min": 838,
+            "column_max": 967,
+            "row_max": 855,
+            "width": 104,
+            "height": 17
+        },
+        {
+            "id": 40,
+            "content": "خارج ازكشور و مركز تخصمی",
+            "column_min": 1012,
+            "row_min": 838,
+            "column_max": 1178,
+            "row_max": 859,
+            "width": 166,
+            "height": 21
+        },
+        {
+            "id": 41,
+            "content": "تخصصى مشاوره اشتغال",
+            "column_min": 1194,
+            "row_min": 837,
+            "column_max": 1339,
+            "row_max": 858,
+            "width": 145,
+            "height": 21
+        },
+        {
+            "id": 42,
+            "content": "ظله العال اوبادر نظر كرفتن",
+            "column_min": 667,
+            "row_min": 871,
+            "column_max": 833,
+            "row_max": 887,
+            "width": 166,
+            "height": 16
+        },
+        {
+            "id": 43,
+            "content": "معظم رهبى",
+            "column_min": 856,
+            "row_min": 871,
+            "column_max": 935,
+            "row_max": 887,
+            "width": 79,
+            "height": 16
+        },
+        {
+            "id": 44,
+            "content": "ادران در راستاء اجراب کردن سباستماء ک اشتغال , ابلاغ  از",
+            "column_min": 998,
+            "row_min": 871,
+            "column_max": 1338,
+            "row_max": 887,
+            "width": 340,
+            "height": 16
+        },
+        {
+            "id": 45,
+            "content": "طى برنامه به خارج ازكشور راه اندازی",
+            "column_min": 645,
+            "row_min": 903,
+            "column_max": 847,
+            "row_max": 920,
+            "width": 202,
+            "height": 17
+        },
+        {
+            "id": 46,
+            "content": "اعزام نیروی",
+            "column_min": 866,
+            "row_min": 902,
+            "column_max": 935,
+            "row_max": 923,
+            "width": 69,
+            "height": 21
+        },
+        {
+            "id": 47,
+            "content": "منظور تحقق اعداف",
+            "column_min": 962,
+            "row_min": 903,
+            "column_max": 1080,
+            "row_max": 920,
+            "width": 118,
+            "height": 17
+        },
+        {
+            "id": 48,
+            "content": "فرابخشى توسعه اشتعال وكاهش بيكارى",
+            "column_min": 1096,
+            "row_min": 903,
+            "column_max": 1338,
+            "row_max": 920,
+            "width": 242,
+            "height": 17
+        },
+        {
+            "id": 49,
+            "content": "شدد است .",
+            "column_min": 1278,
+            "row_min": 933,
+            "column_max": 1338,
+            "row_max": 949,
+            "width": 60,
+            "height": 16
+        },
+        {
+            "id": 50,
+            "content": "آخرین مطالب",
+            "column_min": 659,
+            "row_min": 1099,
+            "column_max": 783,
+            "row_max": 1128,
+            "width": 124,
+            "height": 29
+        },
+        {
+            "id": 51,
+            "content": " جذب مامانه سراسرى براى مشاورهء اعزام",
+            "column_min": 157,
+            "row_min": 1415,
+            "column_max": 452,
+            "row_max": 1441,
+            "width": 295,
+            "height": 26
+        },
+        {
+            "id": 52,
+            "content": "رونمایی سامانه اعزام 9 جذب نیروی کار",
+            "column_min": 608,
+            "row_min": 1415,
+            "column_max": 885,
+            "row_max": 1441,
+            "width": 277,
+            "height": 26
+        },
+        {
+            "id": 53,
+            "content": "اعزام 9 مشاوره.",
+            "column_min": 1002,
+            "row_min": 1413,
+            "column_max": 1114,
+            "row_max": 1438,
+            "width": 112,
+            "height": 25
+        },
+        {
+            "id": 54,
+            "content": "سامانة سراسری رونمایی جذب نیروی کار متخصص",
+            "column_min": 1114,
+            "row_min": 1415,
+            "column_max": 1310,
+            "row_max": 1463,
+            "width": 196,
+            "height": 48
+        },
+        {
+            "id": 55,
+            "content": "نیروی کار متخصص رونمایی شد.",
+            "column_min": 230,
+            "row_min": 1440,
+            "column_max": 463,
+            "row_max": 1466,
+            "width": 233,
+            "height": 26
+        },
+        {
+            "id": 56,
+            "content": "بدون",
+            "column_min": 791,
+            "row_min": 1452,
+            "column_max": 818,
+            "row_max": 1465,
+            "width": 27,
+            "height": 13
+        },
+        {
+            "id": 57,
+            "content": "١ ٠F٨ا آبان ٥٥",
+            "column_min": 824,
+            "row_min": 1449,
+            "column_max": 880,
+            "row_max": 1465,
+            "width": 56,
+            "height": 16
+        },
+        {
+            "id": 58,
+            "content": "بدون",
+            "column_min": 369,
+            "row_min": 1474,
+            "column_max": 397,
+            "row_max": 1491,
+            "width": 28,
+            "height": 17
+        },
+        {
+            "id": 59,
+            "content": "٠ ٥٥|١ L٨رآ",
+            "column_min": 406,
+            "row_min": 1474,
+            "column_max": 458,
+            "row_max": 1487,
+            "width": 52,
+            "height": 13
+        },
+        {
+            "id": 60,
+            "content": "يرنا- سامانه سراسرى مشاوره واعزام نيروى كاربه خارج از تهران - |",
+            "column_min": 569,
+            "row_min": 1481,
+            "column_max": 884,
+            "row_max": 1501,
+            "width": 315,
+            "height": 20
+        },
+        {
+            "id": 61,
+            "content": "بدون دبد",
+            "column_min": 1194,
+            "row_min": 1474,
+            "column_max": 1240,
+            "row_max": 1491,
+            "width": 46,
+            "height": 17
+        },
+        {
+            "id": 62,
+            "content": "٨ا آنا ٠",
+            "column_min": 1271,
+            "row_min": 1470,
+            "column_max": 1302,
+            "row_max": 1487,
+            "width": 31,
+            "height": 17
+        },
+        {
+            "id": 63,
+            "content": "مشتی ازی",
+            "column_min": 133,
+            "row_min": 1507,
+            "column_max": 182,
+            "row_max": 1520,
+            "width": 49,
+            "height": 13
+        },
+        {
+            "id": 64,
+            "content": "فناوری دانشگان ر",
+            "column_min": 213,
+            "row_min": 1503,
+            "column_max": 299,
+            "row_max": 1520,
+            "width": 86,
+            "height": 17
+        },
+        {
+            "id": 65,
+            "content": "توسط مركزكارايران 9پارک",
+            "column_min": 328,
+            "row_min": 1500,
+            "column_max": 460,
+            "row_max": 1525,
+            "width": 132,
+            "height": 25
+        },
+        {
+            "id": 66,
+            "content": "روجذب نيروى كارايرانى متخصض خارج ازكشوربه :",
+            "column_min": 631,
+            "row_min": 1503,
+            "column_max": 880,
+            "row_max": 1520,
+            "width": 249,
+            "height": 17
+        },
+        {
+            "id": 67,
+            "content": "فناوری دانشگان شهید بهشتی از",
+            "column_min": 976,
+            "row_min": 1503,
+            "column_max": 1142,
+            "row_max": 1523,
+            "width": 166,
+            "height": 20
+        },
+        {
+            "id": 68,
+            "content": "نوسط مركزكارايران 9پارك",
+            "column_min": 1172,
+            "row_min": 1503,
+            "column_max": 1302,
+            "row_max": 1523,
+            "width": 130,
+            "height": 20
+        },
+        {
+            "id": 69,
+            "content": "مشاورن واعزاه ندروى كاربه خارج از كشور وحذب",
+            "column_min": 144,
+            "row_min": 1525,
+            "column_max": 382,
+            "row_max": 1541,
+            "width": 238,
+            "height": 16
+        },
+        {
+            "id": 70,
+            "content": "ررادانه ,",
+            "column_min": 420,
+            "row_min": 1525,
+            "column_max": 458,
+            "row_max": 1538,
+            "width": 38,
+            "height": 13
+        },
+        {
+            "id": 71,
+            "content": "رونماب شذ به گزارشبروز ینجشنیه ارنا از مرکز",
+            "column_min": 558,
+            "row_min": 1521,
+            "column_max": 786,
+            "row_max": 1538,
+            "width": 228,
+            "height": 17
+        },
+        {
+            "id": 72,
+            "content": ".R3rir3٨،٥rg",
+            "column_min": 816,
+            "row_min": 1525,
+            "column_max": 884,
+            "row_max": 1538,
+            "width": 68,
+            "height": 13
+        },
+        {
+            "id": 73,
+            "content": "ساماته سراسرى فشاوره واعزام نيروى كاربه خارج ازكشوروجذب",
+            "column_min": 986,
+            "row_min": 1521,
+            "column_max": 1307,
+            "row_max": 1546,
+            "width": 321,
+            "height": 25
+        },
+        {
+            "id": 74,
+            "content": "به گزارش ,",
+            "column_min": 144,
+            "row_min": 1547,
+            "column_max": 197,
+            "row_max": 1563,
+            "width": 53,
+            "height": 16
+        },
+        {
+            "id": 75,
+            "content": "ازخارج ازكشور رونمان متحصص ' تیروی کارابرانی '",
+            "column_min": 217,
+            "row_min": 1545,
+            "column_max": 458,
+            "row_max": 1564,
+            "width": 241,
+            "height": 19
+        },
+        {
+            "id": 76,
+            "content": "به همت مركزكارايران 9با همكارى يارك",
+            "column_min": 587,
+            "row_min": 1543,
+            "column_max": 782,
+            "row_max": 1560,
+            "width": 195,
+            "height": 17
+        },
+        {
+            "id": 77,
+            "content": "کارایران '",
+            "column_min": 838,
+            "row_min": 1543,
+            "column_max": 887,
+            "row_max": 1563,
+            "width": 49,
+            "height": 20
+        },
+        {
+            "id": 78,
+            "content": "خارج ازكشور رونمانی نشدء به گزارش",
+            "column_min": 991,
+            "row_min": 1547,
+            "column_max": 1167,
+            "row_max": 1563,
+            "width": 176,
+            "height": 16
+        },
+        {
+            "id": 79,
+            "content": "نیروی کارِ ایرانی",
+            "column_min": 1227,
+            "row_min": 1547,
+            "column_max": 1305,
+            "row_max": 1567,
+            "width": 78,
+            "height": 20
+        },
+        {
+            "id": 80,
+            "content": "بازاركار امروزبا حضورجمعى ازمسئولين عالى رتبه كشوراز مجلس",
+            "column_min": 137,
+            "row_min": 1569,
+            "column_max": 462,
+            "row_max": 1585,
+            "width": 325,
+            "height": 16
+        },
+        {
+            "id": 81,
+            "content": "وفناورى دانشكاه شدهيد بهشتى درراستاى ] ٠[",
+            "column_min": 649,
+            "row_min": 1565,
+            "column_max": 880,
+            "row_max": 1581,
+            "width": 231,
+            "height": 16
+        },
+        {
+            "id": 82,
+            "content": "إيسناء امروزبا حضورجمعى ازمسئولين عالى رتبه كشورازمجلس ",
+            "column_min": 983,
+            "row_min": 1569,
+            "column_max": 1302,
+            "row_max": 1585,
+            "width": 319,
+            "height": 16
+        },
+        {
+            "id": 83,
+            "content": "تدوراى اسلامىء وزارت تعاون كاراء [",
+            "column_min": 282,
+            "row_min": 1590,
+            "column_max": 458,
+            "row_max": 1607,
+            "width": 176,
+            "height": 17
+        },
+        {
+            "id": 84,
+            "content": "شوراى اسلامىء وزارت تعاون كار و]ءءء[",
+            "column_min": 1114,
+            "row_min": 1587,
+            "column_max": 1305,
+            "row_max": 1607,
+            "width": 191,
+            "height": 20
+        },
+        {
+            "id": 85,
+            "content": "ندضبحات بدشتر",
+            "column_min": 784,
+            "row_min": 1601,
+            "column_max": 880,
+            "row_max": 1618,
+            "width": 96,
+            "height": 17
+        },
+        {
+            "id": 86,
+            "content": "توضیحات ,",
+            "column_min": 398,
+            "row_min": 1627,
+            "column_max": 458,
+            "row_max": 1643,
+            "width": 60,
+            "height": 16
+        },
+        {
+            "id": 87,
+            "content": "نوضیحات",
+            "column_min": 1245,
+            "row_min": 1627,
+            "column_max": 1302,
+            "row_max": 1643,
+            "width": 57,
+            "height": 16
+        },
+        {
+            "id": 88,
+            "content": "مشاهده مطالب بيشتر",
+            "column_min": 653,
+            "row_min": 1703,
+            "column_max": 786,
+            "row_max": 1720,
+            "width": 133,
+            "height": 17
+        },
+        {
+            "id": 89,
+            "content": "درسامانه کشور فرايند مشاوره واعزام به خارج ازد",
+            "column_min": 470,
+            "row_min": 1773,
+            "column_max": 973,
+            "row_max": 1816,
+            "width": 503,
+            "height": 43
+        },
+        {
+            "id": 90,
+            "content": "موسسات پیشنهادات از دررافت",
+            "column_min": 184,
+            "row_min": 1986,
+            "column_max": 411,
+            "row_max": 2019,
+            "width": 227,
+            "height": 33
+        },
+        {
+            "id": 91,
+            "content": "استعلام از موسسات اعزام",
+            "column_min": 624,
+            "row_min": 1994,
+            "column_max": 815,
+            "row_max": 2010,
+            "width": 191,
+            "height": 16
+        },
+        {
+            "id": 92,
+            "content": "در سامانه",
+            "column_min": 1074,
+            "row_min": 1994,
+            "column_max": 1145,
+            "row_max": 2010,
+            "width": 71,
+            "height": 16
+        },
+        {
+            "id": 93,
+            "content": "ثبت نام",
+            "column_min": 1146,
+            "row_min": 1989,
+            "column_max": 1212,
+            "row_max": 2015,
+            "width": 66,
+            "height": 26
+        },
+        {
+            "id": 94,
+            "content": "دریافت شدد 9 از موسسا تحصیلی 9",
+            "column_min": 137,
+            "row_min": 2023,
+            "column_max": 360,
+            "row_max": 2043,
+            "width": 223,
+            "height": 20
+        },
+        {
+            "id": 95,
+            "content": "فرمتهای",
+            "column_min": 402,
+            "row_min": 2026,
+            "column_max": 455,
+            "row_max": 2043,
+            "width": 53,
+            "height": 17
+        },
+        {
+            "id": 96,
+            "content": "سنجی اعزام به بیش امکان  منظور",
+            "column_min": 555,
+            "row_min": 2020,
+            "column_max": 757,
+            "row_max": 2048,
+            "width": 202,
+            "height": 28
+        },
+        {
+            "id": 97,
+            "content": "سیس اطلاعات شما",
+            "column_min": 769,
+            "row_min": 2023,
+            "column_max": 880,
+            "row_max": 2043,
+            "width": 111,
+            "height": 20
+        },
+        {
+            "id": 98,
+            "content": "درمرحله اول باثبت نام درسامانه ازطريق لينك بالاء",
+            "column_min": 994,
+            "row_min": 2023,
+            "column_max": 1287,
+            "row_max": 2043,
+            "width": 293,
+            "height": 20
+        },
+        {
+            "id": 99,
+            "content": "درقالب گزارش , ارزيار  اولية باى شما ارسال , م_ شود",
+            "column_min": 155,
+            "row_min": 2048,
+            "column_max": 448,
+            "row_max": 2065,
+            "width": 293,
+            "height": 17
+        },
+        {
+            "id": 100,
+            "content": "عضو سامانه ارسال  مدشود ",
+            "column_min": 587,
+            "row_min": 2048,
+            "column_max": 738,
+            "row_max": 2065,
+            "width": 151,
+            "height": 17
+        },
+        {
+            "id": 101,
+            "content": "ز ٥ ١٩٥",
+            "column_min": 805,
+            "row_min": 2052,
+            "column_max": 855,
+            "row_max": 2065,
+            "width": 50,
+            "height": 13
+        },
+        {
+            "id": 102,
+            "content": "ثود",
+            "column_min": 1012,
+            "row_min": 2048,
+            "column_max": 1044,
+            "row_max": 2065,
+            "width": 32,
+            "height": 17
+        },
+        {
+            "id": 103,
+            "content": "اطلاعات تکمیك شما در سامانه ثدت",
+            "column_min": 1067,
+            "row_min": 2048,
+            "column_max": 1273,
+            "row_max": 2065,
+            "width": 206,
+            "height": 17
+        },
+        {
+            "id": 104,
+            "content": "89",
+            "column_min": 263,
+            "row_min": 2211,
+            "column_max": 332,
+            "row_max": 2283,
+            "width": 69,
+            "height": 72
+        },
+        {
+            "id": 105,
+            "content": "پیگیری دائم",
+            "column_min": 252,
+            "row_min": 2309,
+            "column_max": 347,
+            "row_max": 2338,
+            "width": 95,
+            "height": 29
+        },
+        {
+            "id": 106,
+            "content": "عقد قرارداد",
+            "column_min": 673,
+            "row_min": 2309,
+            "column_max": 761,
+            "row_max": 2335,
+            "width": 88,
+            "height": 26
+        },
+        {
+            "id": 107,
+            "content": "معرفی به موسسات",
+            "column_min": 1068,
+            "row_min": 2310,
+            "column_max": 1215,
+            "row_max": 2338,
+            "width": 147,
+            "height": 28
+        },
+        {
+            "id": 108,
+            "content": "مبورت دائم وضعيت",
+            "column_min": 155,
+            "row_min": 2346,
+            "column_max": 273,
+            "row_max": 2363,
+            "width": 118,
+            "height": 17
+        },
+        {
+            "id": 109,
+            "content": "بعدازعقد قرارداد سامانه",
+            "column_min": 289,
+            "row_min": 2346,
+            "column_max": 437,
+            "row_max": 2363,
+            "width": 148,
+            "height": 17
+        },
+        {
+            "id": 110,
+            "content": "9 مشاوره با تمامى",
+            "column_min": 569,
+            "row_min": 2346,
+            "column_max": 673,
+            "row_max": 2363,
+            "width": 104,
+            "height": 17
+        },
+        {
+            "id": 111,
+            "content": "بعد ازبررسی دقيق تمامی گزینه",
+            "column_min": 689,
+            "row_min": 2343,
+            "column_max": 869,
+            "row_max": 2363,
+            "width": 180,
+            "height": 20
+        },
+        {
+            "id": 112,
+            "content": "جلسه تلفنى براى بررسى ييشنهادات ارائه شده توسط",
+            "column_min": 980,
+            "row_min": 2343,
+            "column_max": 1276,
+            "row_max": 2363,
+            "width": 296,
+            "height": 20
+        },
+        {
+            "id": 113,
+            "content": "پیشرفت پرونده راتا پايان مسیر پیگیری میکند.",
+            "column_min": 165,
+            "row_min": 2365,
+            "column_max": 430,
+            "row_max": 2390,
+            "width": 265,
+            "height": 25
+        },
+        {
+            "id": 114,
+            "content": "تممیه گدیر نمائی عقد قرارداد با موسس",
+            "column_min": 569,
+            "row_min": 2368,
+            "column_max": 811,
+            "row_max": 2385,
+            "width": 242,
+            "height": 17
+        },
+        {
+            "id": 115,
+            "content": "مgسی",
+            "column_min": 834,
+            "row_min": 2372,
+            "column_max": 869,
+            "row_max": 2385,
+            "width": 35,
+            "height": 13
+        },
+        {
+            "id": 116,
+            "content": "مبورت علاقمندىربه",
+            "column_min": 987,
+            "row_min": 2368,
+            "column_max": 1098,
+            "row_max": 2385,
+            "width": 111,
+            "height": 17
+        },
+        {
+            "id": 117,
+            "content": "ثدما دگزار م_ شود , مؤسسات",
+            "column_min": 1114,
+            "row_min": 2368,
+            "column_max": 1294,
+            "row_max": 2385,
+            "width": 180,
+            "height": 17
+        },
+        {
+            "id": 118,
+            "content": "انجام مر شود.",
+            "column_min": 638,
+            "row_min": 2394,
+            "column_max": 727,
+            "row_max": 2410,
+            "width": 89,
+            "height": 16
+        },
+        {
+            "id": 119,
+            "content": "انتخاب .",
+            "column_min": 754,
+            "row_min": 2394,
+            "column_max": 800,
+            "row_max": 2410,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 120,
+            "content": "دامه فرآیند جهت دریافت مشاوره نهائی به موسسات",
+            "column_min": 991,
+            "row_min": 2394,
+            "column_max": 1287,
+            "row_max": 2410,
+            "width": 296,
+            "height": 16
+        },
+        {
+            "id": 121,
+            "content": "معرفی می شوید.",
+            "column_min": 1089,
+            "row_min": 2419,
+            "column_max": 1193,
+            "row_max": 2436,
+            "width": 104,
+            "height": 17
+        },
+        {
+            "id": 122,
+            "content": " ایران اسلامی  سیمای جمهوری اخبار سراسری صدا _ خبرگزاری ها در .",
+            "column_min": 354,
+            "row_min": 2549,
+            "column_max": 887,
+            "row_max": 2589,
+            "width": 533,
+            "height": 40
+        },
+        {
+            "id": 123,
+            "content": "رونمایى ازسامانه بازتار",
+            "column_min": 888,
+            "row_min": 2556,
+            "column_max": 1088,
+            "row_max": 2586,
+            "width": 200,
+            "height": 30
+        },
+        {
+            "id": 124,
+            "content": "دکتر محققء استاد دانشگاه 9 مصاحبة",
+            "column_min": 193,
+            "row_min": 2866,
+            "column_max": 481,
+            "row_max": 2894,
+            "width": 288,
+            "height": 28
+        },
+        {
+            "id": 125,
+            "content": "دكتر مسعودىء معاون امور نوآوری پارک دانشگاه شهید بهشتی فناوری مصاحبة",
+            "column_min": 576,
+            "row_min": 2864,
+            "column_max": 907,
+            "row_max": 2925,
+            "width": 331,
+            "height": 61
+        },
+        {
+            "id": 126,
+            "content": "سیمای جمهوری اسلامی ایران از اعزام مراسم رونمايى سامانه سراسرى مشاوره خبری گزارش",
+            "column_min": 964,
+            "row_min": 2869,
+            "column_max": 1328,
+            "row_max": 2920,
+            "width": 364,
+            "height": 51
+        },
+        {
+            "id": 127,
+            "content": "مومى",
+            "column_min": 253,
+            "row_min": 2899,
+            "column_max": 299,
+            "row_max": 2915,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 128,
+            "content": "استراتژیست دیپلماسی",
+            "column_min": 306,
+            "row_min": 2894,
+            "column_max": 485,
+            "row_max": 2920,
+            "width": 179,
+            "height": 26
+        },
+        {
+            "id": 129,
+            "content": "توضبحات بیشتر `",
+            "column_min": 380,
+            "row_min": 2928,
+            "column_max": 480,
+            "row_max": 2944,
+            "width": 100,
+            "height": 16
+        },
+        {
+            "id": 130,
+            "content": "توضبحات بیشتر",
+            "column_min": 805,
+            "row_min": 2928,
+            "column_max": 902,
+            "row_max": 2944,
+            "width": 97,
+            "height": 16
+        },
+        {
+            "id": 131,
+            "content": "توضبحات بیشتر `",
+            "column_min": 1223,
+            "row_min": 2928,
+            "column_max": 1323,
+            "row_max": 2944,
+            "width": 100,
+            "height": 16
+        },
+        {
+            "id": 132,
+            "content": "خبرگزاری رونمایی سامانه اعزام 9 جذب نیروی کار .",
+            "column_min": 132,
+            "row_min": 3247,
+            "column_max": 481,
+            "row_max": 3276,
+            "width": 349,
+            "height": 29
+        },
+        {
+            "id": 133,
+            "content": "جذب نیروی کار- پایگاه  دانشگاه شهید بهشتی خبری  رونمایی سامانه اعزام ",
+            "column_min": 575,
+            "row_min": 3247,
+            "column_max": 904,
+            "row_max": 3303,
+            "width": 329,
+            "height": 56
+        },
+        {
+            "id": 134,
+            "content": "گفتگو رئیس مرکزکارایران با خبرگزاری میزان",
+            "column_min": 1011,
+            "row_min": 3247,
+            "column_max": 1328,
+            "row_max": 3276,
+            "width": 317,
+            "height": 29
+        },
+        {
+            "id": 135,
+            "content": "ایرنا",
+            "column_min": 448,
+            "row_min": 3276,
+            "column_max": 485,
+            "row_max": 3302,
+            "width": 37,
+            "height": 26
+        },
+        {
+            "id": 136,
+            "content": "توضیحات بیشتر '",
+            "column_min": 1223,
+            "row_min": 3284,
+            "column_max": 1323,
+            "row_max": 3301,
+            "width": 100,
+            "height": 17
+        },
+        {
+            "id": 137,
+            "content": "توضيحات بیشتر",
+            "column_min": 380,
+            "row_min": 3309,
+            "column_max": 480,
+            "row_max": 3326,
+            "width": 100,
+            "height": 17
+        },
+        {
+            "id": 138,
+            "content": "تدفسحات ررثت `",
+            "column_min": 802,
+            "row_min": 3309,
+            "column_max": 902,
+            "row_max": 3322,
+            "width": 100,
+            "height": 13
+        },
+        {
+            "id": 139,
+            "content": "شاهده مطالب بشتر",
+            "column_min": 653,
+            "row_min": 3382,
+            "column_max": 782,
+            "row_max": 3399,
+            "width": 129,
+            "height": 17
+        },
+        {
+            "id": 140,
+            "content": " مهاجرت اخبار اعزام",
+            "column_min": 630,
+            "row_min": 3516,
+            "column_max": 812,
+            "row_max": 3545,
+            "width": 182,
+            "height": 29
+        },
+        {
+            "id": 141,
+            "content": "درخواست شفلی درکانادا",
+            "column_min": 136,
+            "row_min": 3828,
+            "column_max": 321,
+            "row_max": 3854,
+            "width": 185,
+            "height": 26
+        },
+        {
+            "id": 142,
+            "content": "جستجوی کارو ارائه",
+            "column_min": 320,
+            "row_min": 3827,
+            "column_max": 459,
+            "row_max": 3860,
+            "width": 139,
+            "height": 33
+        },
+        {
+            "id": 143,
+            "content": "جستجوى كاروارائه درخواست شغلى دركانادا",
+            "column_min": 557,
+            "row_min": 3827,
+            "column_max": 881,
+            "row_max": 3860,
+            "width": 324,
+            "height": 33
+        },
+        {
+            "id": 144,
+            "content": "جستجوى كاروارائه درخواست شغلى دركانادا",
+            "column_min": 979,
+            "row_min": 3827,
+            "column_max": 1303,
+            "row_max": 3860,
+            "width": 324,
+            "height": 33
+        },
+        {
+            "id": 145,
+            "content": "بذو ٠ دبدكان",
+            "column_min": 329,
+            "row_min": 3865,
+            "column_max": 389,
+            "row_max": 3878,
+            "width": 60,
+            "height": 13
+        },
+        {
+            "id": 146,
+            "content": "؟٢ ٥د داذ|",
+            "column_min": 416,
+            "row_min": 3865,
+            "column_max": 458,
+            "row_max": 3878,
+            "width": 42,
+            "height": 13
+        },
+        {
+            "id": 147,
+            "content": "دو ن دىدگان",
+            "column_min": 751,
+            "row_min": 3862,
+            "column_max": 811,
+            "row_max": 3878,
+            "width": 60,
+            "height": 16
+        },
+        {
+            "id": 148,
+            "content": "؟٢ ٥د داذ|",
+            "column_min": 838,
+            "row_min": 3865,
+            "column_max": 880,
+            "row_max": 3878,
+            "width": 42,
+            "height": 13
+        },
+        {
+            "id": 149,
+            "content": "حذو ن دىدگان",
+            "column_min": 1172,
+            "row_min": 3862,
+            "column_max": 1233,
+            "row_max": 3878,
+            "width": 61,
+            "height": 16
+        },
+        {
+            "id": 150,
+            "content": "داشت  Work Permit باهماة اجازه كاريك  ازاقدامات اوليه",
+            "column_min": 162,
+            "row_min": 3895,
+            "column_max": 458,
+            "row_max": 3911,
+            "width": 296,
+            "height": 16
+        },
+        {
+            "id": 151,
+            "content": "درگ از شرابط الزام  تراء درخواست کاردر کشور",
+            "column_min": 562,
+            "row_min": 3895,
+            "column_max": 800,
+            "row_max": 3911,
+            "width": 238,
+            "height": 16
+        },
+        {
+            "id": 152,
+            "content": "رزومة قوق :",
+            "column_min": 824,
+            "row_min": 3898,
+            "column_max": 884,
+            "row_max": 3911,
+            "width": 60,
+            "height": 13
+        },
+        {
+            "id": 153,
+            "content": "قسدمت",
+            "column_min": 991,
+            "row_min": 3898,
+            "column_max": 1033,
+            "row_max": 3911,
+            "width": 42,
+            "height": 13
+        },
+        {
+            "id": 154,
+            "content": "سايت هاء كارباب |",
+            "column_min": 1060,
+            "row_min": 3895,
+            "column_max": 1156,
+            "row_max": 3911,
+            "width": 96,
+            "height": 16
+        },
+        {
+            "id": 155,
+            "content": "عسر وازبافتن شغل",
+            "column_min": 1209,
+            "row_min": 3895,
+            "column_max": 1302,
+            "row_max": 3911,
+            "width": 93,
+            "height": 16
+        },
+        {
+            "id": 156,
+            "content": "شغل مورد نظراست البته توجه داشته باشيد",
+            "column_min": 137,
+            "row_min": 3916,
+            "column_max": 368,
+            "row_max": 3937,
+            "width": 231,
+            "height": 21
+        },
+        {
+            "id": 157,
+            "content": "درخواست كاروا",
+            "column_min": 380,
+            "row_min": 3916,
+            "column_max": 458,
+            "row_max": 3933,
+            "width": 78,
+            "height": 17
+        },
+        {
+            "id": 158,
+            "content": "كانادا داشتن رزومه استء رزومه تويسى اضول خاضى داردكه براى",
+            "column_min": 562,
+            "row_min": 3916,
+            "column_max": 884,
+            "row_max": 3933,
+            "width": 322,
+            "height": 17
+        },
+        {
+            "id": 159,
+            "content": "بالابه آن اشاره كردي. وقت آن رسيده است كه درخواست خودرابا",
+            "column_min": 983,
+            "row_min": 3916,
+            "column_max": 1302,
+            "row_max": 3933,
+            "width": 319,
+            "height": 17
+        },
+        {
+            "id": 160,
+            "content": "Work Permit كه مشاغل خاضى وجود دارندكه شما را ازداشتن",
+            "column_min": 148,
+            "row_min": 3938,
+            "column_max": 458,
+            "row_max": 3955,
+            "width": 310,
+            "height": 17
+        },
+        {
+            "id": 161,
+            "content": "اهميت بسيارى برخورداراسدت . بسيارى ادارۀ مهاجرت کانادا",
+            "column_min": 562,
+            "row_min": 3938,
+            "column_max": 855,
+            "row_max": 3955,
+            "width": 293,
+            "height": 17
+        },
+        {
+            "id": 162,
+            "content": "شابه برای جندین جندين شركت مظرح كنيد ارسال يك رزومة |",
+            "column_min": 1002,
+            "row_min": 3936,
+            "column_max": 1302,
+            "row_max": 3958,
+            "width": 300,
+            "height": 22
+        },
+        {
+            "id": 163,
+            "content": "عى توانيد ازطربق",
+            "column_min": 264,
+            "row_min": 3960,
+            "column_max": 357,
+            "row_max": 3977,
+            "width": 93,
+            "height": 17
+        },
+        {
+            "id": 164,
+            "content": "معاف ٥_ اكذتد",
+            "column_min": 380,
+            "row_min": 3960,
+            "column_max": 458,
+            "row_max": 3973,
+            "width": 78,
+            "height": 13
+        },
+        {
+            "id": 165,
+            "content": "ازافراد فرضت شغلى دركشور وشركت مورد نظرشان را تنهابه",
+            "column_min": 576,
+            "row_min": 3960,
+            "column_max": 880,
+            "row_max": 3977,
+            "width": 304,
+            "height": 17
+        },
+        {
+            "id": 166,
+            "content": "رکتی که  خض است ! باكسب اطلاعات درمورد",
+            "column_min": 994,
+            "row_min": 3960,
+            "column_max": 1225,
+            "row_max": 3977,
+            "width": 231,
+            "height": 17
+        },
+        {
+            "id": 167,
+            "content": "ثدكت اشتنان",
+            "column_min": 1234,
+            "row_min": 3956,
+            "column_max": 1302,
+            "row_max": 3973,
+            "width": 68,
+            "height": 17
+        },
+        {
+            "id": 168,
+            "content": "در کانادا ر ]٠  [",
+            "column_min": 235,
+            "row_min": 3982,
+            "column_max": 309,
+            "row_max": 3995,
+            "width": 74,
+            "height": 13
+        },
+        {
+            "id": 169,
+            "content": "خارجى TFWP يا IMP مجوز",
+            "column_min": 326,
+            "row_min": 3978,
+            "column_max": 458,
+            "row_max": 3998,
+            "width": 132,
+            "height": 20
+        },
+        {
+            "id": 170,
+            "content": "دلیا , کاست دربگرى درخواست شغلی خود از دست ٦ء[",
+            "column_min": 591,
+            "row_min": 3978,
+            "column_max": 880,
+            "row_max": 3995,
+            "width": 289,
+            "height": 17
+        },
+        {
+            "id": 171,
+            "content": "قصد کار درآن را داربل اطلاعات ] ٠ [",
+            "column_min": 1129,
+            "row_min": 3978,
+            "column_max": 1302,
+            "row_max": 3995,
+            "width": 173,
+            "height": 17
+        },
+        {
+            "id": 172,
+            "content": "نوضيحات بیشتر",
+            "column_min": 362,
+            "row_min": 4018,
+            "column_max": 458,
+            "row_max": 4035,
+            "width": 96,
+            "height": 17
+        },
+        {
+            "id": 173,
+            "content": "نوضيحات بیشتر",
+            "column_min": 784,
+            "row_min": 4018,
+            "column_max": 880,
+            "row_max": 4035,
+            "width": 96,
+            "height": 17
+        },
+        {
+            "id": 174,
+            "content": "نوضيحات بیشتر",
+            "column_min": 1205,
+            "row_min": 4018,
+            "column_max": 1302,
+            "row_max": 4035,
+            "width": 97,
+            "height": 17
+        },
+        {
+            "id": 175,
+            "content": "مشاهده مطالب بیشتر",
+            "column_min": 651,
+            "row_min": 4089,
+            "column_max": 787,
+            "row_max": 4113,
+            "width": 136,
+            "height": 24
+        },
+        {
+            "id": 176,
+            "content": "نماد الكترونيكى",
+            "column_min": 154,
+            "row_min": 4253,
+            "column_max": 303,
+            "row_max": 4283,
+            "width": 149,
+            "height": 30
+        },
+        {
+            "id": 177,
+            "content": "دسترسی سریع",
+            "column_min": 474,
+            "row_min": 4255,
+            "column_max": 609,
+            "row_max": 4286,
+            "width": 135,
+            "height": 31
+        },
+        {
+            "id": 178,
+            "content": "وسسات ( درخواست همکاری ) ویژه",
+            "column_min": 401,
+            "row_min": 4302,
+            "column_max": 607,
+            "row_max": 4323,
+            "width": 206,
+            "height": 21
+        },
+        {
+            "id": 179,
+            "content": "دفتر ونك : خيابان وليعصر بالاتراز ميدان ونكء يلاك ٠٢٤٧٥ واحد ٨",
+            "column_min": 653,
+            "row_min": 4305,
+            "column_max": 1018,
+            "row_max": 4322,
+            "width": 365,
+            "height": 17
+        },
+        {
+            "id": 180,
+            "content": "خذ نمانندگ ,",
+            "column_min": 529,
+            "row_min": 4338,
+            "column_max": 604,
+            "row_max": 4354,
+            "width": 75,
+            "height": 16
+        },
+        {
+            "id": 181,
+            "content": "infofatikariran org : ايصل",
+            "column_min": 860,
+            "row_min": 4352,
+            "column_max": 1022,
+            "row_max": 4369,
+            "width": 162,
+            "height": 17
+        },
+        {
+            "id": 182,
+            "content": "شرایط عمومی ثبت نام",
+            "column_min": 478,
+            "row_min": 4371,
+            "column_max": 607,
+            "row_max": 4391,
+            "width": 129,
+            "height": 20
+        },
+        {
+            "id": 183,
+            "content": "تلفن تماس ٠: ٥١F٨٦؟٥٢١٨٨",
+            "column_min": 867,
+            "row_min": 4400,
+            "column_max": 1018,
+            "row_max": 4416,
+            "width": 151,
+            "height": 16
+        },
+        {
+            "id": 184,
+            "content": "سوالات متداول",
+            "column_min": 518,
+            "row_min": 4407,
+            "column_max": 607,
+            "row_max": 4424,
+            "width": 89,
+            "height": 17
+        },
+        {
+            "id": 185,
+            "content": "قررات",
+            "column_min": 511,
+            "row_min": 4443,
+            "column_max": 553,
+            "row_max": 4456,
+            "width": 42,
+            "height": 13
+        },
+        {
+            "id": 186,
+            "content": "ثبت نام در سامانة",
+            "column_min": 504,
+            "row_min": 4472,
+            "column_max": 607,
+            "row_max": 4493,
+            "width": 103,
+            "height": 21
+        },
+        {
+            "id": 187,
+            "content": "باشد",
+            "column_min": 467,
+            "row_min": 4600,
+            "column_max": 498,
+            "row_max": 4616,
+            "width": 31,
+            "height": 16
+        },
+        {
+            "id": 188,
+            "content": "مطالب باذكر مذبع بلامانع",
+            "column_min": 522,
+            "row_min": 4600,
+            "column_max": 666,
+            "row_max": 4620,
+            "width": 144,
+            "height": 20
+        },
+        {
+            "id": 189,
+            "content": "معنوی سايت محفوط | کلیه حقوق مادی",
+            "column_min": 736,
+            "row_min": 4600,
+            "column_max": 975,
+            "row_max": 4616,
+            "width": 239,
+            "height": 16
+        },
+        {
+            "id": 190,
+            "content": "مزایای '",
+            "column_min": 813,
+            "row_min": 31,
+            "column_max": 856,
+            "row_max": 56,
+            "width": 43,
+            "height": 25
+        },
+        {
+            "id": 191,
+            "content": "دیدکان .",
+            "column_min": 753,
+            "row_min": 1446,
+            "column_max": 790,
+            "row_max": 1465,
+            "width": 37,
+            "height": 19
+        },
+        {
+            "id": 192,
+            "content": "شعلی ",
+            "column_min": 359,
+            "row_min": 2019,
+            "column_max": 402,
+            "row_max": 2045,
+            "width": 43,
+            "height": 26
+        },
+        {
+            "id": 193,
+            "content": "ت کارگران",
+            "column_min": 159,
+            "row_min": 3953,
+            "column_max": 212,
+            "row_max": 3977,
+            "width": 53,
+            "height": 24
+        },
+        {
+            "id": 194,
+            "content": "آدرس",
+            "column_min": 960,
+            "row_min": 4251,
+            "column_max": 1030,
+            "row_max": 4289,
+            "width": 70,
+            "height": 38
+        },
+        {
+            "id": 195,
+            "content": "قوانین ;",
+            "column_min": 560,
+            "row_min": 4439,
+            "column_max": 609,
+            "row_max": 4460,
+            "width": 49,
+            "height": 21
+        }
+    ]
+}

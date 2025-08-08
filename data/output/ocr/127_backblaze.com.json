@@ -1,0 +1,1529 @@
+{
+    "img_shape": [
+        5781,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Backblaze",
+            "column_min": 400,
+            "row_min": 30,
+            "column_max": 506,
+            "row_max": 50,
+            "width": 106,
+            "height": 20
+        },
+        {
+            "id": 1,
+            "content": "torage",
+            "column_min": 662,
+            "row_min": 35,
+            "column_max": 710,
+            "row_max": 50,
+            "width": 48,
+            "height": 15
+        },
+        {
+            "id": 2,
+            "content": "ckup",
+            "column_min": 830,
+            "row_min": 35,
+            "column_max": 872,
+            "row_max": 50,
+            "width": 42,
+            "height": 15
+        },
+        {
+            "id": 3,
+            "content": "Backup",
+            "column_min": 970,
+            "row_min": 35,
+            "column_max": 1035,
+            "row_max": 50,
+            "width": 65,
+            "height": 15
+        },
+        {
+            "id": 4,
+            "content": "Overview",
+            "column_min": 373,
+            "row_min": 102,
+            "column_max": 452,
+            "row_max": 118,
+            "width": 79,
+            "height": 16
+        },
+        {
+            "id": 5,
+            "content": "Pricing",
+            "column_min": 477,
+            "row_min": 102,
+            "column_max": 538,
+            "row_max": 122,
+            "width": 61,
+            "height": 20
+        },
+        {
+            "id": 6,
+            "content": "Docs",
+            "column_min": 563,
+            "row_min": 102,
+            "column_max": 606,
+            "row_max": 118,
+            "width": 43,
+            "height": 16
+        },
+        {
+            "id": 7,
+            "content": "Integrations",
+            "column_min": 635,
+            "row_min": 102,
+            "column_max": 732,
+            "row_max": 122,
+            "width": 97,
+            "height": 20
+        },
+        {
+            "id": 8,
+            "content": "Customer Stories",
+            "column_min": 762,
+            "row_min": 102,
+            "column_max": 904,
+            "row_max": 118,
+            "width": 142,
+            "height": 16
+        },
+        {
+            "id": 9,
+            "content": "Solutions",
+            "column_min": 929,
+            "row_min": 102,
+            "column_max": 1003,
+            "row_max": 118,
+            "width": 74,
+            "height": 16
+        },
+        {
+            "id": 10,
+            "content": "Contact Sales",
+            "column_min": 1295,
+            "row_min": 102,
+            "column_max": 1392,
+            "row_max": 118,
+            "width": 97,
+            "height": 16
+        },
+        {
+            "id": 11,
+            "content": "Sign Up",
+            "column_min": 1453,
+            "row_min": 102,
+            "column_max": 1518,
+            "row_max": 122,
+            "width": 65,
+            "height": 20
+        },
+        {
+            "id": 12,
+            "content": "Migrate or",
+            "column_min": 676,
+            "row_min": 161,
+            "column_max": 746,
+            "row_max": 177,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 13,
+            "content": "move to Eackblaze B2 with free egress and transfer",
+            "column_min": 780,
+            "row_min": 161,
+            "column_max": 1103,
+            "row_max": 177,
+            "width": 323,
+            "height": 16
+        },
+        {
+            "id": 14,
+            "content": "' Learn More",
+            "column_min": 1132,
+            "row_min": 161,
+            "column_max": 1215,
+            "row_max": 177,
+            "width": 83,
+            "height": 16
+        },
+        {
+            "id": 15,
+            "content": "Simple Scalable Cloud Storage Services",
+            "column_min": 364,
+            "row_min": 314,
+            "column_max": 972,
+            "row_max": 466,
+            "width": 608,
+            "height": 152
+        },
+        {
+            "id": 16,
+            "content": "Grow on object storage made for  building applications safeguarding data and doing more Iith ease",
+            "column_min": 372,
+            "row_min": 467,
+            "column_max": 864,
+            "row_max": 552,
+            "width": 492,
+            "height": 85
+        },
+        {
+            "id": 17,
+            "content": "The Right Cloud Storage Solution for Your Needs",
+            "column_min": 632,
+            "row_min": 809,
+            "column_max": 1288,
+            "row_max": 924,
+            "width": 656,
+            "height": 115
+        },
+        {
+            "id": 18,
+            "content": "Do you have",
+            "column_min": 1679,
+            "row_min": 920,
+            "column_max": 1771,
+            "row_max": 940,
+            "width": 92,
+            "height": 20
+        },
+        {
+            "id": 19,
+            "content": "questions?",
+            "column_min": 1801,
+            "row_min": 924,
+            "column_max": 1879,
+            "row_max": 940,
+            "width": 78,
+            "height": 16
+        },
+        {
+            "id": 20,
+            "content": "/haDDV to helD",
+            "column_min": 1701,
+            "row_min": 947,
+            "column_max": 1807,
+            "row_max": 962,
+            "width": 106,
+            "height": 15
+        },
+        {
+            "id": 21,
+            "content": "UL٢ Sucial miedia advertising anid anialytics partriers.",
+            "column_min": 26,
+            "row_min": 1037,
+            "column_max": 339,
+            "row_max": 1057,
+            "width": 313,
+            "height": 20
+        },
+        {
+            "id": 22,
+            "content": "Eookie Polich",
+            "column_min": 396,
+            "row_min": 1037,
+            "column_max": 484,
+            "row_max": 1053,
+            "width": 88,
+            "height": 16
+        },
+        {
+            "id": 23,
+            "content": "|nformatio n",
+            "column_min": 1439,
+            "row_min": 1033,
+            "column_max": 1523,
+            "row_max": 1048,
+            "width": 84,
+            "height": 15
+        },
+        {
+            "id": 24,
+            "content": "Accept C",
+            "column_min": 1543,
+            "row_min": 1033,
+            "column_max": 1613,
+            "row_max": 1048,
+            "width": 70,
+            "height": 15
+        },
+        {
+            "id": 25,
+            "content": "laaS",
+            "column_min": 562,
+            "row_min": 1090,
+            "column_max": 616,
+            "row_max": 1117,
+            "width": 54,
+            "height": 27
+        },
+        {
+            "id": 26,
+            "content": "Backup",
+            "column_min": 914,
+            "row_min": 1090,
+            "column_max": 1009,
+            "row_max": 1117,
+            "width": 95,
+            "height": 27
+        },
+        {
+            "id": 27,
+            "content": "Active Media Archive",
+            "column_min": 1212,
+            "row_min": 1090,
+            "column_max": 1451,
+            "row_max": 1117,
+            "width": 239,
+            "height": 27
+        },
+        {
+            "id": 28,
+            "content": "Build apolications",
+            "column_min": 486,
+            "row_min": 1132,
+            "column_max": 624,
+            "row_max": 1152,
+            "width": 138,
+            "height": 20
+        },
+        {
+            "id": 29,
+            "content": "Safeguard vOUr organization",
+            "column_min": 857,
+            "row_min": 1132,
+            "column_max": 1062,
+            "row_max": 1152,
+            "width": 205,
+            "height": 20
+        },
+        {
+            "id": 30,
+            "content": "Aovance",
+            "column_min": 1227,
+            "row_min": 1132,
+            "column_max": 1297,
+            "row_max": 1152,
+            "width": 70,
+            "height": 20
+        },
+        {
+            "id": 31,
+            "content": "| snare content",
+            "column_min": 1326,
+            "row_min": 1137,
+            "column_max": 1437,
+            "row_max": 1152,
+            "width": 111,
+            "height": 15
+        },
+        {
+            "id": 32,
+            "content": "services with",
+            "column_min": 482,
+            "row_min": 1155,
+            "column_max": 579,
+            "row_max": 1170,
+            "width": 97,
+            "height": 15
+        },
+        {
+            "id": 33,
+            "content": "Compatible",
+            "column_min": 604,
+            "row_min": 1155,
+            "column_max": 692,
+            "row_max": 1170,
+            "width": 88,
+            "height": 15
+        },
+        {
+            "id": 34,
+            "content": "susterns with reliable data",
+            "column_min": 861,
+            "row_min": 1155,
+            "column_max": 1057,
+            "row_max": 1170,
+            "width": 196,
+            "height": 15
+        },
+        {
+            "id": 35,
+            "content": "within your existing WOrktlows",
+            "column_min": 1218,
+            "row_min": 1155,
+            "column_max": 1441,
+            "row_max": 1175,
+            "width": 223,
+            "height": 20
+        },
+        {
+            "id": 36,
+            "content": "APIs SDKS  and CLI with",
+            "column_min": 495,
+            "row_min": 1173,
+            "column_max": 678,
+            "row_max": 1193,
+            "width": 183,
+            "height": 20
+        },
+        {
+            "id": 37,
+            "content": "backup for Veeam Servers NAS",
+            "column_min": 837,
+            "row_min": 1171,
+            "column_max": 1081,
+            "row_max": 1197,
+            "width": 244,
+            "height": 26
+        },
+        {
+            "id": 38,
+            "content": "preferred meoia",
+            "column_min": 1286,
+            "row_min": 1177,
+            "column_max": 1410,
+            "row_max": 1193,
+            "width": 124,
+            "height": 16
+        },
+        {
+            "id": 39,
+            "content": "connected Comoute and CDN",
+            "column_min": 473,
+            "row_min": 1195,
+            "column_max": 701,
+            "row_max": 1211,
+            "width": 228,
+            "height": 16
+        },
+        {
+            "id": 40,
+            "content": "| Workstations",
+            "column_min": 920,
+            "row_min": 1195,
+            "column_max": 1026,
+            "row_max": 1211,
+            "width": 106,
+            "height": 16
+        },
+        {
+            "id": 41,
+            "content": "management tools",
+            "column_min": 1259,
+            "row_min": 1195,
+            "column_max": 1401,
+            "row_max": 1211,
+            "width": 142,
+            "height": 16
+        },
+        {
+            "id": 42,
+            "content": "Learn",
+            "column_min": 540,
+            "row_min": 1245,
+            "column_max": 588,
+            "row_max": 1261,
+            "width": 48,
+            "height": 16
+        },
+        {
+            "id": 43,
+            "content": "Learn",
+            "column_min": 911,
+            "row_min": 1245,
+            "column_max": 962,
+            "row_max": 1261,
+            "width": 51,
+            "height": 16
+        },
+        {
+            "id": 44,
+            "content": "Learn More",
+            "column_min": 1286,
+            "row_min": 1245,
+            "column_max": 1373,
+            "row_max": 1261,
+            "width": 87,
+            "height": 16
+        },
+        {
+            "id": 45,
+            "content": "All at a fraction th",
+            "column_min": 730,
+            "row_min": 1335,
+            "column_max": 850,
+            "row_max": 1355,
+            "width": 120,
+            "height": 20
+        },
+        {
+            "id": 46,
+            "content": "Cf Amazon S3",
+            "column_min": 893,
+            "row_min": 1335,
+            "column_max": 990,
+            "row_max": 1355,
+            "width": 97,
+            "height": 20
+        },
+        {
+            "id": 47,
+            "content": "SO VU can store",
+            "column_min": 1073,
+            "row_min": 1340,
+            "column_max": 1188,
+            "row_max": 1355,
+            "width": 115,
+            "height": 15
+        },
+        {
+            "id": 48,
+            "content": "download and distribute everything thatmatters",
+            "column_min": 789,
+            "row_min": 1358,
+            "column_max": 1130,
+            "row_max": 1378,
+            "width": 341,
+            "height": 20
+        },
+        {
+            "id": 49,
+            "content": "Trusted",
+            "column_min": 906,
+            "row_min": 1561,
+            "column_max": 985,
+            "row_max": 1581,
+            "width": 79,
+            "height": 20
+        },
+        {
+            "id": 50,
+            "content": "By",
+            "column_min": 987,
+            "row_min": 1560,
+            "column_max": 1022,
+            "row_max": 1591,
+            "width": 35,
+            "height": 31
+        },
+        {
+            "id": 51,
+            "content": "NODECRAFT",
+            "column_min": 552,
+            "row_min": 1645,
+            "column_max": 712,
+            "row_max": 1683,
+            "width": 160,
+            "height": 38
+        },
+        {
+            "id": 52,
+            "content": "CANAL+ ٥١پ؟٥٣؟",
+            "column_min": 750,
+            "row_min": 1629,
+            "column_max": 1079,
+            "row_max": 1689,
+            "width": 329,
+            "height": 60
+        },
+        {
+            "id": 53,
+            "content": "٦LA٥ST؟٤؟ kanopy",
+            "column_min": 1129,
+            "row_min": 1639,
+            "column_max": 1413,
+            "row_max": 1688,
+            "width": 284,
+            "height": 49
+        },
+        {
+            "id": 54,
+            "content": "{98T٤N٤",
+            "column_min": 565,
+            "row_min": 1730,
+            "column_max": 676,
+            "row_max": 1783,
+            "width": 111,
+            "height": 53
+        },
+        {
+            "id": 55,
+            "content": "telltale",
+            "column_min": 710,
+            "row_min": 1740,
+            "column_max": 843,
+            "row_max": 1777,
+            "width": 133,
+            "height": 37
+        },
+        {
+            "id": 56,
+            "content": "A٧7٨؟ ٧٨٨١٦",
+            "column_min": 884,
+            "row_min": 1715,
+            "column_max": 980,
+            "row_max": 1790,
+            "width": 96,
+            "height": 75
+        },
+        {
+            "id": 57,
+            "content": "patagonia",
+            "column_min": 1027,
+            "row_min": 1741,
+            "column_max": 1162,
+            "row_max": 1772,
+            "width": 135,
+            "height": 31
+        },
+        {
+            "id": 58,
+            "content": "streamlabs",
+            "column_min": 1249,
+            "row_min": 1741,
+            "column_max": 1384,
+            "row_max": 1767,
+            "width": 135,
+            "height": 26
+        },
+        {
+            "id": 59,
+            "content": "Get Started -1OGB Free",
+            "column_min": 879,
+            "row_min": 1837,
+            "column_max": 1066,
+            "row_max": 1852,
+            "width": 187,
+            "height": 15
+        },
+        {
+            "id": 60,
+            "content": "Why Innovative Companies Build on the Backblaze B2 Platform",
+            "column_min": 569,
+            "row_min": 2023,
+            "column_max": 1350,
+            "row_max": 2131,
+            "width": 781,
+            "height": 108
+        },
+        {
+            "id": 61,
+            "content": "P٨-؟١٧-P١a",
+            "column_min": 924,
+            "row_min": 2302,
+            "column_max": 1008,
+            "row_max": 2317,
+            "width": 84,
+            "height": 15
+        },
+        {
+            "id": 62,
+            "content": "Reacilv Accessible",
+            "column_min": 1200,
+            "row_min": 2297,
+            "column_max": 1337,
+            "row_max": 2317,
+            "width": 137,
+            "height": 20
+        },
+        {
+            "id": 63,
+            "content": "starteo",
+            "column_min": 956,
+            "row_min": 2329,
+            "column_max": 1012,
+            "row_max": 2345,
+            "width": 56,
+            "height": 16
+        },
+        {
+            "id": 64,
+            "content": "connect",
+            "column_min": 1046,
+            "row_min": 2329,
+            "column_max": 1112,
+            "row_max": 2345,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 65,
+            "content": "Make",
+            "column_min": 1195,
+            "row_min": 2329,
+            "column_max": 1238,
+            "row_max": 2345,
+            "width": 43,
+            "height": 16
+        },
+        {
+            "id": 66,
+            "content": "OI VOUr Oata",
+            "column_min": 1268,
+            "row_min": 2329,
+            "column_max": 1360,
+            "row_max": 2345,
+            "width": 92,
+            "height": 16
+        },
+        {
+            "id": 67,
+            "content": "go-to sortare , naroware",
+            "column_min": 924,
+            "row_min": 2352,
+            "column_max": 1121,
+            "row_max": 2367,
+            "width": 197,
+            "height": 15
+        },
+        {
+            "id": 68,
+            "content": "٢مررمر م٦ا.",
+            "column_min": 1196,
+            "row_min": 2353,
+            "column_max": 1269,
+            "row_max": 2362,
+            "width": 73,
+            "height": 9
+        },
+        {
+            "id": 69,
+            "content": "fast with a",
+            "column_min": 1272,
+            "row_min": 2347,
+            "column_max": 1360,
+            "row_max": 2367,
+            "width": 88,
+            "height": 20
+        },
+        {
+            "id": 70,
+            "content": "٧٥ &",
+            "column_min": 1051,
+            "row_min": 2370,
+            "column_max": 1089,
+            "row_max": 2385,
+            "width": 38,
+            "height": 15
+        },
+        {
+            "id": 71,
+            "content": "99 9% uotimne SLA",
+            "column_min": 1195,
+            "row_min": 2365,
+            "column_max": 1333,
+            "row_max": 2385,
+            "width": 138,
+            "height": 20
+        },
+        {
+            "id": 72,
+            "content": "٨٥٥٥٥٥ ؟ ٩ ٥٥٧٨،",
+            "column_min": 924,
+            "row_min": 2388,
+            "column_max": 1053,
+            "row_max": 2403,
+            "width": 129,
+            "height": 15
+        },
+        {
+            "id": 73,
+            "content": "cold delays Or speed",
+            "column_min": 1195,
+            "row_min": 2388,
+            "column_max": 1355,
+            "row_max": 2408,
+            "width": 160,
+            "height": 20
+        },
+        {
+            "id": 74,
+            "content": "Dremiu",
+            "column_min": 1195,
+            "row_min": 2410,
+            "column_max": 1252,
+            "row_max": 2426,
+            "width": 57,
+            "height": 16
+        },
+        {
+            "id": 75,
+            "content": "$are Secure",
+            "column_min": 924,
+            "row_min": 2591,
+            "column_max": 1030,
+            "row_max": 2606,
+            "width": 106,
+            "height": 15
+        },
+        {
+            "id": 76,
+            "content": "Cost Etective",
+            "column_min": 1195,
+            "row_min": 2591,
+            "column_max": 1306,
+            "row_max": 2606,
+            "width": 111,
+            "height": 15
+        },
+        {
+            "id": 77,
+            "content": "Rest eaSV Kn٥WI٨g VOUI",
+            "column_min": 924,
+            "row_min": 2623,
+            "column_max": 1098,
+            "row_max": 2638,
+            "width": 174,
+            "height": 15
+        },
+        {
+            "id": 78,
+            "content": "Stretch vOUr budget with",
+            "column_min": 1195,
+            "row_min": 2618,
+            "column_max": 1383,
+            "row_max": 2638,
+            "width": 188,
+            "height": 20
+        },
+        {
+            "id": 79,
+            "content": "storage is Jurable",
+            "column_min": 924,
+            "row_min": 2641,
+            "column_max": 1062,
+            "row_max": 2656,
+            "width": 138,
+            "height": 15
+        },
+        {
+            "id": 80,
+            "content": "affordable predictal",
+            "column_min": 1195,
+            "row_min": 2641,
+            "column_max": 1355,
+            "row_max": 2661,
+            "width": 160,
+            "height": 20
+        },
+        {
+            "id": 81,
+            "content": "design ano VOUI data is",
+            "column_min": 924,
+            "row_min": 2659,
+            "column_max": 1098,
+            "row_max": 2679,
+            "width": 174,
+            "height": 20
+        },
+        {
+            "id": 82,
+            "content": ",DFIC",
+            "column_min": 1195,
+            "row_min": 2663,
+            "column_max": 1229,
+            "row_max": 2679,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 83,
+            "content": "Of hidden fees",
+            "column_min": 1286,
+            "row_min": 2659,
+            "column_max": 1396,
+            "row_max": 2679,
+            "width": 110,
+            "height": 20
+        },
+        {
+            "id": 84,
+            "content": "ected to VOUI",
+            "column_min": 956,
+            "row_min": 2681,
+            "column_max": 1057,
+            "row_max": 2697,
+            "width": 101,
+            "height": 16
+        },
+        {
+            "id": 85,
+            "content": "delete Denalties",
+            "column_min": 1227,
+            "row_min": 2681,
+            "column_max": 1351,
+            "row_max": 2697,
+            "width": 124,
+            "height": 16
+        },
+        {
+            "id": 86,
+            "content": "؟ ٢٨ ٦٨٩ ؟٩٦،",
+            "column_min": 925,
+            "row_min": 2705,
+            "column_max": 1007,
+            "row_max": 2714,
+            "width": 82,
+            "height": 9
+        },
+        {
+            "id": 87,
+            "content": "Get Started10GB Fre٤",
+            "column_min": 879,
+            "row_min": 2835,
+            "column_max": 1066,
+            "row_max": 2850,
+            "width": 187,
+            "height": 15
+        },
+        {
+            "id": 88,
+            "content": "Storage That Wont Break Your Budget",
+            "column_min": 582,
+            "row_min": 3063,
+            "column_max": 1339,
+            "row_max": 3135,
+            "width": 757,
+            "height": 72
+        },
+        {
+            "id": 89,
+            "content": "Backblaze B2 costs a simole S5 TB month",
+            "column_min": 726,
+            "row_min": 3155,
+            "column_max": 1089,
+            "row_max": 3176,
+            "width": 363,
+            "height": 21
+        },
+        {
+            "id": 90,
+            "content": "ifs, ands,",
+            "column_min": 1118,
+            "row_min": 3154,
+            "column_max": 1194,
+            "row_max": 3181,
+            "width": 76,
+            "height": 27
+        },
+        {
+            "id": 91,
+            "content": "' outs. Ano certainlvno hioden fees",
+            "column_min": 820,
+            "row_min": 3183,
+            "column_max": 1116,
+            "row_max": 3203,
+            "width": 296,
+            "height": 20
+        },
+        {
+            "id": 92,
+            "content": "amaxo |S3",
+            "column_min": 787,
+            "row_min": 3289,
+            "column_max": 910,
+            "row_max": 3327,
+            "width": 123,
+            "height": 38
+        },
+        {
+            "id": 93,
+            "content": "Backblaze B2",
+            "column_min": 982,
+            "row_min": 3290,
+            "column_max": 1153,
+            "row_max": 3321,
+            "width": 171,
+            "height": 31
+        },
+        {
+            "id": 94,
+            "content": "Storage (SIGBIMonth ",
+            "column_min": 550,
+            "row_min": 3372,
+            "column_max": 750,
+            "row_max": 3392,
+            "width": 200,
+            "height": 20
+        },
+        {
+            "id": 95,
+            "content": "SOO2I GB  Month",
+            "column_min": 798,
+            "row_min": 3372,
+            "column_max": 949,
+            "row_max": 3392,
+            "width": 151,
+            "height": 20
+        },
+        {
+            "id": 96,
+            "content": "SOOO5 GB Month",
+            "column_min": 997,
+            "row_min": 3372,
+            "column_max": 1152,
+            "row_max": 3392,
+            "width": 155,
+            "height": 20
+        },
+        {
+            "id": 97,
+            "content": "76% lower cost",
+            "column_min": 1213,
+            "row_min": 3372,
+            "column_max": 1355,
+            "row_max": 3392,
+            "width": 142,
+            "height": 20
+        },
+        {
+            "id": 98,
+            "content": "Download (S/GB)",
+            "column_min": 550,
+            "row_min": 3454,
+            "column_max": 705,
+            "row_max": 3474,
+            "width": 155,
+            "height": 20
+        },
+        {
+            "id": 99,
+            "content": "SOO5 GB Month",
+            "column_min": 802,
+            "row_min": 3454,
+            "column_max": 944,
+            "row_max": 3474,
+            "width": 142,
+            "height": 20
+        },
+        {
+            "id": 100,
+            "content": "SOOI GB Month",
+            "column_min": 1001,
+            "row_min": 3454,
+            "column_max": 1139,
+            "row_max": 3474,
+            "width": 138,
+            "height": 20
+        },
+        {
+            "id": 101,
+            "content": "8O%+ lower cost",
+            "column_min": 1209,
+            "row_min": 3454,
+            "column_max": 1360,
+            "row_max": 3474,
+            "width": 151,
+            "height": 20
+        },
+        {
+            "id": 102,
+            "content": "Get Started -lUGB Free",
+            "column_min": 879,
+            "row_min": 3585,
+            "column_max": 1066,
+            "row_max": 3600,
+            "width": 187,
+            "height": 15
+        },
+        {
+            "id": 103,
+            "content": "Hunoreds Of Pre -built Integrations anid Alliance Partners",
+            "column_min": 721,
+            "row_min": 3725,
+            "column_max": 1193,
+            "row_max": 3745,
+            "width": 472,
+            "height": 20
+        },
+        {
+            "id": 104,
+            "content": "MSP360",
+            "column_min": 598,
+            "row_min": 3814,
+            "column_max": 674,
+            "row_max": 3840,
+            "width": 76,
+            "height": 26
+        },
+        {
+            "id": 105,
+            "content": "م٥٨٨",
+            "column_min": 729,
+            "row_min": 3814,
+            "column_max": 833,
+            "row_max": 3845,
+            "width": 104,
+            "height": 31
+        },
+        {
+            "id": 106,
+            "content": "RCLONE",
+            "column_min": 923,
+            "row_min": 3818,
+            "column_max": 1027,
+            "row_max": 3849,
+            "width": 104,
+            "height": 31
+        },
+        {
+            "id": 107,
+            "content": "Synology",
+            "column_min": 1071,
+            "row_min": 3813,
+            "column_max": 1199,
+            "row_max": 3850,
+            "width": 128,
+            "height": 37
+        },
+        {
+            "id": 108,
+            "content": "veeAM",
+            "column_min": 1249,
+            "row_min": 3814,
+            "column_max": 1356,
+            "row_max": 3845,
+            "width": 107,
+            "height": 31
+        },
+        {
+            "id": 109,
+            "content": "CLOUDFLAR",
+            "column_min": 748,
+            "row_min": 3932,
+            "column_max": 845,
+            "row_max": 3948,
+            "width": 97,
+            "height": 16
+        },
+        {
+            "id": 110,
+            "content": "focebook",
+            "column_min": 923,
+            "row_min": 3913,
+            "column_max": 1031,
+            "row_max": 3944,
+            "width": 108,
+            "height": 31
+        },
+        {
+            "id": 111,
+            "content": "fastly",
+            "column_min": 1089,
+            "row_min": 3912,
+            "column_max": 1190,
+            "row_max": 3954,
+            "width": 101,
+            "height": 42
+        },
+        {
+            "id": 112,
+            "content": "iconik",
+            "column_min": 1244,
+            "row_min": 3922,
+            "column_max": 1329,
+            "row_max": 3953,
+            "width": 85,
+            "height": 31
+        },
+        {
+            "id": 113,
+            "content": "Get Started",
+            "column_min": 879,
+            "row_min": 4009,
+            "column_max": 976,
+            "row_max": 4025,
+            "width": 97,
+            "height": 16
+        },
+        {
+            "id": 114,
+            "content": "-1OGB Fre",
+            "column_min": 983,
+            "row_min": 4005,
+            "column_max": 1057,
+            "row_max": 4025,
+            "width": 74,
+            "height": 20
+        },
+        {
+            "id": 115,
+            "content": "Enterprise-grade With Limitless Possibilities",
+            "column_min": 531,
+            "row_min": 4176,
+            "column_max": 1391,
+            "row_max": 4243,
+            "width": 860,
+            "height": 67
+        },
+        {
+            "id": 116,
+            "content": "Durable Reliable",
+            "column_min": 495,
+            "row_min": 4397,
+            "column_max": 633,
+            "row_max": 4418,
+            "width": 138,
+            "height": 21
+        },
+        {
+            "id": 117,
+            "content": "Multi-cloud",
+            "column_min": 798,
+            "row_min": 4402,
+            "column_max": 890,
+            "row_max": 4418,
+            "width": 92,
+            "height": 16
+        },
+        {
+            "id": 118,
+            "content": "GrOw ٥٧٣8b/",
+            "column_min": 495,
+            "row_min": 4429,
+            "column_max": 610,
+            "row_max": 4445,
+            "width": 115,
+            "height": 16
+        },
+        {
+            "id": 119,
+            "content": "by design",
+            "column_min": 620,
+            "row_min": 4424,
+            "column_max": 698,
+            "row_max": 4452,
+            "width": 78,
+            "height": 28
+        },
+        {
+            "id": 120,
+            "content": "Ootimize For cata Inobilitv",
+            "column_min": 798,
+            "row_min": 4429,
+            "column_max": 999,
+            "row_max": 4445,
+            "width": 201,
+            "height": 16
+        },
+        {
+            "id": 121,
+            "content": "Stora?e WIth eulctability",
+            "column_min": 495,
+            "row_min": 4452,
+            "column_max": 696,
+            "row_max": 4467,
+            "width": 201,
+            "height": 15
+        },
+        {
+            "id": 122,
+            "content": "Derformance and cost while",
+            "column_min": 798,
+            "row_min": 4447,
+            "column_max": 1017,
+            "row_max": 4467,
+            "width": 219,
+            "height": 20
+        },
+        {
+            "id": 123,
+            "content": "regardless ٥r data set size Or",
+            "column_min": 495,
+            "row_min": 4470,
+            "column_max": 710,
+            "row_max": 4485,
+            "width": 215,
+            "height": 15
+        },
+        {
+            "id": 124,
+            "content": "avoiding vendor Iock-in Dy",
+            "column_min": 798,
+            "row_min": 4470,
+            "column_max": 999,
+            "row_max": 4490,
+            "width": 201,
+            "height": 20
+        },
+        {
+            "id": 125,
+            "content": "IreUUCICV `٧0|030$ 8n10",
+            "column_min": 495,
+            "row_min": 4492,
+            "column_max": 687,
+            "row_max": 4508,
+            "width": 192,
+            "height": 16
+        },
+        {
+            "id": 126,
+            "content": "lernenting VOUr stack with",
+            "column_min": 839,
+            "row_min": 4488,
+            "column_max": 1026,
+            "row_max": 4508,
+            "width": 187,
+            "height": 20
+        },
+        {
+            "id": 127,
+            "content": "Multi-region",
+            "column_min": 493,
+            "row_min": 4669,
+            "column_max": 594,
+            "row_max": 4697,
+            "width": 101,
+            "height": 28
+        },
+        {
+            "id": 128,
+            "content": "Compliance Compatible",
+            "column_min": 798,
+            "row_min": 4673,
+            "column_max": 981,
+            "row_max": 4693,
+            "width": 183,
+            "height": 20
+        },
+        {
+            "id": 129,
+            "content": "Store",
+            "column_min": 495,
+            "row_min": 4700,
+            "column_max": 538,
+            "row_max": 4720,
+            "width": 43,
+            "height": 20
+        },
+        {
+            "id": 130,
+            "content": "-٧.$.",
+            "column_min": 653,
+            "row_min": 4700,
+            "column_max": 696,
+            "row_max": 4720,
+            "width": 43,
+            "height": 20
+        },
+        {
+            "id": 131,
+            "content": "Check b",
+            "column_min": 798,
+            "row_min": 4700,
+            "column_max": 868,
+            "row_max": 4720,
+            "width": 70,
+            "height": 20
+        },
+        {
+            "id": 132,
+            "content": "`$L45",
+            "column_min": 956,
+            "row_min": 4700,
+            "column_max": 999,
+            "row_max": 4720,
+            "width": 43,
+            "height": 20
+        },
+        {
+            "id": 133,
+            "content": "؟٥٥٥٢٤٣ ٥٩٢٩ ١ ٤١،",
+            "column_min": 495,
+            "row_min": 4723,
+            "column_max": 619,
+            "row_max": 4738,
+            "width": 124,
+            "height": 15
+        },
+        {
+            "id": 134,
+            "content": "00ti0n4/",
+            "column_min": 653,
+            "row_min": 4723,
+            "column_max": 719,
+            "row_max": 4738,
+            "width": 66,
+            "height": 15
+        },
+        {
+            "id": 135,
+            "content": "supports data retention &",
+            "column_min": 798,
+            "row_min": 4723,
+            "column_max": 994,
+            "row_max": 4743,
+            "width": 196,
+            "height": 20
+        },
+        {
+            "id": 136,
+            "content": "replication",
+            "column_min": 540,
+            "row_min": 4745,
+            "column_max": 624,
+            "row_max": 4761,
+            "width": 84,
+            "height": 16
+        },
+        {
+            "id": 137,
+            "content": "deletion bolicies HIPAA",
+            "column_min": 798,
+            "row_min": 4745,
+            "column_max": 976,
+            "row_max": 4761,
+            "width": 178,
+            "height": 16
+        },
+        {
+            "id": 138,
+            "content": "reounoanCV availabilitv zone",
+            "column_min": 495,
+            "row_min": 4763,
+            "column_max": 714,
+            "row_max": 4779,
+            "width": 219,
+            "height": 16
+        },
+        {
+            "id": 139,
+            "content": "DrOBI",
+            "column_min": 798,
+            "row_min": 4768,
+            "column_max": 841,
+            "row_max": 4783,
+            "width": 43,
+            "height": 15
+        },
+        {
+            "id": 140,
+            "content": "`$54٤-18/506 2",
+            "column_min": 906,
+            "row_min": 4763,
+            "column_max": 1026,
+            "row_max": 4779,
+            "width": 120,
+            "height": 16
+        },
+        {
+            "id": 141,
+            "content": "anid location needs",
+            "column_min": 495,
+            "row_min": 4786,
+            "column_max": 637,
+            "row_max": 4801,
+            "width": 142,
+            "height": 15
+        },
+        {
+            "id": 142,
+            "content": "data Centers",
+            "column_min": 798,
+            "row_min": 4786,
+            "column_max": 899,
+            "row_max": 4801,
+            "width": 101,
+            "height": 15
+        },
+        {
+            "id": 143,
+            "content": "Get Started -10GB FI",
+            "column_min": 879,
+            "row_min": 4894,
+            "column_max": 1044,
+            "row_max": 4910,
+            "width": 165,
+            "height": 16
+        },
+        {
+            "id": 144,
+            "content": "Want to run a free proof of concept with more than 1OGB?",
+            "column_min": 494,
+            "row_min": 5257,
+            "column_max": 1425,
+            "row_max": 5417,
+            "width": 931,
+            "height": 160
+        },
+        {
+            "id": 145,
+            "content": "Contact Sales",
+            "column_min": 915,
+            "row_min": 5441,
+            "column_max": 1030,
+            "row_max": 5456,
+            "width": 115,
+            "height": 15
+        },
+        {
+            "id": 146,
+            "content": "Company",
+            "column_min": 477,
+            "row_min": 5667,
+            "column_max": 552,
+            "row_max": 5687,
+            "width": 75,
+            "height": 20
+        },
+        {
+            "id": 147,
+            "content": "Contact",
+            "column_min": 775,
+            "row_min": 5667,
+            "column_max": 845,
+            "row_max": 5687,
+            "width": 70,
+            "height": 20
+        },
+        {
+            "id": 148,
+            "content": "Terms",
+            "column_min": 1046,
+            "row_min": 5671,
+            "column_max": 1093,
+            "row_max": 5687,
+            "width": 47,
+            "height": 16
+        },
+        {
+            "id": 149,
+            "content": "Backblaze C 2022",
+            "column_min": 1335,
+            "row_min": 5667,
+            "column_max": 1473,
+            "row_max": 5687,
+            "width": 138,
+            "height": 20
+        },
+        {
+            "id": 150,
+            "content": "Arq",
+            "column_min": 635,
+            "row_min": 3909,
+            "column_max": 692,
+            "row_max": 3947,
+            "width": 57,
+            "height": 38
+        },
+        {
+            "id": 151,
+            "content": "Privacy",
+            "column_min": 1107,
+            "row_min": 5665,
+            "column_max": 1171,
+            "row_max": 5691,
+            "width": 64,
+            "height": 26
+        }
+    ]
+}

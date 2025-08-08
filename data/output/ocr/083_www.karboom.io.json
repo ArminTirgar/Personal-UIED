@@ -1,0 +1,919 @@
+{
+    "img_shape": [
+        1910,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "درخواست",
+            "column_min": 257,
+            "row_min": 9,
+            "column_max": 319,
+            "row_max": 29,
+            "width": 62,
+            "height": 20
+        },
+        {
+            "id": 1,
+            "content": "زودتره مسديريت جسذب واستخدام را انجام دهيسد",
+            "column_min": 587,
+            "row_min": 0,
+            "column_max": 1153,
+            "row_max": 39,
+            "width": 566,
+            "height": 39
+        },
+        {
+            "id": 2,
+            "content": "بخش كارفرما",
+            "column_min": 105,
+            "row_min": 65,
+            "column_max": 187,
+            "row_max": 85,
+            "width": 82,
+            "height": 20
+        },
+        {
+            "id": 3,
+            "content": "عضويت وروذ",
+            "column_min": 263,
+            "row_min": 69,
+            "column_max": 351,
+            "row_max": 85,
+            "width": 88,
+            "height": 16
+        },
+        {
+            "id": 4,
+            "content": "ساحت رزومه",
+            "column_min": 393,
+            "row_min": 67,
+            "column_max": 473,
+            "row_max": 85,
+            "width": 80,
+            "height": 18
+        },
+        {
+            "id": 5,
+            "content": "مخمولات",
+            "column_min": 775,
+            "row_min": 69,
+            "column_max": 833,
+            "row_max": 83,
+            "width": 58,
+            "height": 14
+        },
+        {
+            "id": 6,
+            "content": "مجله كاربوم",
+            "column_min": 867,
+            "row_min": 67,
+            "column_max": 935,
+            "row_max": 85,
+            "width": 68,
+            "height": 18
+        },
+        {
+            "id": 7,
+            "content": "معرفى شركتها",
+            "column_min": 971,
+            "row_min": 67,
+            "column_max": 1061,
+            "row_max": 85,
+            "width": 90,
+            "height": 18
+        },
+        {
+            "id": 8,
+            "content": "استخدام آکهی",
+            "column_min": 1096,
+            "row_min": 65,
+            "column_max": 1186,
+            "row_max": 85,
+            "width": 90,
+            "height": 20
+        },
+        {
+            "id": 9,
+            "content": "زندگی شفلی بتتر",
+            "column_min": 1238,
+            "row_min": 68,
+            "column_max": 1297,
+            "row_max": 82,
+            "width": 59,
+            "height": 14
+        },
+        {
+            "id": 10,
+            "content": "کاروم",
+            "column_min": 1297,
+            "row_min": 57,
+            "column_max": 1367,
+            "row_max": 94,
+            "width": 70,
+            "height": 37
+        },
+        {
+            "id": 11,
+            "content": "بهتر براى متخصصان ايرانى شغلی زندگی",
+            "column_min": 512,
+            "row_min": 222,
+            "column_max": 933,
+            "row_max": 264,
+            "width": 421,
+            "height": 42
+        },
+        {
+            "id": 12,
+            "content": "٥٥ مجله كاربوم",
+            "column_min": 620,
+            "row_min": 370,
+            "column_max": 722,
+            "row_max": 396,
+            "width": 102,
+            "height": 26
+        },
+        {
+            "id": 13,
+            "content": "شرکت ها",
+            "column_min": 783,
+            "row_min": 377,
+            "column_max": 837,
+            "row_max": 393,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 14,
+            "content": "آگهی استخدام",
+            "column_min": 924,
+            "row_min": 372,
+            "column_max": 1018,
+            "row_max": 396,
+            "width": 94,
+            "height": 24
+        },
+        {
+            "id": 15,
+            "content": "جستجو",
+            "column_min": 397,
+            "row_min": 441,
+            "column_max": 449,
+            "row_max": 459,
+            "width": 52,
+            "height": 18
+        },
+        {
+            "id": 16,
+            "content": "عنوان",
+            "column_min": 993,
+            "row_min": 441,
+            "column_max": 1031,
+            "row_max": 457,
+            "width": 38,
+            "height": 16
+        },
+        {
+            "id": 17,
+            "content": "نتيجه بهترى بكيريد کاربوم",
+            "column_min": 811,
+            "row_min": 499,
+            "column_max": 972,
+            "row_max": 521,
+            "width": 161,
+            "height": 22
+        },
+        {
+            "id": 18,
+            "content": "با رزومه ساز",
+            "column_min": 973,
+            "row_min": 503,
+            "column_max": 1047,
+            "row_max": 519,
+            "width": 74,
+            "height": 16
+        },
+        {
+            "id": 19,
+            "content": "پربازدیدترین ها در كاربوم",
+            "column_min": 1057,
+            "row_min": 602,
+            "column_max": 1228,
+            "row_max": 632,
+            "width": 171,
+            "height": 30
+        },
+        {
+            "id": 20,
+            "content": "Ibti تست",
+            "column_min": 337,
+            "row_min": 661,
+            "column_max": 395,
+            "row_max": 675,
+            "width": 58,
+            "height": 14
+        },
+        {
+            "id": 21,
+            "content": "استخدام مهندس برق",
+            "column_min": 433,
+            "row_min": 661,
+            "column_max": 545,
+            "row_max": 677,
+            "width": 112,
+            "height": 16
+        },
+        {
+            "id": 22,
+            "content": "استخدام برنامه نويس",
+            "column_min": 581,
+            "row_min": 661,
+            "column_max": 695,
+            "row_max": 677,
+            "width": 114,
+            "height": 16
+        },
+        {
+            "id": 23,
+            "content": "استخدام اصشهان",
+            "column_min": 731,
+            "row_min": 661,
+            "column_max": 821,
+            "row_max": 677,
+            "width": 90,
+            "height": 16
+        },
+        {
+            "id": 24,
+            "content": "استخدام تهران",
+            "column_min": 857,
+            "row_min": 659,
+            "column_max": 937,
+            "row_max": 677,
+            "width": 80,
+            "height": 18
+        },
+        {
+            "id": 25,
+            "content": "استخدام آکهی",
+            "column_min": 972,
+            "row_min": 656,
+            "column_max": 1055,
+            "row_max": 680,
+            "width": 83,
+            "height": 24
+        },
+        {
+            "id": 26,
+            "content": "استخدام مهندس عمران",
+            "column_min": 1089,
+            "row_min": 659,
+            "column_max": 1211,
+            "row_max": 677,
+            "width": 122,
+            "height": 18
+        },
+        {
+            "id": 27,
+            "content": "نمونه رزوعه",
+            "column_min": 313,
+            "row_min": 699,
+            "column_max": 375,
+            "row_max": 715,
+            "width": 62,
+            "height": 16
+        },
+        {
+            "id": 28,
+            "content": "استخدا",
+            "column_min": 445,
+            "row_min": 699,
+            "column_max": 493,
+            "row_max": 713,
+            "width": 48,
+            "height": 14
+        },
+        {
+            "id": 29,
+            "content": "استخدانم برنامه نويس پایئون",
+            "column_min": 529,
+            "row_min": 698,
+            "column_max": 681,
+            "row_max": 715,
+            "width": 152,
+            "height": 17
+        },
+        {
+            "id": 30,
+            "content": "استخدام برنامه نويس اندرويد",
+            "column_min": 716,
+            "row_min": 697,
+            "column_max": 869,
+            "row_max": 716,
+            "width": 153,
+            "height": 19
+        },
+        {
+            "id": 31,
+            "content": "هوس عیجانی",
+            "column_min": 905,
+            "row_min": 699,
+            "column_max": 979,
+            "row_max": 715,
+            "width": 74,
+            "height": 16
+        },
+        {
+            "id": 32,
+            "content": "٧٧٧",
+            "column_min": 982,
+            "row_min": 700,
+            "column_max": 1008,
+            "row_max": 708,
+            "width": 26,
+            "height": 8
+        },
+        {
+            "id": 33,
+            "content": "٦ست",
+            "column_min": 1084,
+            "row_min": 700,
+            "column_max": 1110,
+            "row_max": 708,
+            "width": 26,
+            "height": 8
+        },
+        {
+            "id": 34,
+            "content": "تست عؤس",
+            "column_min": 1149,
+            "row_min": 699,
+            "column_max": 1211,
+            "row_max": 713,
+            "width": 62,
+            "height": 14
+        },
+        {
+            "id": 35,
+            "content": "دوره جاعع رزومه نويسى",
+            "column_min": 1089,
+            "row_min": 737,
+            "column_max": 1211,
+            "row_max": 753,
+            "width": 122,
+            "height": 16
+        },
+        {
+            "id": 36,
+            "content": "٢٨٤=",
+            "column_min": 465,
+            "row_min": 887,
+            "column_max": 523,
+            "row_max": 907,
+            "width": 58,
+            "height": 20
+        },
+        {
+            "id": 37,
+            "content": "ترنج",
+            "column_min": 1035,
+            "row_min": 889,
+            "column_max": 1065,
+            "row_max": 909,
+            "width": 30,
+            "height": 20
+        },
+        {
+            "id": 38,
+            "content": "توصن  ١ ٥ ^",
+            "column_min": 245,
+            "row_min": 895,
+            "column_max": 326,
+            "row_max": 931,
+            "width": 81,
+            "height": 36
+        },
+        {
+            "id": 39,
+            "content": "ntgc",
+            "column_min": 583,
+            "row_min": 889,
+            "column_max": 643,
+            "row_max": 927,
+            "width": 60,
+            "height": 38
+        },
+        {
+            "id": 40,
+            "content": "آثا  حاخت 4!5٥٨/ P٥٥٥٩٦",
+            "column_min": 678,
+            "row_min": 909,
+            "column_max": 754,
+            "row_max": 930,
+            "width": 76,
+            "height": 21
+        },
+        {
+            "id": 41,
+            "content": "LENAVA",
+            "column_min": 369,
+            "row_min": 915,
+            "column_max": 421,
+            "row_max": 935,
+            "width": 52,
+            "height": 20
+        },
+        {
+            "id": 42,
+            "content": "٤٥ ٤١",
+            "column_min": 909,
+            "row_min": 917,
+            "column_max": 959,
+            "row_max": 937,
+            "width": 50,
+            "height": 20
+        },
+        {
+            "id": 43,
+            "content": "٢ رر»١آ را٤غ باروا",
+            "column_min": 580,
+            "row_min": 928,
+            "column_max": 640,
+            "row_max": 936,
+            "width": 60,
+            "height": 8
+        },
+        {
+            "id": 44,
+            "content": "٥ ٥٧٥",
+            "column_min": 680,
+            "row_min": 1084,
+            "column_max": 706,
+            "row_max": 1092,
+            "width": 26,
+            "height": 8
+        },
+        {
+            "id": 45,
+            "content": "نرمافزار مديريت فرايند استحدام",
+            "column_min": 267,
+            "row_min": 1197,
+            "column_max": 457,
+            "row_max": 1216,
+            "width": 190,
+            "height": 19
+        },
+        {
+            "id": 46,
+            "content": "تست شخصیت شنا ا",
+            "column_min": 641,
+            "row_min": 1197,
+            "column_max": 783,
+            "row_max": 1215,
+            "width": 142,
+            "height": 18
+        },
+        {
+            "id": 47,
+            "content": "رزومه ساز",
+            "column_min": 1053,
+            "row_min": 1199,
+            "column_max": 1115,
+            "row_max": 1215,
+            "width": 62,
+            "height": 16
+        },
+        {
+            "id": 48,
+            "content": "مخصوص كارفرمايان",
+            "column_min": 299,
+            "row_min": 1216,
+            "column_max": 422,
+            "row_max": 1242,
+            "width": 123,
+            "height": 26
+        },
+        {
+            "id": 49,
+            "content": "599 ٢٢oo٥+ تست انجام شده",
+            "column_min": 629,
+            "row_min": 1221,
+            "column_max": 795,
+            "row_max": 1239,
+            "width": 166,
+            "height": 18
+        },
+        {
+            "id": 50,
+            "content": "رزومة ساخته |٥99 9 99 شده",
+            "column_min": 973,
+            "row_min": 1220,
+            "column_max": 1151,
+            "row_max": 1239,
+            "width": 178,
+            "height": 19
+        },
+        {
+            "id": 51,
+            "content": "درباره كاربوم",
+            "column_min": 399,
+            "row_min": 1415,
+            "column_max": 475,
+            "row_max": 1433,
+            "width": 76,
+            "height": 18
+        },
+        {
+            "id": 52,
+            "content": "مفید",
+            "column_min": 763,
+            "row_min": 1417,
+            "column_max": 795,
+            "row_max": 1431,
+            "width": 32,
+            "height": 14
+        },
+        {
+            "id": 53,
+            "content": "لینکهای",
+            "column_min": 796,
+            "row_min": 1413,
+            "column_max": 853,
+            "row_max": 1433,
+            "width": 57,
+            "height": 20
+        },
+        {
+            "id": 54,
+            "content": "بخش كارفرما",
+            "column_min": 1037,
+            "row_min": 1413,
+            "column_max": 1119,
+            "row_max": 1433,
+            "width": 82,
+            "height": 20
+        },
+        {
+            "id": 55,
+            "content": "بخش كارجو",
+            "column_min": 1263,
+            "row_min": 1415,
+            "column_max": 1335,
+            "row_max": 1433,
+            "width": 72,
+            "height": 18
+        },
+        {
+            "id": 56,
+            "content": "درباره کاربوم",
+            "column_min": 409,
+            "row_min": 1473,
+            "column_max": 475,
+            "row_max": 1489,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 57,
+            "content": "مجله كاربوم",
+            "column_min": 789,
+            "row_min": 1473,
+            "column_max": 851,
+            "row_max": 1489,
+            "width": 62,
+            "height": 16
+        },
+        {
+            "id": 58,
+            "content": "استخدام جذب",
+            "column_min": 1030,
+            "row_min": 1471,
+            "column_max": 1117,
+            "row_max": 1489,
+            "width": 87,
+            "height": 18
+        },
+        {
+            "id": 59,
+            "content": "آکهی استخدام",
+            "column_min": 1254,
+            "row_min": 1471,
+            "column_max": 1335,
+            "row_max": 1489,
+            "width": 81,
+            "height": 18
+        },
+        {
+            "id": 60,
+            "content": "نمونه رزومه",
+            "column_min": 791,
+            "row_min": 1503,
+            "column_max": 853,
+            "row_max": 1519,
+            "width": 62,
+            "height": 16
+        },
+        {
+            "id": 61,
+            "content": "ارزيابی نیرو",
+            "column_min": 1057,
+            "row_min": 1503,
+            "column_max": 1117,
+            "row_max": 1519,
+            "width": 60,
+            "height": 16
+        },
+        {
+            "id": 62,
+            "content": "معرفى شركتها",
+            "column_min": 1253,
+            "row_min": 1503,
+            "column_max": 1335,
+            "row_max": 1519,
+            "width": 82,
+            "height": 16
+        },
+        {
+            "id": 63,
+            "content": "داستان کاربوم",
+            "column_min": 396,
+            "row_min": 1532,
+            "column_max": 475,
+            "row_max": 1551,
+            "width": 79,
+            "height": 19
+        },
+        {
+            "id": 64,
+            "content": "بکوییم؟ کسی",
+            "column_min": 571,
+            "row_min": 1530,
+            "column_max": 647,
+            "row_max": 1553,
+            "width": 76,
+            "height": 23
+        },
+        {
+            "id": 65,
+            "content": "چیزی رابه هر",
+            "column_min": 645,
+            "row_min": 1535,
+            "column_max": 717,
+            "row_max": 1551,
+            "width": 72,
+            "height": 16
+        },
+        {
+            "id": 66,
+            "content": "الكترونيكى چطور کتابا",
+            "column_min": 735,
+            "row_min": 1532,
+            "column_max": 853,
+            "row_max": 1551,
+            "width": 118,
+            "height": 19
+        },
+        {
+            "id": 67,
+            "content": "توسعه برندکارفرمایی",
+            "column_min": 1012,
+            "row_min": 1531,
+            "column_max": 1117,
+            "row_max": 1551,
+            "width": 105,
+            "height": 20
+        },
+        {
+            "id": 68,
+            "content": "ساخت رزومه",
+            "column_min": 1265,
+            "row_min": 1535,
+            "column_max": 1335,
+            "row_max": 1549,
+            "width": 70,
+            "height": 14
+        },
+        {
+            "id": 69,
+            "content": "سوالات متداول",
+            "column_min": 395,
+            "row_min": 1563,
+            "column_max": 475,
+            "row_max": 1579,
+            "width": 80,
+            "height": 16
+        },
+        {
+            "id": 70,
+            "content": "الكترونيكى مهارتهاى آينده کتاب",
+            "column_min": 677,
+            "row_min": 1562,
+            "column_max": 853,
+            "row_max": 1581,
+            "width": 176,
+            "height": 19
+        },
+        {
+            "id": 71,
+            "content": "(ATS) نرم افزار مديريت استخدام",
+            "column_min": 949,
+            "row_min": 1563,
+            "column_max": 1119,
+            "row_max": 1579,
+            "width": 170,
+            "height": 16
+        },
+        {
+            "id": 72,
+            "content": "تست شخصيت شناسى",
+            "column_min": 1212,
+            "row_min": 1562,
+            "column_max": 1335,
+            "row_max": 1579,
+            "width": 123,
+            "height": 17
+        },
+        {
+            "id": 73,
+            "content": "الكترونيكى هئر انتخاب مسير شغلى کتاب",
+            "column_min": 641,
+            "row_min": 1592,
+            "column_max": 853,
+            "row_max": 1611,
+            "width": 212,
+            "height": 19
+        },
+        {
+            "id": 74,
+            "content": "ورود به بخش كارفرما",
+            "column_min": 1009,
+            "row_min": 1593,
+            "column_max": 1119,
+            "row_max": 1611,
+            "width": 110,
+            "height": 18
+        },
+        {
+            "id": 75,
+            "content": "رویداد",
+            "column_min": 1299,
+            "row_min": 1595,
+            "column_max": 1335,
+            "row_max": 1611,
+            "width": 36,
+            "height": 16
+        },
+        {
+            "id": 76,
+            "content": "كتاب الكترونيكى ٣ كام براى استخدام موفق",
+            "column_min": 629,
+            "row_min": 1623,
+            "column_max": 853,
+            "row_max": 1641,
+            "width": 224,
+            "height": 18
+        },
+        {
+            "id": 77,
+            "content": "مقررات قوانین",
+            "column_min": 767,
+            "row_min": 1655,
+            "column_max": 853,
+            "row_max": 1671,
+            "width": 86,
+            "height": 16
+        },
+        {
+            "id": 78,
+            "content": "٧ ٤ ٨ in",
+            "column_min": 1246,
+            "row_min": 1738,
+            "column_max": 1336,
+            "row_max": 1762,
+            "width": 90,
+            "height": 24
+        },
+        {
+            "id": 79,
+            "content": "رفاه اجتماعى وزارت كار",
+            "column_min": 682,
+            "row_min": 1777,
+            "column_max": 807,
+            "row_max": 1795,
+            "width": 125,
+            "height": 18
+        },
+        {
+            "id": 80,
+            "content": "داراى مجوز كاريابى الكترونيك كاربوم محصولى دانشبنيان ازشركت توسعه سرمايه انسانى آريا سابين",
+            "column_min": 819,
+            "row_min": 1779,
+            "column_max": 1335,
+            "row_max": 1795,
+            "width": 516,
+            "height": 16
+        },
+        {
+            "id": 81,
+            "content": "آ د  م",
+            "column_min": 934,
+            "row_min": 1812,
+            "column_max": 960,
+            "row_max": 1818,
+            "width": 26,
+            "height": 6
+        },
+        {
+            "id": 82,
+            "content": "توسعه سرمايه انسانى آريا سابين محفوظ تمام حقوق براى شركت ٥ ١٣٠١",
+            "column_min": 963,
+            "row_min": 1807,
+            "column_max": 1335,
+            "row_max": 1825,
+            "width": 372,
+            "height": 18
+        },
+        {
+            "id": 83,
+            "content": "ENAMAD.ir",
+            "column_min": 137,
+            "row_min": 1819,
+            "column_max": 207,
+            "row_max": 1835,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 84,
+            "content": "777",
+            "column_min": 143,
+            "row_min": 1839,
+            "column_max": 217,
+            "row_max": 1857,
+            "width": 74,
+            "height": 18
+        },
+        {
+            "id": 85,
+            "content": "شفلی",
+            "column_min": 952,
+            "row_min": 437,
+            "column_max": 993,
+            "row_max": 457,
+            "width": 41,
+            "height": 20
+        },
+        {
+            "id": 86,
+            "content": "کارگ",
+            "column_min": 284,
+            "row_min": 695,
+            "column_max": 314,
+            "row_max": 715,
+            "width": 30,
+            "height": 20
+        },
+        {
+            "id": 87,
+            "content": "دیسک",
+            "column_min": 1046,
+            "row_min": 697,
+            "column_max": 1080,
+            "row_max": 711,
+            "width": 34,
+            "height": 14
+        },
+        {
+            "id": 88,
+            "content": "آنلاين",
+            "column_min": 1010,
+            "row_min": 1195,
+            "column_max": 1054,
+            "row_max": 1216,
+            "width": 44,
+            "height": 21
+        },
+        {
+            "id": 89,
+            "content": "تماس",
+            "column_min": 439,
+            "row_min": 1501,
+            "column_max": 475,
+            "row_max": 1519,
+            "width": 36,
+            "height": 18
+        },
+        {
+            "id": 90,
+            "content": "امرت ,",
+            "column_min": 652,
+            "row_min": 1778,
+            "column_max": 680,
+            "row_max": 1790,
+            "width": 28,
+            "height": 12
+        }
+    ]
+}

@@ -1,0 +1,1399 @@
+{
+    "img_shape": [
+        2947,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "ممسورری اسامی ابران",
+            "column_min": 1269,
+            "row_min": 30,
+            "column_max": 1334,
+            "row_max": 50,
+            "width": 65,
+            "height": 20
+        },
+        {
+            "id": 1,
+            "content": "ورارت امور حارح",
+            "column_min": 1258,
+            "row_min": 54,
+            "column_max": 1347,
+            "row_max": 74,
+            "width": 89,
+            "height": 20
+        },
+        {
+            "id": 2,
+            "content": "فيلم آلبوم",
+            "column_min": 569,
+            "row_min": 103,
+            "column_max": 634,
+            "row_max": 131,
+            "width": 65,
+            "height": 28
+        },
+        {
+            "id": 3,
+            "content": "ارتباط با",
+            "column_min": 689,
+            "row_min": 109,
+            "column_max": 740,
+            "row_max": 125,
+            "width": 51,
+            "height": 16
+        },
+        {
+            "id": 4,
+            "content": "اتاق",
+            "column_min": 809,
+            "row_min": 109,
+            "column_max": 836,
+            "row_max": 127,
+            "width": 27,
+            "height": 18
+        },
+        {
+            "id": 5,
+            "content": "خدمات ,",
+            "column_min": 880,
+            "row_min": 109,
+            "column_max": 926,
+            "row_max": 123,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 6,
+            "content": "نمایندگی ها سفارتخانه ها",
+            "column_min": 972,
+            "row_min": 107,
+            "column_max": 1124,
+            "row_max": 127,
+            "width": 152,
+            "height": 20
+        },
+        {
+            "id": 7,
+            "content": "درباره  وزارت اعور خارجه",
+            "column_min": 1168,
+            "row_min": 109,
+            "column_max": 1301,
+            "row_max": 127,
+            "width": 133,
+            "height": 18
+        },
+        {
+            "id": 8,
+            "content": "با وزير فرهنگ تاجيكستان خارجه دیدار سخنگوی  وزارت امور",
+            "column_min": 743,
+            "row_min": 163,
+            "column_max": 1217,
+            "row_max": 198,
+            "width": 474,
+            "height": 35
+        },
+        {
+            "id": 9,
+            "content": "سخنكوى وزارت امورخارجه كه به همراه وزير عمومی اسماعيل بقائىء معاون وزير درامور دييلماسى",
+            "column_min": 698,
+            "row_min": 229,
+            "column_max": 1216,
+            "row_max": 249,
+            "width": 518,
+            "height": 20
+        },
+        {
+            "id": 10,
+            "content": "دوشنبه سفركرده استء صبح امروز باخانم مطلوبهخان ستاريان وزير فرهنگ",
+            "column_min": 749,
+            "row_min": 254,
+            "column_max": 1140,
+            "row_max": 274,
+            "width": 391,
+            "height": 20
+        },
+        {
+            "id": 11,
+            "content": "امور خارجه",
+            "column_min": 1154,
+            "row_min": 254,
+            "column_max": 1216,
+            "row_max": 272,
+            "width": 62,
+            "height": 18
+        },
+        {
+            "id": 12,
+            "content": "کرد ,",
+            "column_min": 1058,
+            "row_min": 282,
+            "column_max": 1080,
+            "row_max": 295,
+            "width": 22,
+            "height": 13
+        },
+        {
+            "id": 13,
+            "content": "کفتکو تاجيكستان ديدار",
+            "column_min": 1081,
+            "row_min": 279,
+            "column_max": 1216,
+            "row_max": 298,
+            "width": 135,
+            "height": 19
+        },
+        {
+            "id": 14,
+            "content": "ادماما4 ن",
+            "column_min": 745,
+            "row_min": 331,
+            "column_max": 773,
+            "row_max": 340,
+            "width": 28,
+            "height": 9
+        },
+        {
+            "id": 15,
+            "content": "١٤٠F/٥٥/a٨",
+            "column_min": 1129,
+            "row_min": 328,
+            "column_max": 1200,
+            "row_max": 346,
+            "width": 71,
+            "height": 18
+        },
+        {
+            "id": 16,
+            "content": "توسط ج ١٠١ تحریم حقوقی تحت",
+            "column_min": 599,
+            "row_min": 531,
+            "column_max": 783,
+            "row_max": 555,
+            "width": 184,
+            "height": 24
+        },
+        {
+            "id": 17,
+            "content": "حقیقی",
+            "column_min": 795,
+            "row_min": 535,
+            "column_max": 836,
+            "row_max": 553,
+            "width": 41,
+            "height": 18
+        },
+        {
+            "id": 18,
+            "content": "توصیههای مسافرتی",
+            "column_min": 913,
+            "row_min": 537,
+            "column_max": 1030,
+            "row_max": 555,
+            "width": 117,
+            "height": 18
+        },
+        {
+            "id": 19,
+            "content": "نمایندگی ها",
+            "column_min": 1055,
+            "row_min": 535,
+            "column_max": 1122,
+            "row_max": 555,
+            "width": 67,
+            "height": 20
+        },
+        {
+            "id": 20,
+            "content": "خدمات کنسولی",
+            "column_min": 1150,
+            "row_min": 535,
+            "column_max": 1237,
+            "row_max": 555,
+            "width": 87,
+            "height": 20
+        },
+        {
+            "id": 21,
+            "content": "دييلماسى اقتصادى",
+            "column_min": 1263,
+            "row_min": 533,
+            "column_max": 1376,
+            "row_max": 557,
+            "width": 113,
+            "height": 24
+        },
+        {
+            "id": 22,
+            "content": "روسیه",
+            "column_min": 298,
+            "row_min": 668,
+            "column_max": 337,
+            "row_max": 684,
+            "width": 39,
+            "height": 16
+        },
+        {
+            "id": 23,
+            "content": "باقى ماندن اردن دركروه درآمد",
+            "column_min": 517,
+            "row_min": 664,
+            "column_max": 691,
+            "row_max": 684,
+            "width": 174,
+            "height": 20
+        },
+        {
+            "id": 24,
+            "content": "سيرالئون",
+            "column_min": 834,
+            "row_min": 666,
+            "column_max": 887,
+            "row_max": 684,
+            "width": 53,
+            "height": 18
+        },
+        {
+            "id": 25,
+            "content": "اخبار اقتصادی",
+            "column_min": 885,
+            "row_min": 660,
+            "column_max": 970,
+            "row_max": 684,
+            "width": 85,
+            "height": 24
+        },
+        {
+            "id": 26,
+            "content": "اقتصادى امارات عربى اخبار",
+            "column_min": 1075,
+            "row_min": 662,
+            "column_max": 1231,
+            "row_max": 686,
+            "width": 156,
+            "height": 24
+        },
+        {
+            "id": 27,
+            "content": "متوسط روبه يايين",
+            "column_min": 545,
+            "row_min": 687,
+            "column_max": 661,
+            "row_max": 711,
+            "width": 116,
+            "height": 24
+        },
+        {
+            "id": 28,
+            "content": "متحدا",
+            "column_min": 1147,
+            "row_min": 692,
+            "column_max": 1191,
+            "row_max": 705,
+            "width": 44,
+            "height": 13
+        },
+        {
+            "id": 29,
+            "content": "ت اطلاعیه",
+            "column_min": 475,
+            "row_min": 853,
+            "column_max": 542,
+            "row_max": 873,
+            "width": 67,
+            "height": 20
+        },
+        {
+            "id": 30,
+            "content": "بیانیهها مواضع",
+            "column_min": 1191,
+            "row_min": 853,
+            "column_max": 1302,
+            "row_max": 878,
+            "width": 111,
+            "height": 25
+        },
+        {
+            "id": 31,
+            "content": "١٤٠٣٧٥٤٧٠٦",
+            "column_min": 220,
+            "row_min": 906,
+            "column_max": 286,
+            "row_max": 921,
+            "width": 66,
+            "height": 15
+        },
+        {
+            "id": 32,
+            "content": "برگزاری مراسم چهلمین   روز شهادت",
+            "column_min": 332,
+            "row_min": 901,
+            "column_max": 525,
+            "row_max": 922,
+            "width": 193,
+            "height": 21
+        },
+        {
+            "id": 33,
+            "content": "١٤٠٤/٥٥/٠٨",
+            "column_min": 609,
+            "row_min": 906,
+            "column_max": 675,
+            "row_max": 921,
+            "width": 66,
+            "height": 15
+        },
+        {
+            "id": 34,
+            "content": "همتای",
+            "column_min": 698,
+            "row_min": 903,
+            "column_max": 735,
+            "row_max": 919,
+            "width": 37,
+            "height": 16
+        },
+        {
+            "id": 35,
+            "content": "خارجه مور",
+            "column_min": 770,
+            "row_min": 901,
+            "column_max": 836,
+            "row_max": 919,
+            "width": 66,
+            "height": 18
+        },
+        {
+            "id": 36,
+            "content": "9رلر",
+            "column_min": 850,
+            "row_min": 906,
+            "column_max": 873,
+            "row_max": 919,
+            "width": 23,
+            "height": 13
+        },
+        {
+            "id": 37,
+            "content": "١٤٠٤/٥٥/٠٨",
+            "column_min": 998,
+            "row_min": 908,
+            "column_max": 1064,
+            "row_max": 924,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 38,
+            "content": "شبکه",
+            "column_min": 1088,
+            "row_min": 903,
+            "column_max": 1119,
+            "row_max": 919,
+            "width": 31,
+            "height": 16
+        },
+        {
+            "id": 39,
+            "content": "وزارت امور خارجه سخنکوی پيام",
+            "column_min": 1136,
+            "row_min": 900,
+            "column_max": 1304,
+            "row_max": 921,
+            "width": 168,
+            "height": 21
+        },
+        {
+            "id": 40,
+            "content": "حسین  دکتر دبپلماسی ایران وزیر شهيد",
+            "column_min": 306,
+            "row_min": 924,
+            "column_max": 526,
+            "row_max": 945,
+            "width": 220,
+            "height": 21
+        },
+        {
+            "id": 41,
+            "content": "تاجیکستانی",
+            "column_min": 847,
+            "row_min": 924,
+            "column_max": 915,
+            "row_max": 945,
+            "width": 68,
+            "height": 21
+        },
+        {
+            "id": 42,
+            "content": "ناجیکستان",
+            "column_min": 1129,
+            "row_min": 926,
+            "column_max": 1191,
+            "row_max": 944,
+            "width": 62,
+            "height": 18
+        },
+        {
+            "id": 43,
+            "content": "در بدو 9رود",
+            "column_min": 1205,
+            "row_min": 929,
+            "column_max": 1269,
+            "row_max": 944,
+            "width": 64,
+            "height": 15
+        },
+        {
+            "id": 44,
+            "content": "١٥٧١١ ١٤٠٢",
+            "column_min": 229,
+            "row_min": 961,
+            "column_max": 286,
+            "row_max": 977,
+            "width": 57,
+            "height": 16
+        },
+        {
+            "id": 45,
+            "content": "قابل توجه يذيرفته شدكان مرحله اول )٥",
+            "column_min": 307,
+            "row_min": 956,
+            "column_max": 525,
+            "row_max": 974,
+            "width": 218,
+            "height": 18
+        },
+        {
+            "id": 46,
+            "content": "٠٥/٠٨ ٤ ٤٠ ١",
+            "column_min": 609,
+            "row_min": 963,
+            "column_max": 675,
+            "row_max": 977,
+            "width": 66,
+            "height": 14
+        },
+        {
+            "id": 47,
+            "content": "9زر",
+            "column_min": 696,
+            "row_min": 961,
+            "column_max": 721,
+            "row_max": 974,
+            "width": 25,
+            "height": 13
+        },
+        {
+            "id": 48,
+            "content": "دبدار سخنكوى وزارت ا مور _ خارجه",
+            "column_min": 733,
+            "row_min": 954,
+            "column_max": 915,
+            "row_max": 977,
+            "width": 182,
+            "height": 23
+        },
+        {
+            "id": 49,
+            "content": "١٤٠٤7٠٥/٠٧",
+            "column_min": 998,
+            "row_min": 963,
+            "column_max": 1064,
+            "row_max": 979,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 50,
+            "content": "مذاكرات",
+            "column_min": 1088,
+            "row_min": 959,
+            "column_max": 1133,
+            "row_max": 974,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 51,
+            "content": "ایران",
+            "column_min": 1163,
+            "row_min": 959,
+            "column_max": 1193,
+            "row_max": 977,
+            "width": 30,
+            "height": 18
+        },
+        {
+            "id": 52,
+            "content": "دخالت",
+            "column_min": 1200,
+            "row_min": 959,
+            "column_max": 1239,
+            "row_max": 974,
+            "width": 39,
+            "height": 15
+        },
+        {
+            "id": 53,
+            "content": "وزارت امور",
+            "column_min": 307,
+            "row_min": 984,
+            "column_max": 367,
+            "row_max": 1000,
+            "width": 60,
+            "height": 16
+        },
+        {
+            "id": 54,
+            "content": "برابرِ ظرفیت ( آزمون",
+            "column_min": 415,
+            "row_min": 981,
+            "column_max": 525,
+            "row_max": 1001,
+            "width": 110,
+            "height": 20
+        },
+        {
+            "id": 55,
+            "content": "فرهنک تاجيكستان",
+            "column_min": 814,
+            "row_min": 982,
+            "column_max": 915,
+            "row_max": 1000,
+            "width": 101,
+            "height": 18
+        },
+        {
+            "id": 56,
+            "content": "١٤٠٢/٥٨٨١٣",
+            "column_min": 222,
+            "row_min": 1018,
+            "column_max": 286,
+            "row_max": 1034,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 57,
+            "content": "وزارت   امور خارجه",
+            "column_min": 307,
+            "row_min": 1011,
+            "column_max": 403,
+            "row_max": 1034,
+            "width": 96,
+            "height": 23
+        },
+        {
+            "id": 58,
+            "content": "اطلاعیه   روابط",
+            "column_min": 450,
+            "row_min": 1014,
+            "column_max": 525,
+            "row_max": 1032,
+            "width": 75,
+            "height": 18
+        },
+        {
+            "id": 59,
+            "content": "١٤٠٤/٠٥/٠٨",
+            "column_min": 609,
+            "row_min": 1018,
+            "column_max": 675,
+            "row_max": 1034,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 60,
+            "content": "ب ا رئیس جمهور خارج اسق",
+            "column_min": 696,
+            "row_min": 1012,
+            "column_max": 855,
+            "row_max": 1033,
+            "width": 159,
+            "height": 21
+        },
+        {
+            "id": 61,
+            "content": "دیدا",
+            "column_min": 887,
+            "row_min": 1014,
+            "column_max": 915,
+            "row_max": 1030,
+            "width": 28,
+            "height": 16
+        },
+        {
+            "id": 62,
+            "content": "٥٥/٠٧ ١٤٠٤",
+            "column_min": 998,
+            "row_min": 1018,
+            "column_max": 1064,
+            "row_max": 1034,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 63,
+            "content": "عراقچی   وزیر امور خارجه عباس",
+            "column_min": 1085,
+            "row_min": 1012,
+            "column_max": 1251,
+            "row_max": 1035,
+            "width": 166,
+            "height": 23
+        },
+        {
+            "id": 64,
+            "content": "پیام",
+            "column_min": 1279,
+            "row_min": 1016,
+            "column_max": 1304,
+            "row_max": 1032,
+            "width": 25,
+            "height": 16
+        },
+        {
+            "id": 65,
+            "content": "کزارش نفص",
+            "column_min": 304,
+            "row_min": 1035,
+            "column_max": 383,
+            "row_max": 1057,
+            "width": 79,
+            "height": 22
+        },
+        {
+            "id": 66,
+            "content": "خصوص   رونمایی",
+            "column_min": 406,
+            "row_min": 1038,
+            "column_max": 501,
+            "row_max": 1055,
+            "width": 95,
+            "height": 17
+        },
+        {
+            "id": 67,
+            "content": "تاجیکستان",
+            "column_min": 853,
+            "row_min": 1037,
+            "column_max": 915,
+            "row_max": 1055,
+            "width": 62,
+            "height": 18
+        },
+        {
+            "id": 68,
+            "content": "تهدیدات حموص",
+            "column_min": 1088,
+            "row_min": 1038,
+            "column_max": 1184,
+            "row_max": 1055,
+            "width": 96,
+            "height": 17
+        },
+        {
+            "id": 69,
+            "content": "شیكه",
+            "column_min": 1253,
+            "row_min": 1039,
+            "column_max": 1285,
+            "row_max": 1053,
+            "width": 32,
+            "height": 14
+        },
+        {
+            "id": 70,
+            "content": "١٤٥٢١٥٧٧٠٢",
+            "column_min": 222,
+            "row_min": 1074,
+            "column_max": 286,
+            "row_max": 1090,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 71,
+            "content": "امور خارجه واكنش روابط عمومى وزارت",
+            "column_min": 309,
+            "row_min": 1069,
+            "column_max": 525,
+            "row_max": 1089,
+            "width": 216,
+            "height": 20
+        },
+        {
+            "id": 72,
+            "content": "١٤٠٤/٠٥/٠٨",
+            "column_min": 609,
+            "row_min": 1074,
+            "column_max": 675,
+            "row_max": 1090,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 73,
+            "content": "وزير امورخارجه عازم تاجيكستان شد",
+            "column_min": 724,
+            "row_min": 1069,
+            "column_max": 915,
+            "row_max": 1090,
+            "width": 191,
+            "height": 21
+        },
+        {
+            "id": 74,
+            "content": "٠٥ ١٤٠٤/aF",
+            "column_min": 1000,
+            "row_min": 1076,
+            "column_max": 1064,
+            "row_max": 1092,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 75,
+            "content": "رجدولبب ",
+            "column_min": 1109,
+            "row_min": 1075,
+            "column_max": 1169,
+            "row_max": 1084,
+            "width": 60,
+            "height": 9
+        },
+        {
+            "id": 76,
+            "content": "حمله حکومیت",
+            "column_min": 1210,
+            "row_min": 1071,
+            "column_max": 1301,
+            "row_max": 1085,
+            "width": 91,
+            "height": 14
+        },
+        {
+            "id": 77,
+            "content": "از يک توییت ساختگی",
+            "column_min": 309,
+            "row_min": 1088,
+            "column_max": 434,
+            "row_max": 1113,
+            "width": 125,
+            "height": 25
+        },
+        {
+            "id": 78,
+            "content": "انتشار تموبر",
+            "column_min": 433,
+            "row_min": 1094,
+            "column_max": 507,
+            "row_max": 1110,
+            "width": 74,
+            "height": 16
+        },
+        {
+            "id": 79,
+            "content": "رمتجُلله آل-",
+            "column_min": 1221,
+            "row_min": 1094,
+            "column_max": 1267,
+            "row_max": 1106,
+            "width": 46,
+            "height": 12
+        },
+        {
+            "id": 80,
+            "content": "١٤٥٢/٥٦٧٠٦",
+            "column_min": 222,
+            "row_min": 1129,
+            "column_max": 286,
+            "row_max": 1145,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 81,
+            "content": "نمايندکی های تماس شماره",
+            "column_min": 307,
+            "row_min": 1127,
+            "column_max": 466,
+            "row_max": 1142,
+            "width": 159,
+            "height": 15
+        },
+        {
+            "id": 82,
+            "content": "ادرس",
+            "column_min": 491,
+            "row_min": 1127,
+            "column_max": 525,
+            "row_max": 1142,
+            "width": 34,
+            "height": 15
+        },
+        {
+            "id": 83,
+            "content": "١٤٠٤/٥٥/٠٨",
+            "column_min": 609,
+            "row_min": 1129,
+            "column_max": 675,
+            "row_max": 1145,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 84,
+            "content": "جمهوری",
+            "column_min": 698,
+            "row_min": 1129,
+            "column_max": 744,
+            "row_max": 1145,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 85,
+            "content": "خارجه",
+            "column_min": 779,
+            "row_min": 1127,
+            "column_max": 813,
+            "row_max": 1142,
+            "width": 34,
+            "height": 15
+        },
+        {
+            "id": 86,
+            "content": "وزير سفر",
+            "column_min": 855,
+            "row_min": 1127,
+            "column_max": 915,
+            "row_max": 1142,
+            "width": 60,
+            "height": 15
+        },
+        {
+            "id": 87,
+            "content": "١٤٠٤7٠٥/٠٥",
+            "column_min": 998,
+            "row_min": 1131,
+            "column_max": 1064,
+            "row_max": 1147,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 88,
+            "content": "مورد",
+            "column_min": 1088,
+            "row_min": 1129,
+            "column_max": 1115,
+            "row_max": 1145,
+            "width": 27,
+            "height": 16
+        },
+        {
+            "id": 89,
+            "content": "ييام سخنكوى وزارت امور خارجه",
+            "column_min": 1131,
+            "row_min": 1127,
+            "column_max": 1304,
+            "row_max": 1145,
+            "width": 173,
+            "height": 18
+        },
+        {
+            "id": 90,
+            "content": "ایران در عراق اسلامی",
+            "column_min": 367,
+            "row_min": 1146,
+            "column_max": 479,
+            "row_max": 1168,
+            "width": 112,
+            "height": 22
+        },
+        {
+            "id": 91,
+            "content": "جمهوری",
+            "column_min": 477,
+            "row_min": 1152,
+            "column_max": 525,
+            "row_max": 1168,
+            "width": 48,
+            "height": 16
+        },
+        {
+            "id": 92,
+            "content": "تاجیکستان",
+            "column_min": 853,
+            "row_min": 1150,
+            "column_max": 915,
+            "row_max": 1165,
+            "width": 62,
+            "height": 15
+        },
+        {
+            "id": 93,
+            "content": "ئ در",
+            "column_min": 1088,
+            "row_min": 1154,
+            "column_max": 1117,
+            "row_max": 1170,
+            "width": 29,
+            "height": 16
+        },
+        {
+            "id": 94,
+            "content": "كشورها   ى غرب برذ",
+            "column_min": 1122,
+            "row_min": 1149,
+            "column_max": 1244,
+            "row_max": 1170,
+            "width": 122,
+            "height": 21
+        },
+        {
+            "id": 95,
+            "content": "٧٥ ٧",
+            "column_min": 1261,
+            "row_min": 1153,
+            "column_max": 1300,
+            "row_max": 1162,
+            "width": 39,
+            "height": 9
+        },
+        {
+            "id": 96,
+            "content": "مطالب بيشتر",
+            "column_min": 231,
+            "row_min": 1191,
+            "column_max": 304,
+            "row_max": 1209,
+            "width": 73,
+            "height": 18
+        },
+        {
+            "id": 97,
+            "content": "مطالب بيشتر",
+            "column_min": 620,
+            "row_min": 1191,
+            "column_max": 694,
+            "row_max": 1207,
+            "width": 74,
+            "height": 16
+        },
+        {
+            "id": 98,
+            "content": "مطالب بيشتر",
+            "column_min": 1009,
+            "row_min": 1191,
+            "column_max": 1083,
+            "row_max": 1209,
+            "width": 74,
+            "height": 18
+        },
+        {
+            "id": 99,
+            "content": "چندرسانه ای",
+            "column_min": 689,
+            "row_min": 1326,
+            "column_max": 859,
+            "row_max": 1376,
+            "width": 170,
+            "height": 50
+        },
+        {
+            "id": 100,
+            "content": "8 ارتباط مستقیم با وزير امور خارجه",
+            "column_min": 314,
+            "row_min": 1943,
+            "column_max": 538,
+            "row_max": 1972,
+            "width": 224,
+            "height": 29
+        },
+        {
+            "id": 101,
+            "content": "خارجه  امور  نمایشگاه های مجازی وزارت",
+            "column_min": 664,
+            "row_min": 1945,
+            "column_max": 911,
+            "row_max": 1972,
+            "width": 247,
+            "height": 27
+        },
+        {
+            "id": 102,
+            "content": "موضوعات روز",
+            "column_min": 1212,
+            "row_min": 1949,
+            "column_max": 1299,
+            "row_max": 1969,
+            "width": 87,
+            "height": 20
+        },
+        {
+            "id": 103,
+            "content": "تاجیکستان",
+            "column_min": 1210,
+            "row_min": 1995,
+            "column_max": 1276,
+            "row_max": 2013,
+            "width": 66,
+            "height": 18
+        },
+        {
+            "id": 104,
+            "content": "مدة ",
+            "column_min": 1291,
+            "row_min": 1998,
+            "column_max": 1314,
+            "row_max": 2007,
+            "width": 23,
+            "height": 9
+        },
+        {
+            "id": 105,
+            "content": "امریکا رژیم صهیونیستی تجاوز دفاع در برابر تهاجم",
+            "column_min": 1016,
+            "row_min": 2034,
+            "column_max": 1317,
+            "row_max": 2058,
+            "width": 301,
+            "height": 24
+        },
+        {
+            "id": 106,
+            "content": "مذاكرات غيرمستقيم",
+            "column_min": 1200,
+            "row_min": 2075,
+            "column_max": 1317,
+            "row_max": 2096,
+            "width": 117,
+            "height": 21
+        },
+        {
+            "id": 107,
+            "content": "لبنان تحولات فلسطين",
+            "column_min": 1177,
+            "row_min": 2115,
+            "column_max": 1318,
+            "row_max": 2139,
+            "width": 141,
+            "height": 24
+        },
+        {
+            "id": 108,
+            "content": "SHABNAM",
+            "column_min": 732,
+            "row_min": 2143,
+            "column_max": 863,
+            "row_max": 2170,
+            "width": 131,
+            "height": 27
+        },
+        {
+            "id": 109,
+            "content": "جری !ررت یز حاز جه",
+            "column_min": 736,
+            "row_min": 2171,
+            "column_max": 803,
+            "row_max": 2180,
+            "width": 67,
+            "height": 9
+        },
+        {
+            "id": 110,
+            "content": "اسناد مهم",
+            "column_min": 1125,
+            "row_min": 2354,
+            "column_max": 1257,
+            "row_max": 2392,
+            "width": 132,
+            "height": 38
+        },
+        {
+            "id": 111,
+            "content": "بالبءام رو الذام",
+            "column_min": 860,
+            "row_min": 2449,
+            "column_max": 941,
+            "row_max": 2474,
+            "width": 81,
+            "height": 25
+        },
+        {
+            "id": 112,
+            "content": "سب پو ملن ايران",
+            "column_min": 883,
+            "row_min": 2483,
+            "column_max": 944,
+            "row_max": 2501,
+            "width": 61,
+            "height": 18
+        },
+        {
+            "id": 113,
+            "content": "٨٦7٩",
+            "column_min": 885,
+            "row_min": 2501,
+            "column_max": 924,
+            "row_max": 2515,
+            "width": 39,
+            "height": 14
+        },
+        {
+            "id": 114,
+            "content": "اسناد مرتبط با",
+            "column_min": 302,
+            "row_min": 2582,
+            "column_max": 392,
+            "row_max": 2600,
+            "width": 90,
+            "height": 18
+        },
+        {
+            "id": 115,
+            "content": "اسناد مرتبط با برجام",
+            "column_min": 563,
+            "row_min": 2582,
+            "column_max": 689,
+            "row_max": 2602,
+            "width": 126,
+            "height": 20
+        },
+        {
+            "id": 116,
+            "content": "بیانیه گام دوم انقلاب",
+            "column_min": 852,
+            "row_min": 2578,
+            "column_max": 985,
+            "row_max": 2603,
+            "width": 133,
+            "height": 25
+        },
+        {
+            "id": 117,
+            "content": "نامه حضرت آيتالله خامنهای به دانشجويان ایالات مردم فلسطین درِ دانشگاههای متحده امريکا حامی",
+            "column_min": 1079,
+            "row_min": 2578,
+            "column_max": 1344,
+            "row_max": 2634,
+            "width": 265,
+            "height": 56
+        },
+        {
+            "id": 118,
+            "content": "اخرین به روز رسانی",
+            "column_min": 560,
+            "row_min": 2794,
+            "column_max": 689,
+            "row_max": 2814,
+            "width": 129,
+            "height": 20
+        },
+        {
+            "id": 119,
+            "content": "سریع",
+            "column_min": 855,
+            "row_min": 2798,
+            "column_max": 892,
+            "row_max": 2814,
+            "width": 37,
+            "height": 16
+        },
+        {
+            "id": 120,
+            "content": "پیوندها",
+            "column_min": 1170,
+            "row_min": 2796,
+            "column_max": 1225,
+            "row_max": 2814,
+            "width": 55,
+            "height": 18
+        },
+        {
+            "id": 121,
+            "content": "info @mia govءif يست الكترونيكى",
+            "column_min": 323,
+            "row_min": 2858,
+            "column_max": 523,
+            "row_max": 2876,
+            "width": 200,
+            "height": 18
+        },
+        {
+            "id": 122,
+            "content": "٦١١٥١ تلفنخانه",
+            "column_min": 544,
+            "row_min": 2856,
+            "column_max": 638,
+            "row_max": 2872,
+            "width": 94,
+            "height": 16
+        },
+        {
+            "id": 123,
+            "content": "وزارت امور خارجه )ره ( خمینی )ره ( - خیابان امام خمیئی ايران  تهرانء ميدان امام اسلامی ادرس : جمهوری",
+            "column_min": 655,
+            "row_min": 2855,
+            "column_max": 1205,
+            "row_max": 2877,
+            "width": 550,
+            "height": 22
+        },
+        {
+            "id": 124,
+            "content": "ایران میباشد . اسلامی جمهوری وزارت امور خارجه",
+            "column_min": 537,
+            "row_min": 2917,
+            "column_max": 813,
+            "row_max": 2942,
+            "width": 276,
+            "height": 25
+        },
+        {
+            "id": 125,
+            "content": "0 كليه حقوق اين سايت متعلق",
+            "column_min": 830,
+            "row_min": 2920,
+            "column_max": 1007,
+            "row_max": 2941,
+            "width": 177,
+            "height": 21
+        },
+        {
+            "id": 126,
+            "content": "عکس ",
+            "column_min": 519,
+            "row_min": 107,
+            "column_max": 559,
+            "row_max": 127,
+            "width": 40,
+            "height": 20
+        },
+        {
+            "id": 127,
+            "content": "اشخاص ",
+            "column_min": 834,
+            "row_min": 531,
+            "column_max": 891,
+            "row_max": 554,
+            "width": 57,
+            "height": 23
+        },
+        {
+            "id": 128,
+            "content": "اقتصادی اخبار",
+            "column_min": 335,
+            "row_min": 662,
+            "column_max": 423,
+            "row_max": 684,
+            "width": 88,
+            "height": 22
+        },
+        {
+            "id": 129,
+            "content": "دبی",
+            "column_min": 1110,
+            "row_min": 689,
+            "column_max": 1142,
+            "row_max": 712,
+            "width": 32,
+            "height": 23
+        },
+        {
+            "id": 130,
+            "content": "رویدادها",
+            "column_min": 855,
+            "row_min": 850,
+            "column_max": 916,
+            "row_max": 878,
+            "width": 61,
+            "height": 28
+        },
+        {
+            "id": 131,
+            "content": "ایکس",
+            "column_min": 1267,
+            "row_min": 924,
+            "column_max": 1307,
+            "row_max": 944,
+            "width": 40,
+            "height": 20
+        },
+        {
+            "id": 132,
+            "content": "ادعای",
+            "column_min": 1244,
+            "row_min": 957,
+            "column_max": 1284,
+            "row_max": 977,
+            "width": 40,
+            "height": 20
+        },
+        {
+            "id": 133,
+            "content": "استخدام",
+            "column_min": 365,
+            "row_min": 977,
+            "column_max": 415,
+            "row_max": 997,
+            "width": 50,
+            "height": 20
+        },
+        {
+            "id": 134,
+            "content": "آتس بس ",
+            "column_min": 1251,
+            "row_min": 980,
+            "column_max": 1307,
+            "row_max": 1003,
+            "width": 56,
+            "height": 23
+        },
+        {
+            "id": 135,
+            "content": "عمومر",
+            "column_min": 405,
+            "row_min": 1014,
+            "column_max": 442,
+            "row_max": 1029,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 136,
+            "content": "ایکس",
+            "column_min": 1209,
+            "row_min": 1035,
+            "column_max": 1250,
+            "row_max": 1059,
+            "width": 41,
+            "height": 24
+        },
+        {
+            "id": 137,
+            "content": "کشتی",
+            "column_min": 1266,
+            "row_min": 1091,
+            "column_max": 1306,
+            "row_max": 1115,
+            "width": 40,
+            "height": 24
+        },
+        {
+            "id": 138,
+            "content": "دسترسی",
+            "column_min": 892,
+            "row_min": 2793,
+            "column_max": 953,
+            "row_max": 2814,
+            "width": 61,
+            "height": 21
+        }
+    ]
+}

@@ -1,0 +1,47 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 31,
+            "width": 234,
+            "position": {
+                "column_min": 565,
+                "row_min": 418,
+                "column_max": 799,
+                "row_max": 449
+            }
+        },
+        {
+            "id": 1,
+            "class": "Text",
+            "height": 22,
+            "width": 238,
+            "position": {
+                "column_min": 557,
+                "row_min": 3,
+                "column_max": 795,
+                "row_max": 25
+            },
+            "text_content": "about rules oin coOe IeI bers"
+        },
+        {
+            "id": 2,
+            "class": "Text",
+            "height": 20,
+            "width": 238,
+            "position": {
+                "column_min": 558,
+                "row_min": 32,
+                "column_max": 796,
+                "row_max": 52
+            },
+            "text_content": "Welccme to Dcmain Whores to navigate the site Clicking screen will return ycu to this page webclique for people who own at least three domain names Us٤ th٤ Iinks abov٤ comain wheres\" at the bcttem Cr ٤veIy"
+        }
+    ],
+    "img_shape": [
+        450,
+        800,
+        3
+    ]
+}

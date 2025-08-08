@@ -1,0 +1,554 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 34,
+            "width": 105,
+            "position": {
+                "column_min": 77,
+                "row_min": 77,
+                "column_max": 182,
+                "row_max": 111
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 4,
+            "width": 41,
+            "position": {
+                "column_min": 197,
+                "row_min": 90,
+                "column_max": 238,
+                "row_max": 94
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 70,
+            "width": 100,
+            "position": {
+                "column_min": 79,
+                "row_min": 154,
+                "column_max": 179,
+                "row_max": 224
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 30,
+            "width": 38,
+            "position": {
+                "column_min": 199,
+                "row_min": 154,
+                "column_max": 237,
+                "row_max": 184
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 11,
+            "width": 21,
+            "position": {
+                "column_min": 103,
+                "row_min": 308,
+                "column_max": 124,
+                "row_max": 319
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 25,
+            "width": 22,
+            "position": {
+                "column_min": 118,
+                "row_min": 350,
+                "column_max": 140,
+                "row_max": 375
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 21,
+            "width": 25,
+            "position": {
+                "column_min": 115,
+                "row_min": 391,
+                "column_max": 140,
+                "row_max": 412
+            }
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 21,
+            "width": 21,
+            "position": {
+                "column_min": 119,
+                "row_min": 425,
+                "column_max": 140,
+                "row_max": 446
+            }
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 14,
+            "width": 17,
+            "position": {
+                "column_min": 96,
+                "row_min": 490,
+                "column_max": 113,
+                "row_max": 504
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 26,
+            "width": 68,
+            "position": {
+                "column_min": 95,
+                "row_min": 507,
+                "column_max": 163,
+                "row_max": 533
+            }
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 16,
+            "width": 61,
+            "position": {
+                "column_min": 99,
+                "row_min": 674,
+                "column_max": 160,
+                "row_max": 690
+            }
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "height": 17,
+            "width": 43,
+            "position": {
+                "column_min": 107,
+                "row_min": 709,
+                "column_max": 150,
+                "row_max": 726
+            }
+        },
+        {
+            "id": 12,
+            "class": "Compo",
+            "height": 8,
+            "width": 90,
+            "position": {
+                "column_min": 216,
+                "row_min": 745,
+                "column_max": 306,
+                "row_max": 753
+            }
+        },
+        {
+            "id": 13,
+            "class": "Compo",
+            "height": 6,
+            "width": 33,
+            "position": {
+                "column_min": 0,
+                "row_min": 748,
+                "column_max": 33,
+                "row_max": 754
+            }
+        },
+        {
+            "id": 14,
+            "class": "Text",
+            "height": 4,
+            "width": 20,
+            "position": {
+                "column_min": 186,
+                "row_min": 14,
+                "column_max": 206,
+                "row_max": 18
+            },
+            "text_content": "Event fo"
+        },
+        {
+            "id": 15,
+            "class": "Text",
+            "height": 4,
+            "width": 10,
+            "position": {
+                "column_min": 212,
+                "row_min": 14,
+                "column_max": 222,
+                "row_max": 18
+            },
+            "text_content": "Media"
+        },
+        {
+            "id": 16,
+            "class": "Text",
+            "height": 4,
+            "width": 11,
+            "position": {
+                "column_min": 227,
+                "row_min": 14,
+                "column_max": 238,
+                "row_max": 18
+            },
+            "text_content": "Contact"
+        },
+        {
+            "id": 17,
+            "class": "Text",
+            "height": 6,
+            "width": 43,
+            "position": {
+                "column_min": 134,
+                "row_min": 41,
+                "column_max": 177,
+                "row_max": 47
+            },
+            "text_content": "YES! We Launched"
+        },
+        {
+            "id": 18,
+            "class": "Text",
+            "height": 8,
+            "width": 95,
+            "position": {
+                "column_min": 111,
+                "row_min": 58,
+                "column_max": 206,
+                "row_max": 66
+            },
+            "text_content": "left until Luxcon  the 2022 Eurocon!"
+        },
+        {
+            "id": 19,
+            "class": "Text",
+            "height": 5,
+            "width": 13,
+            "position": {
+                "column_min": 198,
+                "row_min": 80,
+                "column_max": 211,
+                "row_max": 85
+            },
+            "text_content": "Search"
+        },
+        {
+            "id": 20,
+            "class": "Text",
+            "height": 4,
+            "width": 28,
+            "position": {
+                "column_min": 197,
+                "row_min": 105,
+                "column_max": 225,
+                "row_max": 109
+            },
+            "text_content": "Lastest Tweets"
+        },
+        {
+            "id": 21,
+            "class": "Text",
+            "height": 3,
+            "width": 37,
+            "position": {
+                "column_min": 95,
+                "row_min": 228,
+                "column_max": 132,
+                "row_max": 231
+            },
+            "text_content": "I٥١l٥w ٥٥٨؟ In the meanwhile  why"
+        },
+        {
+            "id": 22,
+            "class": "Text",
+            "height": 3,
+            "width": 43,
+            "position": {
+                "column_min": 135,
+                "row_min": 228,
+                "column_max": 178,
+                "row_max": 231
+            },
+            "text_content": "follow OLF offfcial acebook Event ?: click!"
+        },
+        {
+            "id": 23,
+            "class": "Text",
+            "height": 5,
+            "width": 38,
+            "position": {
+                "column_min": 111,
+                "row_min": 235,
+                "column_max": 149,
+                "row_max": 240
+            },
+            "text_content": "Can aSk cuestion?"
+        },
+        {
+            "id": 24,
+            "class": "Text",
+            "height": 3,
+            "width": 23,
+            "position": {
+                "column_min": 102,
+                "row_min": 243,
+                "column_max": 125,
+                "row_max": 246
+            },
+            "text_content": "٤ve on the website for "
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 3,
+            "width": 50,
+            "position": {
+                "column_min": 132,
+                "row_min": 243,
+                "column_max": 182,
+                "row_max": 246
+            },
+            "text_content": "UDdateS. You can also follow LS on the followinc"
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 8,
+            "width": 100,
+            "position": {
+                "column_min": 79,
+                "row_min": 284,
+                "column_max": 179,
+                "row_max": 292
+            },
+            "text_content": "Luxcon  the 2022 Eurocon is part of:"
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 11,
+            "width": 32,
+            "position": {
+                "column_min": 125,
+                "row_min": 309,
+                "column_max": 157,
+                "row_max": 320
+            },
+            "text_content": "5uRAHHfIHf؟85"
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 8,
+            "width": 104,
+            "position": {
+                "column_min": 78,
+                "row_min": 335,
+                "column_max": 182,
+                "row_max": 343
+            },
+            "text_content": "Thanks to our partners and sponsors "
+        },
+        {
+            "id": 29,
+            "class": "Text",
+            "height": 16,
+            "width": 48,
+            "position": {
+                "column_min": 116,
+                "row_min": 488,
+                "column_max": 164,
+                "row_max": 504
+            },
+            "text_content": "Service National de Ia Jeunesse"
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 53,
+            "width": 55,
+            "position": {
+                "column_min": 107,
+                "row_min": 538,
+                "column_max": 162,
+                "row_max": 591
+            },
+            "text_content": "0ptique Nothum"
+        },
+        {
+            "id": 31,
+            "class": "Text",
+            "height": 52,
+            "width": 67,
+            "position": {
+                "column_min": 95,
+                "row_min": 595,
+                "column_max": 162,
+                "row_max": 647
+            },
+            "text_content": "؟م٥٤Sع ي٥مما TEXTIL5IB٥RUK 1I1 ٧،٥٧٥٥٤،٥٢ rdio ٤١٥"
+        },
+        {
+            "id": 32,
+            "class": "Text",
+            "height": 3,
+            "width": 24,
+            "position": {
+                "column_min": 77,
+                "row_min": 772,
+                "column_max": 101,
+                "row_max": 775
+            },
+            "text_content": "0 2013-2021 Coo rioht 5"
+        },
+        {
+            "id": 33,
+            "class": "Text",
+            "height": 3,
+            "width": 22,
+            "position": {
+                "column_min": 106,
+                "row_min": 772,
+                "column_max": 128,
+                "row_max": 775
+            },
+            "text_content": "Foocamp theme adaotad"
+        },
+        {
+            "id": 34,
+            "class": "Text",
+            "height": 3,
+            "width": 20,
+            "position": {
+                "column_min": 132,
+                "row_min": 772,
+                "column_max": 152,
+                "row_max": 775
+            },
+            "text_content": "| skinngd for LLIxcon lu"
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 212,
+                "row_min": 772,
+                "column_max": 222,
+                "row_max": 775
+            },
+            "text_content": "COIaCI Ls"
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 225,
+                "row_min": 772,
+                "column_max": 240,
+                "row_max": 775
+            },
+            "text_content": "SFFS Iu website"
+        },
+        {
+            "id": 37,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 77,
+                "row_min": 779,
+                "column_max": 86,
+                "row_max": 781
+            },
+            "text_content": "Thaniks Io"
+        },
+        {
+            "id": 38,
+            "class": "Text",
+            "height": 2,
+            "width": 16,
+            "position": {
+                "column_min": 99,
+                "row_min": 779,
+                "column_max": 115,
+                "row_max": 781
+            },
+            "text_content": "٥١٧٥i٢ t٨٤١٢ ٥i٨٥ز٧"
+        },
+        {
+            "id": 39,
+            "class": "Text",
+            "height": 3,
+            "width": 19,
+            "position": {
+                "column_min": 129,
+                "row_min": 779,
+                "column_max": 148,
+                "row_max": 782
+            },
+            "text_content": "-benifit organisati٥ns-"
+        },
+        {
+            "id": 40,
+            "class": "Text",
+            "height": 4,
+            "width": 9,
+            "position": {
+                "column_min": 77,
+                "row_min": 786,
+                "column_max": 86,
+                "row_max": 790
+            },
+            "text_content": "Luxcon Iu"
+        },
+        {
+            "id": 41,
+            "class": "Text",
+            "height": 3,
+            "width": 47,
+            "position": {
+                "column_min": 91,
+                "row_min": 786,
+                "column_max": 138,
+                "row_max": 789
+            },
+            "text_content": ". responsible for thg content of the websites it links to"
+        },
+        {
+            "id": 42,
+            "class": "Text",
+            "height": 31,
+            "width": 28,
+            "position": {
+                "column_min": 115,
+                "row_min": 455,
+                "column_max": 143,
+                "row_max": 486
+            },
+            "text_content": "0pggيscm9اz"
+        }
+    ],
+    "img_shape": [
+        800,
+        317,
+        3
+    ]
+}

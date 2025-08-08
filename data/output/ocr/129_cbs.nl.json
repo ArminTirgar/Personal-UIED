@@ -1,0 +1,1119 @@
+{
+    "img_shape": [
+        2655,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Cijfers",
+            "column_min": 465,
+            "row_min": 34,
+            "column_max": 515,
+            "row_max": 52,
+            "width": 50,
+            "height": 18
+        },
+        {
+            "id": 1,
+            "content": "Arbeid en inkomen",
+            "column_min": 544,
+            "row_min": 34,
+            "column_max": 681,
+            "row_max": 50,
+            "width": 137,
+            "height": 16
+        },
+        {
+            "id": 2,
+            "content": "Economie",
+            "column_min": 710,
+            "row_min": 36,
+            "column_max": 782,
+            "row_max": 50,
+            "width": 72,
+            "height": 14
+        },
+        {
+            "id": 3,
+            "content": "Maatschappij",
+            "column_min": 812,
+            "row_min": 34,
+            "column_max": 913,
+            "row_max": 54,
+            "width": 101,
+            "height": 20
+        },
+        {
+            "id": 4,
+            "content": "Regio Corporate",
+            "column_min": 940,
+            "row_min": 34,
+            "column_max": 1073,
+            "row_max": 52,
+            "width": 133,
+            "height": 18
+        },
+        {
+            "id": 5,
+            "content": "English",
+            "column_min": 1463,
+            "row_min": 34,
+            "column_max": 1517,
+            "row_max": 52,
+            "width": 54,
+            "height": 18
+        },
+        {
+            "id": 6,
+            "content": "Z٥٤k٤٨",
+            "column_min": 702,
+            "row_min": 98,
+            "column_max": 756,
+            "row_max": 115,
+            "width": 54,
+            "height": 17
+        },
+        {
+            "id": 7,
+            "content": "17,7 mln",
+            "column_min": 447,
+            "row_min": 281,
+            "column_max": 521,
+            "row_max": 301,
+            "width": 74,
+            "height": 20
+        },
+        {
+            "id": 8,
+            "content": "0 %",
+            "column_min": 658,
+            "row_min": 283,
+            "column_max": 693,
+            "row_max": 299,
+            "width": 35,
+            "height": 16
+        },
+        {
+            "id": 9,
+            "content": "8,8 %",
+            "column_min": 839,
+            "row_min": 283,
+            "column_max": 890,
+            "row_max": 301,
+            "width": 51,
+            "height": 18
+        },
+        {
+            "id": 10,
+            "content": "323 dzd",
+            "column_min": 1019,
+            "row_min": 281,
+            "column_max": 1089,
+            "row_max": 301,
+            "width": 70,
+            "height": 20
+        },
+        {
+            "id": 11,
+            "content": "M٥٨it٥r ٥r٤d٤",
+            "column_min": 1382,
+            "row_min": 281,
+            "column_max": 1488,
+            "row_max": 299,
+            "width": 106,
+            "height": 18
+        },
+        {
+            "id": 12,
+            "content": "١٨٧٥٨٤١5",
+            "column_min": 449,
+            "row_min": 308,
+            "column_max": 521,
+            "row_max": 324,
+            "width": 72,
+            "height": 16
+        },
+        {
+            "id": 13,
+            "content": "Bbp",
+            "column_min": 658,
+            "row_min": 303,
+            "column_max": 691,
+            "row_max": 324,
+            "width": 33,
+            "height": 21
+        },
+        {
+            "id": 14,
+            "content": "Inflatie [CPI)",
+            "column_min": 818,
+            "row_min": 303,
+            "column_max": 911,
+            "row_max": 324,
+            "width": 93,
+            "height": 21
+        },
+        {
+            "id": 15,
+            "content": "W٤rkl٥z٤٨",
+            "column_min": 1015,
+            "row_min": 305,
+            "column_max": 1096,
+            "row_max": 324,
+            "width": 81,
+            "height": 19
+        },
+        {
+            "id": 16,
+            "content": "Nederland in cijfers",
+            "column_min": 1177,
+            "row_min": 303,
+            "column_max": 1316,
+            "row_max": 324,
+            "width": 139,
+            "height": 21
+        },
+        {
+            "id": 17,
+            "content": "w٤lva٥٢ t",
+            "column_min": 1403,
+            "row_min": 308,
+            "column_max": 1471,
+            "row_max": 324,
+            "width": 68,
+            "height": 16
+        },
+        {
+            "id": 18,
+            "content": "Verwacht",
+            "column_min": 1257,
+            "row_min": 381,
+            "column_max": 1383,
+            "row_max": 410,
+            "width": 126,
+            "height": 29
+        },
+        {
+            "id": 19,
+            "content": "Mal",
+            "column_min": 406,
+            "row_min": 404,
+            "column_max": 460,
+            "row_max": 431,
+            "width": 54,
+            "height": 27
+        },
+        {
+            "id": 20,
+            "content": "Trend vogels van het stedelijk gebied",
+            "column_min": 1256,
+            "row_min": 423,
+            "column_max": 1475,
+            "row_max": 463,
+            "width": 219,
+            "height": 40
+        },
+        {
+            "id": 21,
+            "content": "24-6-2022 00:00",
+            "column_min": 1258,
+            "row_min": 469,
+            "column_max": 1357,
+            "row_max": 484,
+            "width": 99,
+            "height": 15
+        },
+        {
+            "id": 22,
+            "content": "Economische groei Ze berekening",
+            "column_min": 1258,
+            "row_min": 511,
+            "column_max": 1503,
+            "row_max": 532,
+            "width": 245,
+            "height": 21
+        },
+        {
+            "id": 23,
+            "content": "24-6-2022 06:30",
+            "column_min": 1258,
+            "row_min": 540,
+            "column_max": 1357,
+            "row_max": 554,
+            "width": 99,
+            "height": 14
+        },
+        {
+            "id": 24,
+            "content": "Financien huishoudens",
+            "column_min": 1258,
+            "row_min": 579,
+            "column_max": 1423,
+            "row_max": 598,
+            "width": 165,
+            "height": 19
+        },
+        {
+            "id": 25,
+            "content": "24-6-2022 06:30",
+            "column_min": 1258,
+            "row_min": 608,
+            "column_max": 1357,
+            "row_max": 623,
+            "width": 99,
+            "height": 15
+        },
+        {
+            "id": 26,
+            "content": "Financien ondernemingen",
+            "column_min": 1258,
+            "row_min": 648,
+            "column_max": 1449,
+            "row_max": 669,
+            "width": 191,
+            "height": 21
+        },
+        {
+            "id": 27,
+            "content": "24- 2022 06:30",
+            "column_min": 1258,
+            "row_min": 677,
+            "column_max": 1357,
+            "row_max": 693,
+            "width": 99,
+            "height": 16
+        },
+        {
+            "id": 28,
+            "content": "Uitgelicht",
+            "column_min": 1257,
+            "row_min": 742,
+            "column_max": 1389,
+            "row_max": 775,
+            "width": 132,
+            "height": 33
+        },
+        {
+            "id": 29,
+            "content": "Dossier stikstof",
+            "column_min": 1260,
+            "row_min": 785,
+            "column_max": 1374,
+            "row_max": 801,
+            "width": 114,
+            "height": 16
+        },
+        {
+            "id": 30,
+            "content": "Meer mensen wisselden van beroep in 2021",
+            "column_min": 401,
+            "row_min": 809,
+            "column_max": 979,
+            "row_max": 845,
+            "width": 578,
+            "height": 36
+        },
+        {
+            "id": 31,
+            "content": "de Symposium Dynamiek op",
+            "column_min": 1258,
+            "row_min": 830,
+            "column_max": 1459,
+            "row_max": 849,
+            "width": 201,
+            "height": 19
+        },
+        {
+            "id": 32,
+            "content": "23-6-2022 00:00",
+            "column_min": 403,
+            "row_min": 857,
+            "column_max": 502,
+            "row_max": 874,
+            "width": 99,
+            "height": 17
+        },
+        {
+            "id": 33,
+            "content": "Nederlandse Arbeidsmarkt",
+            "column_min": 1258,
+            "row_min": 851,
+            "column_max": 1455,
+            "row_max": 868,
+            "width": 197,
+            "height": 17
+        },
+        {
+            "id": 34,
+            "content": "Monitor online platformen 20Z1",
+            "column_min": 1258,
+            "row_min": 897,
+            "column_max": 1486,
+            "row_max": 915,
+            "width": 228,
+            "height": 18
+        },
+        {
+            "id": 35,
+            "content": "CBS zoekt nieuw talent op diverse",
+            "column_min": 1260,
+            "row_min": 940,
+            "column_max": 1504,
+            "row_max": 959,
+            "width": 244,
+            "height": 19
+        },
+        {
+            "id": 36,
+            "content": "fronten",
+            "column_min": 1258,
+            "row_min": 961,
+            "column_max": 1316,
+            "row_max": 977,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 37,
+            "content": "Dossier Rusland Oekraine",
+            "column_min": 1260,
+            "row_min": 1007,
+            "column_max": 1450,
+            "row_max": 1023,
+            "width": 190,
+            "height": 16
+        },
+        {
+            "id": 38,
+            "content": "Aanvullend statistisch onderzoek",
+            "column_min": 1260,
+            "row_min": 1050,
+            "column_max": 1498,
+            "row_max": 1067,
+            "width": 238,
+            "height": 17
+        },
+        {
+            "id": 39,
+            "content": "Uverzicht publicaties",
+            "column_min": 1258,
+            "row_min": 1071,
+            "column_max": 1378,
+            "row_max": 1087,
+            "width": 120,
+            "height": 16
+        },
+        {
+            "id": 40,
+            "content": "Aantal check ins openbaar vervoer nog niet terug op oude",
+            "column_min": 404,
+            "row_min": 1080,
+            "column_max": 655,
+            "row_max": 1128,
+            "width": 251,
+            "height": 48
+        },
+        {
+            "id": 41,
+            "content": "Oversterfte in tweede helft 20Z1",
+            "column_min": 685,
+            "row_min": 1081,
+            "column_max": 948,
+            "row_max": 1102,
+            "width": 263,
+            "height": 21
+        },
+        {
+            "id": 42,
+            "content": "Consumptie huishoudens groeit met bijna 1S procentin april",
+            "column_min": 964,
+            "row_min": 1080,
+            "column_max": 1224,
+            "row_max": 1128,
+            "width": 260,
+            "height": 48
+        },
+        {
+            "id": 43,
+            "content": "hoger dan COVID 19 sterfte",
+            "column_min": 683,
+            "row_min": 1101,
+            "column_max": 910,
+            "row_max": 1129,
+            "width": 227,
+            "height": 28
+        },
+        {
+            "id": 44,
+            "content": "niveau",
+            "column_min": 403,
+            "row_min": 1127,
+            "column_max": 461,
+            "row_max": 1143,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 45,
+            "content": "23-6-2022 00:00",
+            "column_min": 683,
+            "row_min": 1139,
+            "column_max": 782,
+            "row_max": 1154,
+            "width": 99,
+            "height": 15
+        },
+        {
+            "id": 46,
+            "content": "22-6-2022 06:30",
+            "column_min": 963,
+            "row_min": 1139,
+            "column_max": 1063,
+            "row_max": 1154,
+            "width": 100,
+            "height": 15
+        },
+        {
+            "id": 47,
+            "content": "CBS-video",
+            "column_min": 1257,
+            "row_min": 1136,
+            "column_max": 1389,
+            "row_max": 1167,
+            "width": 132,
+            "height": 31
+        },
+        {
+            "id": 48,
+            "content": "2022 00:00",
+            "column_min": 436,
+            "row_min": 1160,
+            "column_max": 502,
+            "row_max": 1175,
+            "width": 66,
+            "height": 15
+        },
+        {
+            "id": 49,
+            "content": "Hoe meet je Brede Welvaart",
+            "column_min": 1258,
+            "row_min": 1179,
+            "column_max": 1463,
+            "row_max": 1197,
+            "width": 205,
+            "height": 18
+        },
+        {
+            "id": 50,
+            "content": "Wclviarti",
+            "column_min": 1343,
+            "row_min": 1208,
+            "column_max": 1392,
+            "row_max": 1222,
+            "width": 49,
+            "height": 14
+        },
+        {
+            "id": 51,
+            "content": "Investeringen krimpen met 0,5 procent in april",
+            "column_min": 403,
+            "row_min": 1383,
+            "column_max": 657,
+            "row_max": 1431,
+            "width": 254,
+            "height": 48
+        },
+        {
+            "id": 52,
+            "content": "Consumentenvertrouwen in juni op laagste niveau ooit",
+            "column_min": 682,
+            "row_min": 1382,
+            "column_max": 951,
+            "row_max": 1432,
+            "width": 269,
+            "height": 50
+        },
+        {
+            "id": 53,
+            "content": "Koopwoningen in mei 18,8",
+            "column_min": 964,
+            "row_min": 1383,
+            "column_max": 1182,
+            "row_max": 1411,
+            "width": 218,
+            "height": 28
+        },
+        {
+            "id": 54,
+            "content": "procent duurder",
+            "column_min": 964,
+            "row_min": 1409,
+            "column_max": 1098,
+            "row_max": 1430,
+            "width": 134,
+            "height": 21
+        },
+        {
+            "id": 55,
+            "content": "22-6-2022 06:30",
+            "column_min": 405,
+            "row_min": 1442,
+            "column_max": 502,
+            "row_max": 1457,
+            "width": 97,
+            "height": 15
+        },
+        {
+            "id": 56,
+            "content": "22-6-2022 06:30",
+            "column_min": 685,
+            "row_min": 1442,
+            "column_max": 782,
+            "row_max": 1457,
+            "width": 97,
+            "height": 15
+        },
+        {
+            "id": 57,
+            "content": "22-6-2022 00:00",
+            "column_min": 965,
+            "row_min": 1442,
+            "column_max": 1063,
+            "row_max": 1457,
+            "width": 98,
+            "height": 15
+        },
+        {
+            "id": 58,
+            "content": "Inhaalslag arbeidsdeelname jonge mannen",
+            "column_min": 400,
+            "row_min": 1640,
+            "column_max": 638,
+            "row_max": 1686,
+            "width": 238,
+            "height": 46
+        },
+        {
+            "id": 59,
+            "content": "Werkloosheid in mei licht",
+            "column_min": 683,
+            "row_min": 1641,
+            "column_max": 890,
+            "row_max": 1662,
+            "width": 207,
+            "height": 21
+        },
+        {
+            "id": 60,
+            "content": "In ZOZ0 bijna Z30 duizend",
+            "column_min": 965,
+            "row_min": 1641,
+            "column_max": 1177,
+            "row_max": 1662,
+            "width": 212,
+            "height": 21
+        },
+        {
+            "id": 61,
+            "content": "toegenomen",
+            "column_min": 682,
+            "row_min": 1663,
+            "column_max": 792,
+            "row_max": 1688,
+            "width": 110,
+            "height": 25
+        },
+        {
+            "id": 62,
+            "content": "minder mensen opgenomen in het ziekenhuis",
+            "column_min": 962,
+            "row_min": 1661,
+            "column_max": 1213,
+            "row_max": 1703,
+            "width": 251,
+            "height": 42
+        },
+        {
+            "id": 63,
+            "content": "16-6-2022 06:30",
+            "column_min": 403,
+            "row_min": 1697,
+            "column_max": 502,
+            "row_max": 1714,
+            "width": 99,
+            "height": 17
+        },
+        {
+            "id": 64,
+            "content": "16٠٤ .2022 06:30",
+            "column_min": 683,
+            "row_min": 1699,
+            "column_max": 782,
+            "row_max": 1714,
+            "width": 99,
+            "height": 15
+        },
+        {
+            "id": 65,
+            "content": "15-5-2022 00:00",
+            "column_min": 963,
+            "row_min": 1718,
+            "column_max": 1063,
+            "row_max": 1732,
+            "width": 100,
+            "height": 14
+        },
+        {
+            "id": 66,
+            "content": "-11%",
+            "column_min": 453,
+            "row_min": 1840,
+            "column_max": 529,
+            "row_max": 1876,
+            "width": 76,
+            "height": 36
+        },
+        {
+            "id": 67,
+            "content": "Export groeit met bijna 3 procent in april",
+            "column_min": 680,
+            "row_min": 1914,
+            "column_max": 949,
+            "row_max": 1964,
+            "width": 269,
+            "height": 50
+        },
+        {
+            "id": 68,
+            "content": "Meer faillissementen in mei",
+            "column_min": 963,
+            "row_min": 1917,
+            "column_max": 1191,
+            "row_max": 1938,
+            "width": 228,
+            "height": 21
+        },
+        {
+            "id": 69,
+            "content": "Uitstoot broeikasgassen 11 procent lager in eerste kwartaal 2022",
+            "column_min": 402,
+            "row_min": 1942,
+            "column_max": 665,
+            "row_max": 2006,
+            "width": 263,
+            "height": 64
+        },
+        {
+            "id": 70,
+            "content": "13- 2022 06:30",
+            "column_min": 963,
+            "row_min": 1952,
+            "column_max": 1063,
+            "row_max": 1969,
+            "width": 100,
+            "height": 17
+        },
+        {
+            "id": 71,
+            "content": "14-6-2022 06:30",
+            "column_min": 683,
+            "row_min": 1973,
+            "column_max": 782,
+            "row_max": 1990,
+            "width": 99,
+            "height": 17
+        },
+        {
+            "id": 72,
+            "content": "2022 00:00",
+            "column_min": 436,
+            "row_min": 2021,
+            "column_max": 502,
+            "row_max": 2035,
+            "width": 66,
+            "height": 14
+        },
+        {
+            "id": 73,
+            "content": "Onze diensten",
+            "column_min": 403,
+            "row_min": 2176,
+            "column_max": 509,
+            "row_max": 2193,
+            "width": 106,
+            "height": 17
+        },
+        {
+            "id": 74,
+            "content": "Voor deelnemers enquetes",
+            "column_min": 689,
+            "row_min": 2175,
+            "column_max": 885,
+            "row_max": 2196,
+            "width": 196,
+            "height": 21
+        },
+        {
+            "id": 75,
+            "content": "Uver ons",
+            "column_min": 973,
+            "row_min": 2179,
+            "column_max": 1040,
+            "row_max": 2193,
+            "width": 67,
+            "height": 14
+        },
+        {
+            "id": 76,
+            "content": "over deze site",
+            "column_min": 1260,
+            "row_min": 2176,
+            "column_max": 1361,
+            "row_max": 2193,
+            "width": 101,
+            "height": 17
+        },
+        {
+            "id": 77,
+            "content": "Cijfgrs/ StatLin٤",
+            "column_min": 403,
+            "row_min": 2216,
+            "column_max": 502,
+            "row_max": 2232,
+            "width": 99,
+            "height": 16
+        },
+        {
+            "id": 78,
+            "content": "٥٤٥٢ij٧٤٨١",
+            "column_min": 689,
+            "row_min": 2216,
+            "column_max": 751,
+            "row_max": 2232,
+            "width": 62,
+            "height": 16
+        },
+        {
+            "id": 79,
+            "content": "funitatt",
+            "column_min": 973,
+            "row_min": 2216,
+            "column_max": 1023,
+            "row_max": 2230,
+            "width": 50,
+            "height": 14
+        },
+        {
+            "id": 80,
+            "content": "HuI٤",
+            "column_min": 1258,
+            "row_min": 2216,
+            "column_max": 1299,
+            "row_max": 2230,
+            "width": 41,
+            "height": 14
+        },
+        {
+            "id": 81,
+            "content": "Ber٤k٤٨i huurvgrhoging",
+            "column_min": 403,
+            "row_min": 2243,
+            "column_max": 554,
+            "row_max": 2261,
+            "width": 151,
+            "height": 18
+        },
+        {
+            "id": 82,
+            "content": "tenitral٥ ٤v٤٢h٤i٥",
+            "column_min": 689,
+            "row_min": 2243,
+            "column_max": 803,
+            "row_max": 2259,
+            "width": 114,
+            "height": 16
+        },
+        {
+            "id": 83,
+            "content": "٢٤٢5",
+            "column_min": 973,
+            "row_min": 2243,
+            "column_max": 1002,
+            "row_max": 2259,
+            "width": 29,
+            "height": 16
+        },
+        {
+            "id": 84,
+            "content": "Copyright",
+            "column_min": 1258,
+            "row_min": 2243,
+            "column_max": 1322,
+            "row_max": 2261,
+            "width": 64,
+            "height": 18
+        },
+        {
+            "id": 85,
+            "content": "٥٥٤٨١ ata",
+            "column_min": 403,
+            "row_min": 2272,
+            "column_max": 471,
+            "row_max": 2288,
+            "width": 68,
+            "height": 16
+        },
+        {
+            "id": 86,
+            "content": "D٤t٤٨t٥٧٤٢٨٤٥٤٨١ ٢٥١٤",
+            "column_min": 689,
+            "row_min": 2272,
+            "column_max": 832,
+            "row_max": 2288,
+            "width": 143,
+            "height": 16
+        },
+        {
+            "id": 87,
+            "content": "Urgani5ati٤",
+            "column_min": 973,
+            "row_min": 2272,
+            "column_max": 1048,
+            "row_max": 2288,
+            "width": 75,
+            "height": 16
+        },
+        {
+            "id": 88,
+            "content": "Privay",
+            "column_min": 1257,
+            "row_min": 2271,
+            "column_max": 1306,
+            "row_max": 2289,
+            "width": 49,
+            "height": 18
+        },
+        {
+            "id": 89,
+            "content": "Mitrudata",
+            "column_min": 403,
+            "row_min": 2299,
+            "column_max": 469,
+            "row_max": 2315,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 90,
+            "content": "٥٨١٤٨؟٢٤٢",
+            "column_min": 689,
+            "row_min": 2301,
+            "column_max": 749,
+            "row_max": 2315,
+            "width": 60,
+            "height": 14
+        },
+        {
+            "id": 91,
+            "content": "Innovati٤",
+            "column_min": 973,
+            "row_min": 2299,
+            "column_max": 1036,
+            "row_max": 2315,
+            "width": 63,
+            "height": 16
+        },
+        {
+            "id": 92,
+            "content": "Cuukigs",
+            "column_min": 1258,
+            "row_min": 2299,
+            "column_max": 1309,
+            "row_max": 2315,
+            "width": 51,
+            "height": 16
+        },
+        {
+            "id": 93,
+            "content": "Aafivullgn٥ statistisch ٥٨U٤٢Z٥٤k",
+            "column_min": 403,
+            "row_min": 2328,
+            "column_max": 612,
+            "row_max": 2342,
+            "width": 209,
+            "height": 14
+        },
+        {
+            "id": 94,
+            "content": "P٢iv٥t٧",
+            "column_min": 688,
+            "row_min": 2327,
+            "column_max": 735,
+            "row_max": 2345,
+            "width": 47,
+            "height": 18
+        },
+        {
+            "id": 95,
+            "content": "W٤٢kا ٤٨iز",
+            "column_min": 973,
+            "row_min": 2328,
+            "column_max": 1044,
+            "row_max": 2344,
+            "width": 71,
+            "height": 16
+        },
+        {
+            "id": 96,
+            "content": "Toggankglijkhgid",
+            "column_min": 1258,
+            "row_min": 2328,
+            "column_max": 1367,
+            "row_max": 2344,
+            "width": 109,
+            "height": 16
+        },
+        {
+            "id": 97,
+            "content": "٥٥ ٧٢٥٥٨t٤٤٨٤٤٢ ٥5",
+            "column_min": 403,
+            "row_min": 2357,
+            "column_max": 525,
+            "row_max": 2371,
+            "width": 122,
+            "height": 14
+        },
+        {
+            "id": 98,
+            "content": "Bloningen",
+            "column_min": 689,
+            "row_min": 2354,
+            "column_max": 764,
+            "row_max": 2374,
+            "width": 75,
+            "height": 20
+        },
+        {
+            "id": 99,
+            "content": "L٨٤١ ٤٢٤٨١ h٤t ،٥5",
+            "column_min": 973,
+            "row_min": 2355,
+            "column_max": 1089,
+            "row_max": 2371,
+            "width": 116,
+            "height": 16
+        },
+        {
+            "id": 100,
+            "content": "Kwvgtsbaarhgid m٤ld٤ni",
+            "column_min": 1258,
+            "row_min": 2355,
+            "column_max": 1407,
+            "row_max": 2371,
+            "width": 149,
+            "height": 16
+        },
+        {
+            "id": 101,
+            "content": "Publitatigs",
+            "column_min": 403,
+            "row_min": 2384,
+            "column_max": 473,
+            "row_max": 2398,
+            "width": 70,
+            "height": 14
+        },
+        {
+            "id": 102,
+            "content": "Arthigf",
+            "column_min": 1258,
+            "row_min": 2384,
+            "column_max": 1307,
+            "row_max": 2398,
+            "width": 49,
+            "height": 14
+        },
+        {
+            "id": 103,
+            "content": "٨٤٧٨٥٥٤٨",
+            "column_min": 403,
+            "row_min": 2411,
+            "column_max": 471,
+            "row_max": 2425,
+            "width": 68,
+            "height": 14
+        },
+        {
+            "id": 104,
+            "content": "Blai5٤",
+            "column_min": 403,
+            "row_min": 2438,
+            "column_max": 444,
+            "row_max": 2454,
+            "width": 41,
+            "height": 16
+        },
+        {
+            "id": 105,
+            "content": "٧٥٧ ube",
+            "column_min": 629,
+            "row_min": 2505,
+            "column_max": 677,
+            "row_max": 2558,
+            "width": 48,
+            "height": 53
+        },
+        {
+            "id": 106,
+            "content": "I٨",
+            "column_min": 409,
+            "row_min": 2519,
+            "column_max": 457,
+            "row_max": 2556,
+            "width": 48,
+            "height": 37
+        },
+        {
+            "id": 107,
+            "content": "Publicatieplanning",
+            "column_min": 1221,
+            "row_min": 2536,
+            "column_max": 1377,
+            "row_max": 2563,
+            "width": 156,
+            "height": 27
+        },
+        {
+            "id": 108,
+            "content": "Abonnementen",
+            "column_min": 1390,
+            "row_min": 2541,
+            "column_max": 1517,
+            "row_max": 2560,
+            "width": 127,
+            "height": 19
+        },
+        {
+            "id": 109,
+            "content": "Voor wat er feitelijk gebeurt",
+            "column_min": 401,
+            "row_min": 2598,
+            "column_max": 717,
+            "row_max": 2635,
+            "width": 316,
+            "height": 37
+        },
+        {
+            "id": 110,
+            "content": "[B5 2022",
+            "column_min": 1432,
+            "row_min": 2608,
+            "column_max": 1517,
+            "row_max": 2629,
+            "width": 85,
+            "height": 21
+        }
+    ]
+}

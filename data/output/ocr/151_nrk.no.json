@@ -1,0 +1,919 @@
+{
+    "img_shape": [
+        4386,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": " nrk no",
+            "column_min": 29,
+            "row_min": 12,
+            "column_max": 76,
+            "row_max": 28,
+            "width": 47,
+            "height": 16
+        },
+        {
+            "id": 1,
+            "content": "Ibeta",
+            "column_min": 377,
+            "row_min": 68,
+            "column_max": 499,
+            "row_max": 105,
+            "width": 122,
+            "height": 37
+        },
+        {
+            "id": 2,
+            "content": "Utvihling Media",
+            "column_min": 796,
+            "row_min": 76,
+            "column_max": 954,
+            "row_max": 101,
+            "width": 158,
+            "height": 25
+        },
+        {
+            "id": 3,
+            "content": "Plattform٤٢ NRH stofi ٥٣ki٧",
+            "column_min": 965,
+            "row_min": 77,
+            "column_max": 1227,
+            "row_max": 96,
+            "width": 262,
+            "height": 19
+        },
+        {
+            "id": 4,
+            "content": "Om  NRKbeta",
+            "column_min": 1246,
+            "row_min": 73,
+            "column_max": 1359,
+            "row_max": 103,
+            "width": 113,
+            "height": 30
+        },
+        {
+            "id": 5,
+            "content": "Hontaht OSS",
+            "column_min": 1369,
+            "row_min": 77,
+            "column_max": 1470,
+            "row_max": 96,
+            "width": 101,
+            "height": 19
+        },
+        {
+            "id": 6,
+            "content": "NRKBETAS ARKIV",
+            "column_min": 381,
+            "row_min": 179,
+            "column_max": 557,
+            "row_max": 204,
+            "width": 176,
+            "height": 25
+        },
+        {
+            "id": 7,
+            "content": "NRKbeta NRKs sandkasse for",
+            "column_min": 382,
+            "row_min": 235,
+            "column_max": 631,
+            "row_max": 254,
+            "width": 249,
+            "height": 19
+        },
+        {
+            "id": 8,
+            "content": "teknologi og nye medier Vi skriver om internett og ny teknologi med fokus _ som bruker og pa det som vii deg ",
+            "column_min": 631,
+            "row_min": 231,
+            "column_max": 1513,
+            "row_max": 260,
+            "width": 882,
+            "height": 29
+        },
+        {
+            "id": 9,
+            "content": "NRK gjor i den forbindelse ",
+            "column_min": 381,
+            "row_min": 261,
+            "column_max": 598,
+            "row_max": 289,
+            "width": 217,
+            "height": 28
+        },
+        {
+            "id": 10,
+            "content": "Siden 2006 har skrevet totalt L .3693 artikler Her kan du utforske arkivet",
+            "column_min": 382,
+            "row_min": 321,
+            "column_max": 950,
+            "row_max": 344,
+            "width": 568,
+            "height": 23
+        },
+        {
+            "id": 11,
+            "content": "enten ved",
+            "column_min": 968,
+            "row_min": 324,
+            "column_max": 1046,
+            "row_max": 340,
+            "width": 78,
+            "height": 16
+        },
+        {
+            "id": 12,
+            "content": "ga til en bestemt kategori, eller dato ",
+            "column_min": 1060,
+            "row_min": 323,
+            "column_max": 1348,
+            "row_max": 348,
+            "width": 288,
+            "height": 25
+        },
+        {
+            "id": 13,
+            "content": "ARKIVET ETTER DATO",
+            "column_min": 381,
+            "row_min": 422,
+            "column_max": 594,
+            "row_max": 447,
+            "width": 213,
+            "height": 25
+        },
+        {
+            "id": 14,
+            "content": "2022",
+            "column_min": 365,
+            "row_min": 554,
+            "column_max": 415,
+            "row_max": 573,
+            "width": 50,
+            "height": 19
+        },
+        {
+            "id": 15,
+            "content": "2021",
+            "column_min": 369,
+            "row_min": 711,
+            "column_max": 412,
+            "row_max": 730,
+            "width": 43,
+            "height": 19
+        },
+        {
+            "id": 16,
+            "content": "2020",
+            "column_min": 364,
+            "row_min": 864,
+            "column_max": 416,
+            "row_max": 889,
+            "width": 52,
+            "height": 25
+        },
+        {
+            "id": 17,
+            "content": "2019",
+            "column_min": 369,
+            "row_min": 1023,
+            "column_max": 412,
+            "row_max": 1042,
+            "width": 43,
+            "height": 19
+        },
+        {
+            "id": 18,
+            "content": "2018",
+            "column_min": 368,
+            "row_min": 1176,
+            "column_max": 413,
+            "row_max": 1201,
+            "width": 45,
+            "height": 25
+        },
+        {
+            "id": 19,
+            "content": "2017",
+            "column_min": 368,
+            "row_min": 1334,
+            "column_max": 413,
+            "row_max": 1358,
+            "width": 45,
+            "height": 24
+        },
+        {
+            "id": 20,
+            "content": "2016",
+            "column_min": 369,
+            "row_min": 1492,
+            "column_max": 412,
+            "row_max": 1512,
+            "width": 43,
+            "height": 20
+        },
+        {
+            "id": 21,
+            "content": "Fel",
+            "column_min": 557,
+            "row_min": 1492,
+            "column_max": 586,
+            "row_max": 1508,
+            "width": 29,
+            "height": 16
+        },
+        {
+            "id": 22,
+            "content": "2015",
+            "column_min": 368,
+            "row_min": 1646,
+            "column_max": 413,
+            "row_max": 1670,
+            "width": 45,
+            "height": 24
+        },
+        {
+            "id": 23,
+            "content": "2014",
+            "column_min": 365,
+            "row_min": 1804,
+            "column_max": 415,
+            "row_max": 1823,
+            "width": 50,
+            "height": 19
+        },
+        {
+            "id": 24,
+            "content": "Feb",
+            "column_min": 557,
+            "row_min": 1804,
+            "column_max": 586,
+            "row_max": 1820,
+            "width": 29,
+            "height": 16
+        },
+        {
+            "id": 25,
+            "content": "2013",
+            "column_min": 368,
+            "row_min": 1957,
+            "column_max": 413,
+            "row_max": 1982,
+            "width": 45,
+            "height": 25
+        },
+        {
+            "id": 26,
+            "content": "2012",
+            "column_min": 369,
+            "row_min": 2116,
+            "column_max": 412,
+            "row_max": 2135,
+            "width": 43,
+            "height": 19
+        },
+        {
+            "id": 27,
+            "content": "2011",
+            "column_min": 369,
+            "row_min": 2274,
+            "column_max": 412,
+            "row_max": 2293,
+            "width": 43,
+            "height": 19
+        },
+        {
+            "id": 28,
+            "content": "٦ ٥٥",
+            "column_min": 557,
+            "row_min": 2274,
+            "column_max": 586,
+            "row_max": 2286,
+            "width": 29,
+            "height": 12
+        },
+        {
+            "id": 29,
+            "content": "2010",
+            "column_min": 364,
+            "row_min": 2427,
+            "column_max": 416,
+            "row_max": 2451,
+            "width": 52,
+            "height": 24
+        },
+        {
+            "id": 30,
+            "content": "2009",
+            "column_min": 364,
+            "row_min": 2581,
+            "column_max": 413,
+            "row_max": 2606,
+            "width": 49,
+            "height": 25
+        },
+        {
+            "id": 31,
+            "content": "2008",
+            "column_min": 364,
+            "row_min": 2739,
+            "column_max": 416,
+            "row_max": 2763,
+            "width": 52,
+            "height": 24
+        },
+        {
+            "id": 32,
+            "content": "2007",
+            "column_min": 365,
+            "row_min": 2897,
+            "column_max": 412,
+            "row_max": 2917,
+            "width": 47,
+            "height": 20
+        },
+        {
+            "id": 33,
+            "content": "2006",
+            "column_min": 368,
+            "row_min": 3051,
+            "column_max": 416,
+            "row_max": 3075,
+            "width": 48,
+            "height": 24
+        },
+        {
+            "id": 34,
+            "content": "1980",
+            "column_min": 369,
+            "row_min": 3209,
+            "column_max": 412,
+            "row_max": 3228,
+            "width": 43,
+            "height": 19
+        },
+        {
+            "id": 35,
+            "content": "1977",
+            "column_min": 369,
+            "row_min": 3367,
+            "column_max": 412,
+            "row_max": 3386,
+            "width": 43,
+            "height": 19
+        },
+        {
+            "id": 36,
+            "content": "ALLE KATEGORIER",
+            "column_min": 381,
+            "row_min": 3544,
+            "column_max": 567,
+            "row_max": 3569,
+            "width": 186,
+            "height": 25
+        },
+        {
+            "id": 37,
+            "content": ".?60\"",
+            "column_min": 434,
+            "row_min": 3795,
+            "column_max": 467,
+            "row_max": 3807,
+            "width": 33,
+            "height": 12
+        },
+        {
+            "id": 38,
+            "content": "llIgnnlingkasII]g",
+            "column_min": 519,
+            "row_min": 3795,
+            "column_max": 648,
+            "row_max": 3807,
+            "width": 129,
+            "height": 12
+        },
+        {
+            "id": 39,
+            "content": "[ gn nu tid",
+            "column_min": 653,
+            "row_min": 3792,
+            "column_max": 710,
+            "row_max": 3807,
+            "width": 57,
+            "height": 15
+        },
+        {
+            "id": 40,
+            "content": "n3|5٤ت",
+            "column_min": 722,
+            "row_min": 3795,
+            "column_max": 771,
+            "row_max": 3807,
+            "width": 49,
+            "height": 12
+        },
+        {
+            "id": 41,
+            "content": "A٥٤n",
+            "column_min": 783,
+            "row_min": 3792,
+            "column_max": 816,
+            "row_max": 3807,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 42,
+            "content": "٥٥5",
+            "column_min": 855,
+            "row_min": 3795,
+            "column_max": 888,
+            "row_max": 3807,
+            "width": 33,
+            "height": 12
+        },
+        {
+            "id": 43,
+            "content": ".BELaISI",
+            "column_min": 985,
+            "row_min": 3795,
+            "column_max": 1039,
+            "row_max": 3807,
+            "width": 54,
+            "height": 12
+        },
+        {
+            "id": 44,
+            "content": "Billedgallari",
+            "column_min": 1050,
+            "row_min": 3792,
+            "column_max": 1128,
+            "row_max": 3807,
+            "width": 78,
+            "height": 15
+        },
+        {
+            "id": 45,
+            "content": "visualisering",
+            "column_min": 1167,
+            "row_min": 3795,
+            "column_max": 1248,
+            "row_max": 3811,
+            "width": 81,
+            "height": 16
+        },
+        {
+            "id": 46,
+            "content": ".٥2Si٤I1 ٥2[ 50513!",
+            "column_min": 1256,
+            "row_min": 3795,
+            "column_max": 1371,
+            "row_max": 3807,
+            "width": 115,
+            "height": 12
+        },
+        {
+            "id": 47,
+            "content": "Diskusjon",
+            "column_min": 389,
+            "row_min": 3829,
+            "column_max": 449,
+            "row_max": 3845,
+            "width": 60,
+            "height": 16
+        },
+        {
+            "id": 48,
+            "content": "DIongl",
+            "column_min": 506,
+            "row_min": 3829,
+            "column_max": 549,
+            "row_max": 3842,
+            "width": 43,
+            "height": 13
+        },
+        {
+            "id": 49,
+            "content": "English Articles English",
+            "column_min": 560,
+            "row_min": 3829,
+            "column_max": 717,
+            "row_max": 3845,
+            "width": 157,
+            "height": 16
+        },
+        {
+            "id": 50,
+            "content": "arLitlgS",
+            "column_min": 722,
+            "row_min": 3829,
+            "column_max": 771,
+            "row_max": 3842,
+            "width": 49,
+            "height": 13
+        },
+        {
+            "id": 51,
+            "content": "Fildeling",
+            "column_min": 780,
+            "row_min": 3829,
+            "column_max": 837,
+            "row_max": 3845,
+            "width": 57,
+            "height": 16
+        },
+        {
+            "id": 52,
+            "content": "` Forbrulgr",
+            "column_min": 886,
+            "row_min": 3829,
+            "column_max": 953,
+            "row_max": 3842,
+            "width": 67,
+            "height": 13
+        },
+        {
+            "id": 53,
+            "content": "Forskning",
+            "column_min": 965,
+            "row_min": 3829,
+            "column_max": 1028,
+            "row_max": 3845,
+            "width": 63,
+            "height": 16
+        },
+        {
+            "id": 54,
+            "content": "F0L0",
+            "column_min": 1037,
+            "row_min": 3829,
+            "column_max": 1066,
+            "row_max": 3842,
+            "width": 29,
+            "height": 13
+        },
+        {
+            "id": 55,
+            "content": "Gadg٤[s Gj٤st٤bl٥gg٤r٤",
+            "column_min": 1078,
+            "row_min": 3829,
+            "column_max": 1231,
+            "row_max": 3845,
+            "width": 153,
+            "height": 16
+        },
+        {
+            "id": 56,
+            "content": "Hackathon",
+            "column_min": 1242,
+            "row_min": 3829,
+            "column_max": 1313,
+            "row_max": 3842,
+            "width": 71,
+            "height": 13
+        },
+        {
+            "id": 57,
+            "content": "Historiefortelling",
+            "column_min": 1321,
+            "row_min": 3829,
+            "column_max": 1433,
+            "row_max": 3845,
+            "width": 112,
+            "height": 16
+        },
+        {
+            "id": 58,
+            "content": "Idag DIaLEL vi on",
+            "column_min": 389,
+            "row_min": 3864,
+            "column_max": 497,
+            "row_max": 3879,
+            "width": 108,
+            "height": 15
+        },
+        {
+            "id": 59,
+            "content": "InLEIgL",
+            "column_min": 506,
+            "row_min": 3864,
+            "column_max": 566,
+            "row_max": 3876,
+            "width": 60,
+            "height": 12
+        },
+        {
+            "id": 60,
+            "content": "- Sikkgrh٤t Journalistikk ،٢٧١٤R٥١٤٨١٥٤٢ KUIEI3I KUIEraIlSEI Ug IIESSEI KUnilat",
+            "column_min": 595,
+            "row_min": 3864,
+            "column_max": 1145,
+            "row_max": 3876,
+            "width": 550,
+            "height": 12
+        },
+        {
+            "id": 61,
+            "content": "Kunstig InLelligens Langlesning",
+            "column_min": 1153,
+            "row_min": 3864,
+            "column_max": 1361,
+            "row_max": 3879,
+            "width": 208,
+            "height": 15
+        },
+        {
+            "id": 62,
+            "content": "LinUk L٧٥",
+            "column_min": 1369,
+            "row_min": 3864,
+            "column_max": 1443,
+            "row_max": 3876,
+            "width": 74,
+            "height": 12
+        },
+        {
+            "id": 63,
+            "content": "dsforing",
+            "column_min": 427,
+            "row_min": 3898,
+            "column_max": 480,
+            "row_max": 3914,
+            "width": 53,
+            "height": 16
+        },
+        {
+            "id": 64,
+            "content": "،٨٦٩ ٢٥ ٦ MilaomohiliIgr",
+            "column_min": 492,
+            "row_min": 3898,
+            "column_max": 638,
+            "row_max": 3910,
+            "width": 146,
+            "height": 12
+        },
+        {
+            "id": 65,
+            "content": ". ٨٨٧٢٢ ٤٥٢ hilم11 Hahilitgr",
+            "column_min": 691,
+            "row_min": 3898,
+            "column_max": 874,
+            "row_max": 3910,
+            "width": 183,
+            "height": 12
+        },
+        {
+            "id": 66,
+            "content": "Mobilsporing",
+            "column_min": 886,
+            "row_min": 3898,
+            "column_max": 970,
+            "row_max": 3914,
+            "width": 84,
+            "height": 16
+        },
+        {
+            "id": 67,
+            "content": "٥ ٢ ٢٥ ٦",
+            "column_min": 982,
+            "row_min": 3898,
+            "column_max": 1015,
+            "row_max": 3910,
+            "width": 33,
+            "height": 12
+        },
+        {
+            "id": 68,
+            "content": "Musikk og lyd",
+            "column_min": 1026,
+            "row_min": 3898,
+            "column_max": 1111,
+            "row_max": 3914,
+            "width": 85,
+            "height": 16
+        },
+        {
+            "id": 69,
+            "content": "٨٥٢٨٥٢ ،٢ ٨٤٢٢٠ ،٢ ٥ ٦٥٢٢ ٨٦٥٢h?٥٥ ٢٤٢؟٠٨٤٢٢٦٥٨٥",
+            "column_min": 1122,
+            "row_min": 3898,
+            "column_max": 1474,
+            "row_max": 3910,
+            "width": 352,
+            "height": 12
+        },
+        {
+            "id": 70,
+            "content": "NeLLiUSS Nettkultur NRI NRK - stoff NRKbeta NRKTV Nvhetsbrev Open SourcE Plattformer Podcast Radio Rettighetsbransien Robot Samfunn Scandiland Sikkerhet",
+            "column_min": 389,
+            "row_min": 3930,
+            "column_max": 1529,
+            "row_max": 3948,
+            "width": 1140,
+            "height": 18
+        },
+        {
+            "id": 71,
+            "content": "Smarthiem",
+            "column_min": 389,
+            "row_min": 3966,
+            "column_max": 460,
+            "row_max": 3982,
+            "width": 71,
+            "height": 16
+        },
+        {
+            "id": 72,
+            "content": "Sna-ks ٣٥ ٥٢٢٧٩ ؟",
+            "column_min": 471,
+            "row_min": 3966,
+            "column_max": 583,
+            "row_max": 3979,
+            "width": 112,
+            "height": 13
+        },
+        {
+            "id": 73,
+            "content": "Speilrefleks",
+            "column_min": 629,
+            "row_min": 3966,
+            "column_max": 703,
+            "row_max": 3982,
+            "width": 74,
+            "height": 16
+        },
+        {
+            "id": 74,
+            "content": "Sporsmal 0g SVar Sureaming Studentrosiekt",
+            "column_min": 756,
+            "row_min": 3966,
+            "column_max": 1049,
+            "row_max": 3982,
+            "width": 293,
+            "height": 16
+        },
+        {
+            "id": 75,
+            "content": "١ g»h١ ج١٥٦د",
+            "column_min": 1061,
+            "row_min": 3966,
+            "column_max": 1142,
+            "row_max": 3979,
+            "width": 81,
+            "height": 13
+        },
+        {
+            "id": 76,
+            "content": "Telnologi og forbruker",
+            "column_min": 1150,
+            "row_min": 3966,
+            "column_max": 1292,
+            "row_max": 3982,
+            "width": 142,
+            "height": 16
+        },
+        {
+            "id": 77,
+            "content": "٢ ٢٥ ؟٢٥،",
+            "column_min": 1301,
+            "row_min": 3966,
+            "column_max": 1344,
+            "row_max": 3979,
+            "width": 43,
+            "height": 13
+        },
+        {
+            "id": 78,
+            "content": "Tilgiengelighet",
+            "column_min": 1355,
+            "row_min": 3966,
+            "column_max": 1450,
+            "row_max": 3982,
+            "width": 95,
+            "height": 16
+        },
+        {
+            "id": 79,
+            "content": ".Tins & Tricks  Tradlost TranSDOY",
+            "column_min": 386,
+            "row_min": 4001,
+            "column_max": 610,
+            "row_max": 4016,
+            "width": 224,
+            "height": 15
+        },
+        {
+            "id": 80,
+            "content": "gikl",
+            "column_min": 704,
+            "row_min": 4001,
+            "column_max": 730,
+            "row_max": 4016,
+            "width": 26,
+            "height": 15
+        },
+        {
+            "id": 81,
+            "content": "Utdannelse",
+            "column_min": 741,
+            "row_min": 3999,
+            "column_max": 813,
+            "row_max": 4019,
+            "width": 72,
+            "height": 20
+        },
+        {
+            "id": 82,
+            "content": " KBLEgori Utvikling",
+            "column_min": 855,
+            "row_min": 4001,
+            "column_max": 980,
+            "row_max": 4016,
+            "width": 125,
+            "height": 15
+        },
+        {
+            "id": 83,
+            "content": "Wgbfunn Webutvikling Windowg",
+            "column_min": 1064,
+            "row_min": 4001,
+            "column_max": 1285,
+            "row_max": 4016,
+            "width": 221,
+            "height": 15
+        },
+        {
+            "id": 84,
+            "content": "Les ٥I DeFSDnVPII",
+            "column_min": 831,
+            "row_min": 4258,
+            "column_max": 987,
+            "row_max": 4273,
+            "width": 156,
+            "height": 15
+        },
+        {
+            "id": 85,
+            "content": "pa NRKbeta",
+            "column_min": 988,
+            "row_min": 4253,
+            "column_max": 1088,
+            "row_max": 4281,
+            "width": 100,
+            "height": 28
+        },
+        {
+            "id": 86,
+            "content": "NRKbeta",
+            "column_min": 817,
+            "row_min": 4289,
+            "column_max": 895,
+            "row_max": 4308,
+            "width": 78,
+            "height": 19
+        },
+        {
+            "id": 87,
+            "content": "nettsted fra NRKno.",
+            "column_min": 934,
+            "row_min": 4289,
+            "column_max": 1104,
+            "row_max": 4308,
+            "width": 170,
+            "height": 19
+        },
+        {
+            "id": 88,
+            "content": "Redaktor: Marius Arnesen",
+            "column_min": 855,
+            "row_min": 4316,
+            "column_max": 1063,
+            "row_max": 4335,
+            "width": 208,
+            "height": 19
+        },
+        {
+            "id": 89,
+            "content": "Ansvarlig redaktor: Vibeke Fuirst Haugen",
+            "column_min": 796,
+            "row_min": 4346,
+            "column_max": 1125,
+            "row_max": 4370,
+            "width": 329,
+            "height": 24
+        },
+        {
+            "id": 90,
+            "content": "٦٥٥0",
+            "column_min": 988,
+            "row_min": 3998,
+            "column_max": 1026,
+            "row_max": 4016,
+            "width": 38,
+            "height": 18
+        }
+    ]
+}

@@ -1,0 +1,639 @@
+{
+    "img_shape": [
+        1882,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "SUDER M4RIo BRoSR oRs",
+            "column_min": 763,
+            "row_min": 0,
+            "column_max": 1158,
+            "row_max": 58,
+            "width": 395,
+            "height": 58
+        },
+        {
+            "id": 1,
+            "content": "٥٤٤ SHRA FfHBAs",
+            "column_min": 800,
+            "row_min": 154,
+            "column_max": 1134,
+            "row_max": 202,
+            "width": 334,
+            "height": 48
+        },
+        {
+            "id": 2,
+            "content": "Graphics",
+            "column_min": 919,
+            "row_min": 283,
+            "column_max": 1001,
+            "row_max": 303,
+            "width": 82,
+            "height": 20
+        },
+        {
+            "id": 3,
+            "content": "Below you will find various graphics that you can use with SMBX. Simply download and extract into or episode you want to use them with If you have trouble with custom graphics look on the wiki for help. folder of the level",
+            "column_min": 623,
+            "row_min": 305,
+            "column_max": 1275,
+            "row_max": 356,
+            "width": 652,
+            "height": 51
+        },
+        {
+            "id": 4,
+            "content": "Want more graphics? Check out the Graphics forum ",
+            "column_min": 625,
+            "row_min": 367,
+            "column_max": 977,
+            "row_max": 385,
+            "width": 352,
+            "height": 18
+        },
+        {
+            "id": 5,
+            "content": "November",
+            "column_min": 613,
+            "row_min": 473,
+            "column_max": 709,
+            "row_max": 493,
+            "width": 96,
+            "height": 20
+        },
+        {
+            "id": 6,
+            "content": "October 2018:",
+            "column_min": 989,
+            "row_min": 473,
+            "column_max": 1123,
+            "row_max": 493,
+            "width": 134,
+            "height": 20
+        },
+        {
+            "id": 7,
+            "content": "2018:",
+            "column_min": 633,
+            "row_min": 493,
+            "column_max": 689,
+            "row_max": 513,
+            "width": 56,
+            "height": 20
+        },
+        {
+            "id": 8,
+            "content": "PROX Box",
+            "column_min": 1007,
+            "row_min": 493,
+            "column_max": 1107,
+            "row_max": 513,
+            "width": 100,
+            "height": 20
+        },
+        {
+            "id": 9,
+            "content": "Shikaternia's",
+            "column_min": 596,
+            "row_min": 511,
+            "column_max": 720,
+            "row_max": 531,
+            "width": 124,
+            "height": 20
+        },
+        {
+            "id": 10,
+            "content": "Full of Graphics",
+            "column_min": 1014,
+            "row_min": 511,
+            "column_max": 1098,
+            "row_max": 552,
+            "width": 84,
+            "height": 41
+        },
+        {
+            "id": 11,
+            "content": "SMB3 Tileset",
+            "column_min": 599,
+            "row_min": 529,
+            "column_max": 721,
+            "row_max": 549,
+            "width": 122,
+            "height": 20
+        },
+        {
+            "id": 12,
+            "content": "Pack V2",
+            "column_min": 621,
+            "row_min": 549,
+            "column_max": 699,
+            "row_max": 567,
+            "width": 78,
+            "height": 18
+        },
+        {
+            "id": 13,
+            "content": "Posted by",
+            "column_min": 991,
+            "row_min": 563,
+            "column_max": 1059,
+            "row_max": 581,
+            "width": 68,
+            "height": 18
+        },
+        {
+            "id": 14,
+            "content": "Posted by",
+            "column_min": 595,
+            "row_min": 581,
+            "column_max": 663,
+            "row_max": 599,
+            "width": 68,
+            "height": 18
+        },
+        {
+            "id": 15,
+            "content": "underFlo",
+            "column_min": 991,
+            "row_min": 579,
+            "column_max": 1059,
+            "row_max": 593,
+            "width": 68,
+            "height": 14
+        },
+        {
+            "id": 16,
+            "content": "underFlo",
+            "column_min": 595,
+            "row_min": 597,
+            "column_max": 663,
+            "row_max": 613,
+            "width": 68,
+            "height": 16
+        },
+        {
+            "id": 17,
+            "content": "October 1, 2018",
+            "column_min": 991,
+            "row_min": 595,
+            "column_max": 1099,
+            "row_max": 611,
+            "width": 108,
+            "height": 16
+        },
+        {
+            "id": 18,
+            "content": "November 1 2018",
+            "column_min": 595,
+            "row_min": 613,
+            "column_max": 719,
+            "row_max": 627,
+            "width": 124,
+            "height": 14
+        },
+        {
+            "id": 19,
+            "content": "September 2018: AirShip's GFX",
+            "column_min": 596,
+            "row_min": 701,
+            "column_max": 724,
+            "row_max": 760,
+            "width": 128,
+            "height": 59
+        },
+        {
+            "id": 20,
+            "content": "August 2018: Mosaics GFX",
+            "column_min": 994,
+            "row_min": 700,
+            "column_max": 1120,
+            "row_max": 741,
+            "width": 126,
+            "height": 41
+        },
+        {
+            "id": 21,
+            "content": "Pack",
+            "column_min": 1033,
+            "row_min": 739,
+            "column_max": 1081,
+            "row_max": 759,
+            "width": 48,
+            "height": 20
+        },
+        {
+            "id": 22,
+            "content": "Pack",
+            "column_min": 637,
+            "row_min": 759,
+            "column_max": 685,
+            "row_max": 779,
+            "width": 48,
+            "height": 20
+        },
+        {
+            "id": 23,
+            "content": "Posted by Aristo",
+            "column_min": 991,
+            "row_min": 773,
+            "column_max": 1105,
+            "row_max": 791,
+            "width": 114,
+            "height": 18
+        },
+        {
+            "id": 24,
+            "content": "Posted by Aristo",
+            "column_min": 595,
+            "row_min": 791,
+            "column_max": 709,
+            "row_max": 809,
+            "width": 114,
+            "height": 18
+        },
+        {
+            "id": 25,
+            "content": "August 1, 2018",
+            "column_min": 991,
+            "row_min": 789,
+            "column_max": 1093,
+            "row_max": 805,
+            "width": 102,
+            "height": 16
+        },
+        {
+            "id": 26,
+            "content": "September 1, 2018",
+            "column_min": 595,
+            "row_min": 807,
+            "column_max": 721,
+            "row_max": 825,
+            "width": 126,
+            "height": 18
+        },
+        {
+            "id": 27,
+            "content": "July 2018: h2643'5 5|82",
+            "column_min": 593,
+            "row_min": 920,
+            "column_max": 725,
+            "row_max": 959,
+            "width": 132,
+            "height": 39
+        },
+        {
+            "id": 28,
+            "content": "June 2018: crazydevs",
+            "column_min": 1004,
+            "row_min": 920,
+            "column_max": 1108,
+            "row_max": 961,
+            "width": 104,
+            "height": 41
+        },
+        {
+            "id": 29,
+            "content": "Hardcoded",
+            "column_min": 608,
+            "row_min": 959,
+            "column_max": 710,
+            "row_max": 979,
+            "width": 102,
+            "height": 20
+        },
+        {
+            "id": 30,
+            "content": "Supa Graphics Pack",
+            "column_min": 990,
+            "row_min": 959,
+            "column_max": 1124,
+            "row_max": 1000,
+            "width": 134,
+            "height": 41
+        },
+        {
+            "id": 31,
+            "content": "٥٥٥٧5٥",
+            "column_min": 792,
+            "row_min": 976,
+            "column_max": 830,
+            "row_max": 982,
+            "width": 38,
+            "height": 6
+        },
+        {
+            "id": 32,
+            "content": "GFX Pack",
+            "column_min": 615,
+            "row_min": 977,
+            "column_max": 707,
+            "row_max": 998,
+            "width": 92,
+            "height": 21
+        },
+        {
+            "id": 33,
+            "content": "٧٢ ٥ ٢ ٠٧٢ن",
+            "column_min": 824,
+            "row_min": 984,
+            "column_max": 860,
+            "row_max": 990,
+            "width": 36,
+            "height": 6
+        },
+        {
+            "id": 34,
+            "content": "Posted by Aristo",
+            "column_min": 595,
+            "row_min": 1011,
+            "column_max": 709,
+            "row_max": 1027,
+            "width": 114,
+            "height": 16
+        },
+        {
+            "id": 35,
+            "content": "Posted by Aristo",
+            "column_min": 991,
+            "row_min": 1011,
+            "column_max": 1105,
+            "row_max": 1029,
+            "width": 114,
+            "height": 18
+        },
+        {
+            "id": 36,
+            "content": "July 2018",
+            "column_min": 591,
+            "row_min": 1027,
+            "column_max": 675,
+            "row_max": 1043,
+            "width": 84,
+            "height": 16
+        },
+        {
+            "id": 37,
+            "content": "j٧٨e 2018",
+            "column_min": 987,
+            "row_min": 1027,
+            "column_max": 1075,
+            "row_max": 1043,
+            "width": 88,
+            "height": 16
+        },
+        {
+            "id": 38,
+            "content": "2018: Vito's Custom May",
+            "column_min": 597,
+            "row_min": 1138,
+            "column_max": 725,
+            "row_max": 1179,
+            "width": 128,
+            "height": 41
+        },
+        {
+            "id": 39,
+            "content": "April 2018:",
+            "column_min": 1006,
+            "row_min": 1140,
+            "column_max": 1108,
+            "row_max": 1164,
+            "width": 102,
+            "height": 24
+        },
+        {
+            "id": 40,
+            "content": "Turnip's Crystal Cave Tileset",
+            "column_min": 995,
+            "row_min": 1163,
+            "column_max": 1116,
+            "row_max": 1215,
+            "width": 121,
+            "height": 52
+        },
+        {
+            "id": 41,
+            "content": "Mario Bros",
+            "column_min": 607,
+            "row_min": 1181,
+            "column_max": 709,
+            "row_max": 1197,
+            "width": 102,
+            "height": 16
+        },
+        {
+            "id": 42,
+            "content": "Yoshis and",
+            "column_min": 609,
+            "row_min": 1197,
+            "column_max": 711,
+            "row_max": 1215,
+            "width": 102,
+            "height": 18
+        },
+        {
+            "id": 43,
+            "content": "NPCs",
+            "column_min": 635,
+            "row_min": 1215,
+            "column_max": 685,
+            "row_max": 1235,
+            "width": 50,
+            "height": 20
+        },
+        {
+            "id": 44,
+            "content": "Posted by Aristo",
+            "column_min": 991,
+            "row_min": 1229,
+            "column_max": 1105,
+            "row_max": 1247,
+            "width": 114,
+            "height": 18
+        },
+        {
+            "id": 45,
+            "content": "Posted by Aristo",
+            "column_min": 595,
+            "row_min": 1249,
+            "column_max": 709,
+            "row_max": 1265,
+            "width": 114,
+            "height": 16
+        },
+        {
+            "id": 46,
+            "content": "April 1, 2018",
+            "column_min": 991,
+            "row_min": 1245,
+            "column_max": 1077,
+            "row_max": 1261,
+            "width": 86,
+            "height": 16
+        },
+        {
+            "id": 47,
+            "content": "1, 2018 May",
+            "column_min": 593,
+            "row_min": 1263,
+            "column_max": 677,
+            "row_max": 1281,
+            "width": 84,
+            "height": 18
+        },
+        {
+            "id": 48,
+            "content": "March 2018:",
+            "column_min": 603,
+            "row_min": 1361,
+            "column_max": 719,
+            "row_max": 1381,
+            "width": 116,
+            "height": 20
+        },
+        {
+            "id": 49,
+            "content": "February 2018: Spinda's Graphics Pack",
+            "column_min": 989,
+            "row_min": 1359,
+            "column_max": 1124,
+            "row_max": 1439,
+            "width": 135,
+            "height": 80
+        },
+        {
+            "id": 50,
+            "content": "DM's GFX",
+            "column_min": 615,
+            "row_min": 1379,
+            "column_max": 707,
+            "row_max": 1399,
+            "width": 92,
+            "height": 20
+        },
+        {
+            "id": 51,
+            "content": "Pack",
+            "column_min": 637,
+            "row_min": 1397,
+            "column_max": 685,
+            "row_max": 1417,
+            "width": 48,
+            "height": 20
+        },
+        {
+            "id": 52,
+            "content": "Posted by Aristo",
+            "column_min": 595,
+            "row_min": 1431,
+            "column_max": 709,
+            "row_max": 1447,
+            "width": 114,
+            "height": 16
+        },
+        {
+            "id": 53,
+            "content": "March",
+            "column_min": 595,
+            "row_min": 1447,
+            "column_max": 637,
+            "row_max": 1461,
+            "width": 42,
+            "height": 14
+        },
+        {
+            "id": 54,
+            "content": "2018",
+            "column_min": 655,
+            "row_min": 1447,
+            "column_max": 689,
+            "row_max": 1461,
+            "width": 34,
+            "height": 14
+        },
+        {
+            "id": 55,
+            "content": "Posted by Aristo February 1, 2018",
+            "column_min": 990,
+            "row_min": 1449,
+            "column_max": 1105,
+            "row_max": 1483,
+            "width": 115,
+            "height": 34
+        },
+        {
+            "id": 56,
+            "content": "January 2018:",
+            "column_min": 592,
+            "row_min": 1578,
+            "column_max": 726,
+            "row_max": 1602,
+            "width": 134,
+            "height": 24
+        },
+        {
+            "id": 57,
+            "content": "Witchking666's Graphics Pack",
+            "column_min": 624,
+            "row_min": 1720,
+            "column_max": 902,
+            "row_max": 1744,
+            "width": 278,
+            "height": 24
+        },
+        {
+            "id": 58,
+            "content": "Posted by Aristo",
+            "column_min": 595,
+            "row_min": 1757,
+            "column_max": 709,
+            "row_max": 1773,
+            "width": 114,
+            "height": 16
+        },
+        {
+            "id": 59,
+            "content": "anuary 2018",
+            "column_min": 599,
+            "row_min": 1771,
+            "column_max": 699,
+            "row_max": 1789,
+            "width": 100,
+            "height": 18
+        },
+        {
+            "id": 60,
+            "content": "ZUI3٠ZUI7 SUpeFHaHbBFoSX.oTg Home Eplsodes Graphlits Linlts WH Forums",
+            "column_min": 1,
+            "row_min": 1869,
+            "column_max": 547,
+            "row_max": 1882,
+            "width": 546,
+            "height": 13
+        },
+        {
+            "id": 61,
+            "content": "FLentral TalHaus Wario Fan sames Galaxy RVLution KaFUKa WaHWH SHBX Equlpo Estelar",
+            "column_min": 1267,
+            "row_min": 1869,
+            "column_max": 1919,
+            "row_max": 1882,
+            "width": 652,
+            "height": 13
+        },
+        {
+            "id": 62,
+            "content": "وقا",
+            "column_min": 790,
+            "row_min": 981,
+            "column_max": 812,
+            "row_max": 992,
+            "width": 22,
+            "height": 11
+        }
+    ]
+}

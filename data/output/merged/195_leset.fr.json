@@ -1,0 +1,48 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Text",
+            "height": 19,
+            "width": 220,
+            "position": {
+                "column_min": 2,
+                "row_min": 2,
+                "column_max": 222,
+                "row_max": 21
+            },
+            "text_content": "confirmed opt in registration"
+        },
+        {
+            "id": 1,
+            "class": "Text",
+            "height": 10,
+            "width": 36,
+            "position": {
+                "column_min": 2,
+                "row_min": 26,
+                "column_max": 38,
+                "row_max": 36
+            },
+            "text_content": "Next Page"
+        },
+        {
+            "id": 2,
+            "class": "Text",
+            "height": 8,
+            "width": 35,
+            "position": {
+                "column_min": 2,
+                "row_min": 199,
+                "column_max": 37,
+                "row_max": 207
+            },
+            "text_content": "Next Page"
+        }
+    ],
+    "img_shape": [
+        450,
+        800,
+        3
+    ]
+}

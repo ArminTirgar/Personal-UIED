@@ -1,0 +1,1306 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 3,
+            "width": 17,
+            "position": {
+                "column_min": 129,
+                "row_min": 12,
+                "column_max": 146,
+                "row_max": 15
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 36,
+            "width": 151,
+            "position": {
+                "column_min": 15,
+                "row_min": 17,
+                "column_max": 166,
+                "row_max": 53
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 45,
+            "width": 151,
+            "position": {
+                "column_min": 15,
+                "row_min": 56,
+                "column_max": 166,
+                "row_max": 101
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 83,
+            "width": 151,
+            "position": {
+                "column_min": 15,
+                "row_min": 103,
+                "column_max": 166,
+                "row_max": 186
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 110,
+            "width": 151,
+            "position": {
+                "column_min": 15,
+                "row_min": 190,
+                "column_max": 166,
+                "row_max": 300
+            },
+            "children": [
+                13,
+                14
+            ]
+        },
+        {
+            "id": 5,
+            "class": "Block",
+            "height": 258,
+            "width": 151,
+            "position": {
+                "column_min": 15,
+                "row_min": 302,
+                "column_max": 166,
+                "row_max": 560
+            },
+            "children": [
+                15,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38
+            ]
+        },
+        {
+            "id": 6,
+            "class": "Block",
+            "height": 120,
+            "width": 46,
+            "position": {
+                "column_min": 15,
+                "row_min": 563,
+                "column_max": 61,
+                "row_max": 683
+            },
+            "children": [
+                8,
+                39,
+                41,
+                42,
+                43,
+                44,
+                45,
+                46,
+                47,
+                50,
+                51,
+                52,
+                53,
+                56,
+                57,
+                59,
+                60,
+                61,
+                64,
+                65,
+                68,
+                69,
+                70,
+                72,
+                73,
+                74,
+                75,
+                80
+            ]
+        },
+        {
+            "id": 7,
+            "class": "Block",
+            "height": 121,
+            "width": 104,
+            "position": {
+                "column_min": 62,
+                "row_min": 563,
+                "column_max": 166,
+                "row_max": 684
+            },
+            "children": [
+                9,
+                40,
+                48,
+                49,
+                54,
+                55,
+                58,
+                62,
+                63,
+                66,
+                67,
+                71,
+                76,
+                77,
+                78,
+                79,
+                81
+            ]
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 5,
+            "width": 14,
+            "position": {
+                "column_min": 43,
+                "row_min": 570,
+                "column_max": 57,
+                "row_max": 575
+            },
+            "parent": 6
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 4,
+            "width": 28,
+            "position": {
+                "column_min": 118,
+                "row_min": 652,
+                "column_max": 146,
+                "row_max": 656
+            },
+            "parent": 7
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 53,
+            "width": 151,
+            "position": {
+                "column_min": 15,
+                "row_min": 686,
+                "column_max": 166,
+                "row_max": 739
+            }
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "height": 18,
+            "width": 151,
+            "position": {
+                "column_min": 15,
+                "row_min": 743,
+                "column_max": 166,
+                "row_max": 761
+            }
+        },
+        {
+            "id": 12,
+            "class": "Compo",
+            "height": 21,
+            "width": 11,
+            "position": {
+                "column_min": 171,
+                "row_min": 763,
+                "column_max": 182,
+                "row_max": 784
+            }
+        },
+        {
+            "id": 13,
+            "class": "Compo",
+            "height": 48,
+            "width": 46,
+            "position": {
+                "column_min": 16,
+                "row_min": 195,
+                "column_max": 62,
+                "row_max": 243
+            },
+            "parent": 4
+        },
+        {
+            "id": 14,
+            "class": "Compo",
+            "height": 30,
+            "width": 34,
+            "position": {
+                "column_min": 93,
+                "row_min": 268,
+                "column_max": 127,
+                "row_max": 298
+            },
+            "parent": 4
+        },
+        {
+            "id": 15,
+            "class": "Compo",
+            "height": 40,
+            "width": 34,
+            "position": {
+                "column_min": 17,
+                "row_min": 392,
+                "column_max": 51,
+                "row_max": 432
+            },
+            "parent": 5
+        },
+        {
+            "id": 16,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 52,
+                "row_min": 12,
+                "column_max": 60,
+                "row_max": 14
+            },
+            "text_content": "وقات شرعی"
+        },
+        {
+            "id": 17,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 77,
+                "row_min": 12,
+                "column_max": 83,
+                "row_max": 14
+            },
+            "text_content": "فيلم تامه "
+        },
+        {
+            "id": 18,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 85,
+                "row_min": 12,
+                "column_max": 91,
+                "row_max": 14
+            },
+            "text_content": "تكنولوژی -"
+        },
+        {
+            "id": 19,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 94,
+                "row_min": 12,
+                "column_max": 103,
+                "row_max": 14
+            },
+            "text_content": "خبرهاى جالب"
+        },
+        {
+            "id": 20,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 105,
+                "row_min": 12,
+                "column_max": 113,
+                "row_max": 14
+            },
+            "text_content": "كس و فيلم"
+        },
+        {
+            "id": 21,
+            "class": "Text",
+            "height": 4,
+            "width": 12,
+            "position": {
+                "column_min": 20,
+                "row_min": 313,
+                "column_max": 32,
+                "row_max": 317
+            },
+            "text_content": "HLabour",
+            "parent": 5
+        },
+        {
+            "id": 22,
+            "class": "Text",
+            "height": 3,
+            "width": 33,
+            "position": {
+                "column_min": 19,
+                "row_min": 332,
+                "column_max": 52,
+                "row_max": 335
+            },
+            "text_content": "به اسرائيل / نخستوزير : واكنش سخت لندر",
+            "parent": 5
+        },
+        {
+            "id": 23,
+            "class": "Text",
+            "height": 3,
+            "width": 31,
+            "position": {
+                "column_min": 59,
+                "row_min": 332,
+                "column_max": 90,
+                "row_max": 335
+            },
+            "text_content": "دولت فروش ارز اربعين را آغاز كرد + شرايط",
+            "parent": 5
+        },
+        {
+            "id": 24,
+            "class": "Text",
+            "height": 2,
+            "width": 14,
+            "position": {
+                "column_min": 38,
+                "row_min": 336,
+                "column_max": 52,
+                "row_max": 338
+            },
+            "text_content": "مراقب ييامدهايت",
+            "parent": 5
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 3,
+            "width": 43,
+            "position": {
+                "column_min": 121,
+                "row_min": 357,
+                "column_max": 164,
+                "row_max": 360
+            },
+            "text_content": "هشدار صريح دولت : خدمات به اتباع غیرمجاز ممنوع",
+            "parent": 5
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 3,
+            "width": 22,
+            "position": {
+                "column_min": 95,
+                "row_min": 362,
+                "column_max": 117,
+                "row_max": 365
+            },
+            "text_content": "دركشورما مى توائند به سفر",
+            "parent": 5
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 3,
+            "width": 20,
+            "position": {
+                "column_min": 120,
+                "row_min": 362,
+                "column_max": 140,
+                "row_max": 365
+            },
+            "text_content": "گفت : اتباع خارجی مجازوا",
+            "parent": 5
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 3,
+            "width": 19,
+            "position": {
+                "column_min": 145,
+                "row_min": 362,
+                "column_max": 164,
+                "row_max": 365
+            },
+            "text_content": "رئيس ستاد مركزى اربعين .",
+            "parent": 5
+        },
+        {
+            "id": 29,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 141,
+                "row_min": 366,
+                "column_max": 148,
+                "row_max": 368
+            },
+            "text_content": "یرمجاز ,.",
+            "parent": 5
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 155,
+                "row_min": 366,
+                "column_max": 164,
+                "row_max": 368
+            },
+            "text_content": "ربعين بروند",
+            "parent": 5
+        },
+        {
+            "id": 31,
+            "class": "Text",
+            "height": 2,
+            "width": 22,
+            "position": {
+                "column_min": 19,
+                "row_min": 370,
+                "column_max": 41,
+                "row_max": 372
+            },
+            "text_content": "انفجار؟ | اسرائيل با التماس به",
+            "parent": 5
+        },
+        {
+            "id": 32,
+            "class": "Text",
+            "height": 2,
+            "width": 4,
+            "position": {
+                "column_min": 48,
+                "row_min": 370,
+                "column_max": 52,
+                "row_max": 372
+            },
+            "text_content": "سينا )",
+            "parent": 5
+        },
+        {
+            "id": 33,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 59,
+                "row_min": 370,
+                "column_max": 65,
+                "row_max": 372
+            },
+            "text_content": "تقویت",
+            "parent": 5
+        },
+        {
+            "id": 34,
+            "class": "Text",
+            "height": 2,
+            "width": 21,
+            "position": {
+                "column_min": 69,
+                "row_min": 370,
+                "column_max": 90,
+                "row_max": 372
+            },
+            "text_content": "كفت وگوی دییلماتیک تهران -",
+            "parent": 5
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 2,
+            "width": 11,
+            "position": {
+                "column_min": 41,
+                "row_min": 373,
+                "column_max": 52,
+                "row_max": 375
+            },
+            "text_content": "آمربکا ناه بردا",
+            "parent": 5
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 2,
+            "width": 15,
+            "position": {
+                "column_min": 75,
+                "row_min": 373,
+                "column_max": 90,
+                "row_max": 375
+            },
+            "text_content": "اتحاد با بيام بنهان ؟",
+            "parent": 5
+        },
+        {
+            "id": 37,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 154,
+                "row_min": 386,
+                "column_max": 161,
+                "row_max": 389
+            },
+            "text_content": "تلويزیون",
+            "parent": 5
+        },
+        {
+            "id": 38,
+            "class": "Text",
+            "height": 3,
+            "width": 14,
+            "position": {
+                "column_min": 128,
+                "row_min": 504,
+                "column_max": 142,
+                "row_max": 507
+            },
+            "text_content": "نکیه نامه نیوز",
+            "parent": 5
+        },
+        {
+            "id": 39,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 44,
+                "row_min": 562,
+                "column_max": 50,
+                "row_max": 565
+            },
+            "text_content": "خرها",
+            "parent": 6
+        },
+        {
+            "id": 40,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 148,
+                "row_min": 562,
+                "column_max": 161,
+                "row_max": 565
+            },
+            "text_content": "مطالب منتخب .",
+            "parent": 7
+        },
+        {
+            "id": 41,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 20,
+                "row_min": 569,
+                "column_max": 28,
+                "row_max": 571
+            },
+            "text_content": "و برق وكاز",
+            "parent": 6
+        },
+        {
+            "id": 42,
+            "class": "Text",
+            "height": 4,
+            "width": 6,
+            "position": {
+                "column_min": 37,
+                "row_min": 578,
+                "column_max": 43,
+                "row_max": 582
+            },
+            "text_content": "شهدای .",
+            "parent": 6
+        },
+        {
+            "id": 43,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 27,
+                "row_min": 586,
+                "column_max": 33,
+                "row_max": 588
+            },
+            "text_content": "شکابت",
+            "parent": 6
+        },
+        {
+            "id": 44,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 39,
+                "row_min": 586,
+                "column_max": 47,
+                "row_max": 588
+            },
+            "text_content": "خباباز را ١",
+            "parent": 6
+        },
+        {
+            "id": 45,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 51,
+                "row_min": 586,
+                "column_max": 58,
+                "row_max": 588
+            },
+            "text_content": "بیرانونل,",
+            "parent": 6
+        },
+        {
+            "id": 46,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 19,
+                "row_min": 601,
+                "column_max": 32,
+                "row_max": 604
+            },
+            "text_content": "جفرافیای پاسخ و",
+            "parent": 6
+        },
+        {
+            "id": 47,
+            "class": "Text",
+            "height": 2,
+            "width": 16,
+            "position": {
+                "column_min": 42,
+                "row_min": 601,
+                "column_max": 58,
+                "row_max": 603
+            },
+            "text_content": "سیاه  تحاوز تکار  شود",
+            "parent": 6
+        },
+        {
+            "id": 48,
+            "class": "Text",
+            "height": 3,
+            "width": 24,
+            "position": {
+                "column_min": 67,
+                "row_min": 602,
+                "column_max": 91,
+                "row_max": 605
+            },
+            "text_content": "وسط کنسرت گروه پانک سلتیک",
+            "parent": 7
+        },
+        {
+            "id": 49,
+            "class": "Text",
+            "height": 3,
+            "width": 33,
+            "position": {
+                "column_min": 131,
+                "row_min": 602,
+                "column_max": 164,
+                "row_max": 605
+            },
+            "text_content": "بزرگترین سفره حضرت رقیه) س ( در خوزستان",
+            "parent": 7
+        },
+        {
+            "id": 50,
+            "class": "Text",
+            "height": 2,
+            "width": 12,
+            "position": {
+                "column_min": 46,
+                "row_min": 604,
+                "column_max": 58,
+                "row_max": 606
+            },
+            "text_content": "مبدا   نبرد تفیدر",
+            "parent": 6
+        },
+        {
+            "id": 51,
+            "class": "Text",
+            "height": 4,
+            "width": 18,
+            "position": {
+                "column_min": 21,
+                "row_min": 610,
+                "column_max": 39,
+                "row_max": 614
+            },
+            "text_content": "مىلدارد محرومیت و ٠١٩،٥",
+            "parent": 6
+        },
+        {
+            "id": 52,
+            "class": "Text",
+            "height": 3,
+            "width": 16,
+            "position": {
+                "column_min": 43,
+                "row_min": 610,
+                "column_max": 59,
+                "row_max": 613
+            },
+            "text_content": "٠ رای پروندۀ بیرانوند: :",
+            "parent": 6
+        },
+        {
+            "id": 53,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 49,
+                "row_min": 614,
+                "column_max": 57,
+                "row_max": 616
+            },
+            "text_content": "نومان جریم ",
+            "parent": 6
+        },
+        {
+            "id": 54,
+            "class": "Text",
+            "height": 4,
+            "width": 25,
+            "position": {
+                "column_min": 67,
+                "row_min": 617,
+                "column_max": 92,
+                "row_max": 621
+            },
+            "text_content": "تصاوير رسيدن امواج سونامى به سواحل",
+            "parent": 7
+        },
+        {
+            "id": 55,
+            "class": "Text",
+            "height": 3,
+            "width": 24,
+            "position": {
+                "column_min": 123,
+                "row_min": 617,
+                "column_max": 147,
+                "row_max": 620
+            },
+            "text_content": "اعتراض خواننده مشهور آمریکایی به -",
+            "parent": 7
+        },
+        {
+            "id": 56,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 40,
+                "row_min": 620,
+                "column_max": 46,
+                "row_max": 622
+            },
+            "text_content": "حن ١٢",
+            "parent": 6
+        },
+        {
+            "id": 57,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 52,
+                "row_min": 620,
+                "column_max": 59,
+                "row_max": 623
+            },
+            "text_content": "٠ پیگیری",
+            "parent": 6
+        },
+        {
+            "id": 58,
+            "class": "Text",
+            "height": 3,
+            "width": 12,
+            "position": {
+                "column_min": 135,
+                "row_min": 620,
+                "column_max": 147,
+                "row_max": 623
+            },
+            "text_content": "نسل کشی در غزه",
+            "parent": 7
+        },
+        {
+            "id": 59,
+            "class": "Text",
+            "height": 2,
+            "width": 4,
+            "position": {
+                "column_min": 29,
+                "row_min": 627,
+                "column_max": 33,
+                "row_max": 629
+            },
+            "text_content": "نظارت",
+            "parent": 6
+        },
+        {
+            "id": 60,
+            "class": "Text",
+            "height": 2,
+            "width": 16,
+            "position": {
+                "column_min": 42,
+                "row_min": 627,
+                "column_max": 58,
+                "row_max": 629
+            },
+            "text_content": "انتخاب علوى بهعنوان",
+            "parent": 6
+        },
+        {
+            "id": 61,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 50,
+                "row_min": 630,
+                "column_max": 58,
+                "row_max": 632
+            },
+            "text_content": "مجلس ریا",
+            "parent": 6
+        },
+        {
+            "id": 62,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 70,
+                "row_min": 634,
+                "column_max": 76,
+                "row_max": 636
+            },
+            "text_content": "کسفرهای |",
+            "parent": 7
+        },
+        {
+            "id": 63,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 84,
+                "row_min": 634,
+                "column_max": 92,
+                "row_max": 636
+            },
+            "text_content": "آغاز حمایت",
+            "parent": 7
+        },
+        {
+            "id": 64,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 30,
+                "row_min": 636,
+                "column_max": 45,
+                "row_max": 639
+            },
+            "text_content": "اصلى اقتدارايران را ",
+            "parent": 6
+        },
+        {
+            "id": 65,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 48,
+                "row_min": 636,
+                "column_max": 58,
+                "row_max": 639
+            },
+            "text_content": "دشمن مولفه",
+            "parent": 6
+        },
+        {
+            "id": 66,
+            "class": "Text",
+            "height": 3,
+            "width": 21,
+            "position": {
+                "column_min": 71,
+                "row_min": 637,
+                "column_max": 92,
+                "row_max": 640
+            },
+            "text_content": "تصويب ٢٥٥٥ ليترسوخت تشويقى",
+            "parent": 7
+        },
+        {
+            "id": 67,
+            "class": "Text",
+            "height": 3,
+            "width": 21,
+            "position": {
+                "column_min": 122,
+                "row_min": 637,
+                "column_max": 143,
+                "row_max": 640
+            },
+            "text_content": "بنزین !/ پليس شوکه شد + عکس",
+            "parent": 7
+        },
+        {
+            "id": 68,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 19,
+                "row_min": 642,
+                "column_max": 34,
+                "row_max": 645
+            },
+            "text_content": "علىه حنادات آم نکا 0",
+            "parent": 6
+        },
+        {
+            "id": 69,
+            "class": "Text",
+            "height": 3,
+            "width": 17,
+            "position": {
+                "column_min": 41,
+                "row_min": 642,
+                "column_max": 58,
+                "row_max": 645
+            },
+            "text_content": "اظهارات آتشین دبیركل",
+            "parent": 6
+        },
+        {
+            "id": 70,
+            "class": "Text",
+            "height": 4,
+            "width": 11,
+            "position": {
+                "column_min": 47,
+                "row_min": 645,
+                "column_max": 58,
+                "row_max": 649
+            },
+            "text_content": "اسرائیل در غزه",
+            "parent": 6
+        },
+        {
+            "id": 71,
+            "class": "Text",
+            "height": 3,
+            "width": 17,
+            "position": {
+                "column_min": 75,
+                "row_min": 650,
+                "column_max": 92,
+                "row_max": 653
+            },
+            "text_content": "دولت رسما نان را گران کرد",
+            "parent": 7
+        },
+        {
+            "id": 72,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 19,
+                "row_min": 659,
+                "column_max": 25,
+                "row_max": 661
+            },
+            "text_content": "اسرائیا .",
+            "parent": 6
+        },
+        {
+            "id": 73,
+            "class": "Text",
+            "height": 3,
+            "width": 20,
+            "position": {
+                "column_min": 37,
+                "row_min": 659,
+                "column_max": 57,
+                "row_max": 662
+            },
+            "text_content": "سیلیهای مرگباری درجنگ ت",
+            "parent": 6
+        },
+        {
+            "id": 74,
+            "class": "Text",
+            "height": 2,
+            "width": 4,
+            "position": {
+                "column_min": 24,
+                "row_min": 668,
+                "column_max": 28,
+                "row_max": 670
+            },
+            "text_content": "محاكم",
+            "parent": 6
+        },
+        {
+            "id": 75,
+            "class": "Text",
+            "height": 3,
+            "width": 22,
+            "position": {
+                "column_min": 36,
+                "row_min": 668,
+                "column_max": 58,
+                "row_max": 671
+            },
+            "text_content": "معرفى اسرائيل بعنوان جنايتكا",
+            "children": [
+                80
+            ],
+            "parent": 6
+        },
+        {
+            "id": 76,
+            "class": "Text",
+            "height": 4,
+            "width": 11,
+            "position": {
+                "column_min": 73,
+                "row_min": 666,
+                "column_max": 84,
+                "row_max": 670
+            },
+            "text_content": "رت استرالیا شد",
+            "parent": 7
+        },
+        {
+            "id": 77,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 85,
+                "row_min": 667,
+                "column_max": 93,
+                "row_max": 670
+            },
+            "text_content": "ایران درس",
+            "parent": 7
+        },
+        {
+            "id": 78,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 121,
+                "row_min": 667,
+                "column_max": 131,
+                "row_max": 670
+            },
+            "text_content": "سد های تهران",
+            "parent": 7
+        },
+        {
+            "id": 79,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 133,
+                "row_min": 667,
+                "column_max": 140,
+                "row_max": 670
+            },
+            "text_content": "حجم دقيق",
+            "parent": 7
+        },
+        {
+            "id": 80,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 50,
+                "row_min": 671,
+                "column_max": 58,
+                "row_max": 673
+            },
+            "text_content": "بدر الملل ٰ",
+            "parent": 75
+        },
+        {
+            "id": 81,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 140,
+                "row_min": 670,
+                "column_max": 147,
+                "row_max": 673
+            },
+            "text_content": "اعلام شد",
+            "parent": 7
+        },
+        {
+            "id": 82,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 26,
+                "row_min": 763,
+                "column_max": 35,
+                "row_max": 766
+            },
+            "text_content": "اوقات شرعی"
+        },
+        {
+            "id": 83,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 38,
+                "row_min": 764,
+                "column_max": 44,
+                "row_max": 766
+            },
+            "text_content": "ييوندها "
+        },
+        {
+            "id": 84,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 47,
+                "row_min": 764,
+                "column_max": 53,
+                "row_max": 766
+            },
+            "text_content": "٠ یرونده"
+        },
+        {
+            "id": 85,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 55,
+                "row_min": 764,
+                "column_max": 61,
+                "row_max": 766
+            },
+            "text_content": "كيلم نامه"
+        },
+        {
+            "id": 86,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 64,
+                "row_min": 764,
+                "column_max": 71,
+                "row_max": 766
+            },
+            "text_content": "تکنولوژی"
+        },
+        {
+            "id": 87,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 87,
+                "row_min": 763,
+                "column_max": 96,
+                "row_max": 766
+            },
+            "text_content": "عكس وفيلم"
+        },
+        {
+            "id": 88,
+            "class": "Text",
+            "height": 2,
+            "width": 5,
+            "position": {
+                "column_min": 121,
+                "row_min": 764,
+                "column_max": 126,
+                "row_max": 766
+            },
+            "text_content": "موادث"
+        },
+        {
+            "id": 89,
+            "class": "Text",
+            "height": 7,
+            "width": 15,
+            "position": {
+                "column_min": 146,
+                "row_min": 773,
+                "column_max": 161,
+                "row_max": 780
+            },
+            "text_content": "نامه"
+        }
+    ],
+    "img_shape": [
+        800,
+        183,
+        3
+    ]
+}

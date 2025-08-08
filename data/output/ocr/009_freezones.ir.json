@@ -1,0 +1,1089 @@
+{
+    "img_shape": [
+        3074,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "English | ورود كاربران | تبت نام",
+            "column_min": 135,
+            "row_min": 8,
+            "column_max": 298,
+            "row_max": 25,
+            "width": 163,
+            "height": 17
+        },
+        {
+            "id": 1,
+            "content": "ات",
+            "column_min": 1094,
+            "row_min": 39,
+            "column_max": 1120,
+            "row_max": 51,
+            "width": 26,
+            "height": 12
+        },
+        {
+            "id": 2,
+            "content": "ام",
+            "column_min": 1170,
+            "row_min": 39,
+            "column_max": 1192,
+            "row_max": 51,
+            "width": 22,
+            "height": 12
+        },
+        {
+            "id": 3,
+            "content": "درک",
+            "column_min": 1194,
+            "row_min": 39,
+            "column_max": 1220,
+            "row_max": 56,
+            "width": 26,
+            "height": 17
+        },
+        {
+            "id": 4,
+            "content": "ویژه آيران مناطق آزاد",
+            "column_min": 1089,
+            "row_min": 54,
+            "column_max": 1220,
+            "row_max": 76,
+            "width": 131,
+            "height": 22
+        },
+        {
+            "id": 5,
+            "content": "درباره",
+            "column_min": 143,
+            "row_min": 75,
+            "column_max": 178,
+            "row_max": 92,
+            "width": 35,
+            "height": 17
+        },
+        {
+            "id": 6,
+            "content": "جستجو",
+            "column_min": 205,
+            "row_min": 75,
+            "column_max": 250,
+            "row_max": 92,
+            "width": 45,
+            "height": 17
+        },
+        {
+            "id": 7,
+            "content": "رسانه",
+            "column_min": 277,
+            "row_min": 75,
+            "column_max": 313,
+            "row_max": 92,
+            "width": 36,
+            "height": 17
+        },
+        {
+            "id": 8,
+            "content": "معرفى مناطق ويژه",
+            "column_min": 340,
+            "row_min": 75,
+            "column_max": 445,
+            "row_max": 92,
+            "width": 105,
+            "height": 17
+        },
+        {
+            "id": 9,
+            "content": "معرفى مناطق آزاد",
+            "column_min": 472,
+            "row_min": 75,
+            "column_max": 572,
+            "row_max": 92,
+            "width": 100,
+            "height": 17
+        },
+        {
+            "id": 10,
+            "content": "جستجو",
+            "column_min": 981,
+            "row_min": 433,
+            "column_max": 1031,
+            "row_max": 452,
+            "width": 50,
+            "height": 19
+        },
+        {
+            "id": 11,
+            "content": "سرمایه گذار",
+            "column_min": 557,
+            "row_min": 574,
+            "column_max": 664,
+            "row_max": 607,
+            "width": 107,
+            "height": 33
+        },
+        {
+            "id": 12,
+            "content": "گردشگر",
+            "column_min": 790,
+            "row_min": 574,
+            "column_max": 864,
+            "row_max": 604,
+            "width": 74,
+            "height": 30
+        },
+        {
+            "id": 13,
+            "content": "شهروند",
+            "column_min": 1009,
+            "row_min": 581,
+            "column_max": 1080,
+            "row_max": 607,
+            "width": 71,
+            "height": 26
+        },
+        {
+            "id": 14,
+            "content": "سلامت",
+            "column_min": 205,
+            "row_min": 986,
+            "column_max": 255,
+            "row_max": 1002,
+            "width": 50,
+            "height": 16
+        },
+        {
+            "id": 15,
+            "content": "تجارت  بينالملل",
+            "column_min": 515,
+            "row_min": 986,
+            "column_max": 625,
+            "row_max": 1004,
+            "width": 110,
+            "height": 18
+        },
+        {
+            "id": 16,
+            "content": "تولید",
+            "column_min": 820,
+            "row_min": 986,
+            "column_max": 860,
+            "row_max": 1004,
+            "width": 40,
+            "height": 18
+        },
+        {
+            "id": 17,
+            "content": "تلل رن",
+            "column_min": 876,
+            "row_min": 987,
+            "column_max": 919,
+            "row_max": 996,
+            "width": 43,
+            "height": 9
+        },
+        {
+            "id": 18,
+            "content": "راهاندازی کسب وکار",
+            "column_min": 1108,
+            "row_min": 983,
+            "column_max": 1240,
+            "row_max": 1004,
+            "width": 132,
+            "height": 21
+        },
+        {
+            "id": 19,
+            "content": "-اكروه خدمت اصلى",
+            "column_min": 181,
+            "row_min": 1053,
+            "column_max": 368,
+            "row_max": 1074,
+            "width": 187,
+            "height": 21
+        },
+        {
+            "id": 20,
+            "content": "خدمت اصلى ١٨",
+            "column_min": 464,
+            "row_min": 1053,
+            "column_max": 598,
+            "row_max": 1074,
+            "width": 134,
+            "height": 21
+        },
+        {
+            "id": 21,
+            "content": "٠ ٦ گسروه",
+            "column_min": 597,
+            "row_min": 1047,
+            "column_max": 677,
+            "row_max": 1075,
+            "width": 80,
+            "height": 28
+        },
+        {
+            "id": 22,
+            "content": "خدمت اصلى ٣٥",
+            "column_min": 765,
+            "row_min": 1053,
+            "column_max": 903,
+            "row_max": 1074,
+            "width": 138,
+            "height": 21
+        },
+        {
+            "id": 23,
+            "content": "م ٩ گسروه",
+            "column_min": 904,
+            "row_min": 1047,
+            "column_max": 982,
+            "row_max": 1075,
+            "width": 78,
+            "height": 28
+        },
+        {
+            "id": 24,
+            "content": "٠ ٤ گ روه خدمت اصلی",
+            "column_min": 1083,
+            "row_min": 1048,
+            "column_max": 1280,
+            "row_max": 1075,
+            "width": 197,
+            "height": 27
+        },
+        {
+            "id": 25,
+            "content": "دمست قابل ارائه",
+            "column_min": 187,
+            "row_min": 1078,
+            "column_max": 328,
+            "row_max": 1104,
+            "width": 141,
+            "height": 26
+        },
+        {
+            "id": 26,
+            "content": "خدمست قابل ارائه",
+            "column_min": 491,
+            "row_min": 1082,
+            "column_max": 644,
+            "row_max": 1100,
+            "width": 153,
+            "height": 18
+        },
+        {
+            "id": 27,
+            "content": "دمست قابل ارائ ه",
+            "column_min": 793,
+            "row_min": 1082,
+            "column_max": 932,
+            "row_max": 1100,
+            "width": 139,
+            "height": 18
+        },
+        {
+            "id": 28,
+            "content": "دمست قابل ارائه",
+            "column_min": 1093,
+            "row_min": 1078,
+            "column_max": 1238,
+            "row_max": 1104,
+            "width": 145,
+            "height": 26
+        },
+        {
+            "id": 29,
+            "content": "ظرفيت سرمايه كذارى بالغ بر",
+            "column_min": 236,
+            "row_min": 1382,
+            "column_max": 397,
+            "row_max": 1401,
+            "width": 161,
+            "height": 19
+        },
+        {
+            "id": 30,
+            "content": "برای مسدته جم اشتغالزایی",
+            "column_min": 652,
+            "row_min": 1376,
+            "column_max": 793,
+            "row_max": 1403,
+            "width": 141,
+            "height": 27
+        },
+        {
+            "id": 31,
+            "content": "قرصت لرمارة کذاری",
+            "column_min": 1054,
+            "row_min": 1377,
+            "column_max": 1175,
+            "row_max": 1403,
+            "width": 121,
+            "height": 26
+        },
+        {
+            "id": 32,
+            "content": "و 1",
+            "column_min": 1179,
+            "row_min": 1383,
+            "column_max": 1200,
+            "row_max": 1392,
+            "width": 21,
+            "height": 9
+        },
+        {
+            "id": 33,
+            "content": "٢١٥ هزر ميليارد تومان",
+            "column_min": 253,
+            "row_min": 1406,
+            "column_max": 380,
+            "row_max": 1422,
+            "width": 127,
+            "height": 16
+        },
+        {
+            "id": 34,
+            "content": "ببش از ٢٣ مزار نفر",
+            "column_min": 666,
+            "row_min": 1406,
+            "column_max": 774,
+            "row_max": 1425,
+            "width": 108,
+            "height": 19
+        },
+        {
+            "id": 35,
+            "content": "مداطق آزاد تجاری مادتی",
+            "column_min": 1052,
+            "row_min": 1404,
+            "column_max": 1194,
+            "row_max": 1425,
+            "width": 142,
+            "height": 21
+        },
+        {
+            "id": 36,
+            "content": "ایران",
+            "column_min": 1108,
+            "row_min": 1430,
+            "column_max": 1139,
+            "row_max": 1446,
+            "width": 31,
+            "height": 16
+        },
+        {
+            "id": 37,
+            "content": "مم  مم",
+            "column_min": 617,
+            "row_min": 1610,
+            "column_max": 769,
+            "row_max": 1635,
+            "width": 152,
+            "height": 25
+        },
+        {
+            "id": 38,
+            "content": "مذاكو   ركامران",
+            "column_min": 811,
+            "row_min": 1603,
+            "column_max": 1009,
+            "row_max": 1640,
+            "width": 198,
+            "height": 37
+        },
+        {
+            "id": 39,
+            "content": "صنعتی",
+            "column_min": 793,
+            "row_min": 1812,
+            "column_max": 831,
+            "row_max": 1826,
+            "width": 38,
+            "height": 14
+        },
+        {
+            "id": 40,
+            "content": "ترانزیتی کلیدی بلدر",
+            "column_min": 841,
+            "row_min": 1808,
+            "column_max": 944,
+            "row_max": 1828,
+            "width": 103,
+            "height": 20
+        },
+        {
+            "id": 41,
+            "content": "ارروند",
+            "column_min": 311,
+            "row_min": 1929,
+            "column_max": 337,
+            "row_max": 1941,
+            "width": 26,
+            "height": 12
+        },
+        {
+            "id": 42,
+            "content": "پشتیبان نفت  منایع  میزبان",
+            "column_min": 198,
+            "row_min": 1949,
+            "column_max": 339,
+            "row_max": 1974,
+            "width": 141,
+            "height": 25
+        },
+        {
+            "id": 43,
+            "content": "اروپا",
+            "column_min": 515,
+            "row_min": 1956,
+            "column_max": 541,
+            "row_max": 1970,
+            "width": 26,
+            "height": 14
+        },
+        {
+            "id": 44,
+            "content": "دروازه تجارى ايران",
+            "column_min": 548,
+            "row_min": 1953,
+            "column_max": 639,
+            "row_max": 1970,
+            "width": 91,
+            "height": 17
+        },
+        {
+            "id": 45,
+            "content": "اکوتوریسم قطب گردشگری",
+            "column_min": 1098,
+            "row_min": 1951,
+            "column_max": 1247,
+            "row_max": 1970,
+            "width": 149,
+            "height": 19
+        },
+        {
+            "id": 46,
+            "content": "چابهار",
+            "column_min": 303,
+            "row_min": 2230,
+            "column_max": 339,
+            "row_max": 2244,
+            "width": 36,
+            "height": 14
+        },
+        {
+            "id": 47,
+            "content": "شهر فرودگاهی امام خمینی )ره (",
+            "column_min": 484,
+            "row_min": 2227,
+            "column_max": 642,
+            "row_max": 2244,
+            "width": 158,
+            "height": 17
+        },
+        {
+            "id": 48,
+            "content": "انزلی",
+            "column_min": 916,
+            "row_min": 2227,
+            "column_max": 944,
+            "row_max": 2244,
+            "width": 28,
+            "height": 17
+        },
+        {
+            "id": 49,
+            "content": "نقطه تلاقى كريدورهاى ترانزيتى",
+            "column_min": 179,
+            "row_min": 2254,
+            "column_max": 339,
+            "row_max": 2270,
+            "width": 160,
+            "height": 16
+        },
+        {
+            "id": 50,
+            "content": "قوایی نق قطب اول حمل",
+            "column_min": 500,
+            "row_min": 2251,
+            "column_max": 639,
+            "row_max": 2270,
+            "width": 139,
+            "height": 19
+        },
+        {
+            "id": 51,
+            "content": "لجستیكی ترانزیت رلدل",
+            "column_min": 829,
+            "row_min": 2252,
+            "column_max": 942,
+            "row_max": 2270,
+            "width": 113,
+            "height": 18
+        },
+        {
+            "id": 52,
+            "content": "قفقاز دروازه تجارى ايران",
+            "column_min": 1113,
+            "row_min": 2254,
+            "column_max": 1247,
+            "row_max": 2270,
+            "width": 134,
+            "height": 16
+        },
+        {
+            "id": 53,
+            "content": "حساب کاربری",
+            "column_min": 408,
+            "row_min": 2402,
+            "column_max": 507,
+            "row_max": 2432,
+            "width": 99,
+            "height": 30
+        },
+        {
+            "id": 54,
+            "content": "ویژه مناطق آزاد",
+            "column_min": 791,
+            "row_min": 2407,
+            "column_max": 908,
+            "row_max": 2426,
+            "width": 117,
+            "height": 19
+        },
+        {
+            "id": 55,
+            "content": "خدمات",
+            "column_min": 1262,
+            "row_min": 2407,
+            "column_max": 1309,
+            "row_max": 2424,
+            "width": 47,
+            "height": 17
+        },
+        {
+            "id": 56,
+            "content": "ثبت نام",
+            "column_min": 436,
+            "row_min": 2438,
+            "column_max": 490,
+            "row_max": 2457,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 57,
+            "content": "کار کسب",
+            "column_min": 1157,
+            "row_min": 2437,
+            "column_max": 1234,
+            "row_max": 2461,
+            "width": 77,
+            "height": 24
+        },
+        {
+            "id": 58,
+            "content": "را٥ انداژی",
+            "column_min": 1233,
+            "row_min": 2441,
+            "column_max": 1297,
+            "row_max": 2460,
+            "width": 64,
+            "height": 19
+        },
+        {
+            "id": 59,
+            "content": "ورود كاربران",
+            "column_min": 412,
+            "row_min": 2465,
+            "column_max": 488,
+            "row_max": 2486,
+            "width": 76,
+            "height": 21
+        },
+        {
+            "id": 60,
+            "content": "توليد",
+            "column_min": 1199,
+            "row_min": 2467,
+            "column_max": 1237,
+            "row_max": 2486,
+            "width": 38,
+            "height": 19
+        },
+        {
+            "id": 61,
+            "content": "مزورت",
+            "column_min": 1250,
+            "row_min": 2467,
+            "column_max": 1293,
+            "row_max": 2479,
+            "width": 43,
+            "height": 12
+        },
+        {
+            "id": 62,
+            "content": "فراموشی گذرواژه",
+            "column_min": 378,
+            "row_min": 2490,
+            "column_max": 489,
+            "row_max": 2516,
+            "width": 111,
+            "height": 26
+        },
+        {
+            "id": 63,
+            "content": "چابهار",
+            "column_min": 849,
+            "row_min": 2496,
+            "column_max": 891,
+            "row_max": 2513,
+            "width": 42,
+            "height": 17
+        },
+        {
+            "id": 64,
+            "content": "تجارت بين الملل",
+            "column_min": 1187,
+            "row_min": 2494,
+            "column_max": 1295,
+            "row_max": 2513,
+            "width": 108,
+            "height": 19
+        },
+        {
+            "id": 65,
+            "content": "اروند",
+            "column_min": 858,
+            "row_min": 2523,
+            "column_max": 891,
+            "row_max": 2539,
+            "width": 33,
+            "height": 16
+        },
+        {
+            "id": 66,
+            "content": "سلامت",
+            "column_min": 1178,
+            "row_min": 2520,
+            "column_max": 1223,
+            "row_max": 2534,
+            "width": 45,
+            "height": 14
+        },
+        {
+            "id": 67,
+            "content": "بهداشت",
+            "column_min": 1236,
+            "row_min": 2517,
+            "column_max": 1299,
+            "row_max": 2541,
+            "width": 63,
+            "height": 24
+        },
+        {
+            "id": 68,
+            "content": "ارس",
+            "column_min": 861,
+            "row_min": 2549,
+            "column_max": 891,
+            "row_max": 2565,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 69,
+            "content": "صنعت گردشگری",
+            "column_min": 1185,
+            "row_min": 2543,
+            "column_max": 1296,
+            "row_max": 2569,
+            "width": 111,
+            "height": 26
+        },
+        {
+            "id": 70,
+            "content": "انزلی",
+            "column_min": 861,
+            "row_min": 2575,
+            "column_max": 894,
+            "row_max": 2594,
+            "width": 33,
+            "height": 19
+        },
+        {
+            "id": 71,
+            "content": "هنری",
+            "column_min": 1146,
+            "row_min": 2575,
+            "column_max": 1182,
+            "row_max": 2594,
+            "width": 36,
+            "height": 19
+        },
+        {
+            "id": 72,
+            "content": "فعاليت فرهنگى",
+            "column_min": 1193,
+            "row_min": 2571,
+            "column_max": 1297,
+            "row_max": 2597,
+            "width": 104,
+            "height": 26
+        },
+        {
+            "id": 73,
+            "content": "ماکو",
+            "column_min": 861,
+            "row_min": 2602,
+            "column_max": 891,
+            "row_max": 2618,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 74,
+            "content": "شهر فرودگاهی امام خمینی )ره (",
+            "column_min": 702,
+            "row_min": 2626,
+            "column_max": 891,
+            "row_max": 2647,
+            "width": 189,
+            "height": 21
+        },
+        {
+            "id": 75,
+            "content": "مناطق ويژه اقتصادى ايران",
+            "column_min": 725,
+            "row_min": 2653,
+            "column_max": 892,
+            "row_max": 2677,
+            "width": 167,
+            "height": 24
+        },
+        {
+            "id": 76,
+            "content": "پشتیبانی :",
+            "column_min": 378,
+            "row_min": 2789,
+            "column_max": 450,
+            "row_max": 2808,
+            "width": 72,
+            "height": 19
+        },
+        {
+            "id": 77,
+            "content": "درباره ما",
+            "column_min": 816,
+            "row_min": 2783,
+            "column_max": 885,
+            "row_max": 2807,
+            "width": 69,
+            "height": 24
+        },
+        {
+            "id": 78,
+            "content": "پرسشهای شما",
+            "column_min": 1064,
+            "row_min": 2783,
+            "column_max": 1169,
+            "row_max": 2807,
+            "width": 105,
+            "height": 24
+        },
+        {
+            "id": 79,
+            "content": "دورنگار :",
+            "column_min": 397,
+            "row_min": 2830,
+            "column_max": 450,
+            "row_max": 2851,
+            "width": 53,
+            "height": 21
+        },
+        {
+            "id": 80,
+            "content": "الكترونيكى   يكيارچهء",
+            "column_min": 556,
+            "row_min": 2837,
+            "column_max": 678,
+            "row_max": 2856,
+            "width": 122,
+            "height": 19
+        },
+        {
+            "id": 81,
+            "content": "مان مارت",
+            "column_min": 686,
+            "row_min": 2841,
+            "column_max": 725,
+            "row_max": 2850,
+            "width": 39,
+            "height": 9
+        },
+        {
+            "id": 82,
+            "content": "rأFreezones   دركاه   ارائه",
+            "column_min": 733,
+            "row_min": 2837,
+            "column_max": 884,
+            "row_max": 2854,
+            "width": 151,
+            "height": 17
+        },
+        {
+            "id": 83,
+            "content": "info@freezones ir :يست الكترونيكى",
+            "column_min": 198,
+            "row_min": 2871,
+            "column_max": 448,
+            "row_max": 2892,
+            "width": 250,
+            "height": 21
+        },
+        {
+            "id": 84,
+            "content": "ويژه اقتصادى امن در مناطق آزاد تجارىء صنعتى سریع",
+            "column_min": 556,
+            "row_min": 2866,
+            "column_max": 884,
+            "row_max": 2885,
+            "width": 328,
+            "height": 19
+        },
+        {
+            "id": 85,
+            "content": "،٠٢ ٠",
+            "column_min": 730,
+            "row_min": 2896,
+            "column_max": 756,
+            "row_max": 2903,
+            "width": 26,
+            "height": 7
+        },
+        {
+            "id": 86,
+            "content": "ایران",
+            "column_min": 760,
+            "row_min": 2895,
+            "column_max": 791,
+            "row_max": 2911,
+            "width": 31,
+            "height": 16
+        },
+        {
+            "id": 87,
+            "content": "جمووری",
+            "column_min": 834,
+            "row_min": 2897,
+            "column_max": 882,
+            "row_max": 2911,
+            "width": 48,
+            "height": 14
+        },
+        {
+            "id": 88,
+            "content": "درگ اه خدمات",
+            "column_min": 990,
+            "row_min": 2890,
+            "column_max": 1160,
+            "row_max": 2911,
+            "width": 170,
+            "height": 21
+        },
+        {
+            "id": 89,
+            "content": "نظرسنجی",
+            "column_min": 257,
+            "row_min": 2923,
+            "column_max": 333,
+            "row_max": 2944,
+            "width": 76,
+            "height": 21
+        },
+        {
+            "id": 90,
+            "content": "مناطق آزاد 9 ويژه ايران",
+            "column_min": 982,
+            "row_min": 2911,
+            "column_max": 1161,
+            "row_max": 2939,
+            "width": 179,
+            "height": 28
+        },
+        {
+            "id": 91,
+            "content": "مرکز تدا سر",
+            "column_min": 141,
+            "row_min": 3043,
+            "column_max": 202,
+            "row_max": 3060,
+            "width": 61,
+            "height": 17
+        },
+        {
+            "id": 92,
+            "content": "مقررات",
+            "column_min": 231,
+            "row_min": 3046,
+            "column_max": 267,
+            "row_max": 3058,
+            "width": 36,
+            "height": 12
+        },
+        {
+            "id": 93,
+            "content": "قوائین",
+            "column_min": 279,
+            "row_min": 3044,
+            "column_max": 315,
+            "row_max": 3058,
+            "width": 36,
+            "height": 14
+        },
+        {
+            "id": 94,
+            "content": "نقشه سایت",
+            "column_min": 347,
+            "row_min": 3044,
+            "column_max": 411,
+            "row_max": 3058,
+            "width": 64,
+            "height": 14
+        },
+        {
+            "id": 95,
+            "content": "٨٨ ونو.",
+            "column_min": 794,
+            "row_min": 3047,
+            "column_max": 821,
+            "row_max": 3054,
+            "width": 27,
+            "height": 7
+        },
+        {
+            "id": 96,
+            "content": "ویژه  اقتصادى آزاد تجارىء صنعتى مناطق شورایعالی",
+            "column_min": 824,
+            "row_min": 3042,
+            "column_max": 1089,
+            "row_max": 3063,
+            "width": 265,
+            "height": 21
+        },
+        {
+            "id": 97,
+            "content": "كليه حقوق اين وبسايت متعلق",
+            "column_min": 1146,
+            "row_min": 3044,
+            "column_max": 1314,
+            "row_max": 3062,
+            "width": 168,
+            "height": 18
+        },
+        {
+            "id": 98,
+            "content": "نسخه بتا",
+            "column_min": 1377,
+            "row_min": 3053,
+            "column_max": 1434,
+            "row_max": 3070,
+            "width": 57,
+            "height": 17
+        },
+        {
+            "id": 99,
+            "content": "ر9یدادها",
+            "column_min": 354,
+            "row_min": 576,
+            "column_max": 439,
+            "row_max": 609,
+            "width": 85,
+            "height": 33
+        },
+        {
+            "id": 100,
+            "content": "بوداشت",
+            "column_min": 268,
+            "row_min": 979,
+            "column_max": 331,
+            "row_max": 1006,
+            "width": 63,
+            "height": 27
+        },
+        {
+            "id": 101,
+            "content": "اقشم",
+            "column_min": 959,
+            "row_min": 1745,
+            "column_max": 994,
+            "row_max": 1767,
+            "width": 35,
+            "height": 22
+        },
+        {
+            "id": 102,
+            "content": "آتم",
+            "column_min": 913,
+            "row_min": 1781,
+            "column_max": 943,
+            "row_max": 1799,
+            "width": 30,
+            "height": 18
+        },
+        {
+            "id": 103,
+            "content": "کیش",
+            "column_min": 1212,
+            "row_min": 1925,
+            "column_max": 1247,
+            "row_max": 1945,
+            "width": 35,
+            "height": 20
+        },
+        {
+            "id": 104,
+            "content": "کیش",
+            "column_min": 851,
+            "row_min": 2436,
+            "column_max": 896,
+            "row_max": 2461,
+            "width": 45,
+            "height": 25
+        },
+        {
+            "id": 105,
+            "content": "فشم",
+            "column_min": 854,
+            "row_min": 2462,
+            "column_max": 894,
+            "row_max": 2488,
+            "width": 40,
+            "height": 26
+        },
+        {
+            "id": 106,
+            "content": "اسلامی",
+            "column_min": 789,
+            "row_min": 2890,
+            "column_max": 834,
+            "row_max": 2909,
+            "width": 45,
+            "height": 19
+        },
+        {
+            "id": 107,
+            "content": "دبیرخانه",
+            "column_min": 1088,
+            "row_min": 3042,
+            "column_max": 1131,
+            "row_max": 3059,
+            "width": 43,
+            "height": 17
+        }
+    ]
+}

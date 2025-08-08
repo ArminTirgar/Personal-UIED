@@ -1,0 +1,979 @@
+{
+    "img_shape": [
+        3342,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "ورود 8 ثبت نام",
+            "column_min": 64,
+            "row_min": 45,
+            "column_max": 165,
+            "row_max": 66,
+            "width": 101,
+            "height": 21
+        },
+        {
+            "id": 1,
+            "content": "FA",
+            "column_min": 220,
+            "row_min": 45,
+            "column_max": 249,
+            "row_max": 66,
+            "width": 29,
+            "height": 21
+        },
+        {
+            "id": 2,
+            "content": "با ما تماس",
+            "column_min": 296,
+            "row_min": 40,
+            "column_max": 363,
+            "row_max": 68,
+            "width": 67,
+            "height": 28
+        },
+        {
+            "id": 3,
+            "content": "فوانين و مقررات",
+            "column_min": 508,
+            "row_min": 48,
+            "column_max": 578,
+            "row_max": 63,
+            "width": 70,
+            "height": 15
+        },
+        {
+            "id": 4,
+            "content": "مركزملى تبادل اطلاعات",
+            "column_min": 609,
+            "row_min": 45,
+            "column_max": 711,
+            "row_max": 61,
+            "width": 102,
+            "height": 16
+        },
+        {
+            "id": 5,
+            "content": "سامانههای پرکاربرد",
+            "column_min": 732,
+            "row_min": 45,
+            "column_max": 810,
+            "row_max": 63,
+            "width": 78,
+            "height": 18
+        },
+        {
+            "id": 6,
+            "content": "خدمات  برنادبرد",
+            "column_min": 831,
+            "row_min": 48,
+            "column_max": 896,
+            "row_max": 63,
+            "width": 65,
+            "height": 15
+        },
+        {
+            "id": 7,
+            "content": "آمار سامانه عای",
+            "column_min": 935,
+            "row_min": 45,
+            "column_max": 998,
+            "row_max": 61,
+            "width": 63,
+            "height": 16
+        },
+        {
+            "id": 8,
+            "content": "عشاركت الكترونيكى",
+            "column_min": 1019,
+            "row_min": 45,
+            "column_max": 1102,
+            "row_max": 63,
+            "width": 83,
+            "height": 18
+        },
+        {
+            "id": 9,
+            "content": "درگاو اطلاع رسانی خدمات اکترونیی ووئت جموری اسلاعی ایاه",
+            "column_min": 1137,
+            "row_min": 23,
+            "column_max": 1315,
+            "row_max": 91,
+            "width": 178,
+            "height": 68
+        },
+        {
+            "id": 10,
+            "content": "خدمات دولت الكترونيك",
+            "column_min": 872,
+            "row_min": 170,
+            "column_max": 1410,
+            "row_max": 255,
+            "width": 538,
+            "height": 85
+        },
+        {
+            "id": 11,
+            "content": "بسترهاى ارائه خدمات دولتى",
+            "column_min": 622,
+            "row_min": 285,
+            "column_max": 819,
+            "row_max": 310,
+            "width": 197,
+            "height": 25
+        },
+        {
+            "id": 12,
+            "content": "عنوان يك نقطه تمركزء شهروندان را",
+            "column_min": 833,
+            "row_min": 279,
+            "column_max": 1080,
+            "row_max": 310,
+            "width": 247,
+            "height": 31
+        },
+        {
+            "id": 13,
+            "content": "درگاه اطلاعرسانى خدمات الكترونيكى دولت",
+            "column_min": 1102,
+            "row_min": 279,
+            "column_max": 1404,
+            "row_max": 310,
+            "width": 302,
+            "height": 31
+        },
+        {
+            "id": 14,
+            "content": "مورد خدمات مختلف دولتى ارائه كرده وبه شهروندان امكان می ذد",
+            "column_min": 620,
+            "row_min": 323,
+            "column_max": 1069,
+            "row_max": 349,
+            "width": 449,
+            "height": 26
+        },
+        {
+            "id": 15,
+            "content": "آشنا مىسازد. اين درگاهء اطلاعات بهروز و دقيق",
+            "column_min": 1089,
+            "row_min": 320,
+            "column_max": 1404,
+            "row_max": 349,
+            "width": 315,
+            "height": 29
+        },
+        {
+            "id": 16,
+            "content": "طریق اين درگاهء مردم مىتوانند",
+            "column_min": 637,
+            "row_min": 363,
+            "column_max": 850,
+            "row_max": 388,
+            "width": 213,
+            "height": 25
+        },
+        {
+            "id": 17,
+            "content": "منابع موجود در يلتفرمهاى الكترونيكى دولت دسترسى پیدا کنند .",
+            "column_min": 865,
+            "row_min": 362,
+            "column_max": 1302,
+            "row_max": 391,
+            "width": 437,
+            "height": 29
+        },
+        {
+            "id": 18,
+            "content": "تا به سادگی",
+            "column_min": 1319,
+            "row_min": 360,
+            "column_max": 1404,
+            "row_max": 388,
+            "width": 85,
+            "height": 28
+        },
+        {
+            "id": 19,
+            "content": "داری",
+            "column_min": 641,
+            "row_min": 406,
+            "column_max": 674,
+            "row_max": 426,
+            "width": 33,
+            "height": 20
+        },
+        {
+            "id": 20,
+            "content": "فرآيندهای",
+            "column_min": 682,
+            "row_min": 402,
+            "column_max": 753,
+            "row_max": 427,
+            "width": 71,
+            "height": 25
+        },
+        {
+            "id": 21,
+            "content": "خدمات الكترونيكى دولت بهرهبرداری کرده",
+            "column_min": 794,
+            "row_min": 398,
+            "column_max": 1085,
+            "row_max": 430,
+            "width": 291,
+            "height": 32
+        },
+        {
+            "id": 22,
+            "content": "قابل اطمينان اطلاعات جامع",
+            "column_min": 1106,
+            "row_min": 401,
+            "column_max": 1328,
+            "row_max": 430,
+            "width": 222,
+            "height": 29
+        },
+        {
+            "id": 23,
+            "content": "استفاده",
+            "column_min": 1348,
+            "row_min": 403,
+            "column_max": 1403,
+            "row_max": 423,
+            "width": 55,
+            "height": 20
+        },
+        {
+            "id": 24,
+            "content": "کنند.",
+            "column_min": 1192,
+            "row_min": 445,
+            "column_max": 1230,
+            "row_max": 463,
+            "width": 38,
+            "height": 18
+        },
+        {
+            "id": 25,
+            "content": "کارآیی همکاری",
+            "column_min": 1228,
+            "row_min": 439,
+            "column_max": 1336,
+            "row_max": 469,
+            "width": 108,
+            "height": 30
+        },
+        {
+            "id": 26,
+            "content": "سهولت",
+            "column_min": 1350,
+            "row_min": 444,
+            "column_max": 1404,
+            "row_max": 469,
+            "width": 54,
+            "height": 25
+        },
+        {
+            "id": 27,
+            "content": "خدمات پرکاربرد پنجره",
+            "column_min": 977,
+            "row_min": 593,
+            "column_max": 1119,
+            "row_max": 618,
+            "width": 142,
+            "height": 25
+        },
+        {
+            "id": 28,
+            "content": "سامانه هاى پرکاربرد پنجره",
+            "column_min": 1204,
+            "row_min": 595,
+            "column_max": 1372,
+            "row_max": 620,
+            "width": 168,
+            "height": 25
+        },
+        {
+            "id": 29,
+            "content": "سامانه مورد نظرخود را دراين بخش جستجو كنيد :",
+            "column_min": 1044,
+            "row_min": 658,
+            "column_max": 1359,
+            "row_max": 683,
+            "width": 315,
+            "height": 25
+        },
+        {
+            "id": 30,
+            "content": "پنجره ملی خدمات دولت",
+            "column_min": 534,
+            "row_min": 907,
+            "column_max": 682,
+            "row_max": 927,
+            "width": 148,
+            "height": 20
+        },
+        {
+            "id": 31,
+            "content": "پنجره واحد خدمات هوشمند",
+            "column_min": 855,
+            "row_min": 910,
+            "column_max": 1024,
+            "row_max": 927,
+            "width": 169,
+            "height": 17
+        },
+        {
+            "id": 32,
+            "content": "پنجره واحد خدمات فراجا",
+            "column_min": 189,
+            "row_min": 920,
+            "column_max": 337,
+            "row_max": 940,
+            "width": 148,
+            "height": 20
+        },
+        {
+            "id": 33,
+            "content": "پرورش وزارت آموزش",
+            "column_min": 1228,
+            "row_min": 920,
+            "column_max": 1369,
+            "row_max": 940,
+            "width": 141,
+            "height": 20
+        },
+        {
+            "id": 34,
+            "content": "هو شمند",
+            "column_min": 623,
+            "row_min": 936,
+            "column_max": 674,
+            "row_max": 948,
+            "width": 51,
+            "height": 12
+        },
+        {
+            "id": 35,
+            "content": "شهرسازی - حقیقی وزارت راه",
+            "column_min": 855,
+            "row_min": 933,
+            "column_max": 1024,
+            "row_max": 953,
+            "width": 169,
+            "height": 20
+        },
+        {
+            "id": 36,
+            "content": "درگاه ملی مجوزهای کشور",
+            "column_min": 1209,
+            "row_min": 1063,
+            "column_max": 1370,
+            "row_max": 1090,
+            "width": 161,
+            "height": 27
+        },
+        {
+            "id": 37,
+            "content": "پنجره واحد خدمات دانشگاهی",
+            "column_min": 158,
+            "row_min": 1084,
+            "column_max": 338,
+            "row_max": 1112,
+            "width": 180,
+            "height": 28
+        },
+        {
+            "id": 38,
+            "content": "سامانه حمايت",
+            "column_min": 594,
+            "row_min": 1090,
+            "column_max": 682,
+            "row_max": 1108,
+            "width": 88,
+            "height": 18
+        },
+        {
+            "id": 39,
+            "content": "اجتماعی سازمان تامین",
+            "column_min": 887,
+            "row_min": 1087,
+            "column_max": 1024,
+            "row_max": 1114,
+            "width": 137,
+            "height": 27
+        },
+        {
+            "id": 40,
+            "content": "_ دارایی - کاربران وزارت اقتصاد",
+            "column_min": 1181,
+            "row_min": 1090,
+            "column_max": 1361,
+            "row_max": 1110,
+            "width": 180,
+            "height": 20
+        },
+        {
+            "id": 41,
+            "content": "ساماندهاى مشارکت الکترونیکی",
+            "column_min": 440,
+            "row_min": 1360,
+            "column_max": 1003,
+            "row_max": 1439,
+            "width": 563,
+            "height": 79
+        },
+        {
+            "id": 42,
+            "content": "سامانه جمع نویسی",
+            "column_min": 178,
+            "row_min": 1606,
+            "column_max": 302,
+            "row_max": 1631,
+            "width": 124,
+            "height": 25
+        },
+        {
+            "id": 43,
+            "content": "دسترسى آزاد به اطلا .. سامانه ملى انتشار",
+            "column_min": 434,
+            "row_min": 1606,
+            "column_max": 717,
+            "row_max": 1631,
+            "width": 283,
+            "height": 25
+        },
+        {
+            "id": 44,
+            "content": "درگاه نظرسنجی",
+            "column_min": 850,
+            "row_min": 1605,
+            "column_max": 954,
+            "row_max": 1632,
+            "width": 104,
+            "height": 27
+        },
+        {
+            "id": 45,
+            "content": "سامانه مشاركت الكترونيكى دولت",
+            "column_min": 1123,
+            "row_min": 1603,
+            "column_max": 1346,
+            "row_max": 1631,
+            "width": 223,
+            "height": 28
+        },
+        {
+            "id": 46,
+            "content": "می کند جمعنويسى بسترى را فراهم",
+            "column_min": 123,
+            "row_min": 1655,
+            "column_max": 383,
+            "row_max": 1686,
+            "width": 260,
+            "height": 31
+        },
+        {
+            "id": 47,
+            "content": "آزاد",
+            "column_min": 449,
+            "row_min": 1653,
+            "column_max": 482,
+            "row_max": 1680,
+            "width": 33,
+            "height": 27
+        },
+        {
+            "id": 48,
+            "content": "ملى انتشار",
+            "column_min": 575,
+            "row_min": 1658,
+            "column_max": 659,
+            "row_max": 1683,
+            "width": 84,
+            "height": 25
+        },
+        {
+            "id": 49,
+            "content": "سامانه",
+            "column_min": 667,
+            "row_min": 1659,
+            "column_max": 716,
+            "row_max": 1677,
+            "width": 49,
+            "height": 18
+        },
+        {
+            "id": 50,
+            "content": "عنوان",
+            "column_min": 791,
+            "row_min": 1658,
+            "column_max": 834,
+            "row_max": 1683,
+            "width": 43,
+            "height": 25
+        },
+        {
+            "id": 51,
+            "content": "سامانه نظرسنجى خدمات",
+            "column_min": 862,
+            "row_min": 1657,
+            "column_max": 1048,
+            "row_max": 1684,
+            "width": 186,
+            "height": 27
+        },
+        {
+            "id": 52,
+            "content": "عنوان",
+            "column_min": 1120,
+            "row_min": 1658,
+            "column_max": 1163,
+            "row_max": 1683,
+            "width": 43,
+            "height": 25
+        },
+        {
+            "id": 53,
+            "content": "سامانه مشاركت الكترونيكىء",
+            "column_min": 1182,
+            "row_min": 1655,
+            "column_max": 1377,
+            "row_max": 1685,
+            "width": 195,
+            "height": 30
+        },
+        {
+            "id": 54,
+            "content": "ذی نفع ٠٠",
+            "column_min": 97,
+            "row_min": 1697,
+            "column_max": 161,
+            "row_max": 1722,
+            "width": 64,
+            "height": 25
+        },
+        {
+            "id": 55,
+            "content": "ویژه  خبرگان",
+            "column_min": 180,
+            "row_min": 1695,
+            "column_max": 273,
+            "row_max": 1722,
+            "width": 93,
+            "height": 27
+        },
+        {
+            "id": 56,
+            "content": "عموم مردم",
+            "column_min": 299,
+            "row_min": 1703,
+            "column_max": 382,
+            "row_max": 1724,
+            "width": 83,
+            "height": 21
+        },
+        {
+            "id": 57,
+            "content": "امک ..",
+            "column_min": 429,
+            "row_min": 1698,
+            "column_max": 468,
+            "row_max": 1716,
+            "width": 39,
+            "height": 18
+        },
+        {
+            "id": 58,
+            "content": "شهروندان تمام",
+            "column_min": 483,
+            "row_min": 1697,
+            "column_max": 605,
+            "row_max": 1725,
+            "width": 122,
+            "height": 28
+        },
+        {
+            "id": 59,
+            "content": "اطلاعات ",
+            "column_min": 649,
+            "row_min": 1698,
+            "column_max": 716,
+            "row_max": 1716,
+            "width": 67,
+            "height": 18
+        },
+        {
+            "id": 60,
+            "content": "9وم٠٠٠",
+            "column_min": 764,
+            "row_min": 1701,
+            "column_max": 807,
+            "row_max": 1716,
+            "width": 43,
+            "height": 15
+        },
+        {
+            "id": 61,
+            "content": "ابزار مؤثر در مشاركت الكترونيكىء",
+            "column_min": 812,
+            "row_min": 1695,
+            "column_max": 1048,
+            "row_max": 1722,
+            "width": 236,
+            "height": 27
+        },
+        {
+            "id": 62,
+            "content": "يلتفرم نوآورانهء فرصتى را براى همكارى ..",
+            "column_min": 1091,
+            "row_min": 1695,
+            "column_max": 1379,
+            "row_max": 1726,
+            "width": 288,
+            "height": 31
+        },
+        {
+            "id": 63,
+            "content": "ملی آمار سامانههای",
+            "column_min": 545,
+            "row_min": 1902,
+            "column_max": 905,
+            "row_max": 1981,
+            "width": 360,
+            "height": 79
+        },
+        {
+            "id": 64,
+            "content": "آمار داده هاى باز",
+            "column_min": 655,
+            "row_min": 2024,
+            "column_max": 782,
+            "row_max": 2051,
+            "width": 127,
+            "height": 27
+        },
+        {
+            "id": 65,
+            "content": "آمار دسترسى آزاد اطلاعات",
+            "column_min": 898,
+            "row_min": 2024,
+            "column_max": 1088,
+            "row_max": 2055,
+            "width": 190,
+            "height": 31
+        },
+        {
+            "id": 66,
+            "content": "آمار پنجره",
+            "column_min": 1243,
+            "row_min": 2026,
+            "column_max": 1317,
+            "row_max": 2051,
+            "width": 74,
+            "height": 25
+        },
+        {
+            "id": 67,
+            "content": "١٤٧",
+            "column_min": 270,
+            "row_min": 2223,
+            "column_max": 306,
+            "row_max": 2243,
+            "width": 36,
+            "height": 20
+        },
+        {
+            "id": 68,
+            "content": "٦٧،٦٩٤٠٣٥٥",
+            "column_min": 666,
+            "row_min": 2217,
+            "column_max": 772,
+            "row_max": 2244,
+            "width": 106,
+            "height": 27
+        },
+        {
+            "id": 69,
+            "content": "٤٩ ٥،١",
+            "column_min": 1129,
+            "row_min": 2223,
+            "column_max": 1178,
+            "row_max": 2243,
+            "width": 49,
+            "height": 20
+        },
+        {
+            "id": 70,
+            "content": "تعداد دستگاههای اجرایی متصل",
+            "column_min": 180,
+            "row_min": 2248,
+            "column_max": 401,
+            "row_max": 2276,
+            "width": 221,
+            "height": 28
+        },
+        {
+            "id": 71,
+            "content": "تعداد كل كاربران",
+            "column_min": 661,
+            "row_min": 2248,
+            "column_max": 782,
+            "row_max": 2276,
+            "width": 121,
+            "height": 28
+        },
+        {
+            "id": 72,
+            "content": "تعداد مجوزهای متصل",
+            "column_min": 1073,
+            "row_min": 2251,
+            "column_max": 1234,
+            "row_max": 2276,
+            "width": 161,
+            "height": 25
+        },
+        {
+            "id": 73,
+            "content": "٩٦٠٧",
+            "column_min": 701,
+            "row_min": 2440,
+            "column_max": 742,
+            "row_max": 2460,
+            "width": 41,
+            "height": 20
+        },
+        {
+            "id": 74,
+            "content": "٢،١١٩",
+            "column_min": 1131,
+            "row_min": 2439,
+            "column_max": 1176,
+            "row_max": 2464,
+            "width": 45,
+            "height": 25
+        },
+        {
+            "id": 75,
+            "content": "تعداد بانک هاى دولتى متصل",
+            "column_min": 188,
+            "row_min": 2467,
+            "column_max": 391,
+            "row_max": 2492,
+            "width": 203,
+            "height": 25
+        },
+        {
+            "id": 76,
+            "content": "درصد اتصال دستگاههای اجرایى",
+            "column_min": 611,
+            "row_min": 2467,
+            "column_max": 829,
+            "row_max": 2492,
+            "width": 218,
+            "height": 25
+        },
+        {
+            "id": 77,
+            "content": "تعداد خدمات متصل",
+            "column_min": 1081,
+            "row_min": 2467,
+            "column_max": 1226,
+            "row_max": 2492,
+            "width": 145,
+            "height": 25
+        },
+        {
+            "id": 78,
+            "content": "٥٧٩",
+            "column_min": 703,
+            "row_min": 2659,
+            "column_max": 739,
+            "row_max": 2679,
+            "width": 36,
+            "height": 20
+        },
+        {
+            "id": 79,
+            "content": "متصل دانشگاهی",
+            "column_min": 604,
+            "row_min": 2680,
+            "column_max": 720,
+            "row_max": 2712,
+            "width": 116,
+            "height": 32
+        },
+        {
+            "id": 80,
+            "content": "تعداد سامانههای",
+            "column_min": 721,
+            "row_min": 2687,
+            "column_max": 840,
+            "row_max": 2712,
+            "width": 119,
+            "height": 25
+        },
+        {
+            "id": 81,
+            "content": "لینک هاى مفید",
+            "column_min": 486,
+            "row_min": 3029,
+            "column_max": 612,
+            "row_max": 3059,
+            "width": 126,
+            "height": 30
+        },
+        {
+            "id": 82,
+            "content": "لینک هاى مرتبط",
+            "column_min": 971,
+            "row_min": 3029,
+            "column_max": 1109,
+            "row_max": 3059,
+            "width": 138,
+            "height": 30
+        },
+        {
+            "id": 83,
+            "content": "سازمان فناورى اطلاعات إيرن",
+            "column_min": 432,
+            "row_min": 3069,
+            "column_max": 611,
+            "row_max": 3089,
+            "width": 179,
+            "height": 20
+        },
+        {
+            "id": 84,
+            "content": "اطلاع رسانى دفترمقام معظم رهبرى پايكاه",
+            "column_min": 843,
+            "row_min": 3063,
+            "column_max": 1109,
+            "row_max": 3093,
+            "width": 266,
+            "height": 30
+        },
+        {
+            "id": 85,
+            "content": "شوراى اجرايى فناورى اطلاعات",
+            "column_min": 426,
+            "row_min": 3094,
+            "column_max": 612,
+            "row_max": 3119,
+            "width": 186,
+            "height": 25
+        },
+        {
+            "id": 86,
+            "content": "پايگاه اطلاع رسانی ریاست جمهوری",
+            "column_min": 888,
+            "row_min": 3091,
+            "column_max": 1109,
+            "row_max": 3119,
+            "width": 221,
+            "height": 28
+        },
+        {
+            "id": 87,
+            "content": "استخدامی کشور سازمان اداری",
+            "column_min": 406,
+            "row_min": 3118,
+            "column_max": 612,
+            "row_max": 3148,
+            "width": 206,
+            "height": 30
+        },
+        {
+            "id": 88,
+            "content": "فناورى اطلاعات وزارت ارتباطات",
+            "column_min": 898,
+            "row_min": 3120,
+            "column_max": 1109,
+            "row_max": 3145,
+            "width": 211,
+            "height": 25
+        },
+        {
+            "id": 89,
+            "content": "بودجه كشور سازمان برنامه",
+            "column_min": 432,
+            "row_min": 3150,
+            "column_max": 611,
+            "row_max": 3170,
+            "width": 179,
+            "height": 20
+        },
+        {
+            "id": 90,
+            "content": "اطلاع رسانى دولت پايكاه",
+            "column_min": 950,
+            "row_min": 3144,
+            "column_max": 1109,
+            "row_max": 3174,
+            "width": 159,
+            "height": 30
+        },
+        {
+            "id": 91,
+            "content": "شوراى عالى فضاى مجازى",
+            "column_min": 948,
+            "row_min": 3175,
+            "column_max": 1109,
+            "row_max": 3200,
+            "width": 161,
+            "height": 25
+        },
+        {
+            "id": 92,
+            "content": "اطلاعات ايران مىباشد  فناوری",
+            "column_min": 509,
+            "row_min": 3282,
+            "column_max": 697,
+            "row_max": 3310,
+            "width": 188,
+            "height": 28
+        },
+        {
+            "id": 93,
+            "content": "سازمان",
+            "column_min": 696,
+            "row_min": 3286,
+            "column_max": 745,
+            "row_max": 3306,
+            "width": 49,
+            "height": 20
+        },
+        {
+            "id": 94,
+            "content": "كليه حقوق اين درگاه متعلق",
+            "column_min": 760,
+            "row_min": 3282,
+            "column_max": 934,
+            "row_max": 3310,
+            "width": 174,
+            "height": 28
+        },
+        {
+            "id": 95,
+            "content": "دسترسى",
+            "column_min": 487,
+            "row_min": 1658,
+            "column_max": 553,
+            "row_max": 1682,
+            "width": 66,
+            "height": 24
+        },
+        {
+            "id": 96,
+            "content": "تماس ",
+            "column_min": 564,
+            "row_min": 3171,
+            "column_max": 614,
+            "row_max": 3201,
+            "width": 50,
+            "height": 30
+        }
+    ]
+}

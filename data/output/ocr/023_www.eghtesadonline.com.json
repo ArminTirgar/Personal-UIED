@@ -1,0 +1,2479 @@
+{
+    "img_shape": [
+        7329,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "فریل وفروش آنلاين طلابا مل_گلد !",
+            "column_min": 914,
+            "row_min": 9,
+            "column_max": 1296,
+            "row_max": 42,
+            "width": 382,
+            "height": 33
+        },
+        {
+            "id": 1,
+            "content": "طلابخریل  ٠",
+            "column_min": 1046,
+            "row_min": 44,
+            "column_max": 1128,
+            "row_max": 63,
+            "width": 82,
+            "height": 19
+        },
+        {
+            "id": 2,
+            "content": "با هرمبلع",
+            "column_min": 1149,
+            "row_min": 50,
+            "column_max": 1220,
+            "row_max": 69,
+            "width": 71,
+            "height": 19
+        },
+        {
+            "id": 3,
+            "content": "ظ ا عضويت در مدرممه",
+            "column_min": 61,
+            "row_min": 102,
+            "column_max": 178,
+            "row_max": 121,
+            "width": 117,
+            "height": 19
+        },
+        {
+            "id": 4,
+            "content": "09 مرداد 1404",
+            "column_min": 1224,
+            "row_min": 102,
+            "column_max": 1295,
+            "row_max": 121,
+            "width": 71,
+            "height": 19
+        },
+        {
+            "id": 5,
+            "content": "كشاورزی",
+            "column_min": 376,
+            "row_min": 170,
+            "column_max": 430,
+            "row_max": 189,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 6,
+            "content": "ارزدیجیتال",
+            "column_min": 444,
+            "row_min": 169,
+            "column_max": 517,
+            "row_max": 196,
+            "width": 73,
+            "height": 27
+        },
+        {
+            "id": 7,
+            "content": "فت و انرژی",
+            "column_min": 686,
+            "row_min": 170,
+            "column_max": 756,
+            "row_max": 189,
+            "width": 70,
+            "height": 19
+        },
+        {
+            "id": 8,
+            "content": "|پلقتچپإدآتلإیر",
+            "column_min": 1203,
+            "row_min": 149,
+            "column_max": 1384,
+            "row_max": 216,
+            "width": 181,
+            "height": 67
+        },
+        {
+            "id": 9,
+            "content": "نماینده مجلس درگفت وگوبا اقتصاد آنلاين",
+            "column_min": 209,
+            "row_min": 381,
+            "column_max": 419,
+            "row_max": 408,
+            "width": 210,
+            "height": 27
+        },
+        {
+            "id": 10,
+            "content": " با تعيين محل",
+            "column_min": 84,
+            "row_min": 411,
+            "column_max": 178,
+            "row_max": 430,
+            "width": 94,
+            "height": 19
+        },
+        {
+            "id": 11,
+            "content": "در دسترسی به زیرساخت د مصرف مالیات توسط مردم تحقق",
+            "column_min": 187,
+            "row_min": 411,
+            "column_max": 421,
+            "row_max": 462,
+            "width": 234,
+            "height": 51
+        },
+        {
+            "id": 12,
+            "content": "فوری |",
+            "column_min": 382,
+            "row_min": 514,
+            "column_max": 418,
+            "row_max": 533,
+            "width": 36,
+            "height": 19
+        },
+        {
+            "id": 13,
+            "content": "قتصاد آئلاين بررسى مىكند",
+            "column_min": 1161,
+            "row_min": 611,
+            "column_max": 1306,
+            "row_max": 630,
+            "width": 145,
+            "height": 19
+        },
+        {
+            "id": 14,
+            "content": "تهدید جدید بازار سرمایه / محدودیت ظرفیت دربرخی صندوقهای درآمد ثابت",
+            "column_min": 696,
+            "row_min": 645,
+            "column_max": 1313,
+            "row_max": 671,
+            "width": 617,
+            "height": 26
+        },
+        {
+            "id": 15,
+            "content": "مصوب شدا فوری | استرداد لایحه فضای مجازی ٥",
+            "column_min": 142,
+            "row_min": 653,
+            "column_max": 420,
+            "row_max": 689,
+            "width": 278,
+            "height": 36
+        },
+        {
+            "id": 16,
+            "content": "١٤٥ ٥٨ مرداد ٠٦٤٠٤",
+            "column_min": 668,
+            "row_min": 686,
+            "column_max": 773,
+            "row_max": 705,
+            "width": 105,
+            "height": 19
+        },
+        {
+            "id": 17,
+            "content": "آنلاین `",
+            "column_min": 846,
+            "row_min": 812,
+            "column_max": 894,
+            "row_max": 831,
+            "width": 48,
+            "height": 19
+        },
+        {
+            "id": 18,
+            "content": "تلويزيون |",
+            "column_min": 938,
+            "row_min": 812,
+            "column_max": 1003,
+            "row_max": 831,
+            "width": 65,
+            "height": 19
+        },
+        {
+            "id": 19,
+            "content": "حمل بار دريايى",
+            "column_min": 169,
+            "row_min": 839,
+            "column_max": 276,
+            "row_max": 866,
+            "width": 107,
+            "height": 27
+        },
+        {
+            "id": 20,
+            "content": "هکارهای",
+            "column_min": 1207,
+            "row_min": 857,
+            "column_max": 1260,
+            "row_max": 877,
+            "width": 53,
+            "height": 20
+        },
+        {
+            "id": 21,
+            "content": "٦ تىءش",
+            "column_min": 210,
+            "row_min": 926,
+            "column_max": 264,
+            "row_max": 945,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 22,
+            "content": "تکمیل درمان .",
+            "column_min": 112,
+            "row_min": 954,
+            "column_max": 225,
+            "row_max": 981,
+            "width": 113,
+            "height": 27
+        },
+        {
+            "id": 23,
+            "content": "حوادت انفجاريس ازجن",
+            "column_min": 1132,
+            "row_min": 978,
+            "column_max": 1277,
+            "row_max": 997,
+            "width": 145,
+            "height": 19
+        },
+        {
+            "id": 24,
+            "content": "امنیت",
+            "column_min": 394,
+            "row_min": 1001,
+            "column_max": 436,
+            "row_max": 1020,
+            "width": 42,
+            "height": 19
+        },
+        {
+            "id": 25,
+            "content": "عدافعان",
+            "column_min": 531,
+            "row_min": 1001,
+            "column_max": 585,
+            "row_max": 1020,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 26,
+            "content": "اآينده تاريك است / يول",
+            "column_min": 663,
+            "row_min": 1001,
+            "column_max": 819,
+            "row_max": 1020,
+            "width": 156,
+            "height": 19
+        },
+        {
+            "id": 27,
+            "content": "/ آيا ايران 9آمريكا توافق مىك",
+            "column_min": 869,
+            "row_min": 1001,
+            "column_max": 1043,
+            "row_max": 1020,
+            "width": 174,
+            "height": 19
+        },
+        {
+            "id": 28,
+            "content": "غذايى : روايتى از قهرمانى كارگران در جنگ ١٢ روزه",
+            "column_min": 393,
+            "row_min": 1022,
+            "column_max": 597,
+            "row_max": 1072,
+            "width": 204,
+            "height": 50
+        },
+        {
+            "id": 29,
+            "content": "ماهه بانک",
+            "column_min": 617,
+            "row_min": 1023,
+            "column_max": 682,
+            "row_max": 1043,
+            "width": 65,
+            "height": 20
+        },
+        {
+            "id": 30,
+            "content": "٩٠ بيمارستان خرج '",
+            "column_min": 696,
+            "row_min": 1022,
+            "column_max": 820,
+            "row_max": 1049,
+            "width": 124,
+            "height": 27
+        },
+        {
+            "id": 31,
+            "content": "يشتر ٦",
+            "column_min": 1189,
+            "row_min": 1046,
+            "column_max": 1237,
+            "row_max": 1065,
+            "width": 48,
+            "height": 19
+        },
+        {
+            "id": 32,
+            "content": "١٢ ٥٨ إمرداد /١٣٥٣ ١",
+            "column_min": 949,
+            "row_min": 1081,
+            "column_max": 1037,
+            "row_max": 1100,
+            "width": 88,
+            "height": 19
+        },
+        {
+            "id": 33,
+            "content": "عرحل فرع کنی",
+            "column_min": 102,
+            "row_min": 1172,
+            "column_max": 167,
+            "row_max": 1191,
+            "width": 65,
+            "height": 19
+        },
+        {
+            "id": 34,
+            "content": "مرکزی  ",
+            "column_min": 508,
+            "row_min": 1258,
+            "column_max": 550,
+            "row_max": 1277,
+            "width": 42,
+            "height": 19
+        },
+        {
+            "id": 35,
+            "content": "آ بنزين , مشكل اين روزها",
+            "column_min": 892,
+            "row_min": 1258,
+            "column_max": 1043,
+            "row_max": 1277,
+            "width": 151,
+            "height": 19
+        },
+        {
+            "id": 36,
+            "content": "باشد نه مالک آن -",
+            "column_min": 490,
+            "row_min": 1280,
+            "column_max": 597,
+            "row_max": 1307,
+            "width": 107,
+            "height": 27
+        },
+        {
+            "id": 37,
+            "content": "اقتصادی در خصوص مدنی زاده -",
+            "column_min": 627,
+            "row_min": 1280,
+            "column_max": 820,
+            "row_max": 1307,
+            "width": 193,
+            "height": 27
+        },
+        {
+            "id": 38,
+            "content": "١٤٥ ٢٢ خرداد {٦٤٥٣ ١ ١٧٤٤٣",
+            "column_min": 472,
+            "row_min": 1335,
+            "column_max": 598,
+            "row_max": 1365,
+            "width": 126,
+            "height": 30
+        },
+        {
+            "id": 39,
+            "content": "٥ ٢٦ خرداد  ١٣٠٣ |",
+            "column_min": 725,
+            "row_min": 1337,
+            "column_max": 820,
+            "row_max": 1364,
+            "width": 95,
+            "height": 27
+        },
+        {
+            "id": 40,
+            "content": "١٥ ٢٦ خرداد ١٣٠٣",
+            "column_min": 954,
+            "row_min": 1337,
+            "column_max": 1044,
+            "row_max": 1364,
+            "width": 90,
+            "height": 27
+        },
+        {
+            "id": 41,
+            "content": "سشت 4",
+            "column_min": 388,
+            "row_min": 1401,
+            "column_max": 441,
+            "row_max": 1420,
+            "width": 53,
+            "height": 19
+        },
+        {
+            "id": 42,
+            "content": "تصادآئلاين كزارش مىدهد !",
+            "column_min": 445,
+            "row_min": 1585,
+            "column_max": 579,
+            "row_max": 1604,
+            "width": 134,
+            "height": 19
+        },
+        {
+            "id": 43,
+            "content": "نماينده مجلس دركفت وكوبا ,٠",
+            "column_min": 657,
+            "row_min": 1585,
+            "column_max": 808,
+            "row_max": 1604,
+            "width": 151,
+            "height": 19
+        },
+        {
+            "id": 44,
+            "content": "دآئلاين کزارش مىدهد:",
+            "column_min": 892,
+            "row_min": 1585,
+            "column_max": 1003,
+            "row_max": 1604,
+            "width": 111,
+            "height": 19
+        },
+        {
+            "id": 45,
+            "content": "اقیمت  دلارا `",
+            "column_min": 508,
+            "row_min": 1619,
+            "column_max": 596,
+            "row_max": 1638,
+            "width": 88,
+            "height": 19
+        },
+        {
+            "id": 46,
+            "content": "دسترسی به",
+            "column_min": 617,
+            "row_min": 1619,
+            "column_max": 693,
+            "row_max": 1638,
+            "width": 76,
+            "height": 19
+        },
+        {
+            "id": 47,
+            "content": "اتحقق",
+            "column_min": 771,
+            "row_min": 1619,
+            "column_max": 819,
+            "row_max": 1638,
+            "width": 48,
+            "height": 19
+        },
+        {
+            "id": 48,
+            "content": "قيمت دلار در آستانه عبور از ٩٠",
+            "column_min": 840,
+            "row_min": 1619,
+            "column_max": 1031,
+            "row_max": 1638,
+            "width": 191,
+            "height": 19
+        },
+        {
+            "id": 49,
+            "content": "جهارشنىه ٨ مرداد ١٤٠٤ / قىمت",
+            "column_min": 399,
+            "row_min": 1642,
+            "column_max": 596,
+            "row_max": 1661,
+            "width": 197,
+            "height": 19
+        },
+        {
+            "id": 50,
+            "content": "زدرساخه",
+            "column_min": 771,
+            "row_min": 1642,
+            "column_max": 819,
+            "row_max": 1661,
+            "width": 48,
+            "height": 19
+        },
+        {
+            "id": 51,
+            "content": "ومان / افذابش",
+            "column_min": 915,
+            "row_min": 1642,
+            "column_max": 1008,
+            "row_max": 1661,
+            "width": 93,
+            "height": 19
+        },
+        {
+            "id": 52,
+            "content": "مصرف ماليات توسط مردم",
+            "column_min": 662,
+            "row_min": 1664,
+            "column_max": 820,
+            "row_max": 1691,
+            "width": 158,
+            "height": 27
+        },
+        {
+            "id": 53,
+            "content": "امروز ٨ مرداد ١٤٠٤",
+            "column_min": 917,
+            "row_min": 1660,
+            "column_max": 1045,
+            "row_max": 1696,
+            "width": 128,
+            "height": 36
+        },
+        {
+            "id": 54,
+            "content": "١٢ ٠٨  مرداد ١٤٠٣",
+            "column_min": 508,
+            "row_min": 1699,
+            "column_max": 596,
+            "row_max": 1718,
+            "width": 88,
+            "height": 19
+        },
+        {
+            "id": 55,
+            "content": "كربينندهترين .",
+            "column_min": 1241,
+            "row_min": 1768,
+            "column_max": 1329,
+            "row_max": 1787,
+            "width": 88,
+            "height": 19
+        },
+        {
+            "id": 56,
+            "content": "رآفرینان ن",
+            "column_min": 294,
+            "row_min": 1794,
+            "column_max": 357,
+            "row_max": 1835,
+            "width": 63,
+            "height": 41
+        },
+        {
+            "id": 57,
+            "content": "طلا تصويب شد / خريداران",
+            "column_min": 1075,
+            "row_min": 1819,
+            "column_max": 1243,
+            "row_max": 1838,
+            "width": 168,
+            "height": 19
+        },
+        {
+            "id": 58,
+            "content": "طلا بخ",
+            "column_min": 1315,
+            "row_min": 1842,
+            "column_max": 1358,
+            "row_max": 1861,
+            "width": 43,
+            "height": 19
+        },
+        {
+            "id": 59,
+            "content": "اقتصاد آئلاين كزارش مىدهد",
+            "column_min": 445,
+            "row_min": 1871,
+            "column_max": 585,
+            "row_max": 1890,
+            "width": 140,
+            "height": 19
+        },
+        {
+            "id": 60,
+            "content": "دانتخار /",
+            "column_min": 394,
+            "row_min": 1899,
+            "column_max": 459,
+            "row_max": 1919,
+            "width": 65,
+            "height": 20
+        },
+        {
+            "id": 61,
+            "content": "بحران `",
+            "column_min": 542,
+            "row_min": 1905,
+            "column_max": 585,
+            "row_max": 1924,
+            "width": 43,
+            "height": 19
+        },
+        {
+            "id": 62,
+            "content": "ارویه پرداخت سود سهام :",
+            "column_min": 656,
+            "row_min": 1898,
+            "column_max": 820,
+            "row_max": 1925,
+            "width": 164,
+            "height": 27
+        },
+        {
+            "id": 63,
+            "content": "ا دارندگان کولرهای گازی بخوانند / راهکار ساده",
+            "column_min": 1073,
+            "row_min": 1901,
+            "column_max": 1359,
+            "row_max": 1933,
+            "width": 286,
+            "height": 32
+        },
+        {
+            "id": 64,
+            "content": "آ7دخ4م031!",
+            "column_min": 112,
+            "row_min": 1933,
+            "column_max": 339,
+            "row_max": 1960,
+            "width": 227,
+            "height": 27
+        },
+        {
+            "id": 65,
+            "content": "تلويزيونهاى اسنوا و دووكروگان",
+            "column_min": 394,
+            "row_min": 1928,
+            "column_max": 596,
+            "row_max": 1947,
+            "width": 202,
+            "height": 19
+        },
+        {
+            "id": 66,
+            "content": "تفييركرد / خبرجديد از واريز سود",
+            "column_min": 617,
+            "row_min": 1928,
+            "column_max": 819,
+            "row_max": 1947,
+            "width": 202,
+            "height": 19
+        },
+        {
+            "id": 67,
+            "content": "تاثیری در",
+            "column_min": 840,
+            "row_min": 1928,
+            "column_max": 899,
+            "row_max": 1947,
+            "width": 59,
+            "height": 19
+        },
+        {
+            "id": 68,
+            "content": "تصویب",
+            "column_min": 995,
+            "row_min": 1928,
+            "column_max": 1043,
+            "row_max": 1947,
+            "width": 48,
+            "height": 19
+        },
+        {
+            "id": 69,
+            "content": "ثديد مصرف برق دركولرهاى ازى  ",
+            "column_min": 1075,
+            "row_min": 1934,
+            "column_max": 1283,
+            "row_max": 1953,
+            "width": 208,
+            "height": 19
+        },
+        {
+            "id": 70,
+            "content": "گ فته شدند؟",
+            "column_min": 514,
+            "row_min": 1951,
+            "column_max": 596,
+            "row_max": 1970,
+            "width": 82,
+            "height": 19
+        },
+        {
+            "id": 71,
+            "content": "سهام عد",
+            "column_min": 766,
+            "row_min": 1951,
+            "column_max": 819,
+            "row_max": 1970,
+            "width": 53,
+            "height": 19
+        },
+        {
+            "id": 72,
+            "content": "کنترل تورم ندارد",
+            "column_min": 940,
+            "row_min": 1947,
+            "column_max": 1046,
+            "row_max": 1983,
+            "width": 106,
+            "height": 36
+        },
+        {
+            "id": 73,
+            "content": "اجتماع",
+            "column_min": 1189,
+            "row_min": 1997,
+            "column_max": 1243,
+            "row_max": 2016,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 74,
+            "content": "خبرخوش,",
+            "column_min": 1287,
+            "row_min": 1997,
+            "column_max": 1346,
+            "row_max": 2016,
+            "width": 59,
+            "height": 19
+        },
+        {
+            "id": 75,
+            "content": "يک ماه حقوق رايگان هدیه بگیرید",
+            "column_min": 1154,
+            "row_min": 2019,
+            "column_max": 1359,
+            "row_max": 2046,
+            "width": 205,
+            "height": 27
+        },
+        {
+            "id": 76,
+            "content": "فودرو",
+            "column_min": 955,
+            "row_min": 2048,
+            "column_max": 997,
+            "row_max": 2068,
+            "width": 42,
+            "height": 20
+        },
+        {
+            "id": 77,
+            "content": "امروز ٨",
+            "column_min": 1075,
+            "row_min": 2088,
+            "column_max": 1123,
+            "row_max": 2108,
+            "width": 48,
+            "height": 20
+        },
+        {
+            "id": 78,
+            "content": "/ فورى / واريز يارانه ,",
+            "column_min": 1235,
+            "row_min": 2088,
+            "column_max": 1358,
+            "row_max": 2108,
+            "width": 123,
+            "height": 20
+        },
+        {
+            "id": 79,
+            "content": "خرید بکلینک 9 رپورتاژ آگهی رسانه اقتصاد آنلاین",
+            "column_min": 118,
+            "row_min": 2133,
+            "column_max": 334,
+            "row_max": 2183,
+            "width": 216,
+            "height": 50
+        },
+        {
+            "id": 80,
+            "content": "٠٩٩٤٥٦١٢٩٣٥",
+            "column_min": 159,
+            "row_min": 2186,
+            "column_max": 293,
+            "row_max": 2205,
+            "width": 134,
+            "height": 19
+        },
+        {
+            "id": 81,
+            "content": "لاک خودرو ازماه آينده اجرا",
+            "column_min": 1097,
+            "row_min": 2173,
+            "column_max": 1273,
+            "row_max": 2200,
+            "width": 176,
+            "height": 27
+        },
+        {
+            "id": 82,
+            "content": "گزارش اقتصادائلاين",
+            "column_min": 485,
+            "row_min": 2232,
+            "column_max": 585,
+            "row_max": 2251,
+            "width": 100,
+            "height": 19
+        },
+        {
+            "id": 83,
+            "content": "محص لات",
+            "column_min": 394,
+            "row_min": 2260,
+            "column_max": 464,
+            "row_max": 2279,
+            "width": 70,
+            "height": 19
+        },
+        {
+            "id": 84,
+            "content": " وارداتى امروز  خودروهای اقیمت",
+            "column_min": 616,
+            "row_min": 2257,
+            "column_max": 819,
+            "row_max": 2290,
+            "width": 203,
+            "height": 33
+        },
+        {
+            "id": 85,
+            "content": "اقساط .",
+            "column_min": 840,
+            "row_min": 2260,
+            "column_max": 894,
+            "row_max": 2279,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 86,
+            "content": "اآ شابط ",
+            "column_min": 989,
+            "row_min": 2260,
+            "column_max": 1043,
+            "row_max": 2279,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 87,
+            "content": "اعلام شد / كارخانه وبازار",
+            "column_min": 1072,
+            "row_min": 2260,
+            "column_max": 1226,
+            "row_max": 2295,
+            "width": 154,
+            "height": 35
+        },
+        {
+            "id": 88,
+            "content": "/ فردا ٥١1 چند؟ + جدول مرداد ١٤٠٤ فرداموتورز",
+            "column_min": 394,
+            "row_min": 2282,
+            "column_max": 598,
+            "row_max": 2341,
+            "width": 204,
+            "height": 59
+        },
+        {
+            "id": 89,
+            "content": "جهارشنبه ٨ مرداد ١٤٠٤ / روزهاى",
+            "column_min": 617,
+            "row_min": 2289,
+            "column_max": 819,
+            "row_max": 2308,
+            "width": 202,
+            "height": 19
+        },
+        {
+            "id": 90,
+            "content": "ساينا / با حدود ٢٠٥ ميليون",
+            "column_min": 875,
+            "row_min": 2289,
+            "column_max": 1043,
+            "row_max": 2308,
+            "width": 168,
+            "height": 19
+        },
+        {
+            "id": 91,
+            "content": "+ جدول مرداد ١٤٠٤ ",
+            "column_min": 1228,
+            "row_min": 2283,
+            "column_max": 1359,
+            "row_max": 2316,
+            "width": 131,
+            "height": 33
+        },
+        {
+            "id": 92,
+            "content": "خودروهای خارجی ادامه",
+            "column_min": 651,
+            "row_min": 2312,
+            "column_max": 802,
+            "row_max": 2331,
+            "width": 151,
+            "height": 19
+        },
+        {
+            "id": 93,
+            "content": "صفر بخرید! + جدول مرداد :",
+            "column_min": 879,
+            "row_min": 2311,
+            "column_max": 1044,
+            "row_max": 2338,
+            "width": 165,
+            "height": 27
+        },
+        {
+            "id": 94,
+            "content": "٢ ٠٨ مرداد /١٣٥٣ ١ ٥٥؛*",
+            "column_min": 932,
+            "row_min": 2346,
+            "column_max": 1043,
+            "row_max": 2365,
+            "width": 111,
+            "height": 19
+        },
+        {
+            "id": 95,
+            "content": "بازنشستگان .",
+            "column_min": 1184,
+            "row_min": 2358,
+            "column_max": 1260,
+            "row_max": 2377,
+            "width": 76,
+            "height": 19
+        },
+        {
+            "id": 96,
+            "content": "زمان دقيق واريز معوقات بازنشستكان اعلام شد",
+            "column_min": 1074,
+            "row_min": 2379,
+            "column_max": 1359,
+            "row_max": 2406,
+            "width": 285,
+            "height": 27
+        },
+        {
+            "id": 97,
+            "content": "آرشيو آخرين اخبار ٤",
+            "column_min": 67,
+            "row_min": 2478,
+            "column_max": 178,
+            "row_max": 2497,
+            "width": 111,
+            "height": 19
+        },
+        {
+            "id": 98,
+            "content": "آخرین اخبار",
+            "column_min": 262,
+            "row_min": 2478,
+            "column_max": 344,
+            "row_max": 2497,
+            "width": 82,
+            "height": 19
+        },
+        {
+            "id": 99,
+            "content": "+ جدول مرداد",
+            "column_min": 1075,
+            "row_min": 2472,
+            "column_max": 1169,
+            "row_max": 2491,
+            "width": 94,
+            "height": 19
+        },
+        {
+            "id": 100,
+            "content": "كزارش اقتصاد آئلاين از بازار خودرو",
+            "column_min": 416,
+            "row_min": 2518,
+            "column_max": 585,
+            "row_max": 2537,
+            "width": 169,
+            "height": 19
+        },
+        {
+            "id": 101,
+            "content": "گزارش اقتصادآئلاين ازبازار خودرو",
+            "column_min": 645,
+            "row_min": 2511,
+            "column_max": 809,
+            "row_max": 2538,
+            "width": 164,
+            "height": 27
+        },
+        {
+            "id": 102,
+            "content": "كزارش اقتصادآئلاين اربازار خودرو:",
+            "column_min": 863,
+            "row_min": 2518,
+            "column_max": 1031,
+            "row_max": 2537,
+            "width": 168,
+            "height": 19
+        },
+        {
+            "id": 103,
+            "content": "هواداران  پرسيولىس :",
+            "column_min": 124,
+            "row_min": 2529,
+            "column_max": 258,
+            "row_max": 2548,
+            "width": 134,
+            "height": 19
+        },
+        {
+            "id": 104,
+            "content": "خوش",
+            "column_min": 291,
+            "row_min": 2529,
+            "column_max": 327,
+            "row_max": 2548,
+            "width": 36,
+            "height": 19
+        },
+        {
+            "id": 105,
+            "content": "فىمت جدىد کوبىک اعلام شد /",
+            "column_min": 394,
+            "row_min": 2546,
+            "column_max": 585,
+            "row_max": 2566,
+            "width": 191,
+            "height": 20
+        },
+        {
+            "id": 106,
+            "content": "ااقیمت پژو بارس كاهش يافت /",
+            "column_min": 617,
+            "row_min": 2546,
+            "column_max": 819,
+            "row_max": 2566,
+            "width": 202,
+            "height": 20
+        },
+        {
+            "id": 107,
+            "content": "کارخانه   آزاد خودروهاى جتا / معامله جتا ااختلاف",
+            "column_min": 837,
+            "row_min": 2546,
+            "column_max": 1045,
+            "row_max": 2601,
+            "width": 208,
+            "height": 55
+        },
+        {
+            "id": 108,
+            "content": "جذب می",
+            "column_min": 228,
+            "row_min": 2558,
+            "column_max": 281,
+            "row_max": 2577,
+            "width": 53,
+            "height": 19
+        },
+        {
+            "id": 109,
+            "content": "متوالی / -",
+            "column_min": 1069,
+            "row_min": 2564,
+            "column_max": 1128,
+            "row_max": 2583,
+            "width": 59,
+            "height": 19
+        },
+        {
+            "id": 110,
+            "content": "چهارمین /",
+            "column_min": 1149,
+            "row_min": 2564,
+            "column_max": 1203,
+            "row_max": 2583,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 111,
+            "content": "كارخانه ",
+            "column_min": 547,
+            "row_min": 2568,
+            "column_max": 597,
+            "row_max": 2595,
+            "width": 50,
+            "height": 27
+        },
+        {
+            "id": 112,
+            "content": "پارس يک شبه ٢٠ ميليون",
+            "column_min": 649,
+            "row_min": 2565,
+            "column_max": 820,
+            "row_max": 2597,
+            "width": 171,
+            "height": 32
+        },
+        {
+            "id": 113,
+            "content": "دونا ٥ النت نت دستیار پزشکیان د / فیلترينگ رفع مىشود؟ ااخبر خوش",
+            "column_min": 113,
+            "row_min": 2593,
+            "column_max": 373,
+            "row_max": 2646,
+            "width": 260,
+            "height": 53
+        },
+        {
+            "id": 114,
+            "content": "شد! + جدول مرداد ",
+            "column_min": 703,
+            "row_min": 2598,
+            "column_max": 819,
+            "row_max": 2617,
+            "width": 116,
+            "height": 19
+        },
+        {
+            "id": 115,
+            "content": "عيار امروز ٨",
+            "column_min": 1188,
+            "row_min": 2586,
+            "column_max": 1267,
+            "row_max": 2612,
+            "width": 79,
+            "height": 26
+        },
+        {
+            "id": 116,
+            "content": "٥ ٠٨ ؛ مرداد { ٣٠٣{|",
+            "column_min": 507,
+            "row_min": 2626,
+            "column_max": 597,
+            "row_max": 2653,
+            "width": 90,
+            "height": 27
+        },
+        {
+            "id": 117,
+            "content": "٠٨  ٥ ٥ ١٣٠٣ ١ ١٩٤٠٠ ",
+            "column_min": 703,
+            "row_min": 2627,
+            "column_max": 819,
+            "row_max": 2646,
+            "width": 116,
+            "height": 19
+        },
+        {
+            "id": 118,
+            "content": "٢ ٠٨ { مرداد {٤٥٣ |",
+            "column_min": 948,
+            "row_min": 2626,
+            "column_max": 1044,
+            "row_max": 2653,
+            "width": 96,
+            "height": 27
+        },
+        {
+            "id": 119,
+            "content": "ذارات يكسره",
+            "column_min": 1075,
+            "row_min": 2678,
+            "column_max": 1151,
+            "row_max": 2697,
+            "width": 76,
+            "height": 19
+        },
+        {
+            "id": 120,
+            "content": "تعطيلى ١",
+            "column_min": 1207,
+            "row_min": 2678,
+            "column_max": 1260,
+            "row_max": 2697,
+            "width": 53,
+            "height": 19
+        },
+        {
+            "id": 121,
+            "content": "سازمان حج و زیارت بیانیه داد",
+            "column_min": 192,
+            "row_min": 2694,
+            "column_max": 368,
+            "row_max": 2721,
+            "width": 176,
+            "height": 27
+        },
+        {
+            "id": 122,
+            "content": "پیشنجاد سردبیر",
+            "column_min": 897,
+            "row_min": 2695,
+            "column_max": 1003,
+            "row_max": 2715,
+            "width": 106,
+            "height": 20
+        },
+        {
+            "id": 123,
+            "content": "ممنوعیت",
+            "column_min": 268,
+            "row_min": 2741,
+            "column_max": 327,
+            "row_max": 2760,
+            "width": 59,
+            "height": 19
+        },
+        {
+            "id": 124,
+            "content": "وب کردی",
+            "column_min": 1258,
+            "row_min": 2793,
+            "column_max": 1323,
+            "row_max": 2812,
+            "width": 65,
+            "height": 19
+        },
+        {
+            "id": 125,
+            "content": "جندساعت اخیر",
+            "column_min": 273,
+            "row_min": 2838,
+            "column_max": 367,
+            "row_max": 2858,
+            "width": 94,
+            "height": 20
+        },
+        {
+            "id": 126,
+            "content": "اخبرمهم ازفروش سهام عدالت |",
+            "column_min": 616,
+            "row_min": 2878,
+            "column_max": 820,
+            "row_max": 2904,
+            "width": 204,
+            "height": 26
+        },
+        {
+            "id": 127,
+            "content": "اآغاز ثبت نام خودروهاى وارداتى",
+            "column_min": 839,
+            "row_min": 2877,
+            "column_max": 1044,
+            "row_max": 2908,
+            "width": 205,
+            "height": 31
+        },
+        {
+            "id": 128,
+            "content": "يک هفتهای اعلام شد تصمیم",
+            "column_min": 421,
+            "row_min": 2874,
+            "column_max": 551,
+            "row_max": 2927,
+            "width": 130,
+            "height": 53
+        },
+        {
+            "id": 129,
+            "content": "دارندگان سهام عدالت بخوانند",
+            "column_min": 640,
+            "row_min": 2907,
+            "column_max": 819,
+            "row_max": 2926,
+            "width": 179,
+            "height": 19
+        },
+        {
+            "id": 130,
+            "content": "خودروها",
+            "column_min": 840,
+            "row_min": 2907,
+            "column_max": 894,
+            "row_max": 2926,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 131,
+            "content": "تاریخ /",
+            "column_min": 949,
+            "row_min": 2907,
+            "column_max": 991,
+            "row_max": 2926,
+            "width": 42,
+            "height": 19
+        },
+        {
+            "id": 132,
+            "content": "صرافى ارز ديجيتال",
+            "column_min": 124,
+            "row_min": 2919,
+            "column_max": 218,
+            "row_max": 2938,
+            "width": 94,
+            "height": 19
+        },
+        {
+            "id": 133,
+            "content": "= خرید بیت کوین",
+            "column_min": 268,
+            "row_min": 2919,
+            "column_max": 373,
+            "row_max": 2938,
+            "width": 105,
+            "height": 19
+        },
+        {
+            "id": 134,
+            "content": "سهام عدالت",
+            "column_min": 129,
+            "row_min": 2946,
+            "column_max": 196,
+            "row_max": 2973,
+            "width": 67,
+            "height": 27
+        },
+        {
+            "id": 135,
+            "content": "` قیمت بیت کوین -",
+            "column_min": 284,
+            "row_min": 2946,
+            "column_max": 379,
+            "row_max": 2973,
+            "width": 95,
+            "height": 27
+        },
+        {
+            "id": 136,
+            "content": "ر بوال استوك.",
+            "column_min": 1270,
+            "row_min": 2942,
+            "column_max": 1358,
+            "row_max": 2961,
+            "width": 88,
+            "height": 19
+        },
+        {
+            "id": 137,
+            "content": "٢ »٠ مرداد ١٣٥٣ ١ ١",
+            "column_min": 943,
+            "row_min": 2964,
+            "column_max": 1043,
+            "row_max": 2984,
+            "width": 100,
+            "height": 20
+        },
+        {
+            "id": 138,
+            "content": " قيمت مسكن",
+            "column_min": 124,
+            "row_min": 2982,
+            "column_max": 212,
+            "row_max": 3001,
+            "width": 88,
+            "height": 19
+        },
+        {
+            "id": 139,
+            "content": "مشاهده سوابق بيمه",
+            "column_min": 272,
+            "row_min": 2975,
+            "column_max": 374,
+            "row_max": 3002,
+            "width": 102,
+            "height": 27
+        },
+        {
+            "id": 140,
+            "content": "م خلافى خودرو",
+            "column_min": 123,
+            "row_min": 3009,
+            "column_max": 213,
+            "row_max": 3036,
+            "width": 90,
+            "height": 27
+        },
+        {
+            "id": 141,
+            "content": "يمت روز خودرو",
+            "column_min": 262,
+            "row_min": 3016,
+            "column_max": 344,
+            "row_max": 3035,
+            "width": 82,
+            "height": 19
+        },
+        {
+            "id": 142,
+            "content": "| مزايده خودرو `",
+            "column_min": 1258,
+            "row_min": 3016,
+            "column_max": 1358,
+            "row_max": 3035,
+            "width": 100,
+            "height": 19
+        },
+        {
+            "id": 143,
+            "content": "قيمت كاميون .",
+            "column_min": 1258,
+            "row_min": 3050,
+            "column_max": 1346,
+            "row_max": 3070,
+            "width": 88,
+            "height": 20
+        },
+        {
+            "id": 144,
+            "content": "/ ايميلنت دندان  ",
+            "column_min": 1252,
+            "row_min": 3085,
+            "column_max": 1358,
+            "row_max": 3104,
+            "width": 106,
+            "height": 19
+        },
+        {
+            "id": 145,
+            "content": "| تاكسى اينترنتى",
+            "column_min": 1252,
+            "row_min": 3119,
+            "column_max": 1358,
+            "row_max": 3138,
+            "width": 106,
+            "height": 19
+        },
+        {
+            "id": 146,
+            "content": "عایدی  مالیات بر :",
+            "column_min": 439,
+            "row_min": 3132,
+            "column_max": 540,
+            "row_max": 3162,
+            "width": 101,
+            "height": 30
+        },
+        {
+            "id": 147,
+            "content": "موديان مالياتى",
+            "column_min": 616,
+            "row_min": 3135,
+            "column_max": 717,
+            "row_max": 3162,
+            "width": 101,
+            "height": 27
+        },
+        {
+            "id": 148,
+            "content": "اخبر خوش",
+            "column_min": 749,
+            "row_min": 3142,
+            "column_max": 819,
+            "row_max": 3161,
+            "width": 70,
+            "height": 19
+        },
+        {
+            "id": 149,
+            "content": "قيمت ياى نتورك .",
+            "column_min": 1241,
+            "row_min": 3153,
+            "column_max": 1346,
+            "row_max": 3173,
+            "width": 105,
+            "height": 20
+        },
+        {
+            "id": 150,
+            "content": "اعلام شد",
+            "column_min": 537,
+            "row_min": 3165,
+            "column_max": 596,
+            "row_max": 3184,
+            "width": 59,
+            "height": 19
+        },
+        {
+            "id": 151,
+            "content": "فرصت دوباره تايايان شهريور",
+            "column_min": 634,
+            "row_min": 3165,
+            "column_max": 808,
+            "row_max": 3184,
+            "width": 174,
+            "height": 19
+        },
+        {
+            "id": 152,
+            "content": "تكاه برش ليزر",
+            "column_min": 1241,
+            "row_min": 3188,
+            "column_max": 1329,
+            "row_max": 3207,
+            "width": 88,
+            "height": 19
+        },
+        {
+            "id": 153,
+            "content": "ا رزرو هتل استانبوا",
+            "column_min": 1235,
+            "row_min": 3222,
+            "column_max": 1358,
+            "row_max": 3241,
+            "width": 123,
+            "height": 19
+        },
+        {
+            "id": 154,
+            "content": "شاخص آلودگی هوا",
+            "column_min": 1229,
+            "row_min": 3255,
+            "column_max": 1347,
+            "row_max": 3282,
+            "width": 118,
+            "height": 27
+        },
+        {
+            "id": 155,
+            "content": "ر قیمت روز آهن آلات -",
+            "column_min": 1223,
+            "row_min": 3290,
+            "column_max": 1359,
+            "row_max": 3317,
+            "width": 136,
+            "height": 27
+        },
+        {
+            "id": 156,
+            "content": "ر قیمت جکوزی خانگی,",
+            "column_min": 1217,
+            "row_min": 3324,
+            "column_max": 1359,
+            "row_max": 3351,
+            "width": 142,
+            "height": 27
+        },
+        {
+            "id": 157,
+            "content": "| تجارتخانه آراد برندینگ.",
+            "column_min": 1206,
+            "row_min": 3359,
+            "column_max": 1359,
+            "row_max": 3385,
+            "width": 153,
+            "height": 26
+        },
+        {
+            "id": 158,
+            "content": "ر قیمت میلگرد",
+            "column_min": 1263,
+            "row_min": 3393,
+            "column_max": 1359,
+            "row_max": 3420,
+            "width": 96,
+            "height": 27
+        },
+        {
+            "id": 159,
+            "content": "بيمه شخص",
+            "column_min": 1230,
+            "row_min": 3434,
+            "column_max": 1306,
+            "row_max": 3453,
+            "width": 76,
+            "height": 19
+        },
+        {
+            "id": 160,
+            "content": "بیشتر٥",
+            "column_min": 55,
+            "row_min": 3513,
+            "column_max": 110,
+            "row_max": 3540,
+            "width": 55,
+            "height": 27
+        },
+        {
+            "id": 161,
+            "content": "جند رسانهای `",
+            "column_min": 1241,
+            "row_min": 3514,
+            "column_max": 1329,
+            "row_max": 3533,
+            "width": 88,
+            "height": 19
+        },
+        {
+            "id": 162,
+            "content": "ابنفوگرافیک",
+            "column_min": 686,
+            "row_min": 3566,
+            "column_max": 756,
+            "row_max": 3585,
+            "width": 70,
+            "height": 19
+        },
+        {
+            "id": 163,
+            "content": "ر افشای پیشنهاد اروپا به ایران درباره مکانیزم ماشه .",
+            "column_min": 123,
+            "row_min": 3656,
+            "column_max": 431,
+            "row_max": 3683,
+            "width": 308,
+            "height": 27
+        },
+        {
+            "id": 164,
+            "content": "مقابله با مكانيسم",
+            "column_min": 60,
+            "row_min": 3817,
+            "column_max": 173,
+            "row_max": 3843,
+            "width": 113,
+            "height": 26
+        },
+        {
+            "id": 165,
+            "content": "بروجردى از تصميم ايران ر افشاگری ١",
+            "column_min": 205,
+            "row_min": 3812,
+            "column_max": 431,
+            "row_max": 3844,
+            "width": 226,
+            "height": 32
+        },
+        {
+            "id": 166,
+            "content": " ١ ٠٦ مرداد ١٤٠٤",
+            "column_min": 101,
+            "row_min": 3908,
+            "column_max": 196,
+            "row_max": 3935,
+            "width": 95,
+            "height": 27
+        },
+        {
+            "id": 167,
+            "content": "# رضايى: حداكثر تحريمها را براى ما اعمال كردند / اوضاع بدتر نمىشود + فيلم .",
+            "column_min": 60,
+            "row_min": 3983,
+            "column_max": 431,
+            "row_max": 4032,
+            "width": 371,
+            "height": 49
+        },
+        {
+            "id": 168,
+            "content": "نماینده درصحن مجلس : خبر دارید فیلم »پیر پسر  چه چیزی بر سر جوانان , ما میآورد؟ + فيلم .",
+            "column_min": 689,
+            "row_min": 3970,
+            "column_max": 1324,
+            "row_max": 4032,
+            "width": 635,
+            "height": 62
+        },
+        {
+            "id": 169,
+            "content": "فتح الله توسلى نماينده مردم كبودرآهنگ درباره فيلم ييريسر",
+            "column_min": 903,
+            "row_min": 4052,
+            "column_max": 1203,
+            "row_max": 4072,
+            "width": 300,
+            "height": 20
+        },
+        {
+            "id": 170,
+            "content": "آخرين قیمتها دربازار  ",
+            "column_min": 1177,
+            "row_min": 4172,
+            "column_max": 1330,
+            "row_max": 4198,
+            "width": 153,
+            "height": 26
+        },
+        {
+            "id": 171,
+            "content": "كزارش اقتصادائلاين از بازار",
+            "column_min": 571,
+            "row_min": 4453,
+            "column_max": 699,
+            "row_max": 4472,
+            "width": 128,
+            "height": 19
+        },
+        {
+            "id": 172,
+            "content": "برنج ايرانى تير ١٤٠٤ / قيمت هركيلو",
+            "column_min": 55,
+            "row_min": 4481,
+            "column_max": 288,
+            "row_max": 4508,
+            "width": 233,
+            "height": 27
+        },
+        {
+            "id": 173,
+            "content": "آپارتمان",
+            "column_min": 394,
+            "row_min": 4488,
+            "column_max": 441,
+            "row_max": 4507,
+            "width": 47,
+            "height": 19
+        },
+        {
+            "id": 174,
+            "content": "تهران / براى خانه در",
+            "column_min": 484,
+            "row_min": 4479,
+            "column_max": 621,
+            "row_max": 4508,
+            "width": 137,
+            "height": 29
+        },
+        {
+            "id": 175,
+            "content": "IF٠٤ / خورشتى",
+            "column_min": 728,
+            "row_min": 4477,
+            "column_max": 834,
+            "row_max": 4513,
+            "width": 106,
+            "height": 36
+        },
+        {
+            "id": 176,
+            "content": "رزان ترین ",
+            "column_min": 1081,
+            "row_min": 4488,
+            "column_max": 1140,
+            "row_max": 4507,
+            "width": 59,
+            "height": 19
+        },
+        {
+            "id": 177,
+            "content": "برنج شمال از ٣٤٠ هزارتومان عبوركرد!",
+            "column_min": 141,
+            "row_min": 4509,
+            "column_max": 379,
+            "row_max": 4536,
+            "width": 238,
+            "height": 27
+        },
+        {
+            "id": 178,
+            "content": "I٤٠F جقدربايد هزينه كنيم ؟ + جدول تير",
+            "column_min": 462,
+            "row_min": 4510,
+            "column_max": 710,
+            "row_max": 4530,
+            "width": 248,
+            "height": 20
+        },
+        {
+            "id": 179,
+            "content": "سفندى جند؟ + جدول `",
+            "column_min": 892,
+            "row_min": 4510,
+            "column_max": 1031,
+            "row_max": 4530,
+            "width": 139,
+            "height": 20
+        },
+        {
+            "id": 180,
+            "content": "يرفروش ترين مدلها كداماند؟ + جدول",
+            "column_min": 1144,
+            "row_min": 4510,
+            "column_max": 1380,
+            "row_max": 4530,
+            "width": 236,
+            "height": 20
+        },
+        {
+            "id": 181,
+            "content": "٢  تير ١٣٠٣ ١ ٣٥؛١٣،",
+            "column_min": 250,
+            "row_min": 4545,
+            "column_max": 344,
+            "row_max": 4564,
+            "width": 94,
+            "height": 19
+        },
+        {
+            "id": 182,
+            "content": "قتصاد ايران",
+            "column_min": 1246,
+            "row_min": 4590,
+            "column_max": 1324,
+            "row_max": 4616,
+            "width": 78,
+            "height": 26
+        },
+        {
+            "id": 183,
+            "content": "١٤ كلىد",
+            "column_min": 159,
+            "row_min": 4877,
+            "column_max": 212,
+            "row_max": 4896,
+            "width": 53,
+            "height": 19
+        },
+        {
+            "id": 184,
+            "content": "تدوين لايحه",
+            "column_min": 267,
+            "row_min": 4876,
+            "column_max": 345,
+            "row_max": 4903,
+            "width": 78,
+            "height": 27
+        },
+        {
+            "id": 185,
+            "content": "مىليارد",
+            "column_min": 508,
+            "row_min": 4877,
+            "column_max": 556,
+            "row_max": 4896,
+            "width": 48,
+            "height": 19
+        },
+        {
+            "id": 186,
+            "content": "جرىمه حندين",
+            "column_min": 588,
+            "row_min": 4877,
+            "column_max": 676,
+            "row_max": 4896,
+            "width": 88,
+            "height": 19
+        },
+        {
+            "id": 187,
+            "content": "مرکت در مذایده",
+            "column_min": 823,
+            "row_min": 4877,
+            "column_max": 922,
+            "row_max": 4896,
+            "width": 99,
+            "height": 19
+        },
+        {
+            "id": 188,
+            "content": "اساسی ممنوع شد",
+            "column_min": 1103,
+            "row_min": 4876,
+            "column_max": 1215,
+            "row_max": 4903,
+            "width": 112,
+            "height": 27
+        },
+        {
+            "id": 189,
+            "content": "فذابش قىمت",
+            "column_min": 1264,
+            "row_min": 4877,
+            "column_max": 1346,
+            "row_max": 4896,
+            "width": 82,
+            "height": 19
+        },
+        {
+            "id": 190,
+            "content": "مالياتى",
+            "column_min": 646,
+            "row_min": 4905,
+            "column_max": 693,
+            "row_max": 4925,
+            "width": 47,
+            "height": 20
+        },
+        {
+            "id": 191,
+            "content": "=يال كالاى اموال تمليكى",
+            "column_min": 879,
+            "row_min": 4899,
+            "column_max": 1026,
+            "row_max": 4926,
+            "width": 147,
+            "height": 27
+        },
+        {
+            "id": 192,
+            "content": "٢٥ ٠٨؛مرداد  ١٤٠٣ ١ ١٢٤٢٧",
+            "column_min": 244,
+            "row_min": 4933,
+            "column_max": 374,
+            "row_max": 4960,
+            "width": 130,
+            "height": 27
+        },
+        {
+            "id": 193,
+            "content": "٥٨ مرداد ٧٤٠٤ ١",
+            "column_min": 611,
+            "row_min": 4934,
+            "column_max": 682,
+            "row_max": 4953,
+            "width": 71,
+            "height": 19
+        },
+        {
+            "id": 194,
+            "content": "آژانس",
+            "column_min": 96,
+            "row_min": 5295,
+            "column_max": 138,
+            "row_max": 5314,
+            "width": 42,
+            "height": 19
+        },
+        {
+            "id": 195,
+            "content": "قاليباف : ايران :",
+            "column_min": 249,
+            "row_min": 5288,
+            "column_max": 345,
+            "row_max": 5315,
+            "width": 96,
+            "height": 27
+        },
+        {
+            "id": 196,
+            "content": "فوری / آماده باش كامل",
+            "column_min": 875,
+            "row_min": 5295,
+            "column_max": 1014,
+            "row_max": 5314,
+            "width": 139,
+            "height": 19
+        },
+        {
+            "id": 197,
+            "content": "ازگشت",
+            "column_min": 1092,
+            "row_min": 5295,
+            "column_max": 1140,
+            "row_max": 5314,
+            "width": 48,
+            "height": 19
+        },
+        {
+            "id": 198,
+            "content": "تفيير  بزرگ .",
+            "column_min": 1230,
+            "row_min": 5295,
+            "column_max": 1306,
+            "row_max": 5314,
+            "width": 76,
+            "height": 19
+        },
+        {
+            "id": 199,
+            "content": "اتمی بر مراکز هسته ای ما",
+            "column_min": 204,
+            "row_min": 5317,
+            "column_max": 362,
+            "row_max": 5344,
+            "width": 158,
+            "height": 27
+        },
+        {
+            "id": 200,
+            "content": "لارىجانی",
+            "column_min": 1310,
+            "row_min": 5318,
+            "column_max": 1363,
+            "row_max": 5337,
+            "width": 53,
+            "height": 19
+        },
+        {
+            "id": 201,
+            "content": "مرداد ١٣٠٣١ |",
+            "column_min": 611,
+            "row_min": 5352,
+            "column_max": 665,
+            "row_max": 5371,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 202,
+            "content": "ئاق بازرگانى",
+            "column_min": 1246,
+            "row_min": 5397,
+            "column_max": 1324,
+            "row_max": 5424,
+            "width": 78,
+            "height": 27
+        },
+        {
+            "id": 203,
+            "content": "كناق بازركانى",
+            "column_min": 273,
+            "row_min": 5678,
+            "column_max": 327,
+            "row_max": 5698,
+            "width": 54,
+            "height": 20
+        },
+        {
+            "id": 204,
+            "content": "كتصادآئلاين كزارش |",
+            "column_min": 932,
+            "row_min": 5678,
+            "column_max": 1025,
+            "row_max": 5698,
+            "width": 93,
+            "height": 20
+        },
+        {
+            "id": 205,
+            "content": "سرمایه از",
+            "column_min": 56,
+            "row_min": 5713,
+            "column_max": 115,
+            "row_max": 5732,
+            "width": 59,
+            "height": 19
+        },
+        {
+            "id": 206,
+            "content": "فشار بيشتربه توليدكنندگان منجر",
+            "column_min": 158,
+            "row_min": 5706,
+            "column_max": 368,
+            "row_max": 5733,
+            "width": 210,
+            "height": 27
+        },
+        {
+            "id": 207,
+            "content": "فمالىت",
+            "column_min": 508,
+            "row_min": 5707,
+            "column_max": 556,
+            "row_max": 5726,
+            "width": 48,
+            "height": 19
+        },
+        {
+            "id": 208,
+            "content": "ايران / اولين",
+            "column_min": 725,
+            "row_min": 5706,
+            "column_max": 803,
+            "row_max": 5733,
+            "width": 78,
+            "height": 27
+        },
+        {
+            "id": 209,
+            "content": "شد حشمگی",
+            "column_min": 949,
+            "row_min": 5707,
+            "column_max": 1031,
+            "row_max": 5726,
+            "width": 82,
+            "height": 19
+        },
+        {
+            "id": 210,
+            "content": "صادرات فرش ايرانىء در گرو رفع تحر ار احیای ,",
+            "column_min": 1103,
+            "row_min": 5705,
+            "column_max": 1383,
+            "row_max": 5736,
+            "width": 280,
+            "height": 31
+        },
+        {
+            "id": 211,
+            "content": "گاز صنايع  زذ ء.",
+            "column_min": 61,
+            "row_min": 5736,
+            "column_max": 155,
+            "row_max": 5755,
+            "width": 94,
+            "height": 19
+        },
+        {
+            "id": 212,
+            "content": "كشور  میشود /",
+            "column_min": 272,
+            "row_min": 5735,
+            "column_max": 379,
+            "row_max": 5762,
+            "width": 107,
+            "height": 27
+        },
+        {
+            "id": 213,
+            "content": "يران دره كشور خطرناك است خلاصه شدن تجارا",
+            "column_min": 394,
+            "row_min": 5736,
+            "column_max": 699,
+            "row_max": 5755,
+            "width": 305,
+            "height": 19
+        },
+        {
+            "id": 214,
+            "content": "ممايش ملى درراه است ",
+            "column_min": 897,
+            "row_min": 5736,
+            "column_max": 1043,
+            "row_max": 5755,
+            "width": 146,
+            "height": 19
+        },
+        {
+            "id": 215,
+            "content": "درصدی ,",
+            "column_min": 1144,
+            "row_min": 5736,
+            "column_max": 1197,
+            "row_max": 5755,
+            "width": 53,
+            "height": 19
+        },
+        {
+            "id": 216,
+            "content": "خارجى 9 داخلى/ افزايش ",
+            "column_min": 1218,
+            "row_min": 5736,
+            "column_max": 1380,
+            "row_max": 5755,
+            "width": 162,
+            "height": 19
+        },
+        {
+            "id": 217,
+            "content": "٠٦  آيان  ١٣٠٣ ١ ١١٤٠٣ ",
+            "column_min": 583,
+            "row_min": 5770,
+            "column_max": 682,
+            "row_max": 5789,
+            "width": 99,
+            "height": 19
+        },
+        {
+            "id": 218,
+            "content": "بهادار به",
+            "column_min": 124,
+            "row_min": 6102,
+            "column_max": 178,
+            "row_max": 6121,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 219,
+            "content": "سهم بازار بدهى از بازار|",
+            "column_min": 205,
+            "row_min": 6102,
+            "column_max": 344,
+            "row_max": 6121,
+            "width": 139,
+            "height": 19
+        },
+        {
+            "id": 220,
+            "content": "ويه جديد واريز سود سهام عدالن",
+            "column_min": 1155,
+            "row_min": 6102,
+            "column_max": 1346,
+            "row_max": 6121,
+            "width": 191,
+            "height": 19
+        },
+        {
+            "id": 221,
+            "content": "شنىه ٧ م داد",
+            "column_min": 594,
+            "row_min": 6125,
+            "column_max": 676,
+            "row_max": 6144,
+            "width": 82,
+            "height": 19
+        },
+        {
+            "id": 222,
+            "content": "تهديد جدید بازار سرمایه / محدودیت ظرفیت در",
+            "column_min": 725,
+            "row_min": 6124,
+            "column_max": 1015,
+            "row_max": 6151,
+            "width": 290,
+            "height": 27
+        },
+        {
+            "id": 223,
+            "content": "٢ ٠٧ مرداد",
+            "column_min": 308,
+            "row_min": 6159,
+            "column_max": 373,
+            "row_max": 6179,
+            "width": 65,
+            "height": 20
+        },
+        {
+            "id": 224,
+            "content": "٢ ٠٧؛مرداد  ١٤٠٣ ١",
+            "column_min": 610,
+            "row_min": 6158,
+            "column_max": 711,
+            "row_max": 6185,
+            "width": 101,
+            "height": 27
+        },
+        {
+            "id": 225,
+            "content": "ىندوقهای درآمد ثابت",
+            "column_min": 852,
+            "row_min": 6154,
+            "column_max": 991,
+            "row_max": 6173,
+            "width": 139,
+            "height": 19
+        },
+        {
+            "id": 226,
+            "content": "٤ ٠",
+            "column_min": 1011,
+            "row_min": 6181,
+            "column_max": 1049,
+            "row_max": 6214,
+            "width": 38,
+            "height": 33
+        },
+        {
+            "id": 227,
+            "content": "ارزدیجیتال",
+            "column_min": 1258,
+            "row_min": 6234,
+            "column_max": 1335,
+            "row_max": 6253,
+            "width": 77,
+            "height": 19
+        },
+        {
+            "id": 228,
+            "content": "همکاری   غولهای",
+            "column_min": 560,
+            "row_min": 6520,
+            "column_max": 676,
+            "row_max": 6539,
+            "width": 116,
+            "height": 19
+        },
+        {
+            "id": 229,
+            "content": "٢٠١ ميليون دلار بيت كوين , بر برنج ",
+            "column_min": 1081,
+            "row_min": 6520,
+            "column_max": 1312,
+            "row_max": 6539,
+            "width": 231,
+            "height": 19
+        },
+        {
+            "id": 230,
+            "content": "تفيير جهت حركت بيت كوين واتريوم",
+            "column_min": 123,
+            "row_min": 6542,
+            "column_max": 345,
+            "row_max": 6569,
+            "width": 222,
+            "height": 27
+        },
+        {
+            "id": 231,
+            "content": "=نبای رمذارز",
+            "column_min": 565,
+            "row_min": 6543,
+            "column_max": 636,
+            "row_max": 6562,
+            "width": 71,
+            "height": 19
+        },
+        {
+            "id": 232,
+            "content": "ه مرداد ١٣٠٣١ ١",
+            "column_min": 943,
+            "row_min": 6577,
+            "column_max": 1014,
+            "row_max": 6597,
+            "width": 71,
+            "height": 20
+        },
+        {
+            "id": 233,
+            "content": "٠٨  مرداد ١٣٠٣١ ١",
+            "column_min": 1275,
+            "row_min": 6577,
+            "column_max": 1352,
+            "row_max": 6597,
+            "width": 77,
+            "height": 20
+        },
+        {
+            "id": 234,
+            "content": "مدرسه اقتصاد آنلاين",
+            "column_min": 1188,
+            "row_min": 6702,
+            "column_max": 1330,
+            "row_max": 6729,
+            "width": 142,
+            "height": 27
+        },
+        {
+            "id": 235,
+            "content": "ا تحلیل '",
+            "column_min": 720,
+            "row_min": 6955,
+            "column_max": 773,
+            "row_max": 6975,
+            "width": 53,
+            "height": 20
+        },
+        {
+            "id": 236,
+            "content": "هم رقابت )",
+            "column_min": 926,
+            "row_min": 6955,
+            "column_max": 991,
+            "row_max": 6975,
+            "width": 65,
+            "height": 20
+        },
+        {
+            "id": 237,
+            "content": "ا شرکت",
+            "column_min": 1018,
+            "row_min": 6955,
+            "column_max": 1071,
+            "row_max": 6975,
+            "width": 53,
+            "height": 20
+        },
+        {
+            "id": 238,
+            "content": "بت ٤/P دب",
+            "column_min": 1269,
+            "row_min": 6949,
+            "column_max": 1336,
+            "row_max": 6976,
+            "width": 67,
+            "height": 27
+        },
+        {
+            "id": 239,
+            "content": "سهام عدالت جيست ؟",
+            "column_min": 634,
+            "row_min": 7202,
+            "column_max": 762,
+            "row_max": 7221,
+            "width": 128,
+            "height": 19
+        },
+        {
+            "id": 240,
+            "content": "منظور از ابرتورم چیست ؟",
+            "column_min": 908,
+            "row_min": 7201,
+            "column_max": 1061,
+            "row_max": 7227,
+            "width": 153,
+            "height": 26
+        },
+        {
+            "id": 241,
+            "content": "بر عرضه",
+            "column_min": 1138,
+            "row_min": 7202,
+            "column_max": 1197,
+            "row_max": 7221,
+            "width": 59,
+            "height": 19
+        },
+        {
+            "id": 242,
+            "content": "حگونه است ؟",
+            "column_min": 1281,
+            "row_min": 7224,
+            "column_max": 1363,
+            "row_max": 7244,
+            "width": 82,
+            "height": 20
+        },
+        {
+            "id": 243,
+            "content": "تعطیلی",
+            "column_min": 247,
+            "row_min": 256,
+            "column_max": 306,
+            "row_max": 289,
+            "width": 59,
+            "height": 33
+        },
+        {
+            "id": 244,
+            "content": "سامان دهی  ",
+            "column_min": 1204,
+            "row_min": 876,
+            "column_max": 1279,
+            "row_max": 908,
+            "width": 75,
+            "height": 32
+        },
+        {
+            "id": 245,
+            "content": "گوشت قرمز |",
+            "column_min": 911,
+            "row_min": 4476,
+            "column_max": 993,
+            "row_max": 4510,
+            "width": 82,
+            "height": 34
+        },
+        {
+            "id": 246,
+            "content": "اا فضای ,",
+            "column_min": 654,
+            "row_min": 5702,
+            "column_max": 712,
+            "row_max": 5735,
+            "width": 58,
+            "height": 33
+        }
+    ]
+}

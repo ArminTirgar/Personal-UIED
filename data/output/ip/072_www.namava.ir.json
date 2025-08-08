@@ -1,0 +1,29 @@
+{
+    "img_shape": [
+        800,
+        54,
+        3
+    ],
+    "compos": [
+        {
+            "id": 1,
+            "class": "Compo",
+            "column_min": 0,
+            "row_min": 4,
+            "column_max": 53,
+            "row_max": 29,
+            "width": 53,
+            "height": 25
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "column_min": 1,
+            "row_min": 34,
+            "column_max": 51,
+            "row_max": 53,
+            "width": 50,
+            "height": 19
+        }
+    ]
+}

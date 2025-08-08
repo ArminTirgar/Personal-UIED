@@ -1,0 +1,189 @@
+{
+    "img_shape": [
+        1080,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "archlinUX ARM",
+            "column_min": 436,
+            "row_min": 5,
+            "column_max": 643,
+            "row_max": 43,
+            "width": 207,
+            "height": 38
+        },
+        {
+            "id": 1,
+            "content": "About",
+            "column_min": 683,
+            "row_min": 17,
+            "column_max": 729,
+            "row_max": 33,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 2,
+            "content": "PlatforIs",
+            "column_min": 769,
+            "row_min": 17,
+            "column_max": 839,
+            "row_max": 33,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 3,
+            "content": "Packages",
+            "column_min": 879,
+            "row_min": 19,
+            "column_max": 949,
+            "row_max": 35,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 4,
+            "content": "ForUI",
+            "column_min": 975,
+            "row_min": 17,
+            "column_max": 1025,
+            "row_max": 33,
+            "width": 50,
+            "height": 16
+        },
+        {
+            "id": 5,
+            "content": "Wiki",
+            "column_min": 1051,
+            "row_min": 17,
+            "column_max": 1085,
+            "row_max": 33,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 6,
+            "content": "٥٥٨ate",
+            "column_min": 1477,
+            "row_min": 19,
+            "column_max": 1531,
+            "row_max": 33,
+            "width": 54,
+            "height": 14
+        },
+        {
+            "id": 7,
+            "content": "Wiki",
+            "column_min": 388,
+            "row_min": 70,
+            "column_max": 448,
+            "row_max": 100,
+            "width": 60,
+            "height": 30
+        },
+        {
+            "id": 8,
+            "content": "This is collection of knowledge for Arch Linux ARM For general Arch Linux related topics please see the excellent Arch Wiki.",
+            "column_min": 387,
+            "row_min": 111,
+            "column_max": 1285,
+            "row_max": 131,
+            "width": 898,
+            "height": 20
+        },
+        {
+            "id": 9,
+            "content": "Categories ",
+            "column_min": 389,
+            "row_min": 143,
+            "column_max": 475,
+            "row_max": 161,
+            "width": 86,
+            "height": 18
+        },
+        {
+            "id": 10,
+            "content": "Developers Resources for building packages on Arch Linux ARM",
+            "column_min": 429,
+            "row_min": 171,
+            "column_max": 895,
+            "row_max": 192,
+            "width": 466,
+            "height": 21
+        },
+        {
+            "id": 11,
+            "content": "Platforms Additiona information on supported platforms",
+            "column_min": 429,
+            "row_min": 192,
+            "column_max": 841,
+            "row_max": 212,
+            "width": 412,
+            "height": 20
+        },
+        {
+            "id": 12,
+            "content": "To contribute to this wiki see the Contributing page Content is available under the GNU Free Documentation License 13 or later unless otherwise noted",
+            "column_min": 389,
+            "row_min": 221,
+            "column_max": 1467,
+            "row_max": 241,
+            "width": 1078,
+            "height": 20
+        },
+        {
+            "id": 13,
+            "content": "Copyright 2009-2022 4rch Li٨٧x 4R٧",
+            "column_min": 849,
+            "row_min": 281,
+            "column_max": 1075,
+            "row_max": 297,
+            "width": 226,
+            "height": 16
+        },
+        {
+            "id": 14,
+            "content": "The registered trademark Linux 2 is used pursuant to",
+            "column_min": 505,
+            "row_min": 297,
+            "column_max": 813,
+            "row_max": 311,
+            "width": 308,
+            "height": 14
+        },
+        {
+            "id": 15,
+            "content": "sublicense Fromn LMI the exclusive licensee oF Linus Torvalds owner of the mark ٥n",
+            "column_min": 825,
+            "row_min": 297,
+            "column_max": 1303,
+            "row_max": 311,
+            "width": 478,
+            "height": 14
+        },
+        {
+            "id": 16,
+            "content": "world widد| ٤asi5 ",
+            "column_min": 1315,
+            "row_min": 297,
+            "column_max": 1413,
+            "row_max": 311,
+            "width": 98,
+            "height": 14
+        },
+        {
+            "id": 17,
+            "content": "The Arch Linux ٥١٦٥ ١٥٨٤ وذا are used under permission of the Arch Linux Project Lead",
+            "column_min": 699,
+            "row_min": 310,
+            "column_max": 1219,
+            "row_max": 327,
+            "width": 520,
+            "height": 17
+        }
+    ]
+}

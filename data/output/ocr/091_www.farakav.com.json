@@ -1,0 +1,1439 @@
+{
+    "img_shape": [
+        3270,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "سولدینگ مزاکاو مزاتراززمان . گاوش در آیندح",
+            "column_min": 420,
+            "row_min": 369,
+            "column_max": 1017,
+            "row_max": 506,
+            "width": 597,
+            "height": 137
+        },
+        {
+            "id": 1,
+            "content": "کسارها مونه",
+            "column_min": 608,
+            "row_min": 549,
+            "column_max": 714,
+            "row_max": 580,
+            "width": 106,
+            "height": 31
+        },
+        {
+            "id": 2,
+            "content": "اهذ٥",
+            "column_min": 737,
+            "row_min": 555,
+            "column_max": 787,
+            "row_max": 573,
+            "width": 50,
+            "height": 18
+        },
+        {
+            "id": 3,
+            "content": "تحقق رویاهای شما",
+            "column_min": 639,
+            "row_min": 1024,
+            "column_max": 804,
+            "row_max": 1054,
+            "width": 165,
+            "height": 30
+        },
+        {
+            "id": 4,
+            "content": "بحشد تدسعه خوذ",
+            "column_min": 152,
+            "row_min": 1120,
+            "column_max": 251,
+            "row_max": 1132,
+            "width": 99,
+            "height": 12
+        },
+        {
+            "id": 5,
+            "content": "عنوان شركاى تجارى",
+            "column_min": 254,
+            "row_min": 1117,
+            "column_max": 363,
+            "row_max": 1137,
+            "width": 109,
+            "height": 20
+        },
+        {
+            "id": 6,
+            "content": "وكار مشتريانش",
+            "column_min": 389,
+            "row_min": 1120,
+            "column_max": 473,
+            "row_max": 1137,
+            "width": 84,
+            "height": 17
+        },
+        {
+            "id": 7,
+            "content": "دولتی  میاکوشد خصوصی",
+            "column_min": 507,
+            "row_min": 1119,
+            "column_max": 655,
+            "row_max": 1137,
+            "width": 148,
+            "height": 18
+        },
+        {
+            "id": 8,
+            "content": "مذسسات",
+            "column_min": 658,
+            "row_min": 1120,
+            "column_max": 706,
+            "row_max": 1132,
+            "width": 48,
+            "height": 12
+        },
+        {
+            "id": 9,
+            "content": "سازمان ها",
+            "column_min": 721,
+            "row_min": 1120,
+            "column_max": 775,
+            "row_max": 1137,
+            "width": 54,
+            "height": 17
+        },
+        {
+            "id": 10,
+            "content": "طلاعات قناؤری طريق  توسعى و از استاندا ردهای جهانی",
+            "column_min": 790,
+            "row_min": 1117,
+            "column_max": 1084,
+            "row_max": 1137,
+            "width": 294,
+            "height": 20
+        },
+        {
+            "id": 11,
+            "content": "بهره  مندی گروه شرکت های فراکاو",
+            "column_min": 1097,
+            "row_min": 1117,
+            "column_max": 1293,
+            "row_max": 1137,
+            "width": 196,
+            "height": 20
+        },
+        {
+            "id": 12,
+            "content": "افرایش",
+            "column_min": 147,
+            "row_min": 1143,
+            "column_max": 187,
+            "row_max": 1160,
+            "width": 40,
+            "height": 17
+        },
+        {
+            "id": 13,
+            "content": "درطی این چند سال  فراکاو همواره توجهی ویژه",
+            "column_min": 203,
+            "row_min": 1143,
+            "column_max": 450,
+            "row_max": 1163,
+            "width": 247,
+            "height": 20
+        },
+        {
+            "id": 14,
+            "content": "ادررت",
+            "column_min": 453,
+            "row_min": 1143,
+            "column_max": 481,
+            "row_max": 1155,
+            "width": 28,
+            "height": 12
+        },
+        {
+            "id": 15,
+            "content": "عموار کردۀ شیوه های مدیریتی درپروژه های 7ا مسیر پیشرفتمان سيستمهاى فناورى اطلاعات",
+            "column_min": 481,
+            "row_min": 1141,
+            "column_max": 987,
+            "row_max": 1163,
+            "width": 506,
+            "height": 22
+        },
+        {
+            "id": 16,
+            "content": "مبتنی جامع در زمینهی راسکارهای",
+            "column_min": 1000,
+            "row_min": 1141,
+            "column_max": 1173,
+            "row_max": 1164,
+            "width": 173,
+            "height": 23
+        },
+        {
+            "id": 17,
+            "content": "تجربهى متحصصین",
+            "column_min": 1186,
+            "row_min": 1142,
+            "column_max": 1293,
+            "row_max": 1160,
+            "width": 107,
+            "height": 18
+        },
+        {
+            "id": 18,
+            "content": "واقعیت بازار نزدیک ترمیشویم ,",
+            "column_min": 175,
+            "row_min": 1166,
+            "column_max": 338,
+            "row_max": 1186,
+            "width": 163,
+            "height": 20
+        },
+        {
+            "id": 19,
+            "content": "مسائل بنكريم",
+            "column_min": 351,
+            "row_min": 1166,
+            "column_max": 427,
+            "row_max": 1186,
+            "width": 76,
+            "height": 20
+        },
+        {
+            "id": 20,
+            "content": "هرچه بیشتر از نگاه مشتری معتقدیم ملاک قرار _ داددایم مشتریان قضاوت بازار مزیت رقابتی تعبن",
+            "column_min": 438,
+            "row_min": 1162,
+            "column_max": 967,
+            "row_max": 1187,
+            "width": 529,
+            "height": 25
+        },
+        {
+            "id": 21,
+            "content": " ار تا",
+            "column_min": 1001,
+            "row_min": 1170,
+            "column_max": 1026,
+            "row_max": 1177,
+            "width": 25,
+            "height": 7
+        },
+        {
+            "id": 22,
+            "content": "كيفيت محصولات خود داشته",
+            "column_min": 1028,
+            "row_min": 1166,
+            "column_max": 1181,
+            "row_max": 1183,
+            "width": 153,
+            "height": 17
+        },
+        {
+            "id": 23,
+            "content": "ذدمات",
+            "column_min": 1189,
+            "row_min": 1166,
+            "column_max": 1229,
+            "row_max": 1178,
+            "width": 40,
+            "height": 12
+        },
+        {
+            "id": 24,
+            "content": "سرعت ارائه",
+            "column_min": 1230,
+            "row_min": 1166,
+            "column_max": 1291,
+            "row_max": 1183,
+            "width": 61,
+            "height": 17
+        },
+        {
+            "id": 25,
+            "content": "خدمات فراکاو",
+            "column_min": 657,
+            "row_min": 1610,
+            "column_max": 778,
+            "row_max": 1637,
+            "width": 121,
+            "height": 27
+        },
+        {
+            "id": 26,
+            "content": "گار  آئلاین ",
+            "column_min": 335,
+            "row_min": 1716,
+            "column_max": 396,
+            "row_max": 1744,
+            "width": 61,
+            "height": 28
+        },
+        {
+            "id": 27,
+            "content": "رسائه هاى ديجيتال",
+            "column_min": 719,
+            "row_min": 1723,
+            "column_max": 828,
+            "row_max": 1740,
+            "width": 109,
+            "height": 17
+        },
+        {
+            "id": 28,
+            "content": "برگزاری کمپین تبلیفاتی",
+            "column_min": 1090,
+            "row_min": 1717,
+            "column_max": 1220,
+            "row_max": 1742,
+            "width": 130,
+            "height": 25
+        },
+        {
+            "id": 29,
+            "content": "رسانه های دیجیتال",
+            "column_min": 769,
+            "row_min": 1778,
+            "column_max": 903,
+            "row_max": 1803,
+            "width": 134,
+            "height": 25
+        },
+        {
+            "id": 30,
+            "content": "تبلیفاتی کمپین برگزاری",
+            "column_min": 1136,
+            "row_min": 1773,
+            "column_max": 1294,
+            "row_max": 1805,
+            "width": 158,
+            "height": 32
+        },
+        {
+            "id": 31,
+            "content": "خدمات   بهينه   سازى  موتورهای اینترنتی ",
+            "column_min": 147,
+            "row_min": 1812,
+            "column_max": 368,
+            "row_max": 1830,
+            "width": 221,
+            "height": 18
+        },
+        {
+            "id": 32,
+            "content": "طراحی   وبسایت",
+            "column_min": 420,
+            "row_min": 1812,
+            "column_max": 511,
+            "row_max": 1830,
+            "width": 91,
+            "height": 18
+        },
+        {
+            "id": 33,
+            "content": "رسانههاى ديجيتال  فضايى تعاملى سريع  داراى بارخورد قوى",
+            "column_min": 568,
+            "row_min": 1812,
+            "column_max": 902,
+            "row_max": 1830,
+            "width": 334,
+            "height": 18
+        },
+        {
+            "id": 34,
+            "content": "زمينه رسانه دارى برکزاری کمپین های",
+            "column_min": 928,
+            "row_min": 1812,
+            "column_max": 1132,
+            "row_max": 1830,
+            "width": 204,
+            "height": 18
+        },
+        {
+            "id": 35,
+            "content": "تجارب   ارزشمندی",
+            "column_min": 1151,
+            "row_min": 1812,
+            "column_max": 1245,
+            "row_max": 1830,
+            "width": 94,
+            "height": 18
+        },
+        {
+            "id": 36,
+            "content": "فراکاو",
+            "column_min": 1258,
+            "row_min": 1812,
+            "column_max": 1293,
+            "row_max": 1830,
+            "width": 35,
+            "height": 18
+        },
+        {
+            "id": 37,
+            "content": "کرنا",
+            "column_min": 150,
+            "row_min": 1839,
+            "column_max": 176,
+            "row_max": 1847,
+            "width": 26,
+            "height": 8
+        },
+        {
+            "id": 38,
+            "content": "ذرم افزارهاى سفارشى",
+            "column_min": 177,
+            "row_min": 1835,
+            "column_max": 292,
+            "row_max": 1855,
+            "width": 115,
+            "height": 20
+        },
+        {
+            "id": 39,
+            "content": "سازی مجذد",
+            "column_min": 300,
+            "row_min": 1838,
+            "column_max": 363,
+            "row_max": 1850,
+            "width": 63,
+            "height": 12
+        },
+        {
+            "id": 40,
+            "content": "پیاده",
+            "column_min": 366,
+            "row_min": 1838,
+            "column_max": 396,
+            "row_max": 1855,
+            "width": 30,
+            "height": 17
+        },
+        {
+            "id": 41,
+            "content": "جست و جوء",
+            "column_min": 446,
+            "row_min": 1838,
+            "column_max": 509,
+            "row_max": 1850,
+            "width": 63,
+            "height": 12
+        },
+        {
+            "id": 42,
+            "content": "عراقم م سازند",
+            "column_min": 617,
+            "row_min": 1838,
+            "column_max": 703,
+            "row_max": 1853,
+            "width": 86,
+            "height": 15
+        },
+        {
+            "id": 43,
+            "content": "برای مخاطبان",
+            "column_min": 701,
+            "row_min": 1835,
+            "column_max": 777,
+            "row_max": 1855,
+            "width": 76,
+            "height": 20
+        },
+        {
+            "id": 44,
+            "content": "برخی موارد بئا",
+            "column_min": 824,
+            "row_min": 1838,
+            "column_max": 902,
+            "row_max": 1855,
+            "width": 78,
+            "height": 17
+        },
+        {
+            "id": 45,
+            "content": "تبلیفاتی بزرگ وموثر  تبليفات ديجيتالى",
+            "column_min": 1087,
+            "row_min": 1835,
+            "column_max": 1293,
+            "row_max": 1855,
+            "width": 206,
+            "height": 20
+        },
+        {
+            "id": 46,
+            "content": "لدشت .",
+            "column_min": 159,
+            "row_min": 1922,
+            "column_max": 195,
+            "row_max": 1934,
+            "width": 36,
+            "height": 12
+        },
+        {
+            "id": 47,
+            "content": "دشتر",
+            "column_min": 553,
+            "row_min": 1922,
+            "column_max": 583,
+            "row_max": 1934,
+            "width": 30,
+            "height": 12
+        },
+        {
+            "id": 48,
+            "content": "و مقالات اخبار",
+            "column_min": 659,
+            "row_min": 2050,
+            "column_max": 784,
+            "row_max": 2079,
+            "width": 125,
+            "height": 29
+        },
+        {
+            "id": 49,
+            "content": "ويديويى تماشا ابت",
+            "column_min": 267,
+            "row_min": 2151,
+            "column_max": 387,
+            "row_max": 2172,
+            "width": 120,
+            "height": 21
+        },
+        {
+            "id": 50,
+            "content": "پردازان فراکاو",
+            "column_min": 453,
+            "row_min": 2152,
+            "column_max": 532,
+            "row_max": 2172,
+            "width": 79,
+            "height": 20
+        },
+        {
+            "id": 51,
+            "content": "محتوا",
+            "column_min": 535,
+            "row_min": 2155,
+            "column_max": 565,
+            "row_max": 2167,
+            "width": 30,
+            "height": 12
+        },
+        {
+            "id": 52,
+            "content": "مؤسسه دائش بنيان",
+            "column_min": 568,
+            "row_min": 2152,
+            "column_max": 680,
+            "row_max": 2172,
+            "width": 112,
+            "height": 20
+        },
+        {
+            "id": 53,
+            "content": "9رزش سایت",
+            "column_min": 826,
+            "row_min": 2151,
+            "column_max": 897,
+            "row_max": 2172,
+            "width": 71,
+            "height": 21
+        },
+        {
+            "id": 54,
+            "content": "جذرل",
+            "column_min": 900,
+            "row_min": 2155,
+            "column_max": 930,
+            "row_max": 2167,
+            "width": 30,
+            "height": 12
+        },
+        {
+            "id": 55,
+            "content": "آيديت",
+            "column_min": 934,
+            "row_min": 2152,
+            "column_max": 976,
+            "row_max": 2169,
+            "width": 42,
+            "height": 17
+        },
+        {
+            "id": 56,
+            "content": "نماشا بنشينيد",
+            "column_min": 1089,
+            "row_min": 2152,
+            "column_max": 1171,
+            "row_max": 2169,
+            "width": 82,
+            "height": 17
+        },
+        {
+            "id": 57,
+            "content": "تماشا دئيا",
+            "column_min": 1197,
+            "row_min": 2152,
+            "column_max": 1255,
+            "row_max": 2169,
+            "width": 58,
+            "height": 17
+        },
+        {
+            "id": 58,
+            "content": "سايت ويديويى تماشا",
+            "column_min": 258,
+            "row_min": 2184,
+            "column_max": 408,
+            "row_max": 2209,
+            "width": 150,
+            "height": 25
+        },
+        {
+            "id": 59,
+            "content": "موسسه دانش بنيان",
+            "column_min": 562,
+            "row_min": 2184,
+            "column_max": 697,
+            "row_max": 2209,
+            "width": 135,
+            "height": 25
+        },
+        {
+            "id": 60,
+            "content": "آپدیت جدید سایت ورزش",
+            "column_min": 812,
+            "row_min": 2184,
+            "column_max": 993,
+            "row_max": 2209,
+            "width": 181,
+            "height": 25
+        },
+        {
+            "id": 61,
+            "content": "با تماشا دنيا را به تماشا",
+            "column_min": 1124,
+            "row_min": 2184,
+            "column_max": 1284,
+            "row_max": 2209,
+            "width": 160,
+            "height": 25
+        },
+        {
+            "id": 62,
+            "content": "٢٨",
+            "column_min": 177,
+            "row_min": 2196,
+            "column_max": 202,
+            "row_max": 2213,
+            "width": 25,
+            "height": 17
+        },
+        {
+            "id": 63,
+            "content": "٢٨",
+            "column_min": 471,
+            "row_min": 2196,
+            "column_max": 494,
+            "row_max": 2213,
+            "width": 23,
+            "height": 17
+        },
+        {
+            "id": 64,
+            "content": "٣٥",
+            "column_min": 762,
+            "row_min": 2196,
+            "column_max": 787,
+            "row_max": 2213,
+            "width": 25,
+            "height": 17
+        },
+        {
+            "id": 65,
+            "content": "1919ذ!",
+            "column_min": 167,
+            "row_min": 2226,
+            "column_max": 210,
+            "row_max": 2238,
+            "width": 43,
+            "height": 12
+        },
+        {
+            "id": 66,
+            "content": "قرورذدرن",
+            "column_min": 461,
+            "row_min": 2226,
+            "column_max": 504,
+            "row_max": 2238,
+            "width": 43,
+            "height": 12
+        },
+        {
+            "id": 67,
+            "content": "محتوا پردازان فراکاو",
+            "column_min": 560,
+            "row_min": 2210,
+            "column_max": 696,
+            "row_max": 2238,
+            "width": 136,
+            "height": 28
+        },
+        {
+            "id": 68,
+            "content": "فروردین",
+            "column_min": 751,
+            "row_min": 2224,
+            "column_max": 796,
+            "row_max": 2242,
+            "width": 45,
+            "height": 18
+        },
+        {
+            "id": 69,
+            "content": "اردیبوشت",
+            "column_min": 1046,
+            "row_min": 2226,
+            "column_max": 1099,
+            "row_max": 2238,
+            "width": 53,
+            "height": 12
+        },
+        {
+            "id": 70,
+            "content": "بنشینید",
+            "column_min": 1225,
+            "row_min": 2211,
+            "column_max": 1285,
+            "row_max": 2236,
+            "width": 60,
+            "height": 25
+        },
+        {
+            "id": 71,
+            "content": "هابی",
+            "column_min": 216,
+            "row_min": 2262,
+            "column_max": 246,
+            "row_max": 2277,
+            "width": 30,
+            "height": 15
+        },
+        {
+            "id": 72,
+            "content": "لرويس (",
+            "column_min": 249,
+            "row_min": 2262,
+            "column_max": 294,
+            "row_max": 2274,
+            "width": 45,
+            "height": 12
+        },
+        {
+            "id": 73,
+            "content": "یکی از موفق",
+            "column_min": 331,
+            "row_min": 2259,
+            "column_max": 404,
+            "row_max": 2277,
+            "width": 73,
+            "height": 18
+        },
+        {
+            "id": 74,
+            "content": "موسسه محتواپردازان فراگاو )زیر مجموعه ای",
+            "column_min": 461,
+            "row_min": 2259,
+            "column_max": 695,
+            "row_max": 2279,
+            "width": 234,
+            "height": 20
+        },
+        {
+            "id": 75,
+            "content": "موسسه محتواپردازان فراکاو",
+            "column_min": 742,
+            "row_min": 2259,
+            "column_max": 890,
+            "row_max": 2279,
+            "width": 148,
+            "height": 20
+        },
+        {
+            "id": 76,
+            "content": "محصولات",
+            "column_min": 895,
+            "row_min": 2259,
+            "column_max": 946,
+            "row_max": 2274,
+            "width": 51,
+            "height": 15
+        },
+        {
+            "id": 77,
+            "content": "یکی",
+            "column_min": 964,
+            "row_min": 2259,
+            "column_max": 989,
+            "row_max": 2279,
+            "width": 25,
+            "height": 20
+        },
+        {
+            "id": 78,
+            "content": "جدیدی",
+            "column_min": 1071,
+            "row_min": 2262,
+            "column_max": 1114,
+            "row_max": 2277,
+            "width": 43,
+            "height": 15
+        },
+        {
+            "id": 79,
+            "content": "های جذاب",
+            "column_min": 1130,
+            "row_min": 2259,
+            "column_max": 1191,
+            "row_max": 2277,
+            "width": 61,
+            "height": 18
+        },
+        {
+            "id": 80,
+            "content": "سرويس[",
+            "column_min": 1194,
+            "row_min": 2262,
+            "column_max": 1237,
+            "row_max": 2274,
+            "width": 43,
+            "height": 12
+        },
+        {
+            "id": 81,
+            "content": "یکی",
+            "column_min": 1255,
+            "row_min": 2259,
+            "column_max": 1283,
+            "row_max": 2277,
+            "width": 28,
+            "height": 18
+        },
+        {
+            "id": 82,
+            "content": "اشتراک  کزاری",
+            "column_min": 154,
+            "row_min": 2279,
+            "column_max": 233,
+            "row_max": 2306,
+            "width": 79,
+            "height": 27
+        },
+        {
+            "id": 83,
+            "content": "سرويس",
+            "column_min": 246,
+            "row_min": 2288,
+            "column_max": 289,
+            "row_max": 2300,
+            "width": 43,
+            "height": 12
+        },
+        {
+            "id": 84,
+            "content": "فراکاو ارائه",
+            "column_min": 346,
+            "row_min": 2285,
+            "column_max": 407,
+            "row_max": 2302,
+            "width": 61,
+            "height": 17
+        },
+        {
+            "id": 85,
+            "content": "محصولات   خدمات",
+            "column_min": 451,
+            "row_min": 2285,
+            "column_max": 550,
+            "row_max": 2300,
+            "width": 99,
+            "height": 15
+        },
+        {
+            "id": 86,
+            "content": "توجه ",
+            "column_min": 563,
+            "row_min": 2285,
+            "column_max": 593,
+            "row_max": 2297,
+            "width": 30,
+            "height": 12
+        },
+        {
+            "id": 87,
+            "content": "هولدینگ فراکاو(.",
+            "column_min": 604,
+            "row_min": 2281,
+            "column_max": 696,
+            "row_max": 2302,
+            "width": 92,
+            "height": 21
+        },
+        {
+            "id": 88,
+            "content": "وب سایت )زیر مجموعه ای از هولدینگ  فراکا9(",
+            "column_min": 742,
+            "row_min": 2282,
+            "column_max": 989,
+            "row_max": 2302,
+            "width": 247,
+            "height": 20
+        },
+        {
+            "id": 89,
+            "content": "ويديو تماشا",
+            "column_min": 1036,
+            "row_min": 2282,
+            "column_max": 1102,
+            "row_max": 2300,
+            "width": 66,
+            "height": 18
+        },
+        {
+            "id": 90,
+            "content": "آاشتراک",
+            "column_min": 1143,
+            "row_min": 2285,
+            "column_max": 1181,
+            "row_max": 2300,
+            "width": 38,
+            "height": 15
+        },
+        {
+            "id": 91,
+            "content": "سرویس",
+            "column_min": 1186,
+            "row_min": 2288,
+            "column_max": 1232,
+            "row_max": 2302,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 92,
+            "content": "تارگی",
+            "column_min": 1250,
+            "row_min": 2282,
+            "column_max": 1283,
+            "row_max": 2302,
+            "width": 33,
+            "height": 20
+        },
+        {
+            "id": 93,
+            "content": "ويدئويى تماشا )amasha com( مى باشد,",
+            "column_min": 177,
+            "row_min": 2308,
+            "column_max": 407,
+            "row_max": 2325,
+            "width": 230,
+            "height": 17
+        },
+        {
+            "id": 94,
+            "content": "های پژوهشی رمستان سال 95 فعالیت",
+            "column_min": 463,
+            "row_min": 2308,
+            "column_max": 685,
+            "row_max": 2325,
+            "width": 222,
+            "height": 17
+        },
+        {
+            "id": 95,
+            "content": "ارائه",
+            "column_min": 744,
+            "row_min": 2308,
+            "column_max": 769,
+            "row_max": 2325,
+            "width": 25,
+            "height": 17
+        },
+        {
+            "id": 96,
+            "content": "مدت",
+            "column_min": 785,
+            "row_min": 2308,
+            "column_max": 813,
+            "row_max": 2320,
+            "width": 28,
+            "height": 12
+        },
+        {
+            "id": 97,
+            "content": "این",
+            "column_min": 816,
+            "row_min": 2308,
+            "column_max": 841,
+            "row_max": 2325,
+            "width": 25,
+            "height": 17
+        },
+        {
+            "id": 98,
+            "content": "میا باشد",
+            "column_min": 877,
+            "row_min": 2308,
+            "column_max": 930,
+            "row_max": 2325,
+            "width": 53,
+            "height": 17
+        },
+        {
+            "id": 99,
+            "content": "ورزش",
+            "column_min": 957,
+            "row_min": 2308,
+            "column_max": 989,
+            "row_max": 2325,
+            "width": 32,
+            "height": 17
+        },
+        {
+            "id": 100,
+            "content": "اضافه شده است تماشاى ويدئوهاى 360 درجه",
+            "column_min": 1036,
+            "row_min": 2308,
+            "column_max": 1283,
+            "row_max": 2325,
+            "width": 247,
+            "height": 17
+        },
+        {
+            "id": 101,
+            "content": "مناسب برایء ٠٠ رسذری سایت تماشا",
+            "column_min": 223,
+            "row_min": 2331,
+            "column_max": 404,
+            "row_max": 2348,
+            "width": 181,
+            "height": 17
+        },
+        {
+            "id": 102,
+            "content": "کارگروه ارزیابی طریق دم ٠",
+            "column_min": 544,
+            "row_min": 2329,
+            "column_max": 700,
+            "row_max": 2352,
+            "width": 156,
+            "height": 23
+        },
+        {
+            "id": 103,
+            "content": "ارتبا ء, ? سرویس های محتلف",
+            "column_min": 836,
+            "row_min": 2331,
+            "column_max": 987,
+            "row_max": 2348,
+            "width": 151,
+            "height": 17
+        },
+        {
+            "id": 104,
+            "content": "ويديو ٣٦٠ درجه چيست وچ",
+            "column_min": 1082,
+            "row_min": 2331,
+            "column_max": 1232,
+            "row_max": 2351,
+            "width": 150,
+            "height": 20
+        },
+        {
+            "id": 105,
+            "content": "بیشتر",
+            "column_min": 757,
+            "row_min": 2390,
+            "column_max": 792,
+            "row_max": 2407,
+            "width": 35,
+            "height": 17
+        },
+        {
+            "id": 106,
+            "content": "مقالات آرشیو اخبار",
+            "column_min": 658,
+            "row_min": 2484,
+            "column_max": 785,
+            "row_max": 2504,
+            "width": 127,
+            "height": 20
+        },
+        {
+            "id": 107,
+            "content": "برخى از مشتريان",
+            "column_min": 646,
+            "row_min": 2649,
+            "column_max": 793,
+            "row_max": 2679,
+            "width": 147,
+            "height": 30
+        },
+        {
+            "id": 108,
+            "content": "تماس با ما",
+            "column_min": 288,
+            "row_min": 2840,
+            "column_max": 409,
+            "row_max": 2877,
+            "width": 121,
+            "height": 37
+        },
+        {
+            "id": 109,
+            "content": "ها",
+            "column_min": 609,
+            "row_min": 2847,
+            "column_max": 634,
+            "row_max": 2867,
+            "width": 25,
+            "height": 20
+        },
+        {
+            "id": 110,
+            "content": "ها",
+            "column_min": 890,
+            "row_min": 2847,
+            "column_max": 918,
+            "row_max": 2867,
+            "width": 28,
+            "height": 20
+        },
+        {
+            "id": 111,
+            "content": "دسترسی سریع",
+            "column_min": 1126,
+            "row_min": 2841,
+            "column_max": 1284,
+            "row_max": 2878,
+            "width": 158,
+            "height": 37
+        },
+        {
+            "id": 112,
+            "content": "ارسال پیام",
+            "column_min": 303,
+            "row_min": 2908,
+            "column_max": 368,
+            "row_max": 2928,
+            "width": 65,
+            "height": 20
+        },
+        {
+            "id": 113,
+            "content": "سايت ورزش",
+            "column_min": 619,
+            "row_min": 2908,
+            "column_max": 698,
+            "row_max": 2928,
+            "width": 79,
+            "height": 20
+        },
+        {
+            "id": 114,
+            "content": "کمپین 360 درجه",
+            "column_min": 884,
+            "row_min": 2905,
+            "column_max": 993,
+            "row_max": 2929,
+            "width": 109,
+            "height": 24
+        },
+        {
+            "id": 115,
+            "content": "صفحه اصلی",
+            "column_min": 1204,
+            "row_min": 2908,
+            "column_max": 1280,
+            "row_max": 2928,
+            "width": 76,
+            "height": 20
+        },
+        {
+            "id": 116,
+            "content": "٥٢١٨٨٩٦٥١٠٦",
+            "column_min": 285,
+            "row_min": 2942,
+            "column_max": 368,
+            "row_max": 2959,
+            "width": 83,
+            "height": 17
+        },
+        {
+            "id": 117,
+            "content": "سايت تماشا",
+            "column_min": 622,
+            "row_min": 2942,
+            "column_max": 698,
+            "row_max": 2961,
+            "width": 76,
+            "height": 19
+        },
+        {
+            "id": 118,
+            "content": "رسانه",
+            "column_min": 913,
+            "row_min": 2944,
+            "column_max": 948,
+            "row_max": 2961,
+            "width": 35,
+            "height": 17
+        },
+        {
+            "id": 119,
+            "content": "باما تماس",
+            "column_min": 1220,
+            "row_min": 2940,
+            "column_max": 1284,
+            "row_max": 2962,
+            "width": 64,
+            "height": 22
+        },
+        {
+            "id": 120,
+            "content": "سايت تازه ياب",
+            "column_min": 607,
+            "row_min": 2977,
+            "column_max": 698,
+            "row_max": 2997,
+            "width": 91,
+            "height": 20
+        },
+        {
+            "id": 121,
+            "content": "دیجیتال",
+            "column_min": 895,
+            "row_min": 2977,
+            "column_max": 948,
+            "row_max": 2997,
+            "width": 53,
+            "height": 20
+        },
+        {
+            "id": 122,
+            "content": "تبلیغاتی کمپین برگزاری",
+            "column_min": 1143,
+            "row_min": 2974,
+            "column_max": 1284,
+            "row_max": 3000,
+            "width": 141,
+            "height": 26
+        },
+        {
+            "id": 123,
+            "content": "كمپين شبكه هاى اجتماعى",
+            "column_min": 827,
+            "row_min": 3010,
+            "column_max": 993,
+            "row_max": 3035,
+            "width": 166,
+            "height": 25
+        },
+        {
+            "id": 124,
+            "content": "رسانه هاى ديجيتال",
+            "column_min": 1163,
+            "row_min": 3013,
+            "column_max": 1283,
+            "row_max": 3033,
+            "width": 120,
+            "height": 20
+        },
+        {
+            "id": 125,
+            "content": "هولدینگ ف راکاو حا باثد",
+            "column_min": 570,
+            "row_min": 3166,
+            "column_max": 706,
+            "row_max": 3186,
+            "width": 136,
+            "height": 20
+        },
+        {
+            "id": 126,
+            "content": "تمام حقوق اين سايت متعلق",
+            "column_min": 721,
+            "row_min": 3169,
+            "column_max": 869,
+            "row_max": 3186,
+            "width": 148,
+            "height": 17
+        },
+        {
+            "id": 127,
+            "content": "كسمب",
+            "column_min": 473,
+            "row_min": 1119,
+            "column_max": 504,
+            "row_max": 1133,
+            "width": 31,
+            "height": 14
+        },
+        {
+            "id": 128,
+            "content": "آنلاین کارهای کسب",
+            "column_min": 360,
+            "row_min": 1775,
+            "column_max": 516,
+            "row_max": 1803,
+            "width": 156,
+            "height": 28
+        },
+        {
+            "id": 129,
+            "content": "فروشکان",
+            "column_min": 369,
+            "row_min": 1807,
+            "column_max": 418,
+            "row_max": 1832,
+            "width": 49,
+            "height": 25
+        },
+        {
+            "id": 130,
+            "content": "طراحی",
+            "column_min": 402,
+            "row_min": 1834,
+            "column_max": 444,
+            "row_max": 1855,
+            "width": 42,
+            "height": 21
+        },
+        {
+            "id": 131,
+            "content": "والحرة",
+            "column_min": 787,
+            "row_min": 1834,
+            "column_max": 823,
+            "row_max": 1850,
+            "width": 36,
+            "height": 16
+        },
+        {
+            "id": 132,
+            "content": "آونسم",
+            "column_min": 158,
+            "row_min": 2259,
+            "column_max": 192,
+            "row_max": 2275,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 133,
+            "content": "ترین",
+            "column_min": 295,
+            "row_min": 2259,
+            "column_max": 330,
+            "row_max": 2281,
+            "width": 35,
+            "height": 22
+        },
+        {
+            "id": 134,
+            "content": "تده",
+            "column_min": 319,
+            "row_min": 2281,
+            "column_max": 345,
+            "row_max": 2297,
+            "width": 26,
+            "height": 16
+        },
+        {
+            "id": 135,
+            "content": "کذاری",
+            "column_min": 1101,
+            "row_min": 2279,
+            "column_max": 1143,
+            "row_max": 2305,
+            "width": 42,
+            "height": 26
+        },
+        {
+            "id": 136,
+            "content": "باشا ",
+            "column_min": 1232,
+            "row_min": 2329,
+            "column_max": 1260,
+            "row_max": 2345,
+            "width": 28,
+            "height": 16
+        },
+        {
+            "id": 137,
+            "content": "بیشتر",
+            "column_min": 172,
+            "row_min": 2388,
+            "column_max": 205,
+            "row_max": 2405,
+            "width": 33,
+            "height": 17
+        },
+        {
+            "id": 138,
+            "content": "رسانه",
+            "column_min": 633,
+            "row_min": 2838,
+            "column_max": 701,
+            "row_max": 2875,
+            "width": 68,
+            "height": 37
+        },
+        {
+            "id": 139,
+            "content": "کمپین",
+            "column_min": 917,
+            "row_min": 2841,
+            "column_max": 993,
+            "row_max": 2881,
+            "width": 76,
+            "height": 40
+        },
+        {
+            "id": 140,
+            "content": "کمپین",
+            "column_min": 946,
+            "row_min": 2939,
+            "column_max": 994,
+            "row_max": 2966,
+            "width": 48,
+            "height": 27
+        },
+        {
+            "id": 141,
+            "content": "کمپین",
+            "column_min": 946,
+            "row_min": 2975,
+            "column_max": 994,
+            "row_max": 3001,
+            "width": 48,
+            "height": 26
+        },
+        {
+            "id": 142,
+            "content": "آنلاين کارهای کسب",
+            "column_min": 1145,
+            "row_min": 3042,
+            "column_max": 1285,
+            "row_max": 3070,
+            "width": 140,
+            "height": 28
+        }
+    ]
+}

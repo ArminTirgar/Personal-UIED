@@ -1,0 +1,39 @@
+{
+    "img_shape": [
+        1080,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Sorry, this page doesn't exist.",
+            "column_min": 691,
+            "row_min": 133,
+            "column_max": 1227,
+            "row_max": 177,
+            "width": 536,
+            "height": 44
+        },
+        {
+            "id": 1,
+            "content": "Please check the URL or go back a page.",
+            "column_min": 593,
+            "row_min": 183,
+            "column_max": 1327,
+            "row_max": 225,
+            "width": 734,
+            "height": 42
+        },
+        {
+            "id": 2,
+            "content": "404 Error Page Not Found",
+            "column_min": 798,
+            "row_min": 244,
+            "column_max": 1120,
+            "row_max": 275,
+            "width": 322,
+            "height": 31
+        }
+    ]
+}

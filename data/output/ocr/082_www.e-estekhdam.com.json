@@ -1,0 +1,1659 @@
+{
+    "img_shape": [
+        7326,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "آزمون فراكير",
+            "column_min": 868,
+            "row_min": 199,
+            "column_max": 922,
+            "row_max": 218,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 1,
+            "content": "آموزش و پرورش",
+            "column_min": 970,
+            "row_min": 198,
+            "column_max": 1055,
+            "row_max": 225,
+            "width": 85,
+            "height": 27
+        },
+        {
+            "id": 2,
+            "content": "هترين شركتها ",
+            "column_min": 1086,
+            "row_min": 199,
+            "column_max": 1162,
+            "row_max": 218,
+            "width": 76,
+            "height": 19
+        },
+        {
+            "id": 3,
+            "content": "خدام فورى",
+            "column_min": 1206,
+            "row_min": 199,
+            "column_max": 1260,
+            "row_max": 218,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 4,
+            "content": "کامل ترین ابزار استخدامی کشور",
+            "column_min": 679,
+            "row_min": 234,
+            "column_max": 1303,
+            "row_max": 323,
+            "width": 624,
+            "height": 89
+        },
+        {
+            "id": 5,
+            "content": "و دولتى سراسر",
+            "column_min": 867,
+            "row_min": 335,
+            "column_max": 986,
+            "row_max": 362,
+            "width": 119,
+            "height": 27
+        },
+        {
+            "id": 6,
+            "content": "درکت",
+            "column_min": 1097,
+            "row_min": 336,
+            "column_max": 1145,
+            "row_max": 355,
+            "width": 48,
+            "height": 19
+        },
+        {
+            "id": 7,
+            "content": "کاریابی در بهترین ",
+            "column_min": 1146,
+            "row_min": 327,
+            "column_max": 1297,
+            "row_max": 369,
+            "width": 151,
+            "height": 42
+        },
+        {
+            "id": 8,
+            "content": "دولتى 9 سراسرى",
+            "column_min": 680,
+            "row_min": 439,
+            "column_max": 785,
+            "row_max": 458,
+            "width": 105,
+            "height": 19
+        },
+        {
+            "id": 9,
+            "content": "استخدام خصوصی .",
+            "column_min": 1023,
+            "row_min": 439,
+            "column_max": 1151,
+            "row_max": 458,
+            "width": 128,
+            "height": 19
+        },
+        {
+            "id": 10,
+            "content": "جستجو",
+            "column_min": 598,
+            "row_min": 530,
+            "column_max": 677,
+            "row_max": 557,
+            "width": 79,
+            "height": 27
+        },
+        {
+            "id": 11,
+            "content": "ساژمات ",
+            "column_min": 1040,
+            "row_min": 531,
+            "column_max": 1099,
+            "row_max": 550,
+            "width": 59,
+            "height": 19
+        },
+        {
+            "id": 12,
+            "content": "عثواث شغل(",
+            "column_min": 1132,
+            "row_min": 531,
+            "column_max": 1237,
+            "row_max": 550,
+            "width": 105,
+            "height": 19
+        },
+        {
+            "id": 13,
+            "content": "مشاهده",
+            "column_min": 628,
+            "row_min": 605,
+            "column_max": 687,
+            "row_max": 624,
+            "width": 59,
+            "height": 19
+        },
+        {
+            "id": 14,
+            "content": "٨ nilpes",
+            "column_min": 541,
+            "row_min": 707,
+            "column_max": 614,
+            "row_max": 734,
+            "width": 73,
+            "height": 27
+        },
+        {
+            "id": 15,
+            "content": "للا تمی صم",
+            "column_min": 971,
+            "row_min": 708,
+            "column_max": 1048,
+            "row_max": 727,
+            "width": 77,
+            "height": 19
+        },
+        {
+            "id": 16,
+            "content": "تخدام",
+            "column_min": 445,
+            "row_min": 817,
+            "column_max": 504,
+            "row_max": 836,
+            "width": 59,
+            "height": 19
+        },
+        {
+            "id": 17,
+            "content": "ثبت آگهی",
+            "column_min": 524,
+            "row_min": 816,
+            "column_max": 608,
+            "row_max": 843,
+            "width": 84,
+            "height": 27
+        },
+        {
+            "id": 18,
+            "content": "کارفرما",
+            "column_min": 936,
+            "row_min": 810,
+            "column_max": 992,
+            "row_max": 837,
+            "width": 56,
+            "height": 27
+        },
+        {
+            "id": 19,
+            "content": "مشاهده همه",
+            "column_min": 182,
+            "row_min": 1029,
+            "column_max": 275,
+            "row_max": 1048,
+            "width": 93,
+            "height": 19
+        },
+        {
+            "id": 20,
+            "content": "6>69 0|68",
+            "column_min": 347,
+            "row_min": 909,
+            "column_max": 966,
+            "row_max": 1100,
+            "width": 619,
+            "height": 191
+        },
+        {
+            "id": 21,
+            "content": "استخدامهاى مهم امروز",
+            "column_min": 1021,
+            "row_min": 1027,
+            "column_max": 1296,
+            "row_max": 1067,
+            "width": 275,
+            "height": 40
+        },
+        {
+            "id": 22,
+            "content": "بازاریاب",
+            "column_min": 432,
+            "row_min": 1102,
+            "column_max": 494,
+            "row_max": 1129,
+            "width": 62,
+            "height": 27
+        },
+        {
+            "id": 23,
+            "content": "متخصص درامر مونتاژ و ساخت .",
+            "column_min": 649,
+            "row_min": 1098,
+            "column_max": 891,
+            "row_max": 1134,
+            "width": 242,
+            "height": 36
+        },
+        {
+            "id": 24,
+            "content": "کارمند فروش",
+            "column_min": 1171,
+            "row_min": 1102,
+            "column_max": 1266,
+            "row_max": 1129,
+            "width": 95,
+            "height": 27
+        },
+        {
+            "id": 25,
+            "content": "بإسحان",
+            "column_min": 162,
+            "row_min": 1113,
+            "column_max": 231,
+            "row_max": 1153,
+            "width": 69,
+            "height": 40
+        },
+        {
+            "id": 26,
+            "content": "کاشى پارسيان",
+            "column_min": 410,
+            "row_min": 1136,
+            "column_max": 494,
+            "row_max": 1163,
+            "width": 84,
+            "height": 27
+        },
+        {
+            "id": 27,
+            "content": "تهویه کوهساران .",
+            "column_min": 792,
+            "row_min": 1134,
+            "column_max": 890,
+            "row_max": 1165,
+            "width": 98,
+            "height": 31
+        },
+        {
+            "id": 28,
+            "content": "تجهز آزما مهندسى آتانا ]",
+            "column_min": 1132,
+            "row_min": 1132,
+            "column_max": 1273,
+            "row_max": 1168,
+            "width": 141,
+            "height": 36
+        },
+        {
+            "id": 29,
+            "content": "ارسال رزومه <",
+            "column_min": 545,
+            "row_min": 1168,
+            "column_max": 639,
+            "row_max": 1204,
+            "width": 94,
+            "height": 36
+        },
+        {
+            "id": 30,
+            "content": "ارسال رزومه <",
+            "column_min": 948,
+            "row_min": 1171,
+            "column_max": 1032,
+            "row_max": 1198,
+            "width": 84,
+            "height": 27
+        },
+        {
+            "id": 31,
+            "content": "عنوان شغلى",
+            "column_min": 318,
+            "row_min": 1251,
+            "column_max": 414,
+            "row_max": 1278,
+            "width": 96,
+            "height": 27
+        },
+        {
+            "id": 32,
+            "content": "كارشناس تحقيق وتوسعه",
+            "column_min": 696,
+            "row_min": 1251,
+            "column_max": 883,
+            "row_max": 1278,
+            "width": 187,
+            "height": 27
+        },
+        {
+            "id": 33,
+            "content": "مسئول فنى",
+            "column_min": 1182,
+            "row_min": 1251,
+            "column_max": 1266,
+            "row_max": 1278,
+            "width": 84,
+            "height": 27
+        },
+        {
+            "id": 34,
+            "content": "&99non",
+            "column_min": 547,
+            "row_min": 1268,
+            "column_max": 620,
+            "row_max": 1295,
+            "width": 73,
+            "height": 27
+        },
+        {
+            "id": 35,
+            "content": "نوين پمپ . بين المللى ;",
+            "column_min": 371,
+            "row_min": 1280,
+            "column_max": 500,
+            "row_max": 1312,
+            "width": 129,
+            "height": 32
+        },
+        {
+            "id": 36,
+            "content": "  Growmon كومات",
+            "column_min": 771,
+            "row_min": 1286,
+            "column_max": 882,
+            "row_max": 1305,
+            "width": 111,
+            "height": 19
+        },
+        {
+            "id": 37,
+            "content": " مجموعه معتبر",
+            "column_min": 1166,
+            "row_min": 1292,
+            "column_max": 1254,
+            "row_max": 1311,
+            "width": 88,
+            "height": 19
+        },
+        {
+            "id": 38,
+            "content": "ارسال رزومه <",
+            "column_min": 558,
+            "row_min": 1320,
+            "column_max": 643,
+            "row_max": 1347,
+            "width": 85,
+            "height": 27
+        },
+        {
+            "id": 39,
+            "content": "مشاهده ممه ",
+            "column_min": 182,
+            "row_min": 1487,
+            "column_max": 275,
+            "row_max": 1506,
+            "width": 93,
+            "height": 19
+        },
+        {
+            "id": 40,
+            "content": "سراسری",
+            "column_min": 953,
+            "row_min": 1491,
+            "column_max": 1043,
+            "row_max": 1518,
+            "width": 90,
+            "height": 27
+        },
+        {
+            "id": 41,
+            "content": "استخدامهاى دولتى",
+            "column_min": 1067,
+            "row_min": 1485,
+            "column_max": 1296,
+            "row_max": 1525,
+            "width": 229,
+            "height": 40
+        },
+        {
+            "id": 42,
+            "content": "فراگیر دستگادهای اجرایی",
+            "column_min": 312,
+            "row_min": 1556,
+            "column_max": 494,
+            "row_max": 1588,
+            "width": 182,
+            "height": 32
+        },
+        {
+            "id": 43,
+            "content": "وزارت بهداشت",
+            "column_min": 773,
+            "row_min": 1557,
+            "column_max": 885,
+            "row_max": 1593,
+            "width": 112,
+            "height": 36
+        },
+        {
+            "id": 44,
+            "content": "9 يرورش",
+            "column_min": 1149,
+            "row_min": 1567,
+            "column_max": 1214,
+            "row_max": 1586,
+            "width": 65,
+            "height": 19
+        },
+        {
+            "id": 45,
+            "content": "در انتظار دریافت کارت",
+            "column_min": 371,
+            "row_min": 1595,
+            "column_max": 498,
+            "row_max": 1615,
+            "width": 127,
+            "height": 20
+        },
+        {
+            "id": 46,
+            "content": "انتظار دردافت کارث",
+            "column_min": 760,
+            "row_min": 1595,
+            "column_max": 870,
+            "row_max": 1615,
+            "width": 110,
+            "height": 20
+        },
+        {
+            "id": 47,
+            "content": "مشاهده جزئيات <",
+            "column_min": 169,
+            "row_min": 1629,
+            "column_max": 276,
+            "row_max": 1656,
+            "width": 107,
+            "height": 27
+        },
+        {
+            "id": 48,
+            "content": "مشاهده جزئيات '",
+            "column_min": 953,
+            "row_min": 1629,
+            "column_max": 1049,
+            "row_max": 1656,
+            "width": 96,
+            "height": 27
+        },
+        {
+            "id": 49,
+            "content": "نیروی",
+            "column_min": 451,
+            "row_min": 1716,
+            "column_max": 493,
+            "row_max": 1735,
+            "width": 42,
+            "height": 19
+        },
+        {
+            "id": 50,
+            "content": "وزارت",
+            "column_min": 840,
+            "row_min": 1716,
+            "column_max": 882,
+            "row_max": 1735,
+            "width": 42,
+            "height": 19
+        },
+        {
+            "id": 51,
+            "content": "بانک مرکزی",
+            "column_min": 1182,
+            "row_min": 1709,
+            "column_max": 1266,
+            "row_max": 1736,
+            "width": 84,
+            "height": 27
+        },
+        {
+            "id": 52,
+            "content": "خبر جدید",
+            "column_min": 1212,
+            "row_min": 1750,
+            "column_max": 1271,
+            "row_max": 1769,
+            "width": 59,
+            "height": 19
+        },
+        {
+            "id": 53,
+            "content": "مشاهده جزئیات <",
+            "column_min": 167,
+            "row_min": 1774,
+            "column_max": 278,
+            "row_max": 1810,
+            "width": 111,
+            "height": 36
+        },
+        {
+            "id": 54,
+            "content": "مشاهده جزئيات <",
+            "column_min": 942,
+            "row_min": 1777,
+            "column_max": 1049,
+            "row_max": 1804,
+            "width": 107,
+            "height": 27
+        },
+        {
+            "id": 55,
+            "content": "استانها",
+            "column_min": 616,
+            "row_min": 1903,
+            "column_max": 711,
+            "row_max": 1936,
+            "width": 95,
+            "height": 33
+        },
+        {
+            "id": 56,
+            "content": "خراسان رضوی",
+            "column_min": 536,
+            "row_min": 2138,
+            "column_max": 631,
+            "row_max": 2165,
+            "width": 95,
+            "height": 27
+        },
+        {
+            "id": 57,
+            "content": "اصفهان",
+            "column_min": 845,
+            "row_min": 2138,
+            "column_max": 900,
+            "row_max": 2165,
+            "width": 55,
+            "height": 27
+        },
+        {
+            "id": 58,
+            "content": "گىلا ٠",
+            "column_min": 273,
+            "row_min": 2379,
+            "column_max": 315,
+            "row_max": 2399,
+            "width": 42,
+            "height": 20
+        },
+        {
+            "id": 59,
+            "content": "خوزستان",
+            "column_min": 553,
+            "row_min": 2378,
+            "column_max": 614,
+            "row_max": 2405,
+            "width": 61,
+            "height": 27
+        },
+        {
+            "id": 60,
+            "content": "آذربايجان شرقى",
+            "column_min": 822,
+            "row_min": 2378,
+            "column_max": 923,
+            "row_max": 2405,
+            "width": 101,
+            "height": 27
+        },
+        {
+            "id": 61,
+            "content": "ساير استان ها",
+            "column_min": 691,
+            "row_min": 2454,
+            "column_max": 779,
+            "row_max": 2473,
+            "width": 88,
+            "height": 19
+        },
+        {
+            "id": 62,
+            "content": "امریه سربازی",
+            "column_min": 370,
+            "row_min": 2579,
+            "column_max": 499,
+            "row_max": 2611,
+            "width": 129,
+            "height": 32
+        },
+        {
+            "id": 63,
+            "content": "اطلاعات مشاغل 9 حرفهها",
+            "column_min": 633,
+            "row_min": 2579,
+            "column_max": 883,
+            "row_max": 2606,
+            "width": 250,
+            "height": 27
+        },
+        {
+            "id": 64,
+            "content": "راهنمای انتخاب رشته",
+            "column_min": 1062,
+            "row_min": 2579,
+            "column_max": 1272,
+            "row_max": 2606,
+            "width": 210,
+            "height": 27
+        },
+        {
+            "id": 65,
+            "content": "معرفی شرکت های دولتی",
+            "column_min": 358,
+            "row_min": 2613,
+            "column_max": 499,
+            "row_max": 2640,
+            "width": 141,
+            "height": 27
+        },
+        {
+            "id": 66,
+            "content": "با مشاغل مورد علاقه 9 مرتبط با",
+            "column_min": 701,
+            "row_min": 2613,
+            "column_max": 883,
+            "row_max": 2640,
+            "width": 182,
+            "height": 27
+        },
+        {
+            "id": 67,
+            "content": "معرفى رشتههاى تحصيلى به",
+            "column_min": 1109,
+            "row_min": 2620,
+            "column_max": 1271,
+            "row_max": 2639,
+            "width": 162,
+            "height": 19
+        },
+        {
+            "id": 68,
+            "content": "ارائه دهنده امریه سربازی  ",
+            "column_min": 353,
+            "row_min": 2643,
+            "column_max": 498,
+            "row_max": 2662,
+            "width": 145,
+            "height": 19
+        },
+        {
+            "id": 69,
+            "content": "آينده شغلى مرتبط با آنها",
+            "column_min": 1126,
+            "row_min": 2643,
+            "column_max": 1271,
+            "row_max": 2662,
+            "width": 145,
+            "height": 19
+        },
+        {
+            "id": 70,
+            "content": "تجربیات مصاحبه کارجویان",
+            "column_min": 431,
+            "row_min": 2835,
+            "column_max": 695,
+            "row_max": 2876,
+            "width": 264,
+            "height": 41
+        },
+        {
+            "id": 71,
+            "content": "استخدام سراسری تقویم",
+            "column_min": 1033,
+            "row_min": 2832,
+            "column_max": 1275,
+            "row_max": 2878,
+            "width": 242,
+            "height": 46
+        },
+        {
+            "id": 72,
+            "content": " تجربه شركت كنندكان",
+            "column_min": 439,
+            "row_min": 2877,
+            "column_max": 567,
+            "row_max": 2897,
+            "width": 128,
+            "height": 20
+        },
+        {
+            "id": 73,
+            "content": "مطالب گردآوری ,",
+            "column_min": 599,
+            "row_min": 2877,
+            "column_max": 687,
+            "row_max": 2897,
+            "width": 88,
+            "height": 20
+        },
+        {
+            "id": 74,
+            "content": "اطلاع از تاريخ های مهم روند",
+            "column_min": 1115,
+            "row_min": 2877,
+            "column_max": 1271,
+            "row_max": 2897,
+            "width": 156,
+            "height": 20
+        },
+        {
+            "id": 75,
+            "content": "أزموتهاى استخدام سازمانهاى مختلف",
+            "column_min": 456,
+            "row_min": 2900,
+            "column_max": 687,
+            "row_max": 2919,
+            "width": 231,
+            "height": 19
+        },
+        {
+            "id": 76,
+            "content": "استخداه هاى دولت ٩ سراسرى ٦٠٤",
+            "column_min": 1075,
+            "row_min": 2900,
+            "column_max": 1271,
+            "row_max": 2919,
+            "width": 196,
+            "height": 19
+        },
+        {
+            "id": 77,
+            "content": "با دنياى درون خود آشنا شويد",
+            "column_min": 528,
+            "row_min": 3132,
+            "column_max": 914,
+            "row_max": 3186,
+            "width": 386,
+            "height": 54
+        },
+        {
+            "id": 78,
+            "content": "کشف کنید شفلی آرمانی خود",
+            "column_min": 455,
+            "row_min": 3191,
+            "column_max": 700,
+            "row_max": 3218,
+            "width": 245,
+            "height": 27
+        },
+        {
+            "id": 79,
+            "content": "با تستهای شخصیت",
+            "column_min": 809,
+            "row_min": 3190,
+            "column_max": 986,
+            "row_max": 3222,
+            "width": 177,
+            "height": 32
+        },
+        {
+            "id": 80,
+            "content": "شروع کنید",
+            "column_min": 673,
+            "row_min": 3254,
+            "column_max": 768,
+            "row_max": 3281,
+            "width": 95,
+            "height": 27
+        },
+        {
+            "id": 81,
+            "content": "٢٥ ٧",
+            "column_min": 462,
+            "row_min": 3278,
+            "column_max": 521,
+            "row_max": 3297,
+            "width": 59,
+            "height": 19
+        },
+        {
+            "id": 82,
+            "content": "M ٥",
+            "column_min": 771,
+            "row_min": 3347,
+            "column_max": 830,
+            "row_max": 3366,
+            "width": 59,
+            "height": 19
+        },
+        {
+            "id": 83,
+            "content": "Holland",
+            "column_min": 513,
+            "row_min": 3363,
+            "column_max": 614,
+            "row_max": 3390,
+            "width": 101,
+            "height": 27
+        },
+        {
+            "id": 84,
+            "content": "٥/6C",
+            "column_min": 868,
+            "row_min": 3387,
+            "column_max": 928,
+            "row_max": 3406,
+            "width": 60,
+            "height": 19
+        },
+        {
+            "id": 85,
+            "content": "٤0-1",
+            "column_min": 759,
+            "row_min": 3414,
+            "column_max": 814,
+            "row_max": 3441,
+            "width": 55,
+            "height": 27
+        },
+        {
+            "id": 86,
+            "content": "Raven 10",
+            "column_min": 610,
+            "row_min": 3443,
+            "column_max": 723,
+            "row_max": 3470,
+            "width": 113,
+            "height": 27
+        },
+        {
+            "id": 87,
+            "content": "باهوش مصنوعی رزومس  حرفهای بسازید",
+            "column_min": 533,
+            "row_min": 4065,
+            "column_max": 915,
+            "row_max": 4177,
+            "width": 382,
+            "height": 112
+        },
+        {
+            "id": 88,
+            "content": "متنوع",
+            "column_min": 462,
+            "row_min": 4211,
+            "column_max": 516,
+            "row_max": 4230,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 89,
+            "content": "با قالبهاى استاندارد .",
+            "column_min": 604,
+            "row_min": 4204,
+            "column_max": 780,
+            "row_max": 4231,
+            "width": 176,
+            "height": 27
+        },
+        {
+            "id": 90,
+            "content": "رزوماساز رابگان دو",
+            "column_min": 816,
+            "row_min": 4204,
+            "column_max": 974,
+            "row_max": 4231,
+            "width": 158,
+            "height": 27
+        },
+        {
+            "id": 91,
+            "content": "شروع کنید",
+            "column_min": 701,
+            "row_min": 4279,
+            "column_max": 797,
+            "row_max": 4306,
+            "width": 96,
+            "height": 27
+        },
+        {
+            "id": 92,
+            "content": "ای امطعاء تحمام",
+            "column_min": 760,
+            "row_min": 4440,
+            "column_max": 830,
+            "row_max": 4459,
+            "width": 70,
+            "height": 19
+        },
+        {
+            "id": 93,
+            "content": "Analvtics",
+            "column_min": 983,
+            "row_min": 4457,
+            "column_max": 1054,
+            "row_max": 4476,
+            "width": 71,
+            "height": 19
+        },
+        {
+            "id": 94,
+            "content": "rketinc",
+            "column_min": 462,
+            "row_min": 4474,
+            "column_max": 510,
+            "row_max": 4493,
+            "width": 48,
+            "height": 19
+        },
+        {
+            "id": 95,
+            "content": "دیجیتال ,",
+            "column_min": 737,
+            "row_min": 4480,
+            "column_max": 796,
+            "row_max": 4499,
+            "width": 59,
+            "height": 19
+        },
+        {
+            "id": 96,
+            "content": "کوكا  ادورد",
+            "column_min": 903,
+            "row_min": 4549,
+            "column_max": 968,
+            "row_max": 4568,
+            "width": 65,
+            "height": 19
+        },
+        {
+            "id": 97,
+            "content": "Photosho",
+            "column_min": 1115,
+            "row_min": 4583,
+            "column_max": 1191,
+            "row_max": 4602,
+            "width": 76,
+            "height": 19
+        },
+        {
+            "id": 98,
+            "content": "بیشنماد ",
+            "column_min": 817,
+            "row_min": 4634,
+            "column_max": 882,
+            "row_max": 4654,
+            "width": 65,
+            "height": 20
+        },
+        {
+            "id": 99,
+            "content": "Copywriting",
+            "column_min": 942,
+            "row_min": 4662,
+            "column_max": 1043,
+            "row_max": 4689,
+            "width": 101,
+            "height": 27
+        },
+        {
+            "id": 100,
+            "content": "کارآموز ",
+            "column_min": 674,
+            "row_min": 4692,
+            "column_max": 722,
+            "row_max": 4711,
+            "width": 48,
+            "height": 19
+        },
+        {
+            "id": 101,
+            "content": "دراين سركت",
+            "column_min": 777,
+            "row_min": 4692,
+            "column_max": 865,
+            "row_max": 4711,
+            "width": 88,
+            "height": 19
+        },
+        {
+            "id": 102,
+            "content": "Media Managen",
+            "column_min": 273,
+            "row_min": 4726,
+            "column_max": 413,
+            "row_max": 4745,
+            "width": 140,
+            "height": 19
+        },
+        {
+            "id": 103,
+            "content": "يادكيرى 9 رشيد",
+            "column_min": 765,
+            "row_min": 4720,
+            "column_max": 870,
+            "row_max": 4740,
+            "width": 105,
+            "height": 20
+        },
+        {
+            "id": 104,
+            "content": "Email Marketinc",
+            "column_min": 1046,
+            "row_min": 4749,
+            "column_max": 1180,
+            "row_max": 4768,
+            "width": 134,
+            "height": 19
+        },
+        {
+            "id": 105,
+            "content": "جايگزین متن فعلی شود؟",
+            "column_min": 719,
+            "row_min": 4799,
+            "column_max": 883,
+            "row_max": 4826,
+            "width": 164,
+            "height": 27
+        },
+        {
+            "id": 106,
+            "content": "مشاهده همه",
+            "column_min": 182,
+            "row_min": 5047,
+            "column_max": 275,
+            "row_max": 5066,
+            "width": 93,
+            "height": 19
+        },
+        {
+            "id": 107,
+            "content": "- اخبار استخدامی",
+            "column_min": 308,
+            "row_min": 4938,
+            "column_max": 1303,
+            "row_max": 5110,
+            "width": 995,
+            "height": 172
+        },
+        {
+            "id": 108,
+            "content": "رفاه اجتماعی",
+            "column_min": 210,
+            "row_min": 5121,
+            "column_max": 287,
+            "row_max": 5140,
+            "width": 77,
+            "height": 19
+        },
+        {
+            "id": 109,
+            "content": "استخدام وزارت تعاون",
+            "column_min": 324,
+            "row_min": 5114,
+            "column_max": 471,
+            "row_max": 5141,
+            "width": 147,
+            "height": 27
+        },
+        {
+            "id": 110,
+            "content": "9 پرورش  ",
+            "column_min": 611,
+            "row_min": 5121,
+            "column_max": 676,
+            "row_max": 5140,
+            "width": 65,
+            "height": 19
+        },
+        {
+            "id": 111,
+            "content": "اخبار لحظه به لحظه '",
+            "column_min": 719,
+            "row_min": 5114,
+            "column_max": 854,
+            "row_max": 5141,
+            "width": 135,
+            "height": 27
+        },
+        {
+            "id": 112,
+            "content": "های جدید",
+            "column_min": 1069,
+            "row_min": 5121,
+            "column_max": 1139,
+            "row_max": 5140,
+            "width": 70,
+            "height": 19
+        },
+        {
+            "id": 113,
+            "content": ")کلیه اخبارا(",
+            "column_min": 238,
+            "row_min": 5189,
+            "column_max": 322,
+            "row_max": 5216,
+            "width": 84,
+            "height": 27
+        },
+        {
+            "id": 114,
+            "content": "ستخدام دانشكاه آزاد اسلامى ) كليه ٠٠١",
+            "column_min": 570,
+            "row_min": 5189,
+            "column_max": 814,
+            "row_max": 5216,
+            "width": 244,
+            "height": 27
+        },
+        {
+            "id": 115,
+            "content": "آزمون",
+            "column_min": 1069,
+            "row_min": 5195,
+            "column_max": 1111,
+            "row_max": 5215,
+            "width": 42,
+            "height": 20
+        },
+        {
+            "id": 116,
+            "content": "خبار و اطلاعيه .",
+            "column_min": 1137,
+            "row_min": 5195,
+            "column_max": 1237,
+            "row_max": 5215,
+            "width": 100,
+            "height": 20
+        },
+        {
+            "id": 117,
+            "content": "استخدام هلال احمر ) استخدام .",
+            "column_min": 268,
+            "row_min": 5270,
+            "column_max": 470,
+            "row_max": 5289,
+            "width": 202,
+            "height": 19
+        },
+        {
+            "id": 118,
+            "content": "اخبار نقل وانتقال فرهنگيان ) كليه اخبار(",
+            "column_min": 593,
+            "row_min": 5263,
+            "column_max": 854,
+            "row_max": 5290,
+            "width": 261,
+            "height": 27
+        },
+        {
+            "id": 119,
+            "content": "معلمان ) كليه اخبار",
+            "column_min": 1000,
+            "row_min": 5270,
+            "column_max": 1128,
+            "row_max": 5289,
+            "width": 128,
+            "height": 19
+        },
+        {
+            "id": 120,
+            "content": "اخبار فرهنگيان",
+            "column_min": 1143,
+            "row_min": 5270,
+            "column_max": 1237,
+            "row_max": 5289,
+            "width": 94,
+            "height": 19
+        },
+        {
+            "id": 121,
+            "content": ")کلی ",
+            "column_min": 262,
+            "row_min": 5344,
+            "column_max": 298,
+            "row_max": 5363,
+            "width": 36,
+            "height": 19
+        },
+        {
+            "id": 122,
+            "content": "تحصیل",
+            "column_min": 720,
+            "row_min": 5344,
+            "column_max": 773,
+            "row_max": 5363,
+            "width": 53,
+            "height": 19
+        },
+        {
+            "id": 123,
+            "content": "استخدام دولتى",
+            "column_min": 1137,
+            "row_min": 5344,
+            "column_max": 1237,
+            "row_max": 5363,
+            "width": 100,
+            "height": 19
+        },
+        {
+            "id": 124,
+            "content": "دستمزد",
+            "column_min": 895,
+            "row_min": 5674,
+            "column_max": 1004,
+            "row_max": 5714,
+            "width": 109,
+            "height": 40
+        },
+        {
+            "id": 125,
+            "content": "حساب حقوق ماشین",
+            "column_min": 1026,
+            "row_min": 5665,
+            "column_max": 1297,
+            "row_max": 5718,
+            "width": 271,
+            "height": 53
+        },
+        {
+            "id": 126,
+            "content": "١Fمطابق با آخرين اخبار افزايش حقوق كارگران ٠٤",
+            "column_min": 896,
+            "row_min": 5727,
+            "column_max": 1289,
+            "row_max": 5759,
+            "width": 393,
+            "height": 32
+        },
+        {
+            "id": 127,
+            "content": "عاسبه حقوق",
+            "column_min": 1149,
+            "row_min": 5791,
+            "column_max": 1254,
+            "row_max": 5810,
+            "width": 105,
+            "height": 19
+        },
+        {
+            "id": 128,
+            "content": "ستخدام نماب",
+            "column_min": 920,
+            "row_min": 6197,
+            "column_max": 1008,
+            "row_max": 6216,
+            "width": 88,
+            "height": 19
+        },
+        {
+            "id": 129,
+            "content": "استخدام آسان با اى استخدام : ازثبت ",
+            "column_min": 1057,
+            "row_min": 6197,
+            "column_max": 1283,
+            "row_max": 6216,
+            "width": 226,
+            "height": 19
+        },
+        {
+            "id": 130,
+            "content": "ج آگه",
+            "column_min": 531,
+            "row_min": 6237,
+            "column_max": 579,
+            "row_max": 6256,
+            "width": 48,
+            "height": 19
+        },
+        {
+            "id": 131,
+            "content": "روز در این ,",
+            "column_min": 908,
+            "row_min": 6236,
+            "column_max": 980,
+            "row_max": 6263,
+            "width": 72,
+            "height": 27
+        },
+        {
+            "id": 132,
+            "content": "جدبدت ن آ",
+            "column_min": 1218,
+            "row_min": 6237,
+            "column_max": 1288,
+            "row_max": 6256,
+            "width": 70,
+            "height": 19
+        },
+        {
+            "id": 133,
+            "content": "مذطق ",
+            "column_min": 273,
+            "row_min": 6260,
+            "column_max": 321,
+            "row_max": 6279,
+            "width": 48,
+            "height": 19
+        },
+        {
+            "id": 134,
+            "content": "cا٧ الکورث ما کارف ماان",
+            "column_min": 714,
+            "row_min": 6260,
+            "column_max": 888,
+            "row_max": 6279,
+            "width": 174,
+            "height": 19
+        },
+        {
+            "id": 135,
+            "content": "طلاعات بيشتر سوالات متداول 09  @",
+            "column_min": 332,
+            "row_min": 6284,
+            "column_max": 1112,
+            "row_max": 6477,
+            "width": 780,
+            "height": 193
+        },
+        {
+            "id": 136,
+            "content": "استخدام  ازكجا بايد شروع كنه ؟",
+            "column_min": 701,
+            "row_min": 6482,
+            "column_max": 917,
+            "row_max": 6509,
+            "width": 216,
+            "height": 27
+        },
+        {
+            "id": 137,
+            "content": "پیدا کردن",
+            "column_min": 982,
+            "row_min": 6482,
+            "column_max": 1049,
+            "row_max": 6509,
+            "width": 67,
+            "height": 27
+        },
+        {
+            "id": 138,
+            "content": "سريع وتنها با چند كليك سادهء رزومه حرفهاى خود را بسازيد . ابتدا بايد ازطريق اين لينك درسايت ثبت نام كنيد وخيلى ",
+            "column_min": 398,
+            "row_min": 6511,
+            "column_max": 1060,
+            "row_max": 6544,
+            "width": 662,
+            "height": 33
+        },
+        {
+            "id": 139,
+            "content": "مشاهده آكهىهاى استخدام در شهريا استان خود بيردازيد .",
+            "column_min": 577,
+            "row_min": 6546,
+            "column_max": 899,
+            "row_max": 6565,
+            "width": 322,
+            "height": 19
+        },
+        {
+            "id": 140,
+            "content": "را اطلاع رسانی",
+            "column_min": 627,
+            "row_min": 6602,
+            "column_max": 711,
+            "row_max": 6629,
+            "width": 84,
+            "height": 27
+        },
+        {
+            "id": 141,
+            "content": "طریقی آگهی های",
+            "column_min": 754,
+            "row_min": 6603,
+            "column_max": 859,
+            "row_max": 6623,
+            "width": 105,
+            "height": 20
+        },
+        {
+            "id": 142,
+            "content": "اطلاء ُسانی به کارجویان  رايگان",
+            "column_min": 886,
+            "row_min": 6666,
+            "column_max": 1077,
+            "row_max": 6685,
+            "width": 191,
+            "height": 19
+        },
+        {
+            "id": 143,
+            "content": "ويان وجود",
+            "column_min": 674,
+            "row_min": 6729,
+            "column_max": 739,
+            "row_max": 6748,
+            "width": 65,
+            "height": 19
+        },
+        {
+            "id": 144,
+            "content": "عمايت كاریاب",
+            "column_min": 983,
+            "row_min": 6729,
+            "column_max": 1054,
+            "row_max": 6748,
+            "width": 71,
+            "height": 19
+        },
+        {
+            "id": 145,
+            "content": "مشابه وجود دارد ؟",
+            "column_min": 421,
+            "row_min": 6785,
+            "column_max": 540,
+            "row_max": 6812,
+            "width": 119,
+            "height": 27
+        },
+        {
+            "id": 146,
+            "content": "آدا امکا ",
+            "column_min": 1017,
+            "row_min": 6786,
+            "column_max": 1077,
+            "row_max": 6806,
+            "width": 60,
+            "height": 20
+        },
+        {
+            "id": 147,
+            "content": " داى استخدام ( مشاهده كرد؟ چگونه مىتوان آگهیها با بالاترين حقوق را )",
+            "column_min": 610,
+            "row_min": 6848,
+            "column_max": 1078,
+            "row_max": 6875,
+            "width": 468,
+            "height": 27
+        },
+        {
+            "id": 148,
+            "content": "ای استخدام",
+            "column_min": 547,
+            "row_min": 6980,
+            "column_max": 705,
+            "row_max": 7013,
+            "width": 158,
+            "height": 33
+        },
+        {
+            "id": 149,
+            "content": "کارف رمايان",
+            "column_min": 866,
+            "row_min": 6979,
+            "column_max": 1004,
+            "row_max": 7019,
+            "width": 138,
+            "height": 40
+        },
+        {
+            "id": 150,
+            "content": "کارجسویان",
+            "column_min": 1170,
+            "row_min": 6979,
+            "column_max": 1302,
+            "row_max": 7019,
+            "width": 132,
+            "height": 40
+        },
+        {
+            "id": 151,
+            "content": "درباره ما",
+            "column_min": 640,
+            "row_min": 7038,
+            "column_max": 687,
+            "row_max": 7057,
+            "width": 47,
+            "height": 19
+        },
+        {
+            "id": 152,
+            "content": "ثىت آگهی",
+            "column_min": 926,
+            "row_min": 7038,
+            "column_max": 979,
+            "row_max": 7057,
+            "width": 53,
+            "height": 19
+        },
+        {
+            "id": 153,
+            "content": "ورود كارفرمايان ",
+            "column_min": 891,
+            "row_min": 7073,
+            "column_max": 979,
+            "row_max": 7092,
+            "width": 88,
+            "height": 19
+        },
+        {
+            "id": 154,
+            "content": "رزومه ساز",
+            "column_min": 1212,
+            "row_min": 7073,
+            "column_max": 1271,
+            "row_max": 7092,
+            "width": 59,
+            "height": 19
+        },
+        {
+            "id": 155,
+            "content": "دانلود اپلیکیشن - تماس با ما",
+            "column_min": 590,
+            "row_min": 7064,
+            "column_max": 695,
+            "row_max": 7125,
+            "width": 105,
+            "height": 61
+        },
+        {
+            "id": 156,
+            "content": "نبت نام كارفرمايان",
+            "column_min": 874,
+            "row_min": 7101,
+            "column_max": 979,
+            "row_max": 7120,
+            "width": 105,
+            "height": 19
+        },
+        {
+            "id": 157,
+            "content": "نمونه سوالات استخدامى",
+            "column_min": 1137,
+            "row_min": 7101,
+            "column_max": 1271,
+            "row_max": 7120,
+            "width": 134,
+            "height": 19
+        },
+        {
+            "id": 158,
+            "content": "خصوصى",
+            "column_min": 605,
+            "row_min": 7130,
+            "column_max": 653,
+            "row_max": 7149,
+            "width": 48,
+            "height": 19
+        },
+        {
+            "id": 159,
+            "content": "گزارش هاى بازار كار",
+            "column_min": 874,
+            "row_min": 7130,
+            "column_max": 985,
+            "row_max": 7149,
+            "width": 111,
+            "height": 19
+        },
+        {
+            "id": 160,
+            "content": "استخدام دولتى و سراسرى  ",
+            "column_min": 1120,
+            "row_min": 7130,
+            "column_max": 1271,
+            "row_max": 7149,
+            "width": 151,
+            "height": 19
+        },
+        {
+            "id": 161,
+            "content": "كليه حقوق براى »اى استخدام« محفوظ بوده 9 هركونه استفاده",
+            "column_min": 375,
+            "row_min": 7220,
+            "column_max": 717,
+            "row_max": 7247,
+            "width": 342,
+            "height": 27
+        },
+        {
+            "id": 162,
+            "content": "استخدام",
+            "column_min": 716,
+            "row_min": 1895,
+            "column_max": 821,
+            "row_max": 1936,
+            "width": 105,
+            "height": 41
+        },
+        {
+            "id": 163,
+            "content": "- ٤5٢٤#H٥٩٨",
+            "column_min": 268,
+            "row_min": 5596,
+            "column_max": 463,
+            "row_max": 5683,
+            "width": 195,
+            "height": 87
+        },
+        {
+            "id": 164,
+            "content": "امکاناتی",
+            "column_min": 796,
+            "row_min": 6720,
+            "column_max": 855,
+            "row_max": 6749,
+            "width": 59,
+            "height": 29
+        }
+    ]
+}

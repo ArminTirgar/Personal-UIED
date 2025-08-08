@@ -1,0 +1,83 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Block",
+            "height": 83,
+            "width": 193,
+            "position": {
+                "column_min": 303,
+                "row_min": 139,
+                "column_max": 496,
+                "row_max": 222
+            },
+            "children": [
+                1,
+                2,
+                3,
+                4
+            ]
+        },
+        {
+            "id": 1,
+            "class": "Text",
+            "height": 17,
+            "width": 59,
+            "position": {
+                "column_min": 343,
+                "row_min": 151,
+                "column_max": 402,
+                "row_max": 168
+            },
+            "text_content": "i-MSCP",
+            "parent": 0
+        },
+        {
+            "id": 2,
+            "class": "Text",
+            "height": 18,
+            "width": 156,
+            "position": {
+                "column_min": 322,
+                "row_min": 170,
+                "column_max": 478,
+                "row_max": 188
+            },
+            "text_content": "Server Default Page",
+            "parent": 0
+        },
+        {
+            "id": 3,
+            "class": "Text",
+            "height": 10,
+            "width": 90,
+            "position": {
+                "column_min": 354,
+                "row_min": 191,
+                "column_max": 444,
+                "row_max": 201
+            },
+            "text_content": "5 ١ t ٤ ٧ 0 t F o u n d",
+            "parent": 0
+        },
+        {
+            "id": 4,
+            "class": "Text",
+            "height": 7,
+            "width": 17,
+            "position": {
+                "column_min": 472,
+                "row_min": 208,
+                "column_max": 489,
+                "row_max": 215
+            },
+            "text_content": "Back",
+            "parent": 0
+        }
+    ],
+    "img_shape": [
+        450,
+        800,
+        3
+    ]
+}

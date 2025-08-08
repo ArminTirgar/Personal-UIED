@@ -1,0 +1,969 @@
+{
+    "img_shape": [
+        2664,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "SIR TERRY PRATCHETT",
+            "column_min": 636,
+            "row_min": 52,
+            "column_max": 940,
+            "row_max": 83,
+            "width": 304,
+            "height": 31
+        },
+        {
+            "id": 1,
+            "content": "The life and works of Sir Terry",
+            "column_min": 637,
+            "row_min": 86,
+            "column_max": 868,
+            "row_max": 112,
+            "width": 231,
+            "height": 26
+        },
+        {
+            "id": 2,
+            "content": "Pratchett OBE",
+            "column_min": 868,
+            "row_min": 86,
+            "column_max": 985,
+            "row_max": 107,
+            "width": 117,
+            "height": 21
+        },
+        {
+            "id": 3,
+            "content": "BOOKS",
+            "column_min": 846,
+            "row_min": 163,
+            "column_max": 902,
+            "row_max": 177,
+            "width": 56,
+            "height": 14
+        },
+        {
+            "id": 4,
+            "content": "DISCWORLD",
+            "column_min": 945,
+            "row_min": 161,
+            "column_max": 1035,
+            "row_max": 177,
+            "width": 90,
+            "height": 16
+        },
+        {
+            "id": 5,
+            "content": "ABOUT SIR TERRY",
+            "column_min": 1081,
+            "row_min": 163,
+            "column_max": 1212,
+            "row_max": 177,
+            "width": 131,
+            "height": 14
+        },
+        {
+            "id": 6,
+            "content": "FORUMS",
+            "column_min": 1241,
+            "row_min": 161,
+            "column_max": 1308,
+            "row_max": 177,
+            "width": 67,
+            "height": 16
+        },
+        {
+            "id": 7,
+            "content": "LINKS",
+            "column_min": 1339,
+            "row_min": 163,
+            "column_max": 1382,
+            "row_max": 177,
+            "width": 43,
+            "height": 14
+        },
+        {
+            "id": 8,
+            "content": "SHORT STORIES WITH BIG IDEAS",
+            "column_min": 429,
+            "row_min": 261,
+            "column_max": 1118,
+            "row_max": 304,
+            "width": 689,
+            "height": 43
+        },
+        {
+            "id": 9,
+            "content": "'Where do you get your fantastic ideas from?",
+            "column_min": 430,
+            "row_min": 335,
+            "column_max": 828,
+            "row_max": 364,
+            "width": 398,
+            "height": 29
+        },
+        {
+            "id": 10,
+            "content": "You steal them You steal them ,fr٥m reality It outstrips fantasy most the",
+            "column_min": 430,
+            "row_min": 373,
+            "column_max": 1075,
+            "row_max": 402,
+            "width": 645,
+            "height": 29
+        },
+        {
+            "id": 11,
+            "content": "time",
+            "column_min": 431,
+            "row_min": 404,
+            "column_max": 477,
+            "row_max": 425,
+            "width": 46,
+            "height": 21
+        },
+        {
+            "id": 12,
+            "content": "Terry Pratchett",
+            "column_min": 446,
+            "row_min": 440,
+            "column_max": 588,
+            "row_max": 469,
+            "width": 142,
+            "height": 29
+        },
+        {
+            "id": 13,
+            "content": "DISCWORLD",
+            "column_min": 481,
+            "row_min": 696,
+            "column_max": 577,
+            "row_max": 716,
+            "width": 96,
+            "height": 20
+        },
+        {
+            "id": 14,
+            "content": "STANDALONES",
+            "column_min": 612,
+            "row_min": 696,
+            "column_max": 731,
+            "row_max": 716,
+            "width": 119,
+            "height": 20
+        },
+        {
+            "id": 15,
+            "content": "VOUNGER READERS",
+            "column_min": 766,
+            "row_min": 696,
+            "column_max": 918,
+            "row_max": 716,
+            "width": 152,
+            "height": 20
+        },
+        {
+            "id": 16,
+            "content": "THE LONG EARTH",
+            "column_min": 954,
+            "row_min": 696,
+            "column_max": 1095,
+            "row_max": 716,
+            "width": 141,
+            "height": 20
+        },
+        {
+            "id": 17,
+            "content": "SHORT STORIES",
+            "column_min": 1129,
+            "row_min": 696,
+            "column_max": 1258,
+            "row_max": 716,
+            "width": 129,
+            "height": 20
+        },
+        {
+            "id": 18,
+            "content": "DRAMATISATIONS",
+            "column_min": 1293,
+            "row_min": 696,
+            "column_max": 1439,
+            "row_max": 716,
+            "width": 146,
+            "height": 20
+        },
+        {
+            "id": 19,
+            "content": "SHORT STORIES",
+            "column_min": 792,
+            "row_min": 814,
+            "column_max": 1128,
+            "row_max": 858,
+            "width": 336,
+            "height": 44
+        },
+        {
+            "id": 20,
+            "content": "These are the collected shorter works of a voracious reader with a limitless",
+            "column_min": 630,
+            "row_min": 876,
+            "column_max": 1290,
+            "row_max": 901,
+            "width": 660,
+            "height": 25
+        },
+        {
+            "id": 21,
+            "content": "imagination   There are dragons trolls, word processors and everything",
+            "column_min": 645,
+            "row_min": 903,
+            "column_max": 1275,
+            "row_max": 932,
+            "width": 630,
+            "height": 29
+        },
+        {
+            "id": 22,
+            "content": "inbetween",
+            "column_min": 908,
+            "row_min": 933,
+            "column_max": 1010,
+            "row_max": 954,
+            "width": 102,
+            "height": 21
+        },
+        {
+            "id": 23,
+            "content": "Cookies",
+            "column_min": 19,
+            "row_min": 1014,
+            "column_max": 75,
+            "row_max": 1031,
+            "width": 56,
+            "height": 17
+        },
+        {
+            "id": 24,
+            "content": "١1an هg",
+            "column_min": 1345,
+            "row_min": 1034,
+            "column_max": 1379,
+            "row_max": 1048,
+            "width": 34,
+            "height": 14
+        },
+        {
+            "id": 25,
+            "content": "٧ ٠ ٠ ٢  ",
+            "column_min": 1386,
+            "row_min": 1036,
+            "column_max": 1417,
+            "row_max": 1044,
+            "width": 31,
+            "height": 8
+        },
+        {
+            "id": 26,
+            "content": "settings",
+            "column_min": 1420,
+            "row_min": 1035,
+            "column_max": 1464,
+            "row_max": 1049,
+            "width": 44,
+            "height": 14
+        },
+        {
+            "id": 27,
+            "content": "٣٠٠٣٤ ٤٧ +٠٤٠٤٥",
+            "column_min": 1502,
+            "row_min": 1036,
+            "column_max": 1590,
+            "row_max": 1044,
+            "width": 88,
+            "height": 8
+        },
+        {
+            "id": 28,
+            "content": "ن٤ز ! دد٤",
+            "column_min": 52,
+            "row_min": 1042,
+            "column_max": 83,
+            "row_max": 1051,
+            "width": 31,
+            "height": 9
+        },
+        {
+            "id": 29,
+            "content": "male aur webaite work. Kvou click ' Aecepa لآك",
+            "column_min": 94,
+            "row_min": 1041,
+            "column_max": 288,
+            "row_max": 1054,
+            "width": 194,
+            "height": 13
+        },
+        {
+            "id": 30,
+            "content": "-٤ن ددو",
+            "column_min": 337,
+            "row_min": 1042,
+            "column_max": 368,
+            "row_max": 1051,
+            "width": 31,
+            "height": 9
+        },
+        {
+            "id": 31,
+            "content": "LrJerst9٥ ٢ 7٥i ٥يذ ",
+            "column_min": 380,
+            "row_min": 1042,
+            "column_max": 464,
+            "row_max": 1051,
+            "width": 84,
+            "height": 9
+        },
+        {
+            "id": 32,
+            "content": "٤٢٧٧٤٤؟",
+            "column_min": 499,
+            "row_min": 1044,
+            "column_max": 532,
+            "row_max": 1051,
+            "width": 33,
+            "height": 7
+        },
+        {
+            "id": 33,
+            "content": "gerralieeJ uivenuing 5n٥ ٥t٦٤ ٧ د ،٨٥٤٢٦ ٥٥",
+            "column_min": 605,
+            "row_min": 1042,
+            "column_max": 799,
+            "row_max": 1051,
+            "width": 194,
+            "height": 9
+        },
+        {
+            "id": 34,
+            "content": "٤~9٢ 3 ٠  ٥٥٥ ٧٢ ٥",
+            "column_min": 817,
+            "row_min": 1042,
+            "column_max": 897,
+            "row_max": 1051,
+            "width": 80,
+            "height": 9
+        },
+        {
+            "id": 35,
+            "content": "٤I، 55 ٥ ٤ ٥ ٥ ٦ ٥ ١؛١،",
+            "column_min": 980,
+            "row_min": 1042,
+            "column_max": 1051,
+            "row_max": 1051,
+            "width": 71,
+            "height": 9
+        },
+        {
+            "id": 36,
+            "content": "Far miJr٤ in٥mi9٥١٤ ٤٢٥٢9٤٤",
+            "column_min": 18,
+            "row_min": 1055,
+            "column_max": 135,
+            "row_max": 1063,
+            "width": 117,
+            "height": 8
+        },
+        {
+            "id": 37,
+            "content": "Coo٨i٢٤٧ ٥٥ ٤",
+            "column_min": 172,
+            "row_min": 1055,
+            "column_max": 235,
+            "row_max": 1063,
+            "width": 63,
+            "height": 8
+        },
+        {
+            "id": 38,
+            "content": "SHORT STORIES",
+            "column_min": 431,
+            "row_min": 1102,
+            "column_max": 735,
+            "row_max": 1143,
+            "width": 304,
+            "height": 41
+        },
+        {
+            "id": 39,
+            "content": "T5RRYT 1k» PRATCHETT",
+            "column_min": 1161,
+            "row_min": 1216,
+            "column_max": 1300,
+            "row_max": 1259,
+            "width": 139,
+            "height": 43
+        },
+        {
+            "id": 40,
+            "content": "TERRY PRATCHETT",
+            "column_min": 436,
+            "row_min": 1218,
+            "column_max": 587,
+            "row_max": 1287,
+            "width": 151,
+            "height": 69
+        },
+        {
+            "id": 41,
+            "content": "TERRY PRATCHETT",
+            "column_min": 616,
+            "row_min": 1234,
+            "column_max": 763,
+            "row_max": 1294,
+            "width": 147,
+            "height": 60
+        },
+        {
+            "id": 42,
+            "content": "]ERRY ]RAICHIT",
+            "column_min": 1346,
+            "row_min": 1229,
+            "column_max": 1477,
+            "row_max": 1294,
+            "width": 131,
+            "height": 65
+        },
+        {
+            "id": 43,
+            "content": "Slip of tho Kayboard",
+            "column_min": 450,
+            "row_min": 1293,
+            "column_max": 583,
+            "row_max": 1310,
+            "width": 133,
+            "height": 17
+        },
+        {
+            "id": 44,
+            "content": "٥٥ ٧٧ 7-٥ 51 77",
+            "column_min": 633,
+            "row_min": 1293,
+            "column_max": 758,
+            "row_max": 1305,
+            "width": 125,
+            "height": 12
+        },
+        {
+            "id": 45,
+            "content": "١چ ٢٢٤",
+            "column_min": 857,
+            "row_min": 1294,
+            "column_max": 882,
+            "row_max": 1302,
+            "width": 25,
+            "height": 8
+        },
+        {
+            "id": 46,
+            "content": "٦ ٦٧٤٦ ٢ ٨٨٥٧",
+            "column_min": 847,
+            "row_min": 1307,
+            "column_max": 892,
+            "row_max": 1313,
+            "width": 45,
+            "height": 6
+        },
+        {
+            "id": 47,
+            "content": "٠٨٧٢٥٠ ",
+            "column_min": 528,
+            "row_min": 1338,
+            "column_max": 576,
+            "row_max": 1344,
+            "width": 48,
+            "height": 6
+        },
+        {
+            "id": 48,
+            "content": "٧4! /٨(",
+            "column_min": 849,
+            "row_min": 1338,
+            "column_max": 888,
+            "row_max": 1346,
+            "width": 39,
+            "height": 8
+        },
+        {
+            "id": 49,
+            "content": "اررا آاا",
+            "column_min": 555,
+            "row_min": 1346,
+            "column_max": 580,
+            "row_max": 1354,
+            "width": 25,
+            "height": 8
+        },
+        {
+            "id": 50,
+            "content": "HAND5 WNIN",
+            "column_min": 837,
+            "row_min": 1349,
+            "column_max": 902,
+            "row_max": 1362,
+            "width": 65,
+            "height": 13
+        },
+        {
+            "id": 51,
+            "content": "تلأوا",
+            "column_min": 1027,
+            "row_min": 1339,
+            "column_max": 1064,
+            "row_max": 1360,
+            "width": 37,
+            "height": 21
+        },
+        {
+            "id": 52,
+            "content": "٢ ٥٢",
+            "column_min": 852,
+            "row_min": 1362,
+            "column_max": 887,
+            "row_max": 1374,
+            "width": 35,
+            "height": 12
+        },
+        {
+            "id": 53,
+            "content": "٤٥٢٧ PRILHFII",
+            "column_min": 1022,
+            "row_min": 1362,
+            "column_max": 1091,
+            "row_max": 1399,
+            "width": 69,
+            "height": 37
+        },
+        {
+            "id": 54,
+            "content": "DRAGONS Gumhia Castte",
+            "column_min": 1165,
+            "row_min": 1388,
+            "column_max": 1294,
+            "row_max": 1442,
+            "width": 129,
+            "height": 54
+        },
+        {
+            "id": 55,
+            "content": "WITCH'S Laculm Faout r",
+            "column_min": 1357,
+            "row_min": 1394,
+            "column_max": 1471,
+            "row_max": 1437,
+            "width": 114,
+            "height": 43
+        },
+        {
+            "id": 56,
+            "content": "A SLIP OF THE",
+            "column_min": 458,
+            "row_min": 1462,
+            "column_max": 562,
+            "row_max": 1478,
+            "width": 104,
+            "height": 16
+        },
+        {
+            "id": 57,
+            "content": "A BLINK OF THE",
+            "column_min": 633,
+            "row_min": 1462,
+            "column_max": 750,
+            "row_max": 1478,
+            "width": 117,
+            "height": 16
+        },
+        {
+            "id": 58,
+            "content": "SHAKING HANDS",
+            "column_min": 810,
+            "row_min": 1462,
+            "column_max": 933,
+            "row_max": 1478,
+            "width": 123,
+            "height": 16
+        },
+        {
+            "id": 59,
+            "content": "SERIOUSL Y FUNNY:",
+            "column_min": 981,
+            "row_min": 1462,
+            "column_max": 1120,
+            "row_max": 1478,
+            "width": 139,
+            "height": 16
+        },
+        {
+            "id": 60,
+            "content": "DRAGONS AT",
+            "column_min": 1181,
+            "row_min": 1462,
+            "column_max": 1278,
+            "row_max": 1478,
+            "width": 97,
+            "height": 16
+        },
+        {
+            "id": 61,
+            "content": "THE WITCHS",
+            "column_min": 1364,
+            "row_min": 1462,
+            "column_max": 1459,
+            "row_max": 1478,
+            "width": 95,
+            "height": 16
+        },
+        {
+            "id": 62,
+            "content": "KEYBOARD",
+            "column_min": 469,
+            "row_min": 1487,
+            "column_max": 550,
+            "row_max": 1503,
+            "width": 81,
+            "height": 16
+        },
+        {
+            "id": 63,
+            "content": "SCREEN",
+            "column_min": 662,
+            "row_min": 1487,
+            "column_max": 719,
+            "row_max": 1503,
+            "width": 57,
+            "height": 16
+        },
+        {
+            "id": 64,
+            "content": "WITH DEATH",
+            "column_min": 823,
+            "row_min": 1487,
+            "column_max": 920,
+            "row_max": 1503,
+            "width": 97,
+            "height": 16
+        },
+        {
+            "id": 65,
+            "content": "THE ENDLESSLY",
+            "column_min": 993,
+            "row_min": 1487,
+            "column_max": 1108,
+            "row_max": 1503,
+            "width": 115,
+            "height": 16
+        },
+        {
+            "id": 66,
+            "content": "CRUMBLING CASTLE",
+            "column_min": 1158,
+            "row_min": 1487,
+            "column_max": 1303,
+            "row_max": 1503,
+            "width": 145,
+            "height": 16
+        },
+        {
+            "id": 67,
+            "content": "VACUUM CLEANER",
+            "column_min": 1343,
+            "row_min": 1487,
+            "column_max": 1478,
+            "row_max": 1503,
+            "width": 135,
+            "height": 16
+        },
+        {
+            "id": 68,
+            "content": "QUOTABLE",
+            "column_min": 1008,
+            "row_min": 1509,
+            "column_max": 1093,
+            "row_max": 1528,
+            "width": 85,
+            "height": 19
+        },
+        {
+            "id": 69,
+            "content": "TERRN+ Taa  ط PRATCHETT  Abominoble SnownAn ٦",
+            "column_min": 441,
+            "row_min": 1595,
+            "column_max": 585,
+            "row_max": 1688,
+            "width": 144,
+            "height": 93
+        },
+        {
+            "id": 70,
+            "content": "THE ABOMINABLE",
+            "column_min": 444,
+            "row_min": 1842,
+            "column_max": 577,
+            "row_max": 1861,
+            "width": 133,
+            "height": 19
+        },
+        {
+            "id": 71,
+            "content": "SNOWMAN",
+            "column_min": 469,
+            "row_min": 1870,
+            "column_max": 552,
+            "row_max": 1886,
+            "width": 83,
+            "height": 16
+        },
+        {
+            "id": 72,
+            "content": "THE DISCWORLD",
+            "column_min": 430,
+            "row_min": 2041,
+            "column_max": 653,
+            "row_max": 2068,
+            "width": 223,
+            "height": 27
+        },
+        {
+            "id": 73,
+            "content": "BOOK GENERATOR",
+            "column_min": 429,
+            "row_min": 2090,
+            "column_max": 1028,
+            "row_max": 2154,
+            "width": 599,
+            "height": 64
+        },
+        {
+            "id": 74,
+            "content": "٠٥٢ اق٥ذو",
+            "column_min": 1189,
+            "row_min": 2122,
+            "column_max": 1239,
+            "row_max": 2157,
+            "width": 50,
+            "height": 35
+        },
+        {
+            "id": 75,
+            "content": "Need help choosing which book to read? Youre in the right place",
+            "column_min": 430,
+            "row_min": 2174,
+            "column_max": 1005,
+            "row_max": 2202,
+            "width": 575,
+            "height": 28
+        },
+        {
+            "id": 76,
+            "content": "Our recommendations show up in alphabetical order , hit refresh if youd like",
+            "column_min": 432,
+            "row_min": 2212,
+            "column_max": 1102,
+            "row_max": 2240,
+            "width": 670,
+            "height": 28
+        },
+        {
+            "id": 77,
+            "content": "another suggestion",
+            "column_min": 430,
+            "row_min": 2240,
+            "column_max": 612,
+            "row_max": 2269,
+            "width": 182,
+            "height": 29
+        },
+        {
+            "id": 78,
+            "content": "Ready?",
+            "column_min": 430,
+            "row_min": 2279,
+            "column_max": 497,
+            "row_max": 2303,
+            "width": 67,
+            "height": 24
+        },
+        {
+            "id": 79,
+            "content": "GET STARTED",
+            "column_min": 460,
+            "row_min": 2343,
+            "column_max": 588,
+            "row_max": 2368,
+            "width": 128,
+            "height": 25
+        },
+        {
+            "id": 80,
+            "content": "٨٥٤٤ ١5 ٥٨ th١5 ٥3٤٤",
+            "column_min": 448,
+            "row_min": 2486,
+            "column_max": 544,
+            "row_max": 2500,
+            "width": 96,
+            "height": 14
+        },
+        {
+            "id": 81,
+            "content": "copyright Peniguin Random Housa except the follo Inig IIagEs:",
+            "column_min": 558,
+            "row_min": 2484,
+            "column_max": 854,
+            "row_max": 2500,
+            "width": 296,
+            "height": 16
+        },
+        {
+            "id": 82,
+            "content": "Eagle ١١l٧str3t ٥٨ JUsI Kirbi",
+            "column_min": 473,
+            "row_min": 2511,
+            "column_max": 619,
+            "row_max": 2525,
+            "width": 146,
+            "height": 14
+        },
+        {
+            "id": 83,
+            "content": "Penguin Fancofi HOLقe",
+            "column_min": 412,
+            "row_min": 2585,
+            "column_max": 475,
+            "row_max": 2630,
+            "width": 63,
+            "height": 45
+        },
+        {
+            "id": 84,
+            "content": "Penguir Bccks Limited",
+            "column_min": 515,
+            "row_min": 2594,
+            "column_max": 631,
+            "row_max": 2608,
+            "width": 116,
+            "height": 14
+        },
+        {
+            "id": 85,
+            "content": "P٤nguil",
+            "column_min": 1235,
+            "row_min": 2590,
+            "column_max": 1274,
+            "row_max": 2602,
+            "width": 39,
+            "height": 12
+        },
+        {
+            "id": 86,
+            "content": "٤ ٥٢١٤ ",
+            "column_min": 1277,
+            "row_min": 2591,
+            "column_max": 1315,
+            "row_max": 2599,
+            "width": 38,
+            "height": 8
+        },
+        {
+            "id": 87,
+            "content": "Pelicy",
+            "column_min": 1316,
+            "row_min": 2590,
+            "column_max": 1349,
+            "row_max": 2604,
+            "width": 33,
+            "height": 14
+        },
+        {
+            "id": 88,
+            "content": "٦٢٨٦٤",
+            "column_min": 1356,
+            "row_min": 2591,
+            "column_max": 1386,
+            "row_max": 2599,
+            "width": 30,
+            "height": 8
+        },
+        {
+            "id": 89,
+            "content": "١٤٤ ٤٢؟ Cockie Pelicy",
+            "column_min": 1399,
+            "row_min": 2590,
+            "column_max": 1518,
+            "row_max": 2604,
+            "width": 119,
+            "height": 14
+        },
+        {
+            "id": 90,
+            "content": "Fenguin Fandom House Cempari",
+            "column_min": 525,
+            "row_min": 2610,
+            "column_max": 694,
+            "row_max": 2625,
+            "width": 169,
+            "height": 15
+        },
+        {
+            "id": 91,
+            "content": "01995 2022 Perguir Bocks Ltd Registered rumber: B6IS9U Englana",
+            "column_min": 1166,
+            "row_min": 2604,
+            "column_max": 1518,
+            "row_max": 2621,
+            "width": 352,
+            "height": 17
+        },
+        {
+            "id": 92,
+            "content": "Fegistered office: Z0 Vauxhall Bridge Road, Lerdon SUIV 2S4 UK",
+            "column_min": 1182,
+            "row_min": 2621,
+            "column_max": 1518,
+            "row_max": 2635,
+            "width": 336,
+            "height": 14
+        },
+        {
+            "id": 93,
+            "content": "وومح ٤",
+            "column_min": 899,
+            "row_min": 1040,
+            "column_max": 933,
+            "row_max": 1054,
+            "width": 34,
+            "height": 14
+        },
+        {
+            "id": 94,
+            "content": "وماويك",
+            "column_min": 945,
+            "row_min": 1039,
+            "column_max": 976,
+            "row_max": 1053,
+            "width": 31,
+            "height": 14
+        },
+        {
+            "id": 95,
+            "content": "J٤T٥UL FUNNY",
+            "column_min": 1027,
+            "row_min": 1294,
+            "column_max": 1086,
+            "row_max": 1335,
+            "width": 59,
+            "height": 41
+        }
+    ]
+}

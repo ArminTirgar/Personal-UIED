@@ -1,0 +1,1829 @@
+{
+    "img_shape": [
+        1267,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "csteachingtips",
+            "column_min": 401,
+            "row_min": 9,
+            "column_max": 609,
+            "row_max": 45,
+            "width": 208,
+            "height": 36
+        },
+        {
+            "id": 1,
+            "content": "BrowSe All Tips",
+            "column_min": 663,
+            "row_min": 10,
+            "column_max": 786,
+            "row_max": 37,
+            "width": 123,
+            "height": 27
+        },
+        {
+            "id": 2,
+            "content": "Tags",
+            "column_min": 819,
+            "row_min": 15,
+            "column_max": 859,
+            "row_max": 35,
+            "width": 40,
+            "height": 20
+        },
+        {
+            "id": 3,
+            "content": "About",
+            "column_min": 895,
+            "row_min": 15,
+            "column_max": 947,
+            "row_max": 33,
+            "width": 52,
+            "height": 18
+        },
+        {
+            "id": 4,
+            "content": "Cards",
+            "column_min": 981,
+            "row_min": 15,
+            "column_max": 1033,
+            "row_max": 33,
+            "width": 52,
+            "height": 18
+        },
+        {
+            "id": 5,
+            "content": "Rate Tips",
+            "column_min": 1069,
+            "row_min": 10,
+            "column_max": 1148,
+            "row_max": 37,
+            "width": 79,
+            "height": 27
+        },
+        {
+            "id": 6,
+            "content": "Tip Sheets",
+            "column_min": 1180,
+            "row_min": 12,
+            "column_max": 1270,
+            "row_max": 36,
+            "width": 90,
+            "height": 24
+        },
+        {
+            "id": 7,
+            "content": "Tailor your teaching with our Computer Science Teaching Tips!",
+            "column_min": 489,
+            "row_min": 80,
+            "column_max": 1431,
+            "row_max": 122,
+            "width": 942,
+            "height": 42
+        },
+        {
+            "id": 8,
+            "content": "Tips for Reducing Bias",
+            "column_min": 505,
+            "row_min": 149,
+            "column_max": 624,
+            "row_max": 192,
+            "width": 119,
+            "height": 43
+        },
+        {
+            "id": 9,
+            "content": "Tips for Department Inclusivity",
+            "column_min": 759,
+            "row_min": 156,
+            "column_max": 889,
+            "row_max": 196,
+            "width": 130,
+            "height": 40
+        },
+        {
+            "id": 10,
+            "content": "Tips for Lecturing",
+            "column_min": 1037,
+            "row_min": 151,
+            "column_max": 1118,
+            "row_max": 192,
+            "width": 81,
+            "height": 41
+        },
+        {
+            "id": 11,
+            "content": "Tips for Encouraging Help Seeking",
+            "column_min": 1269,
+            "row_min": 153,
+            "column_max": 1405,
+            "row_max": 194,
+            "width": 136,
+            "height": 41
+        },
+        {
+            "id": 12,
+            "content": "٥٥٧٤ »٣٤٥ »٤ ٣٥٧٢ ٧٥٠٤ 1٥١ ٣",
+            "column_min": 507,
+            "row_min": 208,
+            "column_max": 628,
+            "row_max": 221,
+            "width": 121,
+            "height": 13
+        },
+        {
+            "id": 13,
+            "content": "SuIUV stdchL ICLIart",
+            "column_min": 768,
+            "row_min": 214,
+            "column_max": 860,
+            "row_max": 222,
+            "width": 92,
+            "height": 8
+        },
+        {
+            "id": 14,
+            "content": "٦٧ ٩٠٤١٥٨٤٦٢ ٢٣٦٦٢٥٦",
+            "column_min": 1022,
+            "row_min": 212,
+            "column_max": 1116,
+            "row_max": 218,
+            "width": 94,
+            "height": 6
+        },
+        {
+            "id": 15,
+            "content": "Retia",
+            "column_min": 1277,
+            "row_min": 211,
+            "column_max": 1309,
+            "row_max": 227,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 16,
+            "content": "١٤ ٤٢٧»5 ٢٤ ٧٥٧ ٥ 5٥ ces",
+            "column_min": 1309,
+            "row_min": 209,
+            "column_max": 1405,
+            "row_max": 221,
+            "width": 96,
+            "height": 12
+        },
+        {
+            "id": 17,
+            "content": "H5= ٠٦٦٨٢٦ ٦٠ ٢،7",
+            "column_min": 1070,
+            "row_min": 220,
+            "column_max": 1130,
+            "row_max": 226,
+            "width": 60,
+            "height": 6
+        },
+        {
+            "id": 18,
+            "content": "٦ ؟ ٦٨٥٨٢٦٥٧ ٦٢ ٦٢٦",
+            "column_min": 508,
+            "row_min": 238,
+            "column_max": 582,
+            "row_max": 246,
+            "width": 74,
+            "height": 8
+        },
+        {
+            "id": 19,
+            "content": "Uabr lc tho Intro",
+            "column_min": 767,
+            "row_min": 239,
+            "column_max": 835,
+            "row_max": 251,
+            "width": 68,
+            "height": 12
+        },
+        {
+            "id": 20,
+            "content": "٦٥٥٦٦٦",
+            "column_min": 1022,
+            "row_min": 238,
+            "column_max": 1056,
+            "row_max": 246,
+            "width": 34,
+            "height": 8
+        },
+        {
+            "id": 21,
+            "content": "٤ ٠  ٧٢٨٤٢٦ ٨« ٢٢٥ ٤٢٦",
+            "column_min": 1280,
+            "row_min": 240,
+            "column_max": 1366,
+            "row_max": 246,
+            "width": 86,
+            "height": 6
+        },
+        {
+            "id": 22,
+            "content": "تذ77ننآاپ",
+            "column_min": 1022,
+            "row_min": 246,
+            "column_max": 1096,
+            "row_max": 254,
+            "width": 74,
+            "height": 8
+        },
+        {
+            "id": 23,
+            "content": "Laablichi clvar onlici٠٠",
+            "column_min": 508,
+            "row_min": 266,
+            "column_max": 594,
+            "row_max": 274,
+            "width": 86,
+            "height": 8
+        },
+        {
+            "id": 24,
+            "content": "٧٥٧٥١  ٤ ٥٠٧ ٨ ٦٩ ٦ر٠٧ع ٧٥",
+            "column_min": 1022,
+            "row_min": 266,
+            "column_max": 1126,
+            "row_max": 274,
+            "width": 104,
+            "height": 8
+        },
+        {
+            "id": 25,
+            "content": "ب٥٨ ف ٣٠ ٥غ٦ ١٥ ٨٥",
+            "column_min": 1278,
+            "row_min": 266,
+            "column_max": 1348,
+            "row_max": 274,
+            "width": 70,
+            "height": 8
+        },
+        {
+            "id": 26,
+            "content": "٥٦٥١c ٥٣٥٠",
+            "column_min": 1358,
+            "row_min": 266,
+            "column_max": 1408,
+            "row_max": 274,
+            "width": 50,
+            "height": 8
+        },
+        {
+            "id": 27,
+            "content": "43",
+            "column_min": 995,
+            "row_min": 267,
+            "column_max": 1019,
+            "row_max": 283,
+            "width": 24,
+            "height": 16
+        },
+        {
+            "id": 28,
+            "content": "٧٦٧ ٧٧ ",
+            "column_min": 532,
+            "row_min": 294,
+            "column_max": 564,
+            "row_max": 302,
+            "width": 32,
+            "height": 8
+        },
+        {
+            "id": 29,
+            "content": "٦١٢ ٦٨٥ ٥٢٥ ٦٢٢١ ٧٢٥٥٢ ٦",
+            "column_min": 768,
+            "row_min": 294,
+            "column_max": 856,
+            "row_max": 302,
+            "width": 88,
+            "height": 8
+        },
+        {
+            "id": 30,
+            "content": "Encnur uugauuon",
+            "column_min": 1022,
+            "row_min": 294,
+            "column_max": 1100,
+            "row_max": 302,
+            "width": 78,
+            "height": 8
+        },
+        {
+            "id": 31,
+            "content": "SUULIUrL lLbortiun",
+            "column_min": 1278,
+            "row_min": 294,
+            "column_max": 1366,
+            "row_max": 302,
+            "width": 88,
+            "height": 8
+        },
+        {
+            "id": 32,
+            "content": "ادزم ت تلا1",
+            "column_min": 564,
+            "row_min": 302,
+            "column_max": 610,
+            "row_max": 310,
+            "width": 46,
+            "height": 8
+        },
+        {
+            "id": 33,
+            "content": "717",
+            "column_min": 1062,
+            "row_min": 304,
+            "column_max": 1100,
+            "row_max": 310,
+            "width": 38,
+            "height": 6
+        },
+        {
+            "id": 34,
+            "content": "٢ م و ",
+            "column_min": 1286,
+            "row_min": 304,
+            "column_max": 1324,
+            "row_max": 310,
+            "width": 38,
+            "height": 6
+        },
+        {
+            "id": 35,
+            "content": "٨٦٨٥٠٦٥٥1٠",
+            "column_min": 508,
+            "row_min": 322,
+            "column_max": 558,
+            "row_max": 330,
+            "width": 50,
+            "height": 8
+        },
+        {
+            "id": 36,
+            "content": "٦٢ ٦ ٥٢ ٧٥ ٦٥ ٢٦٨٦",
+            "column_min": 568,
+            "row_min": 322,
+            "column_max": 634,
+            "row_max": 330,
+            "width": 66,
+            "height": 8
+        },
+        {
+            "id": 37,
+            "content": "IaAaculta !u ns33040 0اa,",
+            "column_min": 768,
+            "row_min": 320,
+            "column_max": 880,
+            "row_max": 328,
+            "width": 112,
+            "height": 8
+        },
+        {
+            "id": 38,
+            "content": "٢٦٢ ٥ ٤٨١٢ ٢٨ ٦٢٧ ٨",
+            "column_min": 1022,
+            "row_min": 322,
+            "column_max": 1086,
+            "row_max": 328,
+            "width": 64,
+            "height": 6
+        },
+        {
+            "id": 39,
+            "content": "٦٦٤٥٤ ٤٥١",
+            "column_min": 1098,
+            "row_min": 322,
+            "column_max": 1138,
+            "row_max": 330,
+            "width": 40,
+            "height": 8
+        },
+        {
+            "id": 40,
+            "content": "٤ ٦٧٢٥ ٢٢٦٨",
+            "column_min": 1280,
+            "row_min": 322,
+            "column_max": 1330,
+            "row_max": 328,
+            "width": 50,
+            "height": 6
+        },
+        {
+            "id": 41,
+            "content": "٦،٥٢ ٨ ٢",
+            "column_min": 1362,
+            "row_min": 322,
+            "column_max": 1392,
+            "row_max": 328,
+            "width": 30,
+            "height": 6
+        },
+        {
+            "id": 42,
+            "content": "٥5",
+            "column_min": 479,
+            "row_min": 319,
+            "column_max": 505,
+            "row_max": 339,
+            "width": 26,
+            "height": 20
+        },
+        {
+            "id": 43,
+            "content": "٠٠٠٦",
+            "column_min": 836,
+            "row_min": 328,
+            "column_max": 858,
+            "row_max": 334,
+            "width": 22,
+            "height": 6
+        },
+        {
+            "id": 44,
+            "content": "[5",
+            "column_min": 991,
+            "row_min": 321,
+            "column_max": 1019,
+            "row_max": 339,
+            "width": 28,
+            "height": 18
+        },
+        {
+            "id": 45,
+            "content": "45",
+            "column_min": 1251,
+            "row_min": 323,
+            "column_max": 1277,
+            "row_max": 339,
+            "width": 26,
+            "height": 16
+        },
+        {
+            "id": 46,
+            "content": "٠ ٦١٦ ٦٨٧٢ ٦ ؟٢٢٢ ٤٢٧٢ ٢٦ ٦ ٦٢",
+            "column_min": 508,
+            "row_min": 348,
+            "column_max": 606,
+            "row_max": 356,
+            "width": 98,
+            "height": 8
+        },
+        {
+            "id": 47,
+            "content": "T٥٨٨١ ٥٨٦U٨7",
+            "column_min": 792,
+            "row_min": 348,
+            "column_max": 862,
+            "row_max": 354,
+            "width": 70,
+            "height": 6
+        },
+        {
+            "id": 48,
+            "content": "٨٦٢٧ ٢٢٢٦ ٦٢٦ ٦١٦٢٨٢و",
+            "column_min": 1038,
+            "row_min": 350,
+            "column_max": 1120,
+            "row_max": 356,
+            "width": 82,
+            "height": 6
+        },
+        {
+            "id": 49,
+            "content": "٦7٦ ج٥",
+            "column_min": 1294,
+            "row_min": 350,
+            "column_max": 1320,
+            "row_max": 356,
+            "width": 26,
+            "height": 6
+        },
+        {
+            "id": 50,
+            "content": "76",
+            "column_min": 995,
+            "row_min": 349,
+            "column_max": 1019,
+            "row_max": 367,
+            "width": 24,
+            "height": 18
+        },
+        {
+            "id": 51,
+            "content": "٢ ٥ ٧",
+            "column_min": 508,
+            "row_min": 378,
+            "column_max": 532,
+            "row_max": 384,
+            "width": 24,
+            "height": 6
+        },
+        {
+            "id": 52,
+            "content": "،  ٧٦ ٢ ",
+            "column_min": 542,
+            "row_min": 378,
+            "column_max": 576,
+            "row_max": 384,
+            "width": 34,
+            "height": 6
+        },
+        {
+            "id": 53,
+            "content": "٤٦٧ ١٨ ٠٦٨٠",
+            "column_min": 768,
+            "row_min": 374,
+            "column_max": 820,
+            "row_max": 380,
+            "width": 52,
+            "height": 6
+        },
+        {
+            "id": 54,
+            "content": "ureaJth",
+            "column_min": 836,
+            "row_min": 374,
+            "column_max": 864,
+            "row_max": 382,
+            "width": 28,
+            "height": 8
+        },
+        {
+            "id": 55,
+            "content": "ج ا9",
+            "column_min": 865,
+            "row_min": 371,
+            "column_max": 887,
+            "row_max": 385,
+            "width": 22,
+            "height": 14
+        },
+        {
+            "id": 56,
+            "content": "٦٥٧٥ ٥٠٧؛٥٥٦ ١ ٨ ٢ ٧٢ ٢٥ ٠٧٥ ٥٥",
+            "column_min": 1022,
+            "row_min": 378,
+            "column_max": 1142,
+            "row_max": 386,
+            "width": 120,
+            "height": 8
+        },
+        {
+            "id": 57,
+            "content": "٦  ٦ ٧  ٢٦،١٥  ",
+            "column_min": 1280,
+            "row_min": 378,
+            "column_max": 1334,
+            "row_max": 384,
+            "width": 54,
+            "height": 6
+        },
+        {
+            "id": 58,
+            "content": "٨٢٨ ٧؛ ٦٥",
+            "column_min": 1354,
+            "row_min": 378,
+            "column_max": 1396,
+            "row_max": 386,
+            "width": 42,
+            "height": 8
+        },
+        {
+            "id": 59,
+            "content": "٤ ٥ ٥٧ ٥٥ ٥ ٩ ٥٩٩",
+            "column_min": 538,
+            "row_min": 402,
+            "column_max": 604,
+            "row_max": 410,
+            "width": 66,
+            "height": 8
+        },
+        {
+            "id": 60,
+            "content": "ESIEAEhI٥UIو",
+            "column_min": 1052,
+            "row_min": 402,
+            "column_max": 1120,
+            "row_max": 410,
+            "width": 68,
+            "height": 8
+        },
+        {
+            "id": 61,
+            "content": "ESIERLIIIUUUs",
+            "column_min": 1308,
+            "row_min": 402,
+            "column_max": 1376,
+            "row_max": 410,
+            "width": 68,
+            "height": 8
+        },
+        {
+            "id": 62,
+            "content": "امت ب9",
+            "column_min": 744,
+            "row_min": 410,
+            "column_max": 770,
+            "row_max": 416,
+            "width": 26,
+            "height": 6
+        },
+        {
+            "id": 63,
+            "content": "0:'",
+            "column_min": 484,
+            "row_min": 414,
+            "column_max": 526,
+            "row_max": 422,
+            "width": 42,
+            "height": 8
+        },
+        {
+            "id": 64,
+            "content": "منتن بم",
+            "column_min": 604,
+            "row_min": 414,
+            "column_max": 648,
+            "row_max": 422,
+            "width": 44,
+            "height": 8
+        },
+        {
+            "id": 65,
+            "content": "-د  م",
+            "column_min": 1321,
+            "row_min": 413,
+            "column_max": 1410,
+            "row_max": 422,
+            "width": 89,
+            "height": 9
+        },
+        {
+            "id": 66,
+            "content": "Tips for Pair Programming",
+            "column_min": 488,
+            "row_min": 477,
+            "column_max": 640,
+            "row_max": 516,
+            "width": 152,
+            "height": 39
+        },
+        {
+            "id": 67,
+            "content": "Tips for Assessment",
+            "column_min": 762,
+            "row_min": 479,
+            "column_max": 884,
+            "row_max": 516,
+            "width": 122,
+            "height": 37
+        },
+        {
+            "id": 68,
+            "content": "Tips for Scratch",
+            "column_min": 1040,
+            "row_min": 479,
+            "column_max": 1120,
+            "row_max": 516,
+            "width": 80,
+            "height": 37
+        },
+        {
+            "id": 69,
+            "content": "Tips for HS student",
+            "column_min": 1273,
+            "row_min": 479,
+            "column_max": 1403,
+            "row_max": 495,
+            "width": 130,
+            "height": 16
+        },
+        {
+            "id": 70,
+            "content": "Recruitment",
+            "column_min": 1274,
+            "row_min": 493,
+            "column_max": 1400,
+            "row_max": 513,
+            "width": 126,
+            "height": 20
+        },
+        {
+            "id": 71,
+            "content": "Erpla nar pgpuettmnplauals",
+            "column_min": 507,
+            "row_min": 535,
+            "column_max": 629,
+            "row_max": 547,
+            "width": 122,
+            "height": 12
+        },
+        {
+            "id": 72,
+            "content": "Preda thg outu oitone",
+            "column_min": 765,
+            "row_min": 535,
+            "column_max": 863,
+            "row_max": 547,
+            "width": 98,
+            "height": 12
+        },
+        {
+            "id": 73,
+            "content": "Erpiasa suatch RFNUUOU I",
+            "column_min": 1021,
+            "row_min": 535,
+            "column_max": 1149,
+            "row_max": 547,
+            "width": 128,
+            "height": 12
+        },
+        {
+            "id": 74,
+            "content": "٢ ٢٦٨ ٤٥",
+            "column_min": 1280,
+            "row_min": 536,
+            "column_max": 1308,
+            "row_max": 544,
+            "width": 28,
+            "height": 8
+        },
+        {
+            "id": 75,
+            "content": "٥٢ ٢٣٦٥٧ ١٥»٩ ٥٧٥٧٥؟٢٥٧٥",
+            "column_min": 1312,
+            "row_min": 538,
+            "column_max": 1402,
+            "row_max": 546,
+            "width": 90,
+            "height": 8
+        },
+        {
+            "id": 76,
+            "content": "'v٤ 40",
+            "column_min": 1096,
+            "row_min": 546,
+            "column_max": 1132,
+            "row_max": 554,
+            "width": 36,
+            "height": 8
+        },
+        {
+            "id": 77,
+            "content": "Ass ٥n ٢٥ na ٧٠؟٢٥٢٥٧٢ ٨٨٩",
+            "column_min": 507,
+            "row_min": 563,
+            "column_max": 611,
+            "row_max": 575,
+            "width": 104,
+            "height": 12
+        },
+        {
+            "id": 78,
+            "content": "Endanafin abunncoga",
+            "column_min": 765,
+            "row_min": 563,
+            "column_max": 863,
+            "row_max": 575,
+            "width": 98,
+            "height": 12
+        },
+        {
+            "id": 79,
+            "content": "٦٧٨ ٦١ ٠ ٠٥٦ ٦ ٢٦ ٩",
+            "column_min": 1022,
+            "row_min": 564,
+            "column_max": 1084,
+            "row_max": 572,
+            "width": 62,
+            "height": 8
+        },
+        {
+            "id": 80,
+            "content": "Hata t clcomnو",
+            "column_min": 1279,
+            "row_min": 563,
+            "column_max": 1351,
+            "row_max": 575,
+            "width": 72,
+            "height": 12
+        },
+        {
+            "id": 81,
+            "content": "HnvE;T~",
+            "column_min": 1060,
+            "row_min": 572,
+            "column_max": 1122,
+            "row_max": 580,
+            "width": 62,
+            "height": 8
+        },
+        {
+            "id": 82,
+            "content": "V77",
+            "column_min": 1357,
+            "row_min": 571,
+            "column_max": 1379,
+            "row_max": 583,
+            "width": 22,
+            "height": 12
+        },
+        {
+            "id": 83,
+            "content": "[3",
+            "column_min": 479,
+            "row_min": 591,
+            "column_max": 505,
+            "row_max": 609,
+            "width": 26,
+            "height": 18
+        },
+        {
+            "id": 84,
+            "content": "Pair audea with simlar aille",
+            "column_min": 507,
+            "row_min": 591,
+            "column_max": 625,
+            "row_max": 603,
+            "width": 118,
+            "height": 12
+        },
+        {
+            "id": 85,
+            "content": "٦ ٥ع ٥ ٧١ع٥ته",
+            "column_min": 844,
+            "row_min": 592,
+            "column_max": 892,
+            "row_max": 600,
+            "width": 48,
+            "height": 8
+        },
+        {
+            "id": 86,
+            "content": "Urimplici then uplicit variabie",
+            "column_min": 1021,
+            "row_min": 591,
+            "column_max": 1151,
+            "row_max": 603,
+            "width": 130,
+            "height": 12
+        },
+        {
+            "id": 87,
+            "content": "Wavn studcnie Jr٥m٥٦",
+            "column_min": 1280,
+            "row_min": 592,
+            "column_max": 1366,
+            "row_max": 600,
+            "width": 86,
+            "height": 8
+        },
+        {
+            "id": 88,
+            "content": "ا00٦7)",
+            "column_min": 526,
+            "row_min": 602,
+            "column_max": 566,
+            "row_max": 608,
+            "width": 40,
+            "height": 6
+        },
+        {
+            "id": 89,
+            "content": "U3 tphin",
+            "column_min": 737,
+            "row_min": 591,
+            "column_max": 797,
+            "row_max": 611,
+            "width": 60,
+            "height": 20
+        },
+        {
+            "id": 90,
+            "content": "Mame umman buravean",
+            "column_min": 508,
+            "row_min": 620,
+            "column_max": 602,
+            "row_max": 628,
+            "width": 94,
+            "height": 8
+        },
+        {
+            "id": 91,
+            "content": "٧ ٤ ٧٧٨ ٢ ٥٧ ٧ ٨٥٩٥٧",
+            "column_min": 766,
+            "row_min": 620,
+            "column_max": 854,
+            "row_max": 628,
+            "width": 88,
+            "height": 8
+        },
+        {
+            "id": 92,
+            "content": "ArdLnuaalocntn cud",
+            "column_min": 1022,
+            "row_min": 620,
+            "column_max": 1116,
+            "row_max": 628,
+            "width": 94,
+            "height": 8
+        },
+        {
+            "id": 93,
+            "content": "٠،٧ ٢؟",
+            "column_min": 1280,
+            "row_min": 620,
+            "column_max": 1302,
+            "row_max": 628,
+            "width": 22,
+            "height": 8
+        },
+        {
+            "id": 94,
+            "content": "٧٧١٧٧ ٤٧ ٧٧٥»",
+            "column_min": 1314,
+            "row_min": 620,
+            "column_max": 1376,
+            "row_max": 628,
+            "width": 62,
+            "height": 8
+        },
+        {
+            "id": 95,
+            "content": "٧4",
+            "column_min": 1251,
+            "row_min": 621,
+            "column_max": 1277,
+            "row_max": 637,
+            "width": 26,
+            "height": 16
+        },
+        {
+            "id": 96,
+            "content": "٥5",
+            "column_min": 479,
+            "row_min": 645,
+            "column_max": 505,
+            "row_max": 665,
+            "width": 26,
+            "height": 20
+        },
+        {
+            "id": 97,
+            "content": "Atomatr la suuteh nn",
+            "column_min": 508,
+            "row_min": 648,
+            "column_max": 600,
+            "row_max": 656,
+            "width": 92,
+            "height": 8
+        },
+        {
+            "id": 98,
+            "content": "و٥٨٧٨",
+            "column_min": 610,
+            "row_min": 648,
+            "column_max": 634,
+            "row_max": 656,
+            "width": 24,
+            "height": 8
+        },
+        {
+            "id": 99,
+            "content": "Solvo the nrnجlon",
+            "column_min": 766,
+            "row_min": 648,
+            "column_max": 832,
+            "row_max": 656,
+            "width": 66,
+            "height": 8
+        },
+        {
+            "id": 100,
+            "content": "Funiras",
+            "column_min": 1022,
+            "row_min": 648,
+            "column_max": 1054,
+            "row_max": 656,
+            "width": 32,
+            "height": 8
+        },
+        {
+            "id": 101,
+            "content": "٦٥٦٧ ٨٥٥ ٥٦٦ ٨ ٦٢",
+            "column_min": 1070,
+            "row_min": 648,
+            "column_max": 1138,
+            "row_max": 656,
+            "width": 68,
+            "height": 8
+        },
+        {
+            "id": 102,
+            "content": " ٥١٥٧7 ٥٨؟7٥٢٧٥",
+            "column_min": 1280,
+            "row_min": 648,
+            "column_max": 1358,
+            "row_max": 656,
+            "width": 78,
+            "height": 8
+        },
+        {
+            "id": 103,
+            "content": "ه وه٦",
+            "column_min": 546,
+            "row_min": 656,
+            "column_max": 594,
+            "row_max": 664,
+            "width": 48,
+            "height": 8
+        },
+        {
+            "id": 104,
+            "content": "05",
+            "column_min": 737,
+            "row_min": 649,
+            "column_max": 763,
+            "row_max": 665,
+            "width": 26,
+            "height": 16
+        },
+        {
+            "id": 105,
+            "content": "/5",
+            "column_min": 1251,
+            "row_min": 649,
+            "column_max": 1277,
+            "row_max": 665,
+            "width": 26,
+            "height": 16
+        },
+        {
+            "id": 106,
+            "content": "٥٦٧٢ ٧٧٥٦ ٦ ٧٦٦٢ ٧ ٧ ٥٢",
+            "column_min": 508,
+            "row_min": 676,
+            "column_max": 596,
+            "row_max": 684,
+            "width": 88,
+            "height": 8
+        },
+        {
+            "id": 107,
+            "content": "٥٦  0٢7٥د",
+            "column_min": 766,
+            "row_min": 676,
+            "column_max": 830,
+            "row_max": 684,
+            "width": 64,
+            "height": 8
+        },
+        {
+            "id": 108,
+            "content": "٧٦ ٦ ٦ ٢٢",
+            "column_min": 1050,
+            "row_min": 676,
+            "column_max": 1096,
+            "row_max": 682,
+            "width": 46,
+            "height": 6
+        },
+        {
+            "id": 109,
+            "content": "١ ٦ ٧٥٢ ٧١٥٥٥ ٢٥٦",
+            "column_min": 1312,
+            "row_min": 676,
+            "column_max": 1370,
+            "row_max": 684,
+            "width": 58,
+            "height": 8
+        },
+        {
+            "id": 110,
+            "content": "٥6",
+            "column_min": 993,
+            "row_min": 675,
+            "column_max": 1019,
+            "row_max": 693,
+            "width": 26,
+            "height": 18
+        },
+        {
+            "id": 111,
+            "content": "١٨٧ ٢",
+            "column_min": 508,
+            "row_min": 704,
+            "column_max": 536,
+            "row_max": 710,
+            "width": 28,
+            "height": 6
+        },
+        {
+            "id": 112,
+            "content": "٦٩ ٦ ٢٠١٨ ٥٩ ٥",
+            "column_min": 564,
+            "row_min": 704,
+            "column_max": 614,
+            "row_max": 712,
+            "width": 50,
+            "height": 8
+        },
+        {
+            "id": 113,
+            "content": "٦ ٥ ٢،",
+            "column_min": 798,
+            "row_min": 704,
+            "column_max": 824,
+            "row_max": 710,
+            "width": 26,
+            "height": 6
+        },
+        {
+            "id": 114,
+            "content": "١٧٨٤٨٦و",
+            "column_min": 1036,
+            "row_min": 704,
+            "column_max": 1068,
+            "row_max": 710,
+            "width": 32,
+            "height": 6
+        },
+        {
+            "id": 115,
+            "content": " ٢٢٠٦٣ ٢٨، ٨",
+            "column_min": 1092,
+            "row_min": 704,
+            "column_max": 1134,
+            "row_max": 710,
+            "width": 42,
+            "height": 6
+        },
+        {
+            "id": 116,
+            "content": "U CSICIMF 7ه",
+            "column_min": 1280,
+            "row_min": 704,
+            "column_max": 1368,
+            "row_max": 712,
+            "width": 88,
+            "height": 8
+        },
+        {
+            "id": 117,
+            "content": " مه",
+            "column_min": 1100,
+            "row_min": 712,
+            "column_max": 1126,
+            "row_max": 718,
+            "width": 26,
+            "height": 6
+        },
+        {
+            "id": 118,
+            "content": "EوIP REhIUI",
+            "column_min": 538,
+            "row_min": 728,
+            "column_max": 604,
+            "row_max": 736,
+            "width": 66,
+            "height": 8
+        },
+        {
+            "id": 119,
+            "content": "ESIAAEIIIIIU٩",
+            "column_min": 796,
+            "row_min": 728,
+            "column_max": 862,
+            "row_max": 736,
+            "width": 66,
+            "height": 8
+        },
+        {
+            "id": 120,
+            "content": " ؟ ٥ ٨ ٥ ٥٨٥ ٨ ٩٥٩ ٥",
+            "column_min": 1052,
+            "row_min": 728,
+            "column_max": 1120,
+            "row_max": 736,
+            "width": 68,
+            "height": 8
+        },
+        {
+            "id": 121,
+            "content": "ESIEREI٥ U٥٩",
+            "column_min": 1310,
+            "row_min": 728,
+            "column_max": 1376,
+            "row_max": 736,
+            "width": 66,
+            "height": 8
+        },
+        {
+            "id": 122,
+            "content": "ی07",
+            "column_min": 484,
+            "row_min": 740,
+            "column_max": 510,
+            "row_max": 748,
+            "width": 26,
+            "height": 8
+        },
+        {
+            "id": 123,
+            "content": "٥ ٨",
+            "column_min": 1118,
+            "row_min": 740,
+            "column_max": 1146,
+            "row_max": 748,
+            "width": 28,
+            "height": 8
+        },
+        {
+            "id": 124,
+            "content": "رم ",
+            "column_min": 1312,
+            "row_min": 742,
+            "column_max": 1354,
+            "row_max": 748,
+            "width": 42,
+            "height": 6
+        },
+        {
+            "id": 125,
+            "content": "Tips for Introducing CS",
+            "column_min": 628,
+            "row_min": 801,
+            "column_max": 756,
+            "row_max": 844,
+            "width": 128,
+            "height": 43
+        },
+        {
+            "id": 126,
+            "content": "Tips for",
+            "column_min": 921,
+            "row_min": 805,
+            "column_max": 975,
+            "row_max": 821,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 127,
+            "content": "Tips for Classroom Volunteers",
+            "column_min": 1145,
+            "row_min": 805,
+            "column_max": 1271,
+            "row_max": 842,
+            "width": 126,
+            "height": 37
+        },
+        {
+            "id": 128,
+            "content": "CS Lab Rules",
+            "column_min": 895,
+            "row_min": 819,
+            "column_max": 1003,
+            "row_max": 839,
+            "width": 108,
+            "height": 20
+        },
+        {
+            "id": 129,
+            "content": "055c00?100901361535\"5006000",
+            "column_min": 636,
+            "row_min": 864,
+            "column_max": 762,
+            "row_max": 872,
+            "width": 126,
+            "height": 8
+        },
+        {
+            "id": 130,
+            "content": "٦ ٥ ؟٦٦٦١٢٥٢",
+            "column_min": 970,
+            "row_min": 862,
+            "column_max": 1016,
+            "row_max": 870,
+            "width": 46,
+            "height": 8
+        },
+        {
+            "id": 131,
+            "content": "؟٤٨٦٢ vn hanhyرذر4 ٨٥٨",
+            "column_min": 1150,
+            "row_min": 862,
+            "column_max": 1264,
+            "row_max": 870,
+            "width": 114,
+            "height": 8
+        },
+        {
+            "id": 132,
+            "content": "n7",
+            "column_min": 636,
+            "row_min": 870,
+            "column_max": 660,
+            "row_max": 878,
+            "width": 24,
+            "height": 8
+        },
+        {
+            "id": 133,
+            "content": " و",
+            "column_min": 726,
+            "row_min": 872,
+            "column_max": 756,
+            "row_max": 878,
+            "width": 30,
+            "height": 6
+        },
+        {
+            "id": 134,
+            "content": "Requrat Ors",
+            "column_min": 887,
+            "row_min": 863,
+            "column_max": 939,
+            "row_max": 879,
+            "width": 52,
+            "height": 16
+        },
+        {
+            "id": 135,
+            "content": "7ا١٢7٦",
+            "column_min": 1230,
+            "row_min": 872,
+            "column_max": 1266,
+            "row_max": 878,
+            "width": 36,
+            "height": 6
+        },
+        {
+            "id": 136,
+            "content": "؟٥ ٥٢ ٧٢٤ ٦٢٥٨ ٧٢ ٦ ٥٥١٢٢",
+            "column_min": 636,
+            "row_min": 890,
+            "column_max": 728,
+            "row_max": 898,
+            "width": 92,
+            "height": 8
+        },
+        {
+            "id": 137,
+            "content": "٥٨٤٠٧ ٥٥٢ ی25+199",
+            "column_min": 879,
+            "row_min": 889,
+            "column_max": 986,
+            "row_max": 909,
+            "width": 107,
+            "height": 20
+        },
+        {
+            "id": 138,
+            "content": "٢٢ ٥ ٦٥ ٢٨٥",
+            "column_min": 1184,
+            "row_min": 890,
+            "column_max": 1228,
+            "row_max": 898,
+            "width": 44,
+            "height": 8
+        },
+        {
+            "id": 139,
+            "content": "اداء ٨ز امتء",
+            "column_min": 636,
+            "row_min": 918,
+            "column_max": 682,
+            "row_max": 926,
+            "width": 46,
+            "height": 8
+        },
+        {
+            "id": 140,
+            "content": "٢٥٧٦ ٥٧٥",
+            "column_min": 718,
+            "row_min": 918,
+            "column_max": 752,
+            "row_max": 926,
+            "width": 34,
+            "height": 8
+        },
+        {
+            "id": 141,
+            "content": "Erulan Iuru anu dm EHUCuu 35!5\"n8",
+            "column_min": 865,
+            "row_min": 918,
+            "column_max": 1016,
+            "row_max": 935,
+            "width": 151,
+            "height": 17
+        },
+        {
+            "id": 142,
+            "content": "٥٧٥٢٨٧؛ ٢٧٥ ٧٢٦ ٧٥ ٧٦٥ ٦٦٢٥٥ ٥٠٧ ٦",
+            "column_min": 1150,
+            "row_min": 918,
+            "column_max": 1276,
+            "row_max": 926,
+            "width": 126,
+            "height": 8
+        },
+        {
+            "id": 143,
+            "content": "V3",
+            "column_min": 1123,
+            "row_min": 919,
+            "column_max": 1147,
+            "row_max": 935,
+            "width": 24,
+            "height": 16
+        },
+        {
+            "id": 144,
+            "content": "Ir ؟٢ ٥٢ ٦  ٧٧٥٥٧ ٧٧٧٦٧٥٧",
+            "column_min": 636,
+            "row_min": 946,
+            "column_max": 738,
+            "row_max": 954,
+            "width": 102,
+            "height": 8
+        },
+        {
+            "id": 145,
+            "content": "homicpجد",
+            "column_min": 946,
+            "row_min": 946,
+            "column_max": 984,
+            "row_max": 954,
+            "width": 38,
+            "height": 8
+        },
+        {
+            "id": 146,
+            "content": "Move to Mllaleni evraeue",
+            "column_min": 1149,
+            "row_min": 945,
+            "column_max": 1255,
+            "row_max": 957,
+            "width": 106,
+            "height": 12
+        },
+        {
+            "id": 147,
+            "content": "+؟4",
+            "column_min": 879,
+            "row_min": 945,
+            "column_max": 905,
+            "row_max": 963,
+            "width": 26,
+            "height": 18
+        },
+        {
+            "id": 148,
+            "content": "Promqn cotlaharanon RrPanut",
+            "column_min": 636,
+            "row_min": 974,
+            "column_max": 764,
+            "row_max": 982,
+            "width": 128,
+            "height": 8
+        },
+        {
+            "id": 149,
+            "content": "٤٥٢t٦ ٥٦٦",
+            "column_min": 964,
+            "row_min": 974,
+            "column_max": 1002,
+            "row_max": 982,
+            "width": 38,
+            "height": 8
+        },
+        {
+            "id": 150,
+            "content": "٤٢ ٧، ٨  ٥؟",
+            "column_min": 1150,
+            "row_min": 974,
+            "column_max": 1188,
+            "row_max": 982,
+            "width": 38,
+            "height": 8
+        },
+        {
+            "id": 151,
+            "content": "٢٢ ٨١٦٢ ٨٥١٢٥٥ د",
+            "column_min": 1216,
+            "row_min": 974,
+            "column_max": 1276,
+            "row_max": 982,
+            "width": 60,
+            "height": 8
+        },
+        {
+            "id": 152,
+            "content": "/5",
+            "column_min": 609,
+            "row_min": 975,
+            "column_max": 633,
+            "row_max": 991,
+            "width": 24,
+            "height": 16
+        },
+        {
+            "id": 153,
+            "content": "٨٠٥",
+            "column_min": 684,
+            "row_min": 984,
+            "column_max": 706,
+            "row_max": 988,
+            "width": 22,
+            "height": 4
+        },
+        {
+            "id": 154,
+            "content": "/5",
+            "column_min": 1123,
+            "row_min": 975,
+            "column_max": 1147,
+            "row_max": 991,
+            "width": 24,
+            "height": 16
+        },
+        {
+            "id": 155,
+            "content": "٦ ٢ ٦ ٦ ٥٩٢٦ ٥",
+            "column_min": 660,
+            "row_min": 1002,
+            "column_max": 712,
+            "row_max": 1010,
+            "width": 52,
+            "height": 8
+        },
+        {
+            "id": 156,
+            "content": "٨٢٦ ١٨٧٨٨١٢٨ 6Eamain [o a",
+            "column_min": 879,
+            "row_min": 1001,
+            "column_max": 990,
+            "row_max": 1019,
+            "width": 111,
+            "height": 18
+        },
+        {
+            "id": 157,
+            "content": "٢٨٤٢ ٢٢٥ ٣٨٨ ١٥ ٨٢٣٢",
+            "column_min": 1150,
+            "row_min": 1002,
+            "column_max": 1226,
+            "row_max": 1008,
+            "width": 76,
+            "height": 6
+        },
+        {
+            "id": 158,
+            "content": "٥ulli-ژ\"",
+            "column_min": 636,
+            "row_min": 1028,
+            "column_max": 670,
+            "row_max": 1036,
+            "width": 34,
+            "height": 8
+        },
+        {
+            "id": 159,
+            "content": "؛٥ ٥٠٨٩|",
+            "column_min": 722,
+            "row_min": 1030,
+            "column_max": 764,
+            "row_max": 1038,
+            "width": 42,
+            "height": 8
+        },
+        {
+            "id": 160,
+            "content": "٦١٨ ٦ ٥ ٨ ٦ ٧٢ ٤٧٥٦ ",
+            "column_min": 890,
+            "row_min": 1028,
+            "column_max": 954,
+            "row_max": 1036,
+            "width": 64,
+            "height": 8
+        },
+        {
+            "id": 161,
+            "content": "،٢٣٩ ٨ ٤٦١",
+            "column_min": 992,
+            "row_min": 1030,
+            "column_max": 1016,
+            "row_max": 1036,
+            "width": 24,
+            "height": 6
+        },
+        {
+            "id": 162,
+            "content": "Erplain what cauniu s e وق  و",
+            "column_min": 1149,
+            "row_min": 1027,
+            "column_max": 1264,
+            "row_max": 1044,
+            "width": 115,
+            "height": 17
+        },
+        {
+            "id": 163,
+            "content": "'٢ ٠٦٠ ٦١٨ ٣٠٥i ٠٦",
+            "column_min": 636,
+            "row_min": 1038,
+            "column_max": 706,
+            "row_max": 1044,
+            "width": 70,
+            "height": 6
+        },
+        {
+            "id": 164,
+            "content": "٤ ٥ ٥٧ ٨٧٨ ٥ ٦ ٥٩٧٩",
+            "column_min": 666,
+            "row_min": 1054,
+            "column_max": 732,
+            "row_max": 1062,
+            "width": 66,
+            "height": 8
+        },
+        {
+            "id": 165,
+            "content": "ESIP٩ En ٥I٥9",
+            "column_min": 922,
+            "row_min": 1054,
+            "column_max": 990,
+            "row_max": 1062,
+            "width": 68,
+            "height": 8
+        },
+        {
+            "id": 166,
+            "content": "٩ ٥٨٥ ٥٥١٥ ٩ ٥٤٥٩ ",
+            "column_min": 1180,
+            "row_min": 1054,
+            "column_max": 1248,
+            "row_max": 1062,
+            "width": 68,
+            "height": 8
+        },
+        {
+            "id": 167,
+            "content": "07'",
+            "column_min": 612,
+            "row_min": 1066,
+            "column_max": 654,
+            "row_max": 1074,
+            "width": 42,
+            "height": 8
+        },
+        {
+            "id": 168,
+            "content": "٦ ٥٠٢٥٠٢٦٦.-",
+            "column_min": 870,
+            "row_min": 1066,
+            "column_max": 912,
+            "row_max": 1072,
+            "width": 42,
+            "height": 6
+        },
+        {
+            "id": 169,
+            "content": "الوتاوحوم ",
+            "column_min": 926,
+            "row_min": 1068,
+            "column_max": 976,
+            "row_max": 1074,
+            "width": 50,
+            "height": 6
+        },
+        {
+            "id": 170,
+            "content": "م8٠",
+            "column_min": 990,
+            "row_min": 1066,
+            "column_max": 1034,
+            "row_max": 1074,
+            "width": 44,
+            "height": 8
+        },
+        {
+            "id": 171,
+            "content": " و٤",
+            "column_min": 1126,
+            "row_min": 1066,
+            "column_max": 1148,
+            "row_max": 1072,
+            "width": 22,
+            "height": 6
+        },
+        {
+            "id": 172,
+            "content": "For more information or to report a |u9. contact us at",
+            "column_min": 743,
+            "row_min": 1114,
+            "column_max": 1181,
+            "row_max": 1138,
+            "width": 438,
+            "height": 24
+        },
+        {
+            "id": 173,
+            "content": "1٧٨ ٤٥٠٦ ،٤٨٧٧٨٢١٥ ٤٧٥٥",
+            "column_min": 1324,
+            "row_min": 1142,
+            "column_max": 1408,
+            "row_max": 1148,
+            "width": 84,
+            "height": 6
+        },
+        {
+            "id": 174,
+            "content": "admingcsteachingtips org  Built with Bootstrap Footer Icons by",
+            "column_min": 704,
+            "row_min": 1149,
+            "column_max": 1217,
+            "row_max": 1169,
+            "width": 513,
+            "height": 20
+        },
+        {
+            "id": 175,
+            "content": "EULLESE",
+            "column_min": 1435,
+            "row_min": 1149,
+            "column_max": 1491,
+            "row_max": 1169,
+            "width": 56,
+            "height": 20
+        },
+        {
+            "id": 176,
+            "content": "Mohammed Alyousfi Powered by Drupal",
+            "column_min": 795,
+            "row_min": 1180,
+            "column_max": 1127,
+            "row_max": 1201,
+            "width": 332,
+            "height": 21
+        },
+        {
+            "id": 177,
+            "content": "Privacy Policy",
+            "column_min": 910,
+            "row_min": 1223,
+            "column_max": 1023,
+            "row_max": 1243,
+            "width": 113,
+            "height": 20
+        },
+        {
+            "id": 178,
+            "content": "ها",
+            "column_min": 506,
+            "row_min": 292,
+            "column_max": 530,
+            "row_max": 302,
+            "width": 24,
+            "height": 10
+        },
+        {
+            "id": 179,
+            "content": "٣7ا0ی]",
+            "column_min": 1330,
+            "row_min": 320,
+            "column_max": 1360,
+            "row_max": 330,
+            "width": 30,
+            "height": 10
+        },
+        {
+            "id": 180,
+            "content": " ٦ ك،",
+            "column_min": 680,
+            "row_min": 916,
+            "column_max": 702,
+            "row_max": 927,
+            "width": 22,
+            "height": 11
+        },
+        {
+            "id": 181,
+            "content": "،٦ ٨ ٢  ٨",
+            "column_min": 1188,
+            "row_min": 971,
+            "column_max": 1214,
+            "row_max": 982,
+            "width": 26,
+            "height": 11
+        }
+    ]
+}

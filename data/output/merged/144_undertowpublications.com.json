@@ -1,0 +1,667 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 19,
+            "width": 62,
+            "position": {
+                "column_min": 728,
+                "row_min": 23,
+                "column_max": 790,
+                "row_max": 42
+            }
+        },
+        {
+            "id": 1,
+            "class": "Block",
+            "height": 194,
+            "width": 153,
+            "position": {
+                "column_min": 220,
+                "row_min": 114,
+                "column_max": 373,
+                "row_max": 308
+            },
+            "children": [
+                13,
+                17,
+                18,
+                19,
+                20
+            ]
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 11,
+            "width": 19,
+            "position": {
+                "column_min": 579,
+                "row_min": 114,
+                "column_max": 598,
+                "row_max": 125
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 23,
+            "width": 91,
+            "position": {
+                "column_min": 404,
+                "row_min": 445,
+                "column_max": 495,
+                "row_max": 468
+            }
+        },
+        {
+            "id": 4,
+            "class": "Text",
+            "height": 18,
+            "width": 69,
+            "position": {
+                "column_min": 6,
+                "row_min": 23,
+                "column_max": 75,
+                "row_max": 41
+            },
+            "text_content": "UNDERTOW PUBLICATIONS"
+        },
+        {
+            "id": 5,
+            "class": "Text",
+            "height": 7,
+            "width": 21,
+            "position": {
+                "column_min": 432,
+                "row_min": 29,
+                "column_max": 453,
+                "row_max": 36
+            },
+            "text_content": "HOME"
+        },
+        {
+            "id": 6,
+            "class": "Text",
+            "height": 6,
+            "width": 31,
+            "position": {
+                "column_min": 465,
+                "row_min": 29,
+                "column_max": 496,
+                "row_max": 35
+            },
+            "text_content": "CONTAcT"
+        },
+        {
+            "id": 7,
+            "class": "Text",
+            "height": 7,
+            "width": 31,
+            "position": {
+                "column_min": 509,
+                "row_min": 29,
+                "column_max": 540,
+                "row_max": 36
+            },
+            "text_content": "SUPPORT"
+        },
+        {
+            "id": 8,
+            "class": "Text",
+            "height": 7,
+            "width": 45,
+            "position": {
+                "column_min": 552,
+                "row_min": 29,
+                "column_max": 597,
+                "row_max": 36
+            },
+            "text_content": "SUBMISSIONS"
+        },
+        {
+            "id": 9,
+            "class": "Text",
+            "height": 7,
+            "width": 67,
+            "position": {
+                "column_min": 610,
+                "row_min": 29,
+                "column_max": 677,
+                "row_max": 36
+            },
+            "text_content": "WEIRD HoRROR MAG"
+        },
+        {
+            "id": 10,
+            "class": "Text",
+            "height": 7,
+            "width": 28,
+            "position": {
+                "column_min": 689,
+                "row_min": 29,
+                "column_max": 717,
+                "row_max": 36
+            },
+            "text_content": "٤B٥oKS"
+        },
+        {
+            "id": 11,
+            "class": "Text",
+            "height": 8,
+            "width": 86,
+            "position": {
+                "column_min": 207,
+                "row_min": 90,
+                "column_max": 293,
+                "row_max": 98
+            },
+            "text_content": "BACK TO PRINT BOOKS"
+        },
+        {
+            "id": 12,
+            "class": "Text",
+            "height": 14,
+            "width": 127,
+            "position": {
+                "column_min": 405,
+                "row_min": 114,
+                "column_max": 532,
+                "row_max": 128
+            },
+            "text_content": "Weird Horror Issue #2"
+        },
+        {
+            "id": 13,
+            "class": "Text",
+            "height": 48,
+            "width": 128,
+            "position": {
+                "column_min": 238,
+                "row_min": 117,
+                "column_max": 366,
+                "row_max": 165
+            },
+            "text_content": "M؟!R? ذ ٧  ٠٨٤ ٦ ١٦2 ٧ ٤؟؟٧٢ ٢ ٦٤٧٤٥ ١٠١ ٢،٤؟؟٦٠٢٢٤",
+            "parent": 1
+        },
+        {
+            "id": 14,
+            "class": "Text",
+            "height": 7,
+            "width": 40,
+            "position": {
+                "column_min": 405,
+                "row_min": 138,
+                "column_max": 445,
+                "row_max": 145
+            },
+            "text_content": "$12.00 5+6-66"
+        },
+        {
+            "id": 15,
+            "class": "Text",
+            "height": 11,
+            "width": 117,
+            "position": {
+                "column_min": 408,
+                "row_min": 154,
+                "column_max": 525,
+                "row_max": 165
+            },
+            "text_content": "Weird Horvox edited by Michael Kelly is"
+        },
+        {
+            "id": 16,
+            "class": "Text",
+            "height": 8,
+            "width": 60,
+            "position": {
+                "column_min": 531,
+                "row_min": 157,
+                "column_max": 591,
+                "row_max": 165
+            },
+            "text_content": "new, very promising"
+        },
+        {
+            "id": 17,
+            "class": "Text",
+            "height": 3,
+            "width": 26,
+            "position": {
+                "column_min": 238,
+                "row_min": 166,
+                "column_max": 264,
+                "row_max": 169
+            },
+            "text_content": "٠١ ؛ ٤٢٠؟ ٤٢ ؛ ٢٠١،",
+            "parent": 1
+        },
+        {
+            "id": 18,
+            "class": "Text",
+            "height": 3,
+            "width": 40,
+            "position": {
+                "column_min": 319,
+                "row_min": 166,
+                "column_max": 359,
+                "row_max": 169
+            },
+            "text_content": "٢n ٢ ٤٦٢",
+            "parent": 1
+        },
+        {
+            "id": 19,
+            "class": "Text",
+            "height": 3,
+            "width": 47,
+            "position": {
+                "column_min": 227,
+                "row_min": 171,
+                "column_max": 274,
+                "row_max": 174
+            },
+            "text_content": "؟١ ٠٠٦ ٦٥5 147( ",
+            "parent": 1
+        },
+        {
+            "id": 20,
+            "class": "Text",
+            "height": 5,
+            "width": 53,
+            "position": {
+                "column_min": 312,
+                "row_min": 170,
+                "column_max": 365,
+                "row_max": 175
+            },
+            "text_content": "٨٩U٦UU٨ FE STFPHINLOL",
+            "parent": 1
+        },
+        {
+            "id": 21,
+            "class": "Text",
+            "height": 10,
+            "width": 156,
+            "position": {
+                "column_min": 422,
+                "row_min": 167,
+                "column_max": 578,
+                "row_max": 177
+            },
+            "text_content": "yearly horror magazine featuring fiction articles, and"
+        },
+        {
+            "id": 22,
+            "class": "Text",
+            "height": 5,
+            "width": 22,
+            "position": {
+                "column_min": 405,
+                "row_min": 182,
+                "column_max": 427,
+                "row_max": 187
+            },
+            "text_content": "reVIeNS"
+        },
+        {
+            "id": 23,
+            "class": "Text",
+            "height": 8,
+            "width": 149,
+            "position": {
+                "column_min": 429,
+                "row_min": 179,
+                "column_max": 578,
+                "row_max": 187
+            },
+            "text_content": "The fiction in the first issue is excellent and look"
+        },
+        {
+            "id": 24,
+            "class": "Text",
+            "height": 7,
+            "width": 50,
+            "position": {
+                "column_min": 405,
+                "row_min": 192,
+                "column_max": 455,
+                "row_max": 199
+            },
+            "text_content": "torward to more"
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 10,
+            "width": 150,
+            "position": {
+                "column_min": 403,
+                "row_min": 203,
+                "column_max": 553,
+                "row_max": 213
+            },
+            "text_content": "Ellen Datlow editor of The Best Horvon of the Year"
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 7,
+            "width": 60,
+            "position": {
+                "column_min": 406,
+                "row_min": 224,
+                "column_max": 466,
+                "row_max": 231
+            },
+            "text_content": "Welcome to the new"
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 10,
+            "width": 97,
+            "position": {
+                "column_min": 466,
+                "row_min": 223,
+                "column_max": 563,
+                "row_max": 233
+            },
+            "text_content": "pulp! Weird Horror magazine is"
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 5,
+            "width": 33,
+            "position": {
+                "column_min": 567,
+                "row_min": 226,
+                "column_max": 600,
+                "row_max": 231
+            },
+            "text_content": "IleW venue"
+        },
+        {
+            "id": 29,
+            "class": "Text",
+            "height": 10,
+            "width": 58,
+            "position": {
+                "column_min": 404,
+                "row_min": 234,
+                "column_max": 462,
+                "row_max": 244
+            },
+            "text_content": "for fiction articles,"
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 6,
+            "width": 23,
+            "position": {
+                "column_min": 463,
+                "row_min": 236,
+                "column_max": 486,
+                "row_max": 242
+            },
+            "text_content": "reVICWS "
+        },
+        {
+            "id": 31,
+            "class": "Text",
+            "height": 8,
+            "width": 92,
+            "position": {
+                "column_min": 488,
+                "row_min": 236,
+                "column_max": 580,
+                "row_max": 244
+            },
+            "text_content": "and commentary We expect to"
+        },
+        {
+            "id": 32,
+            "class": "Text",
+            "height": 10,
+            "width": 109,
+            "position": {
+                "column_min": 428,
+                "row_min": 247,
+                "column_max": 537,
+                "row_max": 257
+            },
+            "text_content": "twice yearly Long live the new pulp!"
+        },
+        {
+            "id": 33,
+            "class": "Text",
+            "height": 11,
+            "width": 100,
+            "position": {
+                "column_min": 403,
+                "row_min": 265,
+                "column_max": 503,
+                "row_max": 276
+            },
+            "text_content": "FICTION: Maria Abrams; Mary"
+        },
+        {
+            "id": 34,
+            "class": "Text",
+            "height": 8,
+            "width": 82,
+            "position": {
+                "column_min": 503,
+                "row_min": 267,
+                "column_max": 585,
+                "row_max": 275
+            },
+            "text_content": "Berman; Rob Francis; Marc"
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 10,
+            "width": 171,
+            "position": {
+                "column_min": 404,
+                "row_min": 278,
+                "column_max": 575,
+                "row_max": 288
+            },
+            "text_content": "Joan; Alys Key; Catherine MacLeod; Evan James Sheldon;"
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 10,
+            "width": 82,
+            "position": {
+                "column_min": 404,
+                "row_min": 290,
+                "column_max": 486,
+                "row_max": 300
+            },
+            "text_content": "Kristina Ten; Stephen Volk"
+        },
+        {
+            "id": 37,
+            "class": "Text",
+            "height": 10,
+            "width": 141,
+            "position": {
+                "column_min": 404,
+                "row_min": 309,
+                "column_max": 545,
+                "row_max": 319
+            },
+            "text_content": "NON FICTION: Tom Goldstein; Orrin Greyi"
+        },
+        {
+            "id": 38,
+            "class": "Text",
+            "height": 7,
+            "width": 21,
+            "position": {
+                "column_min": 546,
+                "row_min": 311,
+                "column_max": 567,
+                "row_max": 318
+            },
+            "text_content": "Lysette"
+        },
+        {
+            "id": 39,
+            "class": "Text",
+            "height": 8,
+            "width": 95,
+            "position": {
+                "column_min": 405,
+                "row_min": 322,
+                "column_max": 500,
+                "row_max": 330
+            },
+            "text_content": "Stevenson; and Simon Strantzas "
+        },
+        {
+            "id": 40,
+            "class": "Text",
+            "height": 8,
+            "width": 87,
+            "position": {
+                "column_min": 404,
+                "row_min": 341,
+                "column_max": 491,
+                "row_max": 349
+            },
+            "text_content": "COVER ART: Nick Gucker"
+        },
+        {
+            "id": 41,
+            "class": "Text",
+            "height": 10,
+            "width": 176,
+            "position": {
+                "column_min": 403,
+                "row_min": 360,
+                "column_max": 579,
+                "row_max": 370
+            },
+            "text_content": "INTERIOR ART: Wesley Edwards; and Nathaniel Winter-"
+        },
+        {
+            "id": 42,
+            "class": "Text",
+            "height": 7,
+            "width": 22,
+            "position": {
+                "column_min": 405,
+                "row_min": 374,
+                "column_max": 427,
+                "row_max": 381
+            },
+            "text_content": "Hebert"
+        },
+        {
+            "id": 43,
+            "class": "Text",
+            "height": 11,
+            "width": 121,
+            "position": {
+                "column_min": 403,
+                "row_min": 391,
+                "column_max": 524,
+                "row_max": 402
+            },
+            "text_content": "DESIGN: Vince Haig; and Sam Cowan"
+        },
+        {
+            "id": 44,
+            "class": "Text",
+            "height": 9,
+            "width": 30,
+            "position": {
+                "column_min": 405,
+                "row_min": 412,
+                "column_max": 435,
+                "row_max": 421
+            },
+            "text_content": "Quantity:"
+        },
+        {
+            "id": 45,
+            "class": "Text",
+            "height": 7,
+            "width": 17,
+            "position": {
+                "column_min": 414,
+                "row_min": 478,
+                "column_max": 431,
+                "row_max": 485
+            },
+            "text_content": "Share"
+        },
+        {
+            "id": 46,
+            "class": "Text",
+            "height": 14,
+            "width": 270,
+            "position": {
+                "column_min": 264,
+                "row_min": 498,
+                "column_max": 534,
+                "row_max": 512
+            },
+            "text_content": "PLEASE NOTE PRICES ARE IN US. FUNDS"
+        },
+        {
+            "id": 47,
+            "class": "Text",
+            "height": 8,
+            "width": 107,
+            "position": {
+                "column_min": 346,
+                "row_min": 712,
+                "column_max": 453,
+                "row_max": 720
+            },
+            "text_content": "UNDERTOWEOOKSaGMAILcOM"
+        },
+        {
+            "id": 48,
+            "class": "Text",
+            "height": 8,
+            "width": 102,
+            "position": {
+                "column_min": 349,
+                "row_min": 735,
+                "column_max": 451,
+                "row_max": 743
+            },
+            "text_content": "UNDERTOW PUBLICATIONS"
+        },
+        {
+            "id": 49,
+            "class": "Text",
+            "height": 11,
+            "width": 25,
+            "position": {
+                "column_min": 403,
+                "row_min": 245,
+                "column_max": 428,
+                "row_max": 256
+            },
+            "text_content": "publish"
+        }
+    ],
+    "img_shape": [
+        773,
+        799,
+        3
+    ]
+}

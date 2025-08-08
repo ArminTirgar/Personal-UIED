@@ -1,0 +1,569 @@
+{
+    "img_shape": [
+        3129,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "A00Ut",
+            "column_min": 1125,
+            "row_min": 33,
+            "column_max": 1174,
+            "row_max": 47,
+            "width": 49,
+            "height": 14
+        },
+        {
+            "id": 1,
+            "content": "Contribute",
+            "column_min": 1218,
+            "row_min": 30,
+            "column_max": 1296,
+            "row_max": 47,
+            "width": 78,
+            "height": 17
+        },
+        {
+            "id": 2,
+            "content": "English",
+            "column_min": 1343,
+            "row_min": 30,
+            "column_max": 1396,
+            "row_max": 49,
+            "width": 53,
+            "height": 19
+        },
+        {
+            "id": 3,
+            "content": "Open Source Guides Open source software is made by people just like you Learn how to",
+            "column_min": 633,
+            "row_min": 163,
+            "column_max": 1285,
+            "row_max": 261,
+            "width": 652,
+            "height": 98
+        },
+        {
+            "id": 4,
+            "content": "launch and grow your project",
+            "column_min": 809,
+            "row_min": 262,
+            "column_max": 1104,
+            "row_max": 290,
+            "width": 295,
+            "height": 28
+        },
+        {
+            "id": 5,
+            "content": "How to Contribute to Open Source",
+            "column_min": 540,
+            "row_min": 675,
+            "column_max": 874,
+            "row_max": 703,
+            "width": 334,
+            "height": 28
+        },
+        {
+            "id": 6,
+            "content": "Starting an Open Source Project",
+            "column_min": 1051,
+            "row_min": 670,
+            "column_max": 1371,
+            "row_max": 707,
+            "width": 320,
+            "height": 37
+        },
+        {
+            "id": 7,
+            "content": "Want to contribute",
+            "column_min": 514,
+            "row_min": 712,
+            "column_max": 648,
+            "row_max": 729,
+            "width": 134,
+            "height": 17
+        },
+        {
+            "id": 8,
+            "content": "open source ?",
+            "column_min": 668,
+            "row_min": 715,
+            "column_max": 768,
+            "row_max": 731,
+            "width": 100,
+            "height": 16
+        },
+        {
+            "id": 9,
+            "content": "guide to making",
+            "column_min": 780,
+            "row_min": 709,
+            "column_max": 902,
+            "row_max": 733,
+            "width": 122,
+            "height": 24
+        },
+        {
+            "id": 10,
+            "content": "Learn more about the world of open source and get",
+            "column_min": 1028,
+            "row_min": 712,
+            "column_max": 1399,
+            "row_max": 731,
+            "width": 371,
+            "height": 19
+        },
+        {
+            "id": 11,
+            "content": "open source contributions, for first timers and for",
+            "column_min": 531,
+            "row_min": 734,
+            "column_max": 885,
+            "row_max": 751,
+            "width": 354,
+            "height": 17
+        },
+        {
+            "id": 12,
+            "content": "ready launch your own project",
+            "column_min": 1091,
+            "row_min": 734,
+            "column_max": 1333,
+            "row_max": 753,
+            "width": 242,
+            "height": 19
+        },
+        {
+            "id": 13,
+            "content": "veterans ",
+            "column_min": 671,
+            "row_min": 756,
+            "column_max": 739,
+            "row_max": 771,
+            "width": 68,
+            "height": 15
+        },
+        {
+            "id": 14,
+            "content": "Finding Users for Your Project",
+            "column_min": 560,
+            "row_min": 1129,
+            "column_max": 857,
+            "row_max": 1158,
+            "width": 297,
+            "height": 29
+        },
+        {
+            "id": 15,
+            "content": "Building Welcoming Communities",
+            "column_min": 1048,
+            "row_min": 1127,
+            "column_max": 1375,
+            "row_max": 1158,
+            "width": 327,
+            "height": 31
+        },
+        {
+            "id": 16,
+            "content": "Help your open source project grow by getting it in the",
+            "column_min": 512,
+            "row_min": 1167,
+            "column_max": 903,
+            "row_max": 1186,
+            "width": 391,
+            "height": 19
+        },
+        {
+            "id": 17,
+            "content": "Building community that encourages people to use",
+            "column_min": 1021,
+            "row_min": 1164,
+            "column_max": 1401,
+            "row_max": 1188,
+            "width": 380,
+            "height": 24
+        },
+        {
+            "id": 18,
+            "content": "hands of happy users",
+            "column_min": 627,
+            "row_min": 1189,
+            "column_max": 788,
+            "row_max": 1206,
+            "width": 161,
+            "height": 17
+        },
+        {
+            "id": 19,
+            "content": "contribute to, and evangelize your project",
+            "column_min": 1062,
+            "row_min": 1189,
+            "column_max": 1365,
+            "row_max": 1206,
+            "width": 303,
+            "height": 17
+        },
+        {
+            "id": 20,
+            "content": "Best Practices for Maintainers",
+            "column_min": 560,
+            "row_min": 1562,
+            "column_max": 852,
+            "row_max": 1588,
+            "width": 292,
+            "height": 26
+        },
+        {
+            "id": 21,
+            "content": "Leadership and Governance",
+            "column_min": 1073,
+            "row_min": 1562,
+            "column_max": 1351,
+            "row_max": 1590,
+            "width": 278,
+            "height": 28
+        },
+        {
+            "id": 22,
+            "content": "Making your life easier as an open source maintainer",
+            "column_min": 514,
+            "row_min": 1598,
+            "column_max": 900,
+            "row_max": 1619,
+            "width": 386,
+            "height": 21
+        },
+        {
+            "id": 23,
+            "content": "Growing open source projects can benefit from formal",
+            "column_min": 1016,
+            "row_min": 1596,
+            "column_max": 1410,
+            "row_max": 1620,
+            "width": 394,
+            "height": 24
+        },
+        {
+            "id": 24,
+            "content": "from documenting processes to leveraging your",
+            "column_min": 534,
+            "row_min": 1620,
+            "column_max": 881,
+            "row_max": 1641,
+            "width": 347,
+            "height": 21
+        },
+        {
+            "id": 25,
+            "content": "rules for making decisions",
+            "column_min": 1116,
+            "row_min": 1622,
+            "column_max": 1311,
+            "row_max": 1638,
+            "width": 195,
+            "height": 16
+        },
+        {
+            "id": 26,
+            "content": "community",
+            "column_min": 663,
+            "row_min": 1644,
+            "column_max": 751,
+            "row_max": 1660,
+            "width": 88,
+            "height": 16
+        },
+        {
+            "id": 27,
+            "content": "را",
+            "column_min": 1089,
+            "row_min": 1832,
+            "column_max": 1115,
+            "row_max": 1849,
+            "width": 26,
+            "height": 17
+        },
+        {
+            "id": 28,
+            "content": "Getting Paid for Open Source Work",
+            "column_min": 538,
+            "row_min": 2017,
+            "column_max": 879,
+            "row_max": 2045,
+            "width": 341,
+            "height": 28
+        },
+        {
+            "id": 29,
+            "content": "Your Code of Conduct",
+            "column_min": 1102,
+            "row_min": 2017,
+            "column_max": 1324,
+            "row_max": 2043,
+            "width": 222,
+            "height": 26
+        },
+        {
+            "id": 30,
+            "content": "Sustain your work in open source by getting financial",
+            "column_min": 519,
+            "row_min": 2054,
+            "column_max": 898,
+            "row_max": 2073,
+            "width": 379,
+            "height": 19
+        },
+        {
+            "id": 31,
+            "content": "Facilitate healthy and constructive community behavior",
+            "column_min": 1013,
+            "row_min": 2054,
+            "column_max": 1413,
+            "row_max": 2071,
+            "width": 400,
+            "height": 17
+        },
+        {
+            "id": 32,
+            "content": "support for your time or your project",
+            "column_min": 573,
+            "row_min": 2074,
+            "column_max": 841,
+            "row_max": 2093,
+            "width": 268,
+            "height": 19
+        },
+        {
+            "id": 33,
+            "content": "by adopting and enforcing code of conduct",
+            "column_min": 1050,
+            "row_min": 2073,
+            "column_max": 1377,
+            "row_max": 2093,
+            "width": 327,
+            "height": 20
+        },
+        {
+            "id": 34,
+            "content": "Open Source Metrics",
+            "column_min": 604,
+            "row_min": 2449,
+            "column_max": 811,
+            "row_max": 2478,
+            "width": 207,
+            "height": 29
+        },
+        {
+            "id": 35,
+            "content": "The Legal Side of Open Source",
+            "column_min": 1061,
+            "row_min": 2449,
+            "column_max": 1363,
+            "row_max": 2478,
+            "width": 302,
+            "height": 29
+        },
+        {
+            "id": 36,
+            "content": "Make informed decisions to help your open source",
+            "column_min": 527,
+            "row_min": 2487,
+            "column_max": 888,
+            "row_max": 2506,
+            "width": 361,
+            "height": 19
+        },
+        {
+            "id": 37,
+            "content": "Everything youve ever wondered about the legal side of",
+            "column_min": 1011,
+            "row_min": 2487,
+            "column_max": 1416,
+            "row_max": 2506,
+            "width": 405,
+            "height": 19
+        },
+        {
+            "id": 38,
+            "content": "project thrive by measuring and tracking its SUCcess,",
+            "column_min": 519,
+            "row_min": 2509,
+            "column_max": 895,
+            "row_max": 2526,
+            "width": 376,
+            "height": 17
+        },
+        {
+            "id": 39,
+            "content": "open source, and few things you didn t",
+            "column_min": 1067,
+            "row_min": 2509,
+            "column_max": 1360,
+            "row_max": 2526,
+            "width": 293,
+            "height": 17
+        },
+        {
+            "id": 40,
+            "content": "Contribute",
+            "column_min": 661,
+            "row_min": 2793,
+            "column_max": 768,
+            "row_max": 2812,
+            "width": 107,
+            "height": 19
+        },
+        {
+            "id": 41,
+            "content": "Stay in touch",
+            "column_min": 1139,
+            "row_min": 2789,
+            "column_max": 1270,
+            "row_max": 2815,
+            "width": 131,
+            "height": 26
+        },
+        {
+            "id": 42,
+            "content": "Want to Iake",
+            "column_min": 517,
+            "row_min": 2837,
+            "column_max": 631,
+            "row_max": 2853,
+            "width": 114,
+            "height": 16
+        },
+        {
+            "id": 43,
+            "content": "suggestion? This content is open",
+            "column_min": 648,
+            "row_min": 2833,
+            "column_max": 913,
+            "row_max": 2857,
+            "width": 265,
+            "height": 24
+        },
+        {
+            "id": 44,
+            "content": "Be the first to hear",
+            "column_min": 991,
+            "row_min": 2837,
+            "column_max": 1145,
+            "row_max": 2853,
+            "width": 154,
+            "height": 16
+        },
+        {
+            "id": 45,
+            "content": "bout GitHub s latest open source",
+            "column_min": 1156,
+            "row_min": 2833,
+            "column_max": 1422,
+            "row_max": 2857,
+            "width": 266,
+            "height": 24
+        },
+        {
+            "id": 46,
+            "content": "source  Help us improve it",
+            "column_min": 605,
+            "row_min": 2859,
+            "column_max": 822,
+            "row_max": 2880,
+            "width": 217,
+            "height": 21
+        },
+        {
+            "id": 47,
+            "content": "tips and resources ",
+            "column_min": 1128,
+            "row_min": 2861,
+            "column_max": 1279,
+            "row_max": 2878,
+            "width": 151,
+            "height": 17
+        },
+        {
+            "id": 48,
+            "content": "Contribute",
+            "column_min": 671,
+            "row_min": 2905,
+            "column_max": 761,
+            "row_max": 2922,
+            "width": 90,
+            "height": 17
+        },
+        {
+            "id": 49,
+            "content": "Email Ad٥reSS",
+            "column_min": 1042,
+            "row_min": 2907,
+            "column_max": 1149,
+            "row_max": 2927,
+            "width": 107,
+            "height": 20
+        },
+        {
+            "id": 50,
+            "content": "Subscribe",
+            "column_min": 1165,
+            "row_min": 2961,
+            "column_max": 1245,
+            "row_max": 2978,
+            "width": 80,
+            "height": 17
+        },
+        {
+            "id": 51,
+            "content": "with",
+            "column_min": 847,
+            "row_min": 3079,
+            "column_max": 878,
+            "row_max": 3095,
+            "width": 31,
+            "height": 16
+        },
+        {
+            "id": 52,
+            "content": "by 0",
+            "column_min": 904,
+            "row_min": 3075,
+            "column_max": 955,
+            "row_max": 3099,
+            "width": 51,
+            "height": 24
+        },
+        {
+            "id": 53,
+            "content": "and friends",
+            "column_min": 959,
+            "row_min": 3079,
+            "column_max": 1044,
+            "row_max": 3095,
+            "width": 85,
+            "height": 16
+        },
+        {
+            "id": 54,
+            "content": "fine print",
+            "column_min": 1389,
+            "row_min": 3079,
+            "column_max": 1453,
+            "row_max": 3095,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 55,
+            "content": "865638 ",
+            "column_min": 1269,
+            "row_min": 1845,
+            "column_max": 1324,
+            "row_max": 1886,
+            "width": 55,
+            "height": 41
+        }
+    ]
+}

@@ -1,0 +1,384 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 42,
+            "width": 44,
+            "position": {
+                "column_min": 17,
+                "row_min": 0,
+                "column_max": 61,
+                "row_max": 42
+            }
+        },
+        {
+            "id": 1,
+            "class": "Block",
+            "height": 121,
+            "width": 163,
+            "position": {
+                "column_min": 102,
+                "row_min": 0,
+                "column_max": 265,
+                "row_max": 121
+            },
+            "children": [
+                2,
+                4,
+                7,
+                12
+            ]
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 56,
+            "width": 53,
+            "position": {
+                "column_min": 212,
+                "row_min": 0,
+                "column_max": 265,
+                "row_max": 56
+            },
+            "parent": 1
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 19,
+            "width": 14,
+            "position": {
+                "column_min": 3,
+                "row_min": 36,
+                "column_max": 17,
+                "row_max": 55
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 24,
+            "width": 16,
+            "position": {
+                "column_min": 197,
+                "row_min": 39,
+                "column_max": 213,
+                "row_max": 63
+            },
+            "parent": 1
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 12,
+            "width": 13,
+            "position": {
+                "column_min": 17,
+                "row_min": 44,
+                "column_max": 30,
+                "row_max": 56
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 18,
+            "width": 13,
+            "position": {
+                "column_min": 62,
+                "row_min": 66,
+                "column_max": 75,
+                "row_max": 84
+            }
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 16,
+            "width": 11,
+            "position": {
+                "column_min": 252,
+                "row_min": 86,
+                "column_max": 263,
+                "row_max": 102
+            },
+            "parent": 1
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 28,
+            "width": 15,
+            "position": {
+                "column_min": 75,
+                "row_min": 93,
+                "column_max": 90,
+                "row_max": 121
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 88,
+            "width": 199,
+            "position": {
+                "column_min": 0,
+                "row_min": 198,
+                "column_max": 199,
+                "row_max": 286
+            }
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 27,
+            "width": 94,
+            "position": {
+                "column_min": 40,
+                "row_min": 424,
+                "column_max": 134,
+                "row_max": 451
+            }
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "height": 10,
+            "width": 66,
+            "position": {
+                "column_min": 55,
+                "row_min": 779,
+                "column_max": 121,
+                "row_max": 789
+            }
+        },
+        {
+            "id": 12,
+            "class": "Text",
+            "height": 14,
+            "width": 50,
+            "position": {
+                "column_min": 113,
+                "row_min": 54,
+                "column_max": 163,
+                "row_max": 68
+            },
+            "text_content": "Autonomy",
+            "parent": 1
+        },
+        {
+            "id": 13,
+            "class": "Text",
+            "height": 27,
+            "width": 75,
+            "position": {
+                "column_min": 93,
+                "row_min": 130,
+                "column_max": 168,
+                "row_max": 157
+            },
+            "text_content": "Autonomy is an independent, progressive research orgunisotion thot focuses on tackling climate change, the future of work and economic planning"
+        },
+        {
+            "id": 14,
+            "class": "Text",
+            "height": 7,
+            "width": 156,
+            "position": {
+                "column_min": 55,
+                "row_min": 349,
+                "column_max": 211,
+                "row_max": 356
+            },
+            "text_content": "Find out obout our ASPECTT database and how it con help your work:"
+        },
+        {
+            "id": 15,
+            "class": "Text",
+            "height": 2,
+            "width": 19,
+            "position": {
+                "column_min": 104,
+                "row_min": 366,
+                "column_max": 123,
+                "row_max": 368
+            },
+            "text_content": "ASPECH ان ا أوأن"
+        },
+        {
+            "id": 16,
+            "class": "Text",
+            "height": 2,
+            "width": 13,
+            "position": {
+                "column_min": 131,
+                "row_min": 366,
+                "column_max": 144,
+                "row_max": 368
+            },
+            "text_content": "inoushio one"
+        },
+        {
+            "id": 17,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 156,
+                "row_min": 366,
+                "column_max": 166,
+                "row_max": 368
+            },
+            "text_content": "- tronsition5"
+        },
+        {
+            "id": 18,
+            "class": "Text",
+            "height": 8,
+            "width": 28,
+            "position": {
+                "column_min": 117,
+                "row_min": 510,
+                "column_max": 145,
+                "row_max": 518
+            },
+            "text_content": "LATEST"
+        },
+        {
+            "id": 19,
+            "class": "Text",
+            "height": 4,
+            "width": 12,
+            "position": {
+                "column_min": 71,
+                "row_min": 547,
+                "column_max": 83,
+                "row_max": 551
+            },
+            "text_content": "Aulornotioni"
+        },
+        {
+            "id": 20,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 107,
+                "row_min": 547,
+                "column_max": 115,
+                "row_max": 550
+            },
+            "text_content": "Climute"
+        },
+        {
+            "id": 21,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 121,
+                "row_min": 547,
+                "column_max": 134,
+                "row_max": 550
+            },
+            "text_content": "Crisis cf wcrk"
+        },
+        {
+            "id": 22,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 139,
+                "row_min": 547,
+                "column_max": 147,
+                "row_max": 550
+            },
+            "text_content": "Genider"
+        },
+        {
+            "id": 23,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 152,
+                "row_min": 547,
+                "column_max": 162,
+                "row_max": 550
+            },
+            "text_content": ". Interviews"
+        },
+        {
+            "id": 24,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 168,
+                "row_min": 547,
+                "column_max": 174,
+                "row_max": 550
+            },
+            "text_content": "News"
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 4,
+            "width": 10,
+            "position": {
+                "column_min": 179,
+                "row_min": 547,
+                "column_max": 189,
+                "row_max": 551
+            },
+            "text_content": ". Precority"
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 4,
+            "width": 14,
+            "position": {
+                "column_min": 198,
+                "row_min": 550,
+                "column_max": 212,
+                "row_max": 554
+            },
+            "text_content": "Werking time"
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 2,
+            "width": 16,
+            "position": {
+                "column_min": 124,
+                "row_min": 748,
+                "column_max": 140,
+                "row_max": 750
+            },
+            "text_content": "`SHOW MORE"
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 88,
+                "row_min": 547,
+                "column_max": 97,
+                "row_max": 550
+            },
+            "text_content": "Bosic inc"
+        }
+    ],
+    "img_shape": [
+        800,
+        266,
+        3
+    ]
+}

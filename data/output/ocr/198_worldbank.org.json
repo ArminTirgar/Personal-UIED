@@ -1,0 +1,89 @@
+{
+    "img_shape": [
+        1080,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Redirect Notice",
+            "column_min": 876,
+            "row_min": 238,
+            "column_max": 1044,
+            "row_max": 264,
+            "width": 168,
+            "height": 26
+        },
+        {
+            "id": 1,
+            "content": "The link you have followed has requested to redirect you to",
+            "column_min": 777,
+            "row_min": 280,
+            "column_max": 1145,
+            "row_max": 299,
+            "width": 368,
+            "height": 19
+        },
+        {
+            "id": 2,
+            "content": "https  WW worldbank org en news series the development podcast",
+            "column_min": 744,
+            "row_min": 303,
+            "column_max": 1177,
+            "row_max": 323,
+            "width": 433,
+            "height": 20
+        },
+        {
+            "id": 3,
+            "content": "If you do not want to continue please close this tab",
+            "column_min": 799,
+            "row_min": 337,
+            "column_max": 1119,
+            "row_max": 355,
+            "width": 320,
+            "height": 18
+        },
+        {
+            "id": 4,
+            "content": "Proceed to",
+            "column_min": 867,
+            "row_min": 385,
+            "column_max": 945,
+            "row_max": 401,
+            "width": 78,
+            "height": 16
+        },
+        {
+            "id": 5,
+            "content": "WWW Worldbankorg",
+            "column_min": 943,
+            "row_min": 380,
+            "column_max": 1090,
+            "row_max": 406,
+            "width": 147,
+            "height": 26
+        },
+        {
+            "id": 6,
+            "content": "Microsoft Defender Ior Cloud Apps",
+            "column_min": 41,
+            "row_min": 1027,
+            "column_max": 259,
+            "row_max": 1045,
+            "width": 218,
+            "height": 18
+        },
+        {
+            "id": 7,
+            "content": "Terms Privacy",
+            "column_min": 285,
+            "row_min": 1027,
+            "column_max": 381,
+            "row_max": 1043,
+            "width": 96,
+            "height": 16
+        }
+    ]
+}

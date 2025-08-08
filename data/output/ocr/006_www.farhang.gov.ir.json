@@ -1,0 +1,2089 @@
+{
+    "img_shape": [
+        3268,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "٩ آمرداد",
+            "column_min": 180,
+            "row_min": 6,
+            "column_max": 223,
+            "row_max": 21,
+            "width": 43,
+            "height": 15
+        },
+        {
+            "id": 1,
+            "content": "سنىد",
+            "column_min": 226,
+            "row_min": 6,
+            "column_max": 251,
+            "row_max": 18,
+            "width": 25,
+            "height": 12
+        },
+        {
+            "id": 2,
+            "content": "٤٥9 ٥s٥",
+            "column_min": 394,
+            "row_min": 9,
+            "column_max": 437,
+            "row_max": 21,
+            "width": 43,
+            "height": 12
+        },
+        {
+            "id": 3,
+            "content": "يبوندها",
+            "column_min": 1020,
+            "row_min": 6,
+            "column_max": 1060,
+            "row_max": 21,
+            "width": 40,
+            "height": 15
+        },
+        {
+            "id": 4,
+            "content": "تماس با ما",
+            "column_min": 1078,
+            "row_min": 6,
+            "column_max": 1137,
+            "row_max": 23,
+            "width": 59,
+            "height": 17
+        },
+        {
+            "id": 5,
+            "content": "اعضا بخش",
+            "column_min": 1153,
+            "row_min": 4,
+            "column_max": 1208,
+            "row_max": 21,
+            "width": 55,
+            "height": 17
+        },
+        {
+            "id": 6,
+            "content": "ابزار افراد",
+            "column_min": 1247,
+            "row_min": 37,
+            "column_max": 1295,
+            "row_max": 54,
+            "width": 48,
+            "height": 17
+        },
+        {
+            "id": 7,
+            "content": "کم توان",
+            "column_min": 1257,
+            "row_min": 55,
+            "column_max": 1297,
+            "row_max": 72,
+            "width": 40,
+            "height": 17
+        },
+        {
+            "id": 8,
+            "content": "وزارت",
+            "column_min": 875,
+            "row_min": 68,
+            "column_max": 950,
+            "row_max": 105,
+            "width": 75,
+            "height": 37
+        },
+        {
+            "id": 9,
+            "content": "Ministry of Culture  ارشاداسلامی",
+            "column_min": 686,
+            "row_min": 59,
+            "column_max": 820,
+            "row_max": 126,
+            "width": 134,
+            "height": 67
+        },
+        {
+            "id": 10,
+            "content": "Islamic Guidance",
+            "column_min": 831,
+            "row_min": 108,
+            "column_max": 945,
+            "row_max": 123,
+            "width": 114,
+            "height": 15
+        },
+        {
+            "id": 11,
+            "content": "يکذاری بایّ ور",
+            "column_min": 192,
+            "row_min": 143,
+            "column_max": 257,
+            "row_max": 167,
+            "width": 65,
+            "height": 24
+        },
+        {
+            "id": 12,
+            "content": "سخن شما با وزير",
+            "column_min": 1002,
+            "row_min": 190,
+            "column_max": 1103,
+            "row_max": 207,
+            "width": 101,
+            "height": 17
+        },
+        {
+            "id": 13,
+            "content": "معرفى وزارتخانه ",
+            "column_min": 1135,
+            "row_min": 184,
+            "column_max": 1235,
+            "row_max": 210,
+            "width": 100,
+            "height": 26
+        },
+        {
+            "id": 14,
+            "content": "اخبار ویژه",
+            "column_min": 1215,
+            "row_min": 243,
+            "column_max": 1283,
+            "row_max": 267,
+            "width": 68,
+            "height": 24
+        },
+        {
+            "id": 15,
+            "content": "وزارت فرنک و ارشاداسای",
+            "column_min": 268,
+            "row_min": 272,
+            "column_max": 413,
+            "row_max": 303,
+            "width": 145,
+            "height": 31
+        },
+        {
+            "id": 16,
+            "content": "مستقیم با سامانه ارتباط هنگ و ارشاد وذیر  اسلامی",
+            "column_min": 202,
+            "row_min": 302,
+            "column_max": 489,
+            "row_max": 375,
+            "width": 287,
+            "height": 73
+        },
+        {
+            "id": 17,
+            "content": ".9",
+            "column_min": 1415,
+            "row_min": 358,
+            "column_max": 1435,
+            "row_max": 383,
+            "width": 20,
+            "height": 25
+        },
+        {
+            "id": 18,
+            "content": "شفاف سازی",
+            "column_min": 210,
+            "row_min": 519,
+            "column_max": 274,
+            "row_max": 537,
+            "width": 64,
+            "height": 18
+        },
+        {
+            "id": 19,
+            "content": "پیشخوان ارباب رجوع",
+            "column_min": 371,
+            "row_min": 522,
+            "column_max": 483,
+            "row_max": 539,
+            "width": 112,
+            "height": 17
+        },
+        {
+            "id": 20,
+            "content": "سلامت اداری حوزه فرهنگ",
+            "column_min": 547,
+            "row_min": 519,
+            "column_max": 685,
+            "row_max": 539,
+            "width": 138,
+            "height": 20
+        },
+        {
+            "id": 21,
+            "content": "مکاتبات [",
+            "column_min": 364,
+            "row_min": 540,
+            "column_max": 412,
+            "row_max": 552,
+            "width": 48,
+            "height": 12
+        },
+        {
+            "id": 22,
+            "content": ")ثبت وپیگیری",
+            "column_min": 412,
+            "row_min": 537,
+            "column_max": 493,
+            "row_max": 557,
+            "width": 81,
+            "height": 20
+        },
+        {
+            "id": 23,
+            "content": "صحن علنى مجلس :",
+            "column_min": 923,
+            "row_min": 606,
+            "column_max": 1024,
+            "row_max": 623,
+            "width": 101,
+            "height": 17
+        },
+        {
+            "id": 24,
+            "content": "نمايندگان وزير فرهنك وارشاد اسلامى درياسخ",
+            "column_min": 1038,
+            "row_min": 604,
+            "column_max": 1282,
+            "row_max": 623,
+            "width": 244,
+            "height": 19
+        },
+        {
+            "id": 25,
+            "content": "هنرى بركزار مىكندا",
+            "column_min": 744,
+            "row_min": 632,
+            "column_max": 856,
+            "row_max": 649,
+            "width": 112,
+            "height": 17
+        },
+        {
+            "id": 26,
+            "content": "جشنواره فرهنگی اهالى فرهنگء هنر ورسانه درجنگ ١٢ روزه مراسم امكانات محدود صدها رويداد تشريح اقدامات وزارت فرهنگ وزارت فرهنگ",
+            "column_min": 866,
+            "row_min": 628,
+            "column_max": 1283,
+            "row_max": 673,
+            "width": 417,
+            "height": 45
+        },
+        {
+            "id": 27,
+            "content": "مدیران ملاقات",
+            "column_min": 198,
+            "row_min": 650,
+            "column_max": 289,
+            "row_max": 669,
+            "width": 91,
+            "height": 19
+        },
+        {
+            "id": 28,
+            "content": "سامانه ملى انتشار",
+            "column_min": 384,
+            "row_min": 652,
+            "column_max": 480,
+            "row_max": 669,
+            "width": 96,
+            "height": 17
+        },
+        {
+            "id": 29,
+            "content": "تصمیم کیری مشارکت",
+            "column_min": 550,
+            "row_min": 652,
+            "column_max": 675,
+            "row_max": 669,
+            "width": 125,
+            "height": 17
+        },
+        {
+            "id": 30,
+            "content": "اطلاعات دسترسی آزاد",
+            "column_min": 366,
+            "row_min": 670,
+            "column_max": 491,
+            "row_max": 687,
+            "width": 125,
+            "height": 17
+        },
+        {
+            "id": 31,
+            "content": "اخبار",
+            "column_min": 1209,
+            "row_min": 736,
+            "column_max": 1244,
+            "row_max": 756,
+            "width": 35,
+            "height": 20
+        },
+        {
+            "id": 32,
+            "content": "انتظامى : از توسعهی لفظی سمت توسعهى واقعى",
+            "column_min": 209,
+            "row_min": 800,
+            "column_max": 342,
+            "row_max": 840,
+            "width": 133,
+            "height": 40
+        },
+        {
+            "id": 33,
+            "content": "امکانات",
+            "column_min": 476,
+            "row_min": 805,
+            "column_max": 516,
+            "row_max": 818,
+            "width": 40,
+            "height": 13
+        },
+        {
+            "id": 34,
+            "content": "وزارت   فرهنک",
+            "column_min": 535,
+            "row_min": 805,
+            "column_max": 606,
+            "row_max": 823,
+            "width": 71,
+            "height": 18
+        },
+        {
+            "id": 35,
+            "content": "دبیر",
+            "column_min": 744,
+            "row_min": 808,
+            "column_max": 769,
+            "row_max": 823,
+            "width": 25,
+            "height": 15
+        },
+        {
+            "id": 36,
+            "content": "طریقی غلامرضا",
+            "column_min": 782,
+            "row_min": 803,
+            "column_max": 874,
+            "row_max": 823,
+            "width": 92,
+            "height": 20
+        },
+        {
+            "id": 37,
+            "content": "اخبار ستادی",
+            "column_min": 1074,
+            "row_min": 800,
+            "column_max": 1150,
+            "row_max": 824,
+            "width": 76,
+            "height": 24
+        },
+        {
+            "id": 38,
+            "content": "رویداد",
+            "column_min": 476,
+            "row_min": 823,
+            "column_max": 514,
+            "row_max": 838,
+            "width": 38,
+            "height": 15
+        },
+        {
+            "id": 39,
+            "content": "مبدها",
+            "column_min": 524,
+            "row_min": 823,
+            "column_max": 555,
+            "row_max": 835,
+            "width": 31,
+            "height": 12
+        },
+        {
+            "id": 40,
+            "content": "محدوذ ,",
+            "column_min": 563,
+            "row_min": 826,
+            "column_max": 606,
+            "row_max": 838,
+            "width": 43,
+            "height": 12
+        },
+        {
+            "id": 41,
+            "content": "مماهنکی",
+            "column_min": 741,
+            "row_min": 823,
+            "column_max": 789,
+            "row_max": 838,
+            "width": 48,
+            "height": 15
+        },
+        {
+            "id": 42,
+            "content": "شورای",
+            "column_min": 838,
+            "row_min": 823,
+            "column_max": 874,
+            "row_max": 840,
+            "width": 36,
+            "height": 17
+        },
+        {
+            "id": 43,
+            "content": "حرکت کنیم",
+            "column_min": 282,
+            "row_min": 841,
+            "column_max": 338,
+            "row_max": 858,
+            "width": 56,
+            "height": 17
+        },
+        {
+            "id": 44,
+            "content": "جشنواره   فرهنکی",
+            "column_min": 476,
+            "row_min": 841,
+            "column_max": 562,
+            "row_max": 858,
+            "width": 86,
+            "height": 17
+        },
+        {
+            "id": 45,
+            "content": "پاسداشت زبان فارسی",
+            "column_min": 767,
+            "row_min": 838,
+            "column_max": 874,
+            "row_max": 858,
+            "width": 107,
+            "height": 20
+        },
+        {
+            "id": 46,
+            "content": "می کندا برکزار منری",
+            "column_min": 476,
+            "row_min": 858,
+            "column_max": 588,
+            "row_max": 876,
+            "width": 112,
+            "height": 18
+        },
+        {
+            "id": 47,
+            "content": "فدهنگی",
+            "column_min": 1114,
+            "row_min": 859,
+            "column_max": 1160,
+            "row_max": 879,
+            "width": 46,
+            "height": 20
+        },
+        {
+            "id": 48,
+            "content": "تشريح اغدام ٠٠٠",
+            "column_min": 631,
+            "row_min": 874,
+            "column_max": 708,
+            "row_max": 894,
+            "width": 77,
+            "height": 20
+        },
+        {
+            "id": 49,
+            "content": "٣ ٣٥ ١ ١٨٠١٨ ٦ أمرداد",
+            "column_min": 205,
+            "row_min": 894,
+            "column_max": 304,
+            "row_max": 911,
+            "width": 99,
+            "height": 17
+        },
+        {
+            "id": 50,
+            "content": "٢ ذاذ ١٤٠٣ ٢٢؛٥٨،",
+            "column_min": 471,
+            "row_min": 895,
+            "column_max": 562,
+            "row_max": 909,
+            "width": 91,
+            "height": 14
+        },
+        {
+            "id": 51,
+            "content": "آمرداد ١٣٠٣ ٠١؛١٢",
+            "column_min": 736,
+            "row_min": 895,
+            "column_max": 825,
+            "row_max": 912,
+            "width": 89,
+            "height": 17
+        },
+        {
+            "id": 52,
+            "content": "طنری",
+            "column_min": 1122,
+            "row_min": 918,
+            "column_max": 1152,
+            "row_max": 932,
+            "width": 30,
+            "height": 14
+        },
+        {
+            "id": 53,
+            "content": "مديران استانى پيشكام",
+            "column_min": 226,
+            "row_min": 941,
+            "column_max": 340,
+            "row_max": 958,
+            "width": 114,
+            "height": 17
+        },
+        {
+            "id": 54,
+            "content": "ایران",
+            "column_min": 476,
+            "row_min": 941,
+            "column_max": 506,
+            "row_max": 958,
+            "width": 30,
+            "height": 17
+        },
+        {
+            "id": 55,
+            "content": "ویژدبرنامه",
+            "column_min": 553,
+            "row_min": 941,
+            "column_max": 603,
+            "row_max": 955,
+            "width": 50,
+            "height": 14
+        },
+        {
+            "id": 56,
+            "content": "متنی",
+            "column_min": 744,
+            "row_min": 941,
+            "column_max": 769,
+            "row_max": 955,
+            "width": 25,
+            "height": 14
+        },
+        {
+            "id": 57,
+            "content": "صالحی : ستدنويت",
+            "column_min": 771,
+            "row_min": 939,
+            "column_max": 874,
+            "row_max": 958,
+            "width": 103,
+            "height": 19
+        },
+        {
+            "id": 58,
+            "content": "چهار  کلان   برنامه",
+            "column_min": 210,
+            "row_min": 958,
+            "column_max": 304,
+            "row_max": 976,
+            "width": 94,
+            "height": 18
+        },
+        {
+            "id": 59,
+            "content": "اجری",
+            "column_min": 310,
+            "row_min": 961,
+            "column_max": 340,
+            "row_max": 976,
+            "width": 30,
+            "height": 15
+        },
+        {
+            "id": 60,
+            "content": "وزير",
+            "column_min": 476,
+            "row_min": 961,
+            "column_max": 501,
+            "row_max": 976,
+            "width": 25,
+            "height": 15
+        },
+        {
+            "id": 61,
+            "content": "حضور",
+            "column_min": 507,
+            "row_min": 961,
+            "column_max": 539,
+            "row_max": 973,
+            "width": 32,
+            "height": 12
+        },
+        {
+            "id": 62,
+            "content": "بحوان (",
+            "column_min": 565,
+            "row_min": 961,
+            "column_max": 606,
+            "row_max": 973,
+            "width": 41,
+            "height": 12
+        },
+        {
+            "id": 63,
+            "content": "وفاق ارجاع   برای حکمرانی نظام",
+            "column_min": 742,
+            "row_min": 958,
+            "column_max": 840,
+            "row_max": 995,
+            "width": 98,
+            "height": 37
+        },
+        {
+            "id": 64,
+            "content": "قابل",
+            "column_min": 846,
+            "row_min": 958,
+            "column_max": 874,
+            "row_max": 976,
+            "width": 28,
+            "height": 18
+        },
+        {
+            "id": 65,
+            "content": "ارشاد",
+            "column_min": 210,
+            "row_min": 976,
+            "column_max": 240,
+            "row_max": 994,
+            "width": 30,
+            "height": 18
+        },
+        {
+            "id": 66,
+            "content": "فدهنک",
+            "column_min": 264,
+            "row_min": 976,
+            "column_max": 302,
+            "row_max": 991,
+            "width": 38,
+            "height": 15
+        },
+        {
+            "id": 67,
+            "content": "وزارت",
+            "column_min": 307,
+            "row_min": 979,
+            "column_max": 340,
+            "row_max": 994,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 68,
+            "content": "ارشاد  اسلامی",
+            "column_min": 476,
+            "row_min": 976,
+            "column_max": 552,
+            "row_max": 994,
+            "width": 76,
+            "height": 18
+        },
+        {
+            "id": 69,
+            "content": "فهنک",
+            "column_min": 570,
+            "row_min": 976,
+            "column_max": 603,
+            "row_max": 989,
+            "width": 33,
+            "height": 13
+        },
+        {
+            "id": 70,
+            "content": "سینمایی",
+            "column_min": 1112,
+            "row_min": 974,
+            "column_max": 1165,
+            "row_max": 991,
+            "width": 53,
+            "height": 17
+        },
+        {
+            "id": 71,
+            "content": "اسلامی",
+            "column_min": 300,
+            "row_min": 994,
+            "column_max": 338,
+            "row_max": 1009,
+            "width": 38,
+            "height": 15
+        },
+        {
+            "id": 72,
+            "content": "تقدیر صالحى",
+            "column_min": 475,
+            "row_min": 992,
+            "column_max": 549,
+            "row_max": 1012,
+            "width": 74,
+            "height": 20
+        },
+        {
+            "id": 73,
+            "content": "سدا",
+            "column_min": 553,
+            "row_min": 994,
+            "column_max": 575,
+            "row_max": 1006,
+            "width": 22,
+            "height": 12
+        },
+        {
+            "id": 74,
+            "content": "برکزار",
+            "column_min": 578,
+            "row_min": 994,
+            "column_max": 608,
+            "row_max": 1012,
+            "width": 30,
+            "height": 18
+        },
+        {
+            "id": 75,
+            "content": "ایجاد میکند",
+            "column_min": 808,
+            "row_min": 994,
+            "column_max": 874,
+            "row_max": 1012,
+            "width": 66,
+            "height": 18
+        },
+        {
+            "id": 76,
+            "content": "از خانواده سهد ٠.",
+            "column_min": 620,
+            "row_min": 1011,
+            "column_max": 710,
+            "row_max": 1030,
+            "width": 90,
+            "height": 19
+        },
+        {
+            "id": 77,
+            "content": "امرذاد ١٣٠٣ ٢١٤٣٥",
+            "column_min": 205,
+            "row_min": 1033,
+            "column_max": 299,
+            "row_max": 1047,
+            "width": 94,
+            "height": 14
+        },
+        {
+            "id": 78,
+            "content": "امرداد ٦٤٠٤ ١٥؛٥٩",
+            "column_min": 471,
+            "row_min": 1033,
+            "column_max": 562,
+            "row_max": 1045,
+            "width": 91,
+            "height": 12
+        },
+        {
+            "id": 79,
+            "content": " ١٥:٥١",
+            "column_min": 736,
+            "row_min": 1033,
+            "column_max": 766,
+            "row_max": 1045,
+            "width": 30,
+            "height": 12
+        },
+        {
+            "id": 80,
+            "content": "٥  ١٤ ١",
+            "column_min": 770,
+            "row_min": 1030,
+            "column_max": 797,
+            "row_max": 1042,
+            "width": 27,
+            "height": 12
+        },
+        {
+            "id": 81,
+            "content": "ع آمرداد",
+            "column_min": 797,
+            "row_min": 1029,
+            "column_max": 841,
+            "row_max": 1050,
+            "width": 44,
+            "height": 21
+        },
+        {
+            "id": 82,
+            "content": "رسانه",
+            "column_min": 1122,
+            "row_min": 1027,
+            "column_max": 1155,
+            "row_max": 1045,
+            "width": 33,
+            "height": 18
+        },
+        {
+            "id": 83,
+            "content": "پيام تسلیت وزير فرهنگ اسلامی ارشاد درگذشت احمد توکلی",
+            "column_min": 218,
+            "row_min": 1076,
+            "column_max": 340,
+            "row_max": 1132,
+            "width": 122,
+            "height": 56
+        },
+        {
+            "id": 84,
+            "content": "\"برنامه   محوری مالحی ;",
+            "column_min": 481,
+            "row_min": 1075,
+            "column_max": 603,
+            "row_max": 1093,
+            "width": 122,
+            "height": 18
+        },
+        {
+            "id": 85,
+            "content": "عنرى »از",
+            "column_min": 744,
+            "row_min": 1078,
+            "column_max": 789,
+            "row_max": 1093,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 86,
+            "content": "همايش ادبى",
+            "column_min": 803,
+            "row_min": 1078,
+            "column_max": 874,
+            "row_max": 1096,
+            "width": 71,
+            "height": 18
+        },
+        {
+            "id": 87,
+            "content": "وزارت",
+            "column_min": 476,
+            "row_min": 1096,
+            "column_max": 509,
+            "row_max": 1114,
+            "width": 33,
+            "height": 18
+        },
+        {
+            "id": 88,
+            "content": "نکاه باشدا كانون فرهنگ باید",
+            "column_min": 514,
+            "row_min": 1091,
+            "column_max": 606,
+            "row_max": 1129,
+            "width": 92,
+            "height": 38
+        },
+        {
+            "id": 89,
+            "content": "تالار",
+            "column_min": 741,
+            "row_min": 1094,
+            "column_max": 769,
+            "row_max": 1111,
+            "width": 28,
+            "height": 17
+        },
+        {
+            "id": 90,
+            "content": "بخوان ( ایران می شود  برکزار , وحدت",
+            "column_min": 770,
+            "row_min": 1094,
+            "column_max": 876,
+            "row_max": 1133,
+            "width": 106,
+            "height": 39
+        },
+        {
+            "id": 91,
+            "content": "دينی",
+            "column_min": 1122,
+            "row_min": 1086,
+            "column_max": 1152,
+            "row_max": 1103,
+            "width": 30,
+            "height": 17
+        },
+        {
+            "id": 92,
+            "content": "ضرورت",
+            "column_min": 476,
+            "row_min": 1114,
+            "column_max": 516,
+            "row_max": 1129,
+            "width": 40,
+            "height": 15
+        },
+        {
+            "id": 93,
+            "content": "دوقطبی سازی",
+            "column_min": 474,
+            "row_min": 1127,
+            "column_max": 549,
+            "row_max": 1153,
+            "width": 75,
+            "height": 26
+        },
+        {
+            "id": 94,
+            "content": "جلوکیری",
+            "column_min": 563,
+            "row_min": 1132,
+            "column_max": 606,
+            "row_max": 1147,
+            "width": 43,
+            "height": 15
+        },
+        {
+            "id": 95,
+            "content": "اخبار استان",
+            "column_min": 1112,
+            "row_min": 1140,
+            "column_max": 1180,
+            "row_max": 1157,
+            "width": 68,
+            "height": 17
+        },
+        {
+            "id": 96,
+            "content": "ودفاع ازارتق٠ ٠٠",
+            "column_min": 629,
+            "row_min": 1147,
+            "column_max": 708,
+            "row_max": 1167,
+            "width": 79,
+            "height": 20
+        },
+        {
+            "id": 97,
+            "content": "/ آمرداد ١٣٠٣ ٥٩؟٢١",
+            "column_min": 205,
+            "row_min": 1168,
+            "column_max": 304,
+            "row_max": 1183,
+            "width": 99,
+            "height": 15
+        },
+        {
+            "id": 98,
+            "content": "آمرداد ١٤٥٣ ٣٨؛٢٥",
+            "column_min": 471,
+            "row_min": 1168,
+            "column_max": 565,
+            "row_max": 1183,
+            "width": 94,
+            "height": 15
+        },
+        {
+            "id": 99,
+            "content": "آمرداد ١٣٥٣ ٥٨ ١٣",
+            "column_min": 736,
+            "row_min": 1168,
+            "column_max": 835,
+            "row_max": 1183,
+            "width": 99,
+            "height": 15
+        },
+        {
+            "id": 100,
+            "content": "لا< آرشیو",
+            "column_min": 153,
+            "row_min": 1269,
+            "column_max": 254,
+            "row_max": 1301,
+            "width": 101,
+            "height": 32
+        },
+        {
+            "id": 101,
+            "content": "چندرسانه",
+            "column_min": 512,
+            "row_min": 1272,
+            "column_max": 580,
+            "row_max": 1299,
+            "width": 68,
+            "height": 27
+        },
+        {
+            "id": 102,
+            "content": "گزارش ; تصويری",
+            "column_min": 1142,
+            "row_min": 1274,
+            "column_max": 1247,
+            "row_max": 1300,
+            "width": 105,
+            "height": 26
+        },
+        {
+            "id": 103,
+            "content": "ازلعمان",
+            "column_min": 343,
+            "row_min": 1349,
+            "column_max": 458,
+            "row_max": 1405,
+            "width": 115,
+            "height": 56
+        },
+        {
+            "id": 104,
+            "content": "بخفوان",
+            "column_min": 356,
+            "row_min": 1403,
+            "column_max": 444,
+            "row_max": 1445,
+            "width": 88,
+            "height": 42
+        },
+        {
+            "id": 105,
+            "content": "0:00",
+            "column_min": 208,
+            "row_min": 1569,
+            "column_max": 240,
+            "row_max": 1583,
+            "width": 32,
+            "height": 14
+        },
+        {
+            "id": 106,
+            "content": "فرهنگ حضور وهنرى ازايران بخوان با ادبی همایش عکاس: معين باقرى",
+            "column_min": 772,
+            "row_min": 1617,
+            "column_max": 1107,
+            "row_max": 1663,
+            "width": 335,
+            "height": 46
+        },
+        {
+            "id": 107,
+            "content": "ايران بخوان اجرای ارکستر سمفونیک صدا و سیما درویژه برنام",
+            "column_min": 194,
+            "row_min": 1639,
+            "column_max": 612,
+            "row_max": 1664,
+            "width": 418,
+            "height": 25
+        },
+        {
+            "id": 108,
+            "content": "رویدادهای فرهنگی",
+            "column_min": 1118,
+            "row_min": 1772,
+            "column_max": 1246,
+            "row_max": 1800,
+            "width": 128,
+            "height": 28
+        },
+        {
+            "id": 109,
+            "content": "٢٤",
+            "column_min": 419,
+            "row_min": 1843,
+            "column_max": 451,
+            "row_max": 1868,
+            "width": 32,
+            "height": 25
+        },
+        {
+            "id": 110,
+            "content": "٢٢",
+            "column_min": 610,
+            "row_min": 1843,
+            "column_max": 640,
+            "row_max": 1868,
+            "width": 30,
+            "height": 25
+        },
+        {
+            "id": 111,
+            "content": "٢٥",
+            "column_min": 805,
+            "row_min": 1847,
+            "column_max": 828,
+            "row_max": 1867,
+            "width": 23,
+            "height": 20
+        },
+        {
+            "id": 112,
+            "content": "١٣",
+            "column_min": 994,
+            "row_min": 1847,
+            "column_max": 1019,
+            "row_max": 1867,
+            "width": 25,
+            "height": 20
+        },
+        {
+            "id": 113,
+            "content": "٣٠",
+            "column_min": 1183,
+            "row_min": 1847,
+            "column_max": 1211,
+            "row_max": 1867,
+            "width": 28,
+            "height": 20
+        },
+        {
+            "id": 114,
+            "content": "حوداد",
+            "column_min": 420,
+            "row_min": 1872,
+            "column_max": 447,
+            "row_max": 1885,
+            "width": 27,
+            "height": 13
+        },
+        {
+            "id": 115,
+            "content": "حرداد",
+            "column_min": 609,
+            "row_min": 1872,
+            "column_max": 636,
+            "row_max": 1885,
+            "width": 27,
+            "height": 13
+        },
+        {
+            "id": 116,
+            "content": "حرداد",
+            "column_min": 992,
+            "row_min": 1872,
+            "column_max": 1017,
+            "row_max": 1885,
+            "width": 25,
+            "height": 13
+        },
+        {
+            "id": 117,
+            "content": "اردیبهشت",
+            "column_min": 1173,
+            "row_min": 1872,
+            "column_max": 1218,
+            "row_max": 1887,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 118,
+            "content": "چهارمین چشنواره",
+            "column_min": 193,
+            "row_min": 1962,
+            "column_max": 294,
+            "row_max": 1979,
+            "width": 101,
+            "height": 17
+        },
+        {
+            "id": 119,
+            "content": "پنجمین جایزه ملی",
+            "column_min": 381,
+            "row_min": 1959,
+            "column_max": 488,
+            "row_max": 1979,
+            "width": 107,
+            "height": 20
+        },
+        {
+            "id": 120,
+            "content": "ولين اردوى معنوى",
+            "column_min": 570,
+            "row_min": 1962,
+            "column_max": 677,
+            "row_max": 1979,
+            "width": 107,
+            "height": 17
+        },
+        {
+            "id": 121,
+            "content": "افتتاحيه هفته فرهنگى",
+            "column_min": 752,
+            "row_min": 1959,
+            "column_max": 876,
+            "row_max": 1979,
+            "width": 124,
+            "height": 20
+        },
+        {
+            "id": 122,
+            "content": "گرامیداشت امام",
+            "column_min": 958,
+            "row_min": 1959,
+            "column_max": 1055,
+            "row_max": 1979,
+            "width": 97,
+            "height": 20
+        },
+        {
+            "id": 123,
+            "content": "محفل نورانی انس با عترت قرآن",
+            "column_min": 1135,
+            "row_min": 1957,
+            "column_max": 1255,
+            "row_max": 2000,
+            "width": 120,
+            "height": 43
+        },
+        {
+            "id": 124,
+            "content": "سراسری شعر خوانی",
+            "column_min": 187,
+            "row_min": 1982,
+            "column_max": 302,
+            "row_max": 2002,
+            "width": 115,
+            "height": 20
+        },
+        {
+            "id": 125,
+            "content": "کتاب سال جوانان",
+            "column_min": 384,
+            "row_min": 1982,
+            "column_max": 486,
+            "row_max": 2000,
+            "width": 102,
+            "height": 18
+        },
+        {
+            "id": 126,
+            "content": "بازدید از مناطق",
+            "column_min": 581,
+            "row_min": 1982,
+            "column_max": 669,
+            "row_max": 2000,
+            "width": 88,
+            "height": 18
+        },
+        {
+            "id": 127,
+            "content": "روسیه درایران",
+            "column_min": 772,
+            "row_min": 1982,
+            "column_max": 858,
+            "row_max": 2002,
+            "width": 86,
+            "height": 20
+        },
+        {
+            "id": 128,
+            "content": "خمینی ) ره (",
+            "column_min": 971,
+            "row_min": 1982,
+            "column_max": 1040,
+            "row_max": 2002,
+            "width": 69,
+            "height": 20
+        },
+        {
+            "id": 129,
+            "content": "ینجه آفتاب",
+            "column_min": 210,
+            "row_min": 2003,
+            "column_max": 279,
+            "row_max": 2020,
+            "width": 69,
+            "height": 17
+        },
+        {
+            "id": 130,
+            "content": "عملیاتی دفاع مقدس",
+            "column_min": 562,
+            "row_min": 1998,
+            "column_max": 686,
+            "row_max": 2024,
+            "width": 124,
+            "height": 26
+        },
+        {
+            "id": 131,
+            "content": "ادارات كل استان ها : خوزستان",
+            "column_min": 1053,
+            "row_min": 2192,
+            "column_max": 1249,
+            "row_max": 2212,
+            "width": 196,
+            "height": 20
+        },
+        {
+            "id": 132,
+            "content": "اخبار مهم استان خوزستان",
+            "column_min": 327,
+            "row_min": 2239,
+            "column_max": 497,
+            "row_max": 2264,
+            "width": 170,
+            "height": 25
+        },
+        {
+            "id": 133,
+            "content": "آرشیو",
+            "column_min": 913,
+            "row_min": 2245,
+            "column_max": 945,
+            "row_max": 2263,
+            "width": 32,
+            "height": 18
+        },
+        {
+            "id": 134,
+            "content": "يكمين دوره جشنواره جدول اکران فیلم های چهل",
+            "column_min": 902,
+            "row_min": 2275,
+            "column_max": 1189,
+            "row_max": 2299,
+            "width": 287,
+            "height": 24
+        },
+        {
+            "id": 135,
+            "content": "سوكواره ملى تتاتر اششمين پوستر رونمایی",
+            "column_min": 164,
+            "row_min": 2291,
+            "column_max": 409,
+            "row_max": 2314,
+            "width": 245,
+            "height": 23
+        },
+        {
+            "id": 136,
+            "content": "فيلم فجردر خوزستان اعلام",
+            "column_min": 1030,
+            "row_min": 2299,
+            "column_max": 1188,
+            "row_max": 2319,
+            "width": 158,
+            "height": 20
+        },
+        {
+            "id": 137,
+            "content": "تعزيه اربعين حسينى ( میدانی",
+            "column_min": 241,
+            "row_min": 2317,
+            "column_max": 409,
+            "row_max": 2334,
+            "width": 168,
+            "height": 17
+        },
+        {
+            "id": 138,
+            "content": "مفاخر",
+            "column_min": 1219,
+            "row_min": 2345,
+            "column_max": 1259,
+            "row_max": 2365,
+            "width": 40,
+            "height": 20
+        },
+        {
+            "id": 139,
+            "content": "سوكواره دومین پوستر",
+            "column_min": 208,
+            "row_min": 2391,
+            "column_max": 344,
+            "row_max": 2412,
+            "width": 136,
+            "height": 21
+        },
+        {
+            "id": 140,
+            "content": "رونمایی",
+            "column_min": 361,
+            "row_min": 2391,
+            "column_max": 409,
+            "row_max": 2411,
+            "width": 48,
+            "height": 20
+        },
+        {
+            "id": 141,
+            "content": "مين پور",
+            "column_min": 1063,
+            "row_min": 2393,
+            "column_max": 1119,
+            "row_max": 2411,
+            "width": 56,
+            "height": 18
+        },
+        {
+            "id": 142,
+            "content": "نفمدهای حسینی آواها",
+            "column_min": 277,
+            "row_min": 2411,
+            "column_max": 409,
+            "row_max": 2431,
+            "width": 132,
+            "height": 20
+        },
+        {
+            "id": 143,
+            "content": "شاعر",
+            "column_min": 1020,
+            "row_min": 2414,
+            "column_max": 1052,
+            "row_max": 2431,
+            "width": 32,
+            "height": 17
+        },
+        {
+            "id": 144,
+            "content": "سفرنامه نویسی ,",
+            "column_min": 164,
+            "row_min": 2486,
+            "column_max": 249,
+            "row_max": 2507,
+            "width": 85,
+            "height": 21
+        },
+        {
+            "id": 145,
+            "content": "هرچه   بیشتر",
+            "column_min": 256,
+            "row_min": 2490,
+            "column_max": 325,
+            "row_max": 2505,
+            "width": 69,
+            "height": 15
+        },
+        {
+            "id": 146,
+            "content": "ارزش های",
+            "column_min": 333,
+            "row_min": 2490,
+            "column_max": 389,
+            "row_max": 2508,
+            "width": 56,
+            "height": 18
+        },
+        {
+            "id": 147,
+            "content": "استان",
+            "column_min": 164,
+            "row_min": 2508,
+            "column_max": 202,
+            "row_max": 2528,
+            "width": 38,
+            "height": 20
+        },
+        {
+            "id": 148,
+            "content": "سفرنامه انتشار",
+            "column_min": 223,
+            "row_min": 2507,
+            "column_max": 314,
+            "row_max": 2528,
+            "width": 91,
+            "height": 21
+        },
+        {
+            "id": 149,
+            "content": "سفرنامهخوانی",
+            "column_min": 328,
+            "row_min": 2508,
+            "column_max": 409,
+            "row_max": 2528,
+            "width": 81,
+            "height": 20
+        },
+        {
+            "id": 150,
+            "content": "خوزستان توجه شود",
+            "column_min": 300,
+            "row_min": 2531,
+            "column_max": 406,
+            "row_max": 2549,
+            "width": 106,
+            "height": 18
+        },
+        {
+            "id": 151,
+            "content": "اطلاعات",
+            "column_min": 1191,
+            "row_min": 2569,
+            "column_max": 1249,
+            "row_max": 2587,
+            "width": 58,
+            "height": 18
+        },
+        {
+            "id": 152,
+            "content": "قاجنك",
+            "column_min": 175,
+            "row_min": 2585,
+            "column_max": 210,
+            "row_max": 2597,
+            "width": 35,
+            "height": 12
+        },
+        {
+            "id": 153,
+            "content": "معارفه سرپرست اداره شهرستان دشت آزادگان اسلامی تکریم مراسم ارشاد",
+            "column_min": 213,
+            "row_min": 2582,
+            "column_max": 410,
+            "row_max": 2625,
+            "width": 197,
+            "height": 43
+        },
+        {
+            "id": 154,
+            "content": "تلفن : ٣٣٣٣٠٥٥٥",
+            "column_min": 792,
+            "row_min": 2606,
+            "column_max": 886,
+            "row_max": 2624,
+            "width": 94,
+            "height": 18
+        },
+        {
+            "id": 155,
+            "content": "مدیر کل : مجید منادی",
+            "column_min": 1139,
+            "row_min": 2608,
+            "column_max": 1259,
+            "row_max": 2628,
+            "width": 120,
+            "height": 20
+        },
+        {
+            "id": 156,
+            "content": "آدارد کل فرهنک",
+            "column_min": 966,
+            "row_min": 2631,
+            "column_max": 1052,
+            "row_max": 2648,
+            "width": 86,
+            "height": 17
+        },
+        {
+            "id": 157,
+            "content": "خیابان  فلسطين ' آدرس : اهواز . امانیه",
+            "column_min": 1053,
+            "row_min": 2627,
+            "column_max": 1259,
+            "row_max": 2649,
+            "width": 206,
+            "height": 22
+        },
+        {
+            "id": 158,
+            "content": "ارشاد اسلامی خوزستان",
+            "column_min": 1134,
+            "row_min": 2648,
+            "column_max": 1260,
+            "row_max": 2673,
+            "width": 126,
+            "height": 25
+        },
+        {
+            "id": 159,
+            "content": "ارتباط با ما",
+            "column_min": 333,
+            "row_min": 2748,
+            "column_max": 406,
+            "row_max": 2768,
+            "width": 73,
+            "height": 20
+        },
+        {
+            "id": 160,
+            "content": "منو سریع",
+            "column_min": 596,
+            "row_min": 2751,
+            "column_max": 659,
+            "row_max": 2771,
+            "width": 63,
+            "height": 20
+        },
+        {
+            "id": 161,
+            "content": "منوی اصلی",
+            "column_min": 877,
+            "row_min": 2751,
+            "column_max": 953,
+            "row_max": 2771,
+            "width": 76,
+            "height": 20
+        },
+        {
+            "id": 162,
+            "content": "پیوندها",
+            "column_min": 1193,
+            "row_min": 2751,
+            "column_max": 1249,
+            "row_max": 2771,
+            "width": 56,
+            "height": 20
+        },
+        {
+            "id": 163,
+            "content": "٤٤٠٥٠ ٣٣٩",
+            "column_min": 149,
+            "row_min": 2799,
+            "column_max": 220,
+            "row_max": 2814,
+            "width": 71,
+            "height": 15
+        },
+        {
+            "id": 164,
+            "content": "پست صوتی",
+            "column_min": 351,
+            "row_min": 2802,
+            "column_max": 412,
+            "row_max": 2817,
+            "width": 61,
+            "height": 15
+        },
+        {
+            "id": 165,
+            "content": "بخش اعضا",
+            "column_min": 601,
+            "row_min": 2804,
+            "column_max": 662,
+            "row_max": 2822,
+            "width": 61,
+            "height": 18
+        },
+        {
+            "id": 166,
+            "content": "خدمات الكترونيك",
+            "column_min": 861,
+            "row_min": 2804,
+            "column_max": 955,
+            "row_max": 2822,
+            "width": 94,
+            "height": 18
+        },
+        {
+            "id": 167,
+            "content": "پورتال امام خمینی ) ره (",
+            "column_min": 1130,
+            "row_min": 2804,
+            "column_max": 1246,
+            "row_max": 2822,
+            "width": 116,
+            "height": 18
+        },
+        {
+            "id": 168,
+            "content": "٦٤٥٥٥ ٣٣٩",
+            "column_min": 149,
+            "row_min": 2820,
+            "column_max": 220,
+            "row_max": 2837,
+            "width": 71,
+            "height": 17
+        },
+        {
+            "id": 169,
+            "content": "کويا تلفن",
+            "column_min": 364,
+            "row_min": 2816,
+            "column_max": 417,
+            "row_max": 2843,
+            "width": 53,
+            "height": 27
+        },
+        {
+            "id": 170,
+            "content": "اخبار",
+            "column_min": 632,
+            "row_min": 2825,
+            "column_max": 662,
+            "row_max": 2845,
+            "width": 30,
+            "height": 20
+        },
+        {
+            "id": 171,
+            "content": "اطلاعيه و فراخوان",
+            "column_min": 861,
+            "row_min": 2825,
+            "column_max": 955,
+            "row_max": 2845,
+            "width": 94,
+            "height": 20
+        },
+        {
+            "id": 172,
+            "content": "يايكاه اطلاع رسانى دفتر مقام معظم رهبرى",
+            "column_min": 1035,
+            "row_min": 2825,
+            "column_max": 1249,
+            "row_max": 2845,
+            "width": 214,
+            "height": 20
+        },
+        {
+            "id": 173,
+            "content": "٤٢١٤ ٦ ٣٣٩",
+            "column_min": 149,
+            "row_min": 2843,
+            "column_max": 220,
+            "row_max": 2857,
+            "width": 71,
+            "height": 14
+        },
+        {
+            "id": 174,
+            "content": "دورنگار",
+            "column_min": 374,
+            "row_min": 2843,
+            "column_max": 414,
+            "row_max": 2863,
+            "width": 40,
+            "height": 20
+        },
+        {
+            "id": 175,
+            "content": "معاونت ها ومراكز ستادى",
+            "column_min": 532,
+            "row_min": 2848,
+            "column_max": 662,
+            "row_max": 2865,
+            "width": 130,
+            "height": 17
+        },
+        {
+            "id": 176,
+            "content": "سخن شما با وزير",
+            "column_min": 867,
+            "row_min": 2848,
+            "column_max": 953,
+            "row_max": 2865,
+            "width": 86,
+            "height": 17
+        },
+        {
+            "id": 177,
+            "content": "يايكاه اطلاع رسانى دولت",
+            "column_min": 1122,
+            "row_min": 2848,
+            "column_max": 1246,
+            "row_max": 2868,
+            "width": 124,
+            "height": 20
+        },
+        {
+            "id": 178,
+            "content": "١ ٣٨٥١",
+            "column_min": 149,
+            "row_min": 2866,
+            "column_max": 195,
+            "row_max": 2880,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 179,
+            "content": "مرکز تلفن",
+            "column_min": 364,
+            "row_min": 2866,
+            "column_max": 414,
+            "row_max": 2883,
+            "width": 50,
+            "height": 17
+        },
+        {
+            "id": 180,
+            "content": "سازمان ها ومراكز وابسته",
+            "column_min": 535,
+            "row_min": 2868,
+            "column_max": 662,
+            "row_max": 2888,
+            "width": 127,
+            "height": 20
+        },
+        {
+            "id": 181,
+            "content": "نظرسنجی",
+            "column_min": 900,
+            "row_min": 2866,
+            "column_max": 957,
+            "row_max": 2890,
+            "width": 57,
+            "height": 24
+        },
+        {
+            "id": 182,
+            "content": "يايكاه اطلاع رسانى رياست جمهورى",
+            "column_min": 1071,
+            "row_min": 2868,
+            "column_max": 1246,
+            "row_max": 2888,
+            "width": 175,
+            "height": 20
+        },
+        {
+            "id": 183,
+            "content": "١ ٥٣٨٥١",
+            "column_min": 175,
+            "row_min": 2886,
+            "column_max": 225,
+            "row_max": 2901,
+            "width": 50,
+            "height": 15
+        },
+        {
+            "id": 184,
+            "content": "پیامک",
+            "column_min": 379,
+            "row_min": 2889,
+            "column_max": 414,
+            "row_max": 2906,
+            "width": 35,
+            "height": 17
+        },
+        {
+            "id": 185,
+            "content": "آمار بازدیدکنندگان",
+            "column_min": 568,
+            "row_min": 2891,
+            "column_max": 664,
+            "row_max": 2909,
+            "width": 96,
+            "height": 18
+        },
+        {
+            "id": 186,
+            "content": "های متداول پرسش",
+            "column_min": 851,
+            "row_min": 2889,
+            "column_max": 957,
+            "row_max": 2912,
+            "width": 106,
+            "height": 23
+        },
+        {
+            "id": 187,
+            "content": "مرکز ارتباطات مردمی ریاست جمهوری",
+            "column_min": 1061,
+            "row_min": 2891,
+            "column_max": 1246,
+            "row_max": 2911,
+            "width": 185,
+            "height": 20
+        },
+        {
+            "id": 188,
+            "content": "١ ٩١٣٣٨ ١٩ ١",
+            "column_min": 157,
+            "row_min": 2909,
+            "column_max": 235,
+            "row_max": 2924,
+            "width": 78,
+            "height": 15
+        },
+        {
+            "id": 189,
+            "content": "قندفق,",
+            "column_min": 371,
+            "row_min": 2912,
+            "column_max": 412,
+            "row_max": 2924,
+            "width": 41,
+            "height": 12
+        },
+        {
+            "id": 190,
+            "content": "اخباراستان ها به تفكيک",
+            "column_min": 537,
+            "row_min": 2914,
+            "column_max": 664,
+            "row_max": 2931,
+            "width": 127,
+            "height": 17
+        },
+        {
+            "id": 191,
+            "content": "تماس با ما",
+            "column_min": 895,
+            "row_min": 2914,
+            "column_max": 955,
+            "row_max": 2931,
+            "width": 60,
+            "height": 17
+        },
+        {
+            "id": 192,
+            "content": "پیوندها",
+            "column_min": 909,
+            "row_min": 2935,
+            "column_max": 954,
+            "row_max": 2953,
+            "width": 45,
+            "height": 18
+        },
+        {
+            "id": 193,
+            "content": "Info@famhangmall lr",
+            "column_min": 149,
+            "row_min": 2952,
+            "column_max": 263,
+            "row_max": 2970,
+            "width": 114,
+            "height": 18
+        },
+        {
+            "id": 194,
+            "content": "ایمیل",
+            "column_min": 381,
+            "row_min": 2955,
+            "column_max": 414,
+            "row_max": 2970,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 195,
+            "content": "بروز رسانى : ٩ آمرداد ١٤٠٤ آخرین تاریح",
+            "column_min": 190,
+            "row_min": 3004,
+            "column_max": 414,
+            "row_max": 3030,
+            "width": 224,
+            "height": 26
+        },
+        {
+            "id": 196,
+            "content": "Chrome مروركر آدرس ١P كاربر ٩٥،٤١،٥٣ ٢،١",
+            "column_min": 185,
+            "row_min": 3055,
+            "column_max": 414,
+            "row_max": 3074,
+            "width": 229,
+            "height": 19
+        },
+        {
+            "id": 197,
+            "content": "وزارت فَهِْک و ارشاداسلامی",
+            "column_min": 962,
+            "row_min": 3175,
+            "column_max": 1163,
+            "row_max": 3228,
+            "width": 201,
+            "height": 53
+        },
+        {
+            "id": 198,
+            "content": "Minlnnf Culiuns Fa Islamis Guitlattas",
+            "column_min": 966,
+            "row_min": 3228,
+            "column_max": 1157,
+            "row_max": 3240,
+            "width": 191,
+            "height": 12
+        },
+        {
+            "id": 199,
+            "content": "5٥ ٥ ٢٥ ٨٥ ٦",
+            "column_min": 170,
+            "row_min": 3236,
+            "column_max": 251,
+            "row_max": 3248,
+            "width": 81,
+            "height": 12
+        },
+        {
+            "id": 200,
+            "content": " وزارت فرسنك وارشاد اسلاعى كليه متوق آير يورتال ستعلق",
+            "column_min": 961,
+            "row_min": 3246,
+            "column_max": 1206,
+            "row_max": 3261,
+            "width": 245,
+            "height": 15
+        },
+        {
+            "id": 201,
+            "content": "آ تمیو",
+            "column_min": 158,
+            "row_min": 736,
+            "column_max": 190,
+            "row_max": 752,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 202,
+            "content": "مرا سدم",
+            "column_min": 572,
+            "row_min": 840,
+            "column_max": 603,
+            "row_max": 855,
+            "width": 31,
+            "height": 15
+        },
+        {
+            "id": 203,
+            "content": "لسیی",
+            "column_min": 839,
+            "row_min": 975,
+            "column_max": 873,
+            "row_max": 994,
+            "width": 34,
+            "height": 19
+        },
+        {
+            "id": 204,
+            "content": "رویدادها",
+            "column_min": 1185,
+            "row_min": 2246,
+            "column_max": 1251,
+            "row_max": 2275,
+            "width": 66,
+            "height": 29
+        },
+        {
+            "id": 205,
+            "content": "قیصر",
+            "column_min": 1120,
+            "row_min": 2385,
+            "column_max": 1165,
+            "row_max": 2412,
+            "width": 45,
+            "height": 27
+        },
+        {
+            "id": 206,
+            "content": "استانی",
+            "column_min": 162,
+            "row_min": 2386,
+            "column_max": 204,
+            "row_max": 2409,
+            "width": 42,
+            "height": 23
+        },
+        {
+            "id": 207,
+            "content": "امی قمصر",
+            "column_min": 1087,
+            "row_min": 2413,
+            "column_max": 1160,
+            "row_max": 2431,
+            "width": 73,
+            "height": 18
+        }
+    ]
+}

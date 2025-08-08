@@ -1,0 +1,1219 @@
+{
+    "img_shape": [
+        3125,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "اينترنت بانك",
+            "column_min": 150,
+            "row_min": 50,
+            "column_max": 230,
+            "row_max": 66,
+            "width": 80,
+            "height": 16
+        },
+        {
+            "id": 1,
+            "content": "همراه شهر پلاس",
+            "column_min": 309,
+            "row_min": 50,
+            "column_max": 411,
+            "row_max": 69,
+            "width": 102,
+            "height": 19
+        },
+        {
+            "id": 2,
+            "content": "IFمرداد ٥٤",
+            "column_min": 477,
+            "row_min": 50,
+            "column_max": 540,
+            "row_max": 66,
+            "width": 63,
+            "height": 16
+        },
+        {
+            "id": 3,
+            "content": "yپنجشنب",
+            "column_min": 557,
+            "row_min": 48,
+            "column_max": 609,
+            "row_max": 67,
+            "width": 52,
+            "height": 19
+        },
+        {
+            "id": 4,
+            "content": "ق باُاصء ُفن هر نواورى در خدمت",
+            "column_min": 1036,
+            "row_min": 14,
+            "column_max": 1309,
+            "row_max": 95,
+            "width": 273,
+            "height": 81
+        },
+        {
+            "id": 5,
+            "content": "EN",
+            "column_min": 191,
+            "row_min": 140,
+            "column_max": 215,
+            "row_max": 159,
+            "width": 24,
+            "height": 19
+        },
+        {
+            "id": 6,
+            "content": "دربارد",
+            "column_min": 790,
+            "row_min": 145,
+            "column_max": 826,
+            "row_max": 159,
+            "width": 36,
+            "height": 14
+        },
+        {
+            "id": 7,
+            "content": "رسانه",
+            "column_min": 855,
+            "row_min": 143,
+            "column_max": 894,
+            "row_max": 159,
+            "width": 39,
+            "height": 16
+        },
+        {
+            "id": 8,
+            "content": "بانكدارى الكترونيك",
+            "column_min": 922,
+            "row_min": 138,
+            "column_max": 1050,
+            "row_max": 165,
+            "width": 128,
+            "height": 27
+        },
+        {
+            "id": 9,
+            "content": "خدمات بانكى",
+            "column_min": 1077,
+            "row_min": 139,
+            "column_max": 1161,
+            "row_max": 163,
+            "width": 84,
+            "height": 24
+        },
+        {
+            "id": 10,
+            "content": "امور سهامداران",
+            "column_min": 1192,
+            "row_min": 143,
+            "column_max": 1290,
+            "row_max": 162,
+            "width": 98,
+            "height": 19
+        },
+        {
+            "id": 11,
+            "content": ")38ANRSHAHRب SHAHR 6",
+            "column_min": 115,
+            "row_min": 207,
+            "column_max": 433,
+            "row_max": 295,
+            "width": 318,
+            "height": 88
+        },
+        {
+            "id": 12,
+            "content": "لیست شعب کشيک بانک شهر",
+            "column_min": 514,
+            "row_min": 346,
+            "column_max": 1135,
+            "row_max": 421,
+            "width": 621,
+            "height": 75
+        },
+        {
+            "id": 13,
+            "content": "هر",
+            "column_min": 442,
+            "row_min": 393,
+            "column_max": 470,
+            "row_max": 429,
+            "width": 28,
+            "height": 36
+        },
+        {
+            "id": 14,
+            "content": "در روزهسای پنجشنبه",
+            "column_min": 964,
+            "row_min": 435,
+            "column_max": 1191,
+            "row_max": 477,
+            "width": 227,
+            "height": 42
+        },
+        {
+            "id": 15,
+            "content": "شهرنت",
+            "column_min": 436,
+            "row_min": 641,
+            "column_max": 481,
+            "row_max": 657,
+            "width": 45,
+            "height": 16
+        },
+        {
+            "id": 16,
+            "content": "سوالات متداول",
+            "column_min": 643,
+            "row_min": 641,
+            "column_max": 743,
+            "row_max": 660,
+            "width": 100,
+            "height": 19
+        },
+        {
+            "id": 17,
+            "content": "تلفن بانک",
+            "column_min": 893,
+            "row_min": 637,
+            "column_max": 961,
+            "row_max": 661,
+            "width": 68,
+            "height": 24
+        },
+        {
+            "id": 18,
+            "content": "حراست",
+            "column_min": 1100,
+            "row_min": 641,
+            "column_max": 1146,
+            "row_max": 657,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 19,
+            "content": "٦ ا،",
+            "column_min": 1188,
+            "row_min": 642,
+            "column_max": 1218,
+            "row_max": 651,
+            "width": 30,
+            "height": 9
+        },
+        {
+            "id": 20,
+            "content": "پلاس شهر نرم افزار همراه",
+            "column_min": 193,
+            "row_min": 780,
+            "column_max": 491,
+            "row_max": 823,
+            "width": 298,
+            "height": 43
+        },
+        {
+            "id": 21,
+            "content": "اينترنت بانك شهر",
+            "column_min": 870,
+            "row_min": 781,
+            "column_max": 1077,
+            "row_max": 821,
+            "width": 207,
+            "height": 40
+        },
+        {
+            "id": 22,
+            "content": "خدمات بانكى",
+            "column_min": 186,
+            "row_min": 824,
+            "column_max": 257,
+            "row_max": 843,
+            "width": 71,
+            "height": 19
+        },
+        {
+            "id": 23,
+            "content": "ارانه",
+            "column_min": 260,
+            "row_min": 826,
+            "column_max": 286,
+            "row_max": 838,
+            "width": 26,
+            "height": 12
+        },
+        {
+            "id": 24,
+            "content": "همراه شهرپلاس",
+            "column_min": 338,
+            "row_min": 826,
+            "column_max": 435,
+            "row_max": 843,
+            "width": 97,
+            "height": 17
+        },
+        {
+            "id": 25,
+            "content": "نرم افزار",
+            "column_min": 435,
+            "row_min": 821,
+            "column_max": 489,
+            "row_max": 844,
+            "width": 54,
+            "height": 23
+        },
+        {
+            "id": 26,
+            "content": "راستاى اصل مشترى مدارى",
+            "column_min": 806,
+            "row_min": 821,
+            "column_max": 956,
+            "row_max": 845,
+            "width": 150,
+            "height": 24
+        },
+        {
+            "id": 27,
+            "content": "اينترنت بانك شهر",
+            "column_min": 970,
+            "row_min": 824,
+            "column_max": 1075,
+            "row_max": 843,
+            "width": 105,
+            "height": 19
+        },
+        {
+            "id": 28,
+            "content": "ارائه نرم",
+            "column_min": 174,
+            "row_min": 855,
+            "column_max": 223,
+            "row_max": 872,
+            "width": 49,
+            "height": 17
+        },
+        {
+            "id": 29,
+            "content": "طريق تلفن همراهء بانك شهر مشتریان",
+            "column_min": 269,
+            "row_min": 855,
+            "column_max": 489,
+            "row_max": 872,
+            "width": 220,
+            "height": 17
+        },
+        {
+            "id": 30,
+            "content": "اينترنت بانك",
+            "column_min": 772,
+            "row_min": 855,
+            "column_max": 845,
+            "row_max": 872,
+            "width": 73,
+            "height": 17
+        },
+        {
+            "id": 31,
+            "content": "سامازه ",
+            "column_min": 877,
+            "row_min": 855,
+            "column_max": 916,
+            "row_max": 867,
+            "width": 39,
+            "height": 12
+        },
+        {
+            "id": 32,
+            "content": "ارتقاء سامانه بانكدارى نوينء",
+            "column_min": 919,
+            "row_min": 855,
+            "column_max": 1075,
+            "row_max": 872,
+            "width": 156,
+            "height": 17
+        },
+        {
+            "id": 33,
+            "content": "پلاس نموده تذور افزار جديد همراه شهر تحت عنوان همراه",
+            "column_min": 177,
+            "row_min": 883,
+            "column_max": 486,
+            "row_max": 901,
+            "width": 309,
+            "height": 18
+        },
+        {
+            "id": 34,
+            "content": "افزايش سرعت کاربران آسان مزایای کاربری شهر",
+            "column_min": 800,
+            "row_min": 883,
+            "column_max": 1075,
+            "row_max": 904,
+            "width": 275,
+            "height": 21
+        },
+        {
+            "id": 35,
+            "content": "شده استء",
+            "column_min": 892,
+            "row_min": 914,
+            "column_max": 950,
+            "row_max": 928,
+            "width": 58,
+            "height": 14
+        },
+        {
+            "id": 36,
+            "content": "امنيت بالاتر راه انداری",
+            "column_min": 950,
+            "row_min": 913,
+            "column_max": 1075,
+            "row_max": 933,
+            "width": 125,
+            "height": 20
+        },
+        {
+            "id": 37,
+            "content": "نسخه اندرويد",
+            "column_min": 172,
+            "row_min": 975,
+            "column_max": 254,
+            "row_max": 992,
+            "width": 82,
+            "height": 17
+        },
+        {
+            "id": 38,
+            "content": "|0S نسخه",
+            "column_min": 374,
+            "row_min": 973,
+            "column_max": 438,
+            "row_max": 989,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 39,
+            "content": "ورود به آينترنت بانك",
+            "column_min": 785,
+            "row_min": 973,
+            "column_max": 911,
+            "row_max": 992,
+            "width": 126,
+            "height": 19
+        },
+        {
+            "id": 40,
+            "content": "مناقصه مزایده",
+            "column_min": 249,
+            "row_min": 1147,
+            "column_max": 391,
+            "row_max": 1172,
+            "width": 142,
+            "height": 25
+        },
+        {
+            "id": 41,
+            "content": "مندوق امانات",
+            "column_min": 660,
+            "row_min": 1151,
+            "column_max": 782,
+            "row_max": 1172,
+            "width": 122,
+            "height": 21
+        },
+        {
+            "id": 42,
+            "content": "مجاسبه",
+            "column_min": 1104,
+            "row_min": 1153,
+            "column_max": 1172,
+            "row_max": 1170,
+            "width": 68,
+            "height": 17
+        },
+        {
+            "id": 43,
+            "content": "بچور",
+            "column_min": 619,
+            "row_min": 1312,
+            "column_max": 674,
+            "row_max": 1326,
+            "width": 55,
+            "height": 14
+        },
+        {
+            "id": 44,
+            "content": "ييشخوان",
+            "column_min": 153,
+            "row_min": 1326,
+            "column_max": 237,
+            "row_max": 1355,
+            "width": 84,
+            "height": 29
+        },
+        {
+            "id": 45,
+            "content": "جستجوی",
+            "column_min": 307,
+            "row_min": 1328,
+            "column_max": 391,
+            "row_max": 1356,
+            "width": 84,
+            "height": 28
+        },
+        {
+            "id": 46,
+            "content": "صفحه اختصاصى افراد كم توان",
+            "column_min": 439,
+            "row_min": 1325,
+            "column_max": 705,
+            "row_max": 1355,
+            "width": 266,
+            "height": 30
+        },
+        {
+            "id": 47,
+            "content": "استعلام ضمانتنامه بانكى",
+            "column_min": 757,
+            "row_min": 1326,
+            "column_max": 983,
+            "row_max": 1354,
+            "width": 226,
+            "height": 28
+        },
+        {
+            "id": 48,
+            "content": "سامانه صورتحساب يذيرندگان",
+            "column_min": 1040,
+            "row_min": 1323,
+            "column_max": 1298,
+            "row_max": 1354,
+            "width": 258,
+            "height": 31
+        },
+        {
+            "id": 49,
+            "content": "اطلاعیه ها اخبار",
+            "column_min": 1135,
+            "row_min": 1497,
+            "column_max": 1268,
+            "row_max": 1522,
+            "width": 133,
+            "height": 25
+        },
+        {
+            "id": 50,
+            "content": "اخبار",
+            "column_min": 184,
+            "row_min": 1515,
+            "column_max": 218,
+            "row_max": 1531,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 51,
+            "content": "RSS",
+            "column_min": 309,
+            "row_min": 1510,
+            "column_max": 347,
+            "row_max": 1531,
+            "width": 38,
+            "height": 21
+        },
+        {
+            "id": 52,
+            "content": "اخبار  بانک شهر آخرین",
+            "column_min": 1062,
+            "row_min": 1523,
+            "column_max": 1309,
+            "row_max": 1562,
+            "width": 247,
+            "height": 39
+        },
+        {
+            "id": 53,
+            "content": "|F٠F/٠٥/٠٨",
+            "column_min": 436,
+            "row_min": 1615,
+            "column_max": 506,
+            "row_max": 1629,
+            "width": 70,
+            "height": 14
+        },
+        {
+            "id": 54,
+            "content": "هم افزایی سال ; الگویی چشمگیر بانک شهر در",
+            "column_min": 211,
+            "row_min": 1634,
+            "column_max": 479,
+            "row_max": 1653,
+            "width": 268,
+            "height": 19
+        },
+        {
+            "id": 55,
+            "content": "١٤٠٤/٠٥/٠٨",
+            "column_min": 433,
+            "row_min": 1725,
+            "column_max": 506,
+            "row_max": 1739,
+            "width": 73,
+            "height": 14
+        },
+        {
+            "id": 56,
+            "content": "تر٢ ٥",
+            "column_min": 214,
+            "row_min": 1748,
+            "column_max": 244,
+            "row_max": 1757,
+            "width": 30,
+            "height": 9
+        },
+        {
+            "id": 57,
+            "content": "بانک شهر مای موفقیت",
+            "column_min": 262,
+            "row_min": 1744,
+            "column_max": 396,
+            "row_max": 1763,
+            "width": 134,
+            "height": 19
+        },
+        {
+            "id": 58,
+            "content": "شهردار کلانشهر",
+            "column_min": 416,
+            "row_min": 1747,
+            "column_max": 506,
+            "row_max": 1763,
+            "width": 90,
+            "height": 16
+        },
+        {
+            "id": 59,
+            "content": "|F٥٧ ٠٥ ٠٤",
+            "column_min": 436,
+            "row_min": 1834,
+            "column_max": 506,
+            "row_max": 1849,
+            "width": 70,
+            "height": 15
+        },
+        {
+            "id": 60,
+            "content": "بازسازى مالى بانك شهرا عبور آز زيان انباشته",
+            "column_min": 262,
+            "row_min": 1856,
+            "column_max": 506,
+            "row_max": 1873,
+            "width": 244,
+            "height": 17
+        },
+        {
+            "id": 61,
+            "content": "|F٥٧ ٠٥ ٠٤",
+            "column_min": 436,
+            "row_min": 1944,
+            "column_max": 506,
+            "row_max": 1959,
+            "width": 70,
+            "height": 15
+        },
+        {
+            "id": 62,
+            "content": "١F٠٨ ٥٥ ٥٤",
+            "column_min": 1163,
+            "row_min": 1942,
+            "column_max": 1233,
+            "row_max": 1959,
+            "width": 70,
+            "height": 17
+        },
+        {
+            "id": 63,
+            "content": "عملكرد درخشان بانك شهر در يرداخت وآم هاى ازدواج",
+            "column_min": 218,
+            "row_min": 1966,
+            "column_max": 506,
+            "row_max": 1985,
+            "width": 288,
+            "height": 19
+        },
+        {
+            "id": 64,
+            "content": "شبكه بانكى شهری سال ; الكويى ازهمافزایی مدیریت چشمگیر بانک شهر در",
+            "column_min": 738,
+            "row_min": 1969,
+            "column_max": 1233,
+            "row_max": 1993,
+            "width": 495,
+            "height": 24
+        },
+        {
+            "id": 65,
+            "content": "موفقیت های بانك شهرطى چهار سال اخيرء آن را يكى",
+            "column_min": 677,
+            "row_min": 1998,
+            "column_max": 987,
+            "row_max": 2017,
+            "width": 310,
+            "height": 19
+        },
+        {
+            "id": 66,
+            "content": "سرما ره",
+            "column_min": 990,
+            "row_min": 2000,
+            "column_max": 1028,
+            "row_max": 2012,
+            "width": 38,
+            "height": 12
+        },
+        {
+            "id": 67,
+            "content": "افزايش بىسابقه",
+            "column_min": 1031,
+            "row_min": 1998,
+            "column_max": 1126,
+            "row_max": 2015,
+            "width": 95,
+            "height": 17
+        },
+        {
+            "id": 68,
+            "content": "اشاره  شهردار تهران",
+            "column_min": 1141,
+            "row_min": 1998,
+            "column_max": 1263,
+            "row_max": 2015,
+            "width": 122,
+            "height": 17
+        },
+        {
+            "id": 69,
+            "content": "مهم در نظام بانكى كشور عنوان كرذ ",
+            "column_min": 1067,
+            "row_min": 2019,
+            "column_max": 1263,
+            "row_max": 2037,
+            "width": 196,
+            "height": 18
+        },
+        {
+            "id": 70,
+            "content": "|F٠F/0/o؟",
+            "column_min": 436,
+            "row_min": 2054,
+            "column_max": 506,
+            "row_max": 2071,
+            "width": 70,
+            "height": 17
+        },
+        {
+            "id": 71,
+            "content": "عدنعت",
+            "column_min": 208,
+            "row_min": 2076,
+            "column_max": 245,
+            "row_max": 2088,
+            "width": 37,
+            "height": 12
+        },
+        {
+            "id": 72,
+            "content": "سوی بانک شهر جايگاهى قابل توجه كسب",
+            "column_min": 262,
+            "row_min": 2074,
+            "column_max": 506,
+            "row_max": 2093,
+            "width": 244,
+            "height": 19
+        },
+        {
+            "id": 73,
+            "content": "ارتباطات مردمى",
+            "column_min": 457,
+            "row_min": 2235,
+            "column_max": 564,
+            "row_max": 2256,
+            "width": 107,
+            "height": 21
+        },
+        {
+            "id": 74,
+            "content": "سامانه نظارت",
+            "column_min": 580,
+            "row_min": 2235,
+            "column_max": 669,
+            "row_max": 2256,
+            "width": 89,
+            "height": 21
+        },
+        {
+            "id": 75,
+            "content": "سهامداران امور",
+            "column_min": 760,
+            "row_min": 2235,
+            "column_max": 869,
+            "row_max": 2259,
+            "width": 109,
+            "height": 24
+        },
+        {
+            "id": 76,
+            "content": "شركت هاى تابعه",
+            "column_min": 1108,
+            "row_min": 2236,
+            "column_max": 1247,
+            "row_max": 2262,
+            "width": 139,
+            "height": 26
+        },
+        {
+            "id": 77,
+            "content": "هولدینک",
+            "column_min": 497,
+            "row_min": 2440,
+            "column_max": 555,
+            "row_max": 2457,
+            "width": 58,
+            "height": 17
+        },
+        {
+            "id": 78,
+            "content": "هولدينگ فناورى",
+            "column_min": 670,
+            "row_min": 2440,
+            "column_max": 770,
+            "row_max": 2459,
+            "width": 100,
+            "height": 19
+        },
+        {
+            "id": 79,
+            "content": "هولدینگ مالى",
+            "column_min": 902,
+            "row_min": 2440,
+            "column_max": 989,
+            "row_max": 2459,
+            "width": 87,
+            "height": 19
+        },
+        {
+            "id": 80,
+            "content": "هولدينک ساختمانى",
+            "column_min": 1107,
+            "row_min": 2440,
+            "column_max": 1224,
+            "row_max": 2459,
+            "width": 117,
+            "height": 19
+        },
+        {
+            "id": 81,
+            "content": "مستقل  های شرکت",
+            "column_min": 221,
+            "row_min": 2451,
+            "column_max": 337,
+            "row_max": 2475,
+            "width": 116,
+            "height": 24
+        },
+        {
+            "id": 82,
+            "content": "انرژی معادن",
+            "column_min": 457,
+            "row_min": 2469,
+            "column_max": 545,
+            "row_max": 2488,
+            "width": 88,
+            "height": 19
+        },
+        {
+            "id": 83,
+            "content": "اطلاعات",
+            "column_min": 697,
+            "row_min": 2469,
+            "column_max": 745,
+            "row_max": 2483,
+            "width": 48,
+            "height": 14
+        },
+        {
+            "id": 84,
+            "content": "اقتصادی",
+            "column_min": 912,
+            "row_min": 2469,
+            "column_max": 967,
+            "row_max": 2486,
+            "width": 55,
+            "height": 17
+        },
+        {
+            "id": 85,
+            "content": "عمرانی",
+            "column_min": 1139,
+            "row_min": 2469,
+            "column_max": 1180,
+            "row_max": 2486,
+            "width": 41,
+            "height": 17
+        },
+        {
+            "id": 86,
+            "content": "سامانه نظارت 9 ارتباطات",
+            "column_min": 966,
+            "row_min": 2727,
+            "column_max": 1127,
+            "row_max": 2754,
+            "width": 161,
+            "height": 27
+        },
+        {
+            "id": 87,
+            "content": "پیشخوان شعب جستجوی",
+            "column_min": 558,
+            "row_min": 2746,
+            "column_max": 730,
+            "row_max": 2767,
+            "width": 172,
+            "height": 21
+        },
+        {
+            "id": 88,
+            "content": "مردمى ٥٥؟٨",
+            "column_min": 1041,
+            "row_min": 2762,
+            "column_max": 1126,
+            "row_max": 2781,
+            "width": 85,
+            "height": 19
+        },
+        {
+            "id": 89,
+            "content": "درباره ما",
+            "column_min": 352,
+            "row_min": 2900,
+            "column_max": 419,
+            "row_max": 2924,
+            "width": 67,
+            "height": 24
+        },
+        {
+            "id": 90,
+            "content": "شهر نت",
+            "column_min": 644,
+            "row_min": 2898,
+            "column_max": 710,
+            "row_max": 2924,
+            "width": 66,
+            "height": 26
+        },
+        {
+            "id": 91,
+            "content": "خدمات بانكى",
+            "column_min": 898,
+            "row_min": 2900,
+            "column_max": 1002,
+            "row_max": 2924,
+            "width": 104,
+            "height": 24
+        },
+        {
+            "id": 92,
+            "content": "خدمات نوين",
+            "column_min": 1194,
+            "row_min": 2900,
+            "column_max": 1295,
+            "row_max": 2924,
+            "width": 101,
+            "height": 24
+        },
+        {
+            "id": 93,
+            "content": "ساختار",
+            "column_min": 364,
+            "row_min": 2951,
+            "column_max": 411,
+            "row_max": 2972,
+            "width": 47,
+            "height": 21
+        },
+        {
+            "id": 94,
+            "content": "دسترسى شهر",
+            "column_min": 614,
+            "row_min": 2953,
+            "column_max": 697,
+            "row_max": 2972,
+            "width": 83,
+            "height": 19
+        },
+        {
+            "id": 95,
+            "content": "خدمات پیشخوان های شهرنت",
+            "column_min": 1097,
+            "row_min": 2953,
+            "column_max": 1275,
+            "row_max": 2972,
+            "width": 178,
+            "height": 19
+        },
+        {
+            "id": 96,
+            "content": "اطلاعات استاندارد شفافيت",
+            "column_min": 250,
+            "row_min": 2982,
+            "column_max": 411,
+            "row_max": 2999,
+            "width": 161,
+            "height": 17
+        },
+        {
+            "id": 97,
+            "content": "شدهر",
+            "column_min": 611,
+            "row_min": 2982,
+            "column_max": 638,
+            "row_max": 2996,
+            "width": 27,
+            "height": 14
+        },
+        {
+            "id": 98,
+            "content": "پیشخوان",
+            "column_min": 640,
+            "row_min": 2980,
+            "column_max": 702,
+            "row_max": 3001,
+            "width": 62,
+            "height": 21
+        },
+        {
+            "id": 99,
+            "content": "تعهدات تسهیلات",
+            "column_min": 873,
+            "row_min": 2982,
+            "column_max": 992,
+            "row_max": 2999,
+            "width": 119,
+            "height": 17
+        },
+        {
+            "id": 100,
+            "content": "(VTM) خود بانك شهر",
+            "column_min": 1146,
+            "row_min": 2979,
+            "column_max": 1275,
+            "row_max": 2999,
+            "width": 129,
+            "height": 20
+        },
+        {
+            "id": 101,
+            "content": "مزايده ومناقصه",
+            "column_min": 314,
+            "row_min": 3005,
+            "column_max": 412,
+            "row_max": 3029,
+            "width": 98,
+            "height": 24
+        },
+        {
+            "id": 102,
+            "content": "شهرکارت",
+            "column_min": 643,
+            "row_min": 3009,
+            "column_max": 699,
+            "row_max": 3028,
+            "width": 56,
+            "height": 19
+        },
+        {
+            "id": 103,
+            "content": "خدمات ارزى",
+            "column_min": 916,
+            "row_min": 3008,
+            "column_max": 990,
+            "row_max": 3028,
+            "width": 74,
+            "height": 20
+        },
+        {
+            "id": 104,
+            "content": "خود دريافت /خوديرداز",
+            "column_min": 1148,
+            "row_min": 3006,
+            "column_max": 1275,
+            "row_max": 3025,
+            "width": 127,
+            "height": 19
+        },
+        {
+            "id": 105,
+            "content": "پولشویی مبارزه",
+            "column_min": 306,
+            "row_min": 3038,
+            "column_max": 411,
+            "row_max": 3057,
+            "width": 105,
+            "height": 19
+        },
+        {
+            "id": 106,
+            "content": "درگاه ددچر",
+            "column_min": 634,
+            "row_min": 3036,
+            "column_max": 699,
+            "row_max": 3055,
+            "width": 65,
+            "height": 19
+        },
+        {
+            "id": 107,
+            "content": "سایر خدمات",
+            "column_min": 916,
+            "row_min": 3038,
+            "column_max": 992,
+            "row_max": 3055,
+            "width": 76,
+            "height": 17
+        },
+        {
+            "id": 108,
+            "content": "محقوظ الست . لذرفر . بال تماى | حقوق راعر",
+            "column_min": 1012,
+            "row_min": 3107,
+            "column_max": 1241,
+            "row_max": 3123,
+            "width": 229,
+            "height": 16
+        },
+        {
+            "id": 109,
+            "content": "شعب",
+            "column_min": 205,
+            "row_min": 640,
+            "column_max": 242,
+            "row_max": 655,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 110,
+            "content": "خبری",
+            "column_min": 1146,
+            "row_min": 638,
+            "column_max": 1186,
+            "row_max": 661,
+            "width": 40,
+            "height": 23
+        },
+        {
+            "id": 111,
+            "content": "منظور",
+            "column_min": 284,
+            "row_min": 821,
+            "column_max": 324,
+            "row_max": 841,
+            "width": 40,
+            "height": 20
+        },
+        {
+            "id": 112,
+            "content": "اقدام",
+            "column_min": 235,
+            "row_min": 851,
+            "column_max": 268,
+            "row_max": 873,
+            "width": 33,
+            "height": 22
+        },
+        {
+            "id": 113,
+            "content": "دریافت",
+            "column_min": 255,
+            "row_min": 970,
+            "column_max": 304,
+            "row_max": 994,
+            "width": 49,
+            "height": 24
+        },
+        {
+            "id": 114,
+            "content": "دربافت",
+            "column_min": 438,
+            "row_min": 969,
+            "column_max": 488,
+            "row_max": 994,
+            "width": 50,
+            "height": 25
+        },
+        {
+            "id": 115,
+            "content": "آرشیو",
+            "column_min": 216,
+            "row_min": 1511,
+            "column_max": 263,
+            "row_max": 1535,
+            "width": 47,
+            "height": 24
+        },
+        {
+            "id": 116,
+            "content": "رسانه",
+            "column_min": 954,
+            "row_min": 2232,
+            "column_max": 998,
+            "row_max": 2255,
+            "width": 44,
+            "height": 23
+        },
+        {
+            "id": 117,
+            "content": "صنایع",
+            "column_min": 454,
+            "row_min": 2436,
+            "column_max": 498,
+            "row_max": 2463,
+            "width": 44,
+            "height": 27
+        },
+        {
+            "id": 118,
+            "content": "تماس",
+            "column_min": 315,
+            "row_min": 2743,
+            "column_max": 361,
+            "row_max": 2768,
+            "width": 46,
+            "height": 25
+        },
+        {
+            "id": 119,
+            "content": "سپردن",
+            "column_min": 950,
+            "row_min": 2954,
+            "column_max": 989,
+            "row_max": 2970,
+            "width": 39,
+            "height": 16
+        },
+        {
+            "id": 120,
+            "content": "اتوبانک",
+            "column_min": 1227,
+            "row_min": 3030,
+            "column_max": 1278,
+            "row_max": 3054,
+            "width": 51,
+            "height": 24
+        }
+    ]
+}

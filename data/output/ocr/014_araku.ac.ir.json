@@ -1,0 +1,259 @@
+{
+    "img_shape": [
+        7084,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "٤٧ ٥",
+            "column_min": 142,
+            "row_min": 10,
+            "column_max": 189,
+            "row_max": 28,
+            "width": 47,
+            "height": 18
+        },
+        {
+            "id": 1,
+            "content": "وات اهاراك",
+            "column_min": 1092,
+            "row_min": 35,
+            "column_max": 1220,
+            "row_max": 80,
+            "width": 128,
+            "height": 45
+        },
+        {
+            "id": 2,
+            "content": "خبرگزاری آموزش :",
+            "column_min": 550,
+            "row_min": 128,
+            "column_max": 645,
+            "row_max": 161,
+            "width": 95,
+            "height": 33
+        },
+        {
+            "id": 3,
+            "content": "نماد نمابندگ , مقام ,",
+            "column_min": 735,
+            "row_min": 131,
+            "column_max": 836,
+            "row_max": 150,
+            "width": 101,
+            "height": 19
+        },
+        {
+            "id": 4,
+            "content": "آموزش مجازى ",
+            "column_min": 862,
+            "row_min": 137,
+            "column_max": 958,
+            "row_max": 155,
+            "width": 96,
+            "height": 18
+        },
+        {
+            "id": 5,
+            "content": "عاةنت ها",
+            "column_min": 1216,
+            "row_min": 131,
+            "column_max": 1268,
+            "row_max": 150,
+            "width": 52,
+            "height": 19
+        },
+        {
+            "id": 6,
+            "content": "عتقاضيان شركت درآزمون سراسرى سال ",
+            "column_min": 109,
+            "row_min": 524,
+            "column_max": 316,
+            "row_max": 543,
+            "width": 207,
+            "height": 19
+        },
+        {
+            "id": 7,
+            "content": "ازمون",
+            "column_min": 92,
+            "row_min": 606,
+            "column_max": 145,
+            "row_max": 632,
+            "width": 53,
+            "height": 26
+        },
+        {
+            "id": 8,
+            "content": "آنچه متقاضيان شركت",
+            "column_min": 169,
+            "row_min": 601,
+            "column_max": 345,
+            "row_max": 627,
+            "width": 176,
+            "height": 26
+        },
+        {
+            "id": 9,
+            "content": "سراسرى سال 1404 بايد بدانند.",
+            "column_min": 97,
+            "row_min": 634,
+            "column_max": 345,
+            "row_max": 660,
+            "width": 248,
+            "height": 26
+        },
+        {
+            "id": 10,
+            "content": "«»",
+            "column_min": 1044,
+            "row_min": 701,
+            "column_max": 1080,
+            "row_max": 720,
+            "width": 36,
+            "height": 19
+        },
+        {
+            "id": 11,
+            "content": "شهدای اقتدار در دانشگاء",
+            "column_min": 1088,
+            "row_min": 1448,
+            "column_max": 1219,
+            "row_max": 1474,
+            "width": 131,
+            "height": 26
+        },
+        {
+            "id": 12,
+            "content": "نجیی",
+            "column_min": 383,
+            "row_min": 1724,
+            "column_max": 491,
+            "row_max": 1760,
+            "width": 108,
+            "height": 36
+        },
+        {
+            "id": 13,
+            "content": "تیبزب-",
+            "column_min": 419,
+            "row_min": 1841,
+            "column_max": 482,
+            "row_max": 1860,
+            "width": 63,
+            "height": 19
+        },
+        {
+            "id": 14,
+            "content": "طرعای ارفاط نا عات )",
+            "column_min": 602,
+            "row_min": 2804,
+            "column_max": 659,
+            "row_max": 2823,
+            "width": 57,
+            "height": 19
+        },
+        {
+            "id": 15,
+            "content": "دانشکده ها",
+            "column_min": 1205,
+            "row_min": 3070,
+            "column_max": 1284,
+            "row_max": 3089,
+            "width": 79,
+            "height": 19
+        },
+        {
+            "id": 16,
+            "content": "روبدادها",
+            "column_min": 1078,
+            "row_min": 3895,
+            "column_max": 1135,
+            "row_max": 3913,
+            "width": 57,
+            "height": 18
+        },
+        {
+            "id": 17,
+            "content": "نشريات 9 مجلات",
+            "column_min": 1172,
+            "row_min": 4249,
+            "column_max": 1284,
+            "row_max": 4268,
+            "width": 112,
+            "height": 19
+        },
+        {
+            "id": 18,
+            "content": "Wildlif",
+            "column_min": 652,
+            "row_min": 4343,
+            "column_max": 703,
+            "row_max": 4362,
+            "width": 51,
+            "height": 19
+        },
+        {
+            "id": 19,
+            "content": "  and Biodiversity",
+            "column_min": 591,
+            "row_min": 4371,
+            "column_max": 703,
+            "row_max": 4389,
+            "width": 112,
+            "height": 18
+        },
+        {
+            "id": 20,
+            "content": "محکور  به ;",
+            "column_min": 203,
+            "row_min": 6568,
+            "column_max": 261,
+            "row_max": 6586,
+            "width": 58,
+            "height": 18
+        },
+        {
+            "id": 21,
+            "content": "بابدار دائشگاه /راک",
+            "column_min": 474,
+            "row_min": 6568,
+            "column_max": 571,
+            "row_max": 6586,
+            "width": 97,
+            "height": 18
+        },
+        {
+            "id": 22,
+            "content": "وزارت علوم",
+            "column_min": 297,
+            "row_min": 6612,
+            "column_max": 355,
+            "row_max": 6631,
+            "width": 58,
+            "height": 19
+        },
+        {
+            "id": 23,
+            "content": "ساماله سحًا",
+            "column_min": 297,
+            "row_min": 6651,
+            "column_max": 355,
+            "row_max": 6669,
+            "width": 58,
+            "height": 18
+        },
+        {
+            "id": 24,
+            "content": "تقويم آموزسى",
+            "column_min": 720,
+            "row_min": 6566,
+            "column_max": 788,
+            "row_max": 6593,
+            "width": 68,
+            "height": 27
+        }
+    ]
+}

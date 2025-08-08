@@ -1,0 +1,314 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 24,
+            "width": 668,
+            "position": {
+                "column_min": 131,
+                "row_min": 0,
+                "column_max": 799,
+                "row_max": 24
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 35,
+            "width": 14,
+            "position": {
+                "column_min": 19,
+                "row_min": 42,
+                "column_max": 33,
+                "row_max": 77
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 33,
+            "width": 14,
+            "position": {
+                "column_min": 72,
+                "row_min": 45,
+                "column_max": 86,
+                "row_max": 78
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 27,
+            "width": 5,
+            "position": {
+                "column_min": 37,
+                "row_min": 50,
+                "column_max": 42,
+                "row_max": 77
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 35,
+            "width": 17,
+            "position": {
+                "column_min": 44,
+                "row_min": 50,
+                "column_max": 61,
+                "row_max": 85
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 27,
+            "width": 4,
+            "position": {
+                "column_min": 65,
+                "row_min": 50,
+                "column_max": 69,
+                "row_max": 77
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 28,
+            "width": 13,
+            "position": {
+                "column_min": 89,
+                "row_min": 50,
+                "column_max": 102,
+                "row_max": 78
+            }
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 28,
+            "width": 13,
+            "position": {
+                "column_min": 124,
+                "row_min": 50,
+                "column_max": 137,
+                "row_max": 78
+            }
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 28,
+            "width": 13,
+            "position": {
+                "column_min": 141,
+                "row_min": 50,
+                "column_max": 154,
+                "row_max": 78
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 27,
+            "width": 14,
+            "position": {
+                "column_min": 158,
+                "row_min": 50,
+                "column_max": 172,
+                "row_max": 77
+            }
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 30,
+            "width": 45,
+            "position": {
+                "column_min": 184,
+                "row_min": 49,
+                "column_max": 229,
+                "row_max": 79
+            }
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "height": 27,
+            "width": 14,
+            "position": {
+                "column_min": 106,
+                "row_min": 51,
+                "column_max": 120,
+                "row_max": 78
+            }
+        },
+        {
+            "id": 12,
+            "class": "Block",
+            "height": 142,
+            "width": 177,
+            "position": {
+                "column_min": 19,
+                "row_min": 96,
+                "column_max": 196,
+                "row_max": 238
+            },
+            "children": [
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22
+            ]
+        },
+        {
+            "id": 13,
+            "class": "Block",
+            "height": 75,
+            "width": 199,
+            "position": {
+                "column_min": 479,
+                "row_min": 174,
+                "column_max": 678,
+                "row_max": 249
+            }
+        },
+        {
+            "id": 14,
+            "class": "Text",
+            "height": 15,
+            "width": 116,
+            "position": {
+                "column_min": 28,
+                "row_min": 104,
+                "column_max": 144,
+                "row_max": 119
+            },
+            "text_content": "Kokonaisvaltaista palvelua",
+            "parent": 12
+        },
+        {
+            "id": 15,
+            "class": "Text",
+            "height": 11,
+            "width": 150,
+            "position": {
+                "column_min": 29,
+                "row_min": 126,
+                "column_max": 179,
+                "row_max": 137
+            },
+            "text_content": "Digitoucan auttaa sinua verkkosivustojen",
+            "parent": 12
+        },
+        {
+            "id": 16,
+            "class": "Text",
+            "height": 12,
+            "width": 158,
+            "position": {
+                "column_min": 28,
+                "row_min": 137,
+                "column_max": 186,
+                "row_max": 149
+            },
+            "text_content": "seka graafisen materiaalin suunnittelussa ja",
+            "parent": 12
+        },
+        {
+            "id": 17,
+            "class": "Text",
+            "height": 10,
+            "width": 109,
+            "position": {
+                "column_min": 28,
+                "row_min": 150,
+                "column_max": 137,
+                "row_max": 160
+            },
+            "text_content": "toteutuksessa oheistarpeita",
+            "parent": 12
+        },
+        {
+            "id": 18,
+            "class": "Text",
+            "height": 10,
+            "width": 51,
+            "position": {
+                "column_min": 29,
+                "row_min": 161,
+                "column_max": 80,
+                "row_max": 171
+            },
+            "text_content": "unohtamatta",
+            "parent": 12
+        },
+        {
+            "id": 19,
+            "class": "Text",
+            "height": 12,
+            "width": 146,
+            "position": {
+                "column_min": 29,
+                "row_min": 180,
+                "column_max": 175,
+                "row_max": 192
+            },
+            "text_content": "Teknisen ja graafisen toteutuksen lisaksi",
+            "parent": 12
+        },
+        {
+            "id": 20,
+            "class": "Text",
+            "height": 12,
+            "width": 131,
+            "position": {
+                "column_min": 29,
+                "row_min": 192,
+                "column_max": 160,
+                "row_max": 204
+            },
+            "text_content": "myةs sisallةn laadulla on valia, joten",
+            "parent": 12
+        },
+        {
+            "id": 21,
+            "class": "Text",
+            "height": 10,
+            "width": 101,
+            "position": {
+                "column_min": 29,
+                "row_min": 205,
+                "column_max": 130,
+                "row_max": 215
+            },
+            "text_content": "autamme sinua tarvittaessa",
+            "parent": 12
+        },
+        {
+            "id": 22,
+            "class": "Text",
+            "height": 11,
+            "width": 114,
+            "position": {
+                "column_min": 28,
+                "row_min": 216,
+                "column_max": 142,
+                "row_max": 227
+            },
+            "text_content": "viimeistelemaan myةs sisaltقsi",
+            "parent": 12
+        }
+    ],
+    "img_shape": [
+        450,
+        800,
+        3
+    ]
+}

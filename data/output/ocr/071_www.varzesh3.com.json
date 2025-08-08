@@ -1,0 +1,4139 @@
+{
+    "img_shape": [
+        5587,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "سوژدسای شعا .",
+            "column_min": 754,
+            "row_min": 7,
+            "column_max": 821,
+            "row_max": 22,
+            "width": 67,
+            "height": 15
+        },
+        {
+            "id": 1,
+            "content": "آبلمكىش ",
+            "column_min": 1173,
+            "row_min": 3,
+            "column_max": 1214,
+            "row_max": 18,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 2,
+            "content": "نتايج زنده ",
+            "column_min": 588,
+            "row_min": 51,
+            "column_max": 651,
+            "row_max": 70,
+            "width": 63,
+            "height": 19
+        },
+        {
+            "id": 3,
+            "content": "وانتقالات   كزارش تصويرى",
+            "column_min": 657,
+            "row_min": 42,
+            "column_max": 811,
+            "row_max": 68,
+            "width": 154,
+            "height": 26
+        },
+        {
+            "id": 4,
+            "content": "روزنامه يديو جام حذفی",
+            "column_min": 841,
+            "row_min": 51,
+            "column_max": 991,
+            "row_max": 66,
+            "width": 150,
+            "height": 15
+        },
+        {
+            "id": 5,
+            "content": "جدول ليك .",
+            "column_min": 1020,
+            "row_min": 47,
+            "column_max": 1083,
+            "row_max": 66,
+            "width": 63,
+            "height": 19
+        },
+        {
+            "id": 6,
+            "content": "صفحة اصلی",
+            "column_min": 1094,
+            "row_min": 51,
+            "column_max": 1162,
+            "row_max": 66,
+            "width": 68,
+            "height": 15
+        },
+        {
+            "id": 7,
+            "content": "ورزش سه",
+            "column_min": 1172,
+            "row_min": 46,
+            "column_max": 1250,
+            "row_max": 76,
+            "width": 78,
+            "height": 30
+        },
+        {
+            "id": 8,
+            "content": "صاد شد!",
+            "column_min": 732,
+            "row_min": 143,
+            "column_max": 808,
+            "row_max": 162,
+            "width": 76,
+            "height": 19
+        },
+        {
+            "id": 9,
+            "content": "حكم نهايى بیرانوند",
+            "column_min": 809,
+            "row_min": 142,
+            "column_max": 957,
+            "row_max": 172,
+            "width": 148,
+            "height": 30
+        },
+        {
+            "id": 10,
+            "content": "تلويزيون دقايقى",
+            "column_min": 758,
+            "row_min": 182,
+            "column_max": 847,
+            "row_max": 201,
+            "width": 89,
+            "height": 19
+        },
+        {
+            "id": 11,
+            "content": "ذواجد.",
+            "column_min": 688,
+            "row_min": 199,
+            "column_max": 729,
+            "row_max": 214,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 12,
+            "content": "7٥٢",
+            "column_min": 1177,
+            "row_min": 212,
+            "column_max": 1218,
+            "row_max": 232,
+            "width": 41,
+            "height": 20
+        },
+        {
+            "id": 13,
+            "content": "٥٥٥",
+            "column_min": 809,
+            "row_min": 303,
+            "column_max": 905,
+            "row_max": 329,
+            "width": 96,
+            "height": 26
+        },
+        {
+            "id": 14,
+            "content": "iسi",
+            "column_min": 516,
+            "row_min": 306,
+            "column_max": 614,
+            "row_max": 347,
+            "width": 98,
+            "height": 41
+        },
+        {
+            "id": 15,
+            "content": "%",
+            "column_min": 433,
+            "row_min": 337,
+            "column_max": 517,
+            "row_max": 426,
+            "width": 84,
+            "height": 89
+        },
+        {
+            "id": 16,
+            "content": "توافق ليورپول وايساك",
+            "column_min": 719,
+            "row_min": 370,
+            "column_max": 852,
+            "row_max": 389,
+            "width": 133,
+            "height": 19
+        },
+        {
+            "id": 17,
+            "content": "انگلیس قطعی",
+            "column_min": 875,
+            "row_min": 364,
+            "column_max": 962,
+            "row_max": 390,
+            "width": 87,
+            "height": 26
+        },
+        {
+            "id": 18,
+            "content": "تیتردو",
+            "column_min": 989,
+            "row_min": 370,
+            "column_max": 1026,
+            "row_max": 389,
+            "width": 37,
+            "height": 19
+        },
+        {
+            "id": 19,
+            "content": "سكاى آلمان خبرى را منتشر كردكه ليوريولی ها مدتها",
+            "column_min": 758,
+            "row_min": 391,
+            "column_max": 1026,
+            "row_max": 406,
+            "width": 268,
+            "height": 15
+        },
+        {
+            "id": 20,
+            "content": "لكسائدر ايساك با ليوريول به توافق كامل",
+            "column_min": 815,
+            "row_min": 409,
+            "column_max": 1026,
+            "row_max": 428,
+            "width": 211,
+            "height": 19
+        },
+        {
+            "id": 21,
+            "content": "فوتبال و واليبال",
+            "column_min": 399,
+            "row_min": 473,
+            "column_max": 508,
+            "row_max": 499,
+            "width": 109,
+            "height": 26
+        },
+        {
+            "id": 22,
+            "content": "آخرین",
+            "column_min": 540,
+            "row_min": 474,
+            "column_max": 581,
+            "row_max": 494,
+            "width": 41,
+            "height": 20
+        },
+        {
+            "id": 23,
+            "content": "دو طرف ",
+            "column_min": 173,
+            "row_min": 500,
+            "column_max": 219,
+            "row_max": 520,
+            "width": 46,
+            "height": 20
+        },
+        {
+            "id": 24,
+            "content": "خطوط @",
+            "column_min": 255,
+            "row_min": 495,
+            "column_max": 320,
+            "row_max": 525,
+            "width": 65,
+            "height": 30
+        },
+        {
+            "id": 25,
+            "content": "سفرازتسو",
+            "column_min": 732,
+            "row_min": 493,
+            "column_max": 882,
+            "row_max": 541,
+            "width": 150,
+            "height": 48
+        },
+        {
+            "id": 26,
+            "content": "پربحت ترین ها",
+            "column_min": 352,
+            "row_min": 527,
+            "column_max": 433,
+            "row_max": 546,
+            "width": 81,
+            "height": 19
+        },
+        {
+            "id": 27,
+            "content": "یربازدیدترین ها",
+            "column_min": 448,
+            "row_min": 527,
+            "column_max": 533,
+            "row_max": 542,
+            "width": 85,
+            "height": 15
+        },
+        {
+            "id": 28,
+            "content": "جدیدترین ما",
+            "column_min": 553,
+            "row_min": 527,
+            "column_max": 625,
+            "row_max": 542,
+            "width": 72,
+            "height": 15
+        },
+        {
+            "id": 29,
+            "content": "جاباما",
+            "column_min": 739,
+            "row_min": 542,
+            "column_max": 880,
+            "row_max": 583,
+            "width": 141,
+            "height": 41
+        },
+        {
+            "id": 30,
+            "content": "همين الان شروع كنيد",
+            "column_min": 1014,
+            "row_min": 551,
+            "column_max": 1225,
+            "row_max": 587,
+            "width": 211,
+            "height": 36
+        },
+        {
+            "id": 31,
+            "content": "دااما",
+            "column_min": 762,
+            "row_min": 610,
+            "column_max": 821,
+            "row_max": 629,
+            "width": 59,
+            "height": 19
+        },
+        {
+            "id": 32,
+            "content": "به لیائو شک دارند!",
+            "column_min": 439,
+            "row_min": 618,
+            "column_max": 533,
+            "row_max": 638,
+            "width": 94,
+            "height": 20
+        },
+        {
+            "id": 33,
+            "content": "= نامه باشكاه ايتاليايى به رنال: ستاره تبها",
+            "column_min": 426,
+            "row_min": 649,
+            "column_max": 633,
+            "row_max": 664,
+            "width": 207,
+            "height": 15
+        },
+        {
+            "id": 34,
+            "content": "دادكاهى شدن نيكو وبليامزبه اتهام كلاهبردارى! ",
+            "column_min": 387,
+            "row_min": 675,
+            "column_max": 616,
+            "row_max": 695,
+            "width": 229,
+            "height": 20
+        },
+        {
+            "id": 35,
+            "content": "ليگ هاى ايران ",
+            "column_min": 1072,
+            "row_min": 675,
+            "column_max": 1170,
+            "row_max": 695,
+            "width": 98,
+            "height": 20
+        },
+        {
+            "id": 36,
+            "content": "يهبسازى ٦امتیازی",
+            "column_min": 179,
+            "row_min": 672,
+            "column_max": 309,
+            "row_max": 772,
+            "width": 130,
+            "height": 100
+        },
+        {
+            "id": 37,
+            "content": "خروجی",
+            "column_min": 579,
+            "row_min": 706,
+            "column_max": 616,
+            "row_max": 721,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 38,
+            "content": "ليگ برتر ايران",
+            "column_min": 1181,
+            "row_min": 719,
+            "column_max": 1262,
+            "row_max": 738,
+            "width": 81,
+            "height": 19
+        },
+        {
+            "id": 39,
+            "content": "ئده ب مس",
+            "column_min": 570,
+            "row_min": 732,
+            "column_max": 616,
+            "row_max": 747,
+            "width": 46,
+            "height": 15
+        },
+        {
+            "id": 40,
+            "content": "تاريخ تركيه: استائبول تا صبح ئمىخوابد",
+            "column_min": 352,
+            "row_min": 758,
+            "column_max": 542,
+            "row_max": 777,
+            "width": 190,
+            "height": 19
+        },
+        {
+            "id": 41,
+            "content": "کزرکترین",
+            "column_min": 575,
+            "row_min": 762,
+            "column_max": 616,
+            "row_max": 777,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 42,
+            "content": "بکدیک کاء درواز میان ها",
+            "column_min": 679,
+            "row_min": 771,
+            "column_max": 808,
+            "row_max": 786,
+            "width": 129,
+            "height": 15
+        },
+        {
+            "id": 43,
+            "content": "ليک برتر ايران -",
+            "column_min": 1085,
+            "row_min": 767,
+            "column_max": 1157,
+            "row_max": 782,
+            "width": 72,
+            "height": 15
+        },
+        {
+            "id": 44,
+            "content": "اینستاکراد ,",
+            "column_min": 431,
+            "row_min": 789,
+            "column_max": 485,
+            "row_max": 804,
+            "width": 54,
+            "height": 15
+        },
+        {
+            "id": 45,
+            "content": "بازیکن",
+            "column_min": 583,
+            "row_min": 789,
+            "column_max": 616,
+            "row_max": 804,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 46,
+            "content": "٠شنىه ٢٧ م",
+            "column_min": 1098,
+            "row_min": 797,
+            "column_max": 1162,
+            "row_max": 812,
+            "width": 64,
+            "height": 15
+        },
+        {
+            "id": 47,
+            "content": "جام جهانی را از دست داد؟",
+            "column_min": 378,
+            "row_min": 815,
+            "column_max": 511,
+            "row_max": 834,
+            "width": 133,
+            "height": 19
+        },
+        {
+            "id": 48,
+            "content": "هافىك محبوب",
+            "column_min": 547,
+            "row_min": 811,
+            "column_max": 618,
+            "row_max": 836,
+            "width": 71,
+            "height": 25
+        },
+        {
+            "id": 49,
+            "content": "بیکان -",
+            "column_min": 1072,
+            "row_min": 832,
+            "column_max": 1105,
+            "row_max": 847,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 50,
+            "content": "ذوب آهن -",
+            "column_min": 1133,
+            "row_min": 832,
+            "column_max": 1179,
+            "row_max": 847,
+            "width": 46,
+            "height": 15
+        },
+        {
+            "id": 51,
+            "content": "يكديكر کل",
+            "column_min": 466,
+            "row_min": 841,
+            "column_max": 520,
+            "row_max": 860,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 52,
+            "content": "وقتى دروازه بانها",
+            "column_min": 535,
+            "row_min": 841,
+            "column_max": 616,
+            "row_max": 860,
+            "width": 81,
+            "height": 19
+        },
+        {
+            "id": 53,
+            "content": "اسدبیکی : از هواداران |",
+            "column_min": 727,
+            "row_min": 845,
+            "column_max": 830,
+            "row_max": 860,
+            "width": 103,
+            "height": 15
+        },
+        {
+            "id": 54,
+            "content": "تماس بكير!",
+            "column_min": 348,
+            "row_min": 871,
+            "column_max": 406,
+            "row_max": 887,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 55,
+            "content": "وكمن",
+            "column_min": 470,
+            "row_min": 871,
+            "column_max": 502,
+            "row_max": 887,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 56,
+            "content": "اينتر در",
+            "column_min": 531,
+            "row_min": 871,
+            "column_max": 568,
+            "row_max": 887,
+            "width": 37,
+            "height": 16
+        },
+        {
+            "id": 57,
+            "content": "حمایت صد درصدی داریم",
+            "column_min": 704,
+            "row_min": 861,
+            "column_max": 831,
+            "row_max": 886,
+            "width": 127,
+            "height": 25
+        },
+        {
+            "id": 58,
+            "content": "آلومینیوماراک",
+            "column_min": 1035,
+            "row_min": 861,
+            "column_max": 1106,
+            "row_max": 887,
+            "width": 71,
+            "height": 26
+        },
+        {
+            "id": 59,
+            "content": "مپرجان ,",
+            "column_min": 1133,
+            "row_min": 867,
+            "column_max": 1175,
+            "row_max": 882,
+            "width": 42,
+            "height": 15
+        },
+        {
+            "id": 60,
+            "content": "عدد درمدی",
+            "column_min": 387,
+            "row_min": 902,
+            "column_max": 446,
+            "row_max": 917,
+            "width": 59,
+            "height": 15
+        },
+        {
+            "id": 61,
+            "content": "@ اسدبیكی: از هواداران",
+            "column_min": 514,
+            "row_min": 898,
+            "column_max": 633,
+            "row_max": 917,
+            "width": 119,
+            "height": 19
+        },
+        {
+            "id": 62,
+            "content": "فريشى : امسال مىتوائيم كارهاى",
+            "column_min": 679,
+            "row_min": 915,
+            "column_max": 830,
+            "row_max": 935,
+            "width": 151,
+            "height": 20
+        },
+        {
+            "id": 63,
+            "content": "عازى ذیمةتماد",
+            "column_min": 544,
+            "row_min": 928,
+            "column_max": 616,
+            "row_max": 943,
+            "width": 72,
+            "height": 15
+        },
+        {
+            "id": 64,
+            "content": "زركى براى فولاد انجام دهيم",
+            "column_min": 693,
+            "row_min": 937,
+            "column_max": 830,
+            "row_max": 956,
+            "width": 137,
+            "height": 19
+        },
+        {
+            "id": 65,
+            "content": "فریدبا تخفیف",
+            "column_min": 212,
+            "row_min": 959,
+            "column_max": 302,
+            "row_max": 978,
+            "width": 90,
+            "height": 19
+        },
+        {
+            "id": 66,
+            "content": "رسمى : کودرزی با استفلال  مه ساله بست",
+            "column_min": 420,
+            "row_min": 952,
+            "column_max": 616,
+            "row_max": 975,
+            "width": 196,
+            "height": 23
+        },
+        {
+            "id": 67,
+            "content": "آؤل ليوريول٠ حالا يونايتد",
+            "column_min": 348,
+            "row_min": 985,
+            "column_max": 463,
+            "row_max": 1000,
+            "width": 115,
+            "height": 15
+        },
+        {
+            "id": 68,
+            "content": "= قرمزها ئيوكسل",
+            "column_min": 540,
+            "row_min": 981,
+            "column_max": 633,
+            "row_max": 1000,
+            "width": 93,
+            "height": 19
+        },
+        {
+            "id": 69,
+            "content": "=ه مناس داذكشت *اكا يه لىك",
+            "column_min": 684,
+            "row_min": 989,
+            "column_max": 830,
+            "row_max": 1004,
+            "width": 146,
+            "height": 15
+        },
+        {
+            "id": 70,
+            "content": "٥برمءدات کام",
+            "column_min": 182,
+            "row_min": 998,
+            "column_max": 306,
+            "row_max": 1018,
+            "width": 124,
+            "height": 20
+        },
+        {
+            "id": 71,
+            "content": "تراکتور `",
+            "column_min": 1133,
+            "row_min": 998,
+            "column_max": 1170,
+            "row_max": 1013,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 72,
+            "content": "ک ؟ام",
+            "column_min": 579,
+            "row_min": 1037,
+            "column_max": 616,
+            "row_max": 1052,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 73,
+            "content": "چادرملواردکان ,",
+            "column_min": 1133,
+            "row_min": 1029,
+            "column_max": 1205,
+            "row_max": 1048,
+            "width": 72,
+            "height": 19
+        },
+        {
+            "id": 74,
+            "content": "استان تهران!",
+            "column_min": 374,
+            "row_min": 1042,
+            "column_max": 437,
+            "row_max": 1057,
+            "width": 63,
+            "height": 15
+        },
+        {
+            "id": 75,
+            "content": "به جلو با ت",
+            "column_min": 531,
+            "row_min": 1042,
+            "column_max": 581,
+            "row_max": 1057,
+            "width": 50,
+            "height": 15
+        },
+        {
+            "id": 76,
+            "content": "هاى بزرك",
+            "column_min": 435,
+            "row_min": 1068,
+            "column_max": 489,
+            "row_max": 1083,
+            "width": 54,
+            "height": 15
+        },
+        {
+            "id": 77,
+            "content": "فريش:",
+            "column_min": 579,
+            "row_min": 1068,
+            "column_max": 616,
+            "row_max": 1083,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 78,
+            "content": "مال بتوائيم",
+            "column_min": 675,
+            "row_min": 1064,
+            "column_max": 734,
+            "row_max": 1083,
+            "width": 59,
+            "height": 19
+        },
+        {
+            "id": 79,
+            "content": "حسينى : اميدوارم .",
+            "column_min": 745,
+            "row_min": 1064,
+            "column_max": 830,
+            "row_max": 1079,
+            "width": 85,
+            "height": 15
+        },
+        {
+            "id": 80,
+            "content": "شمس اذرقزوین `",
+            "column_min": 1024,
+            "row_min": 1064,
+            "column_max": 1105,
+            "row_max": 1079,
+            "width": 81,
+            "height": 15
+        },
+        {
+            "id": 81,
+            "content": "تفلال خوزستان  ",
+            "column_min": 1133,
+            "row_min": 1064,
+            "column_max": 1218,
+            "row_max": 1079,
+            "width": 85,
+            "height": 15
+        },
+        {
+            "id": 82,
+            "content": "بازيكن سياهان با استفلال .",
+            "column_min": 400,
+            "row_min": 1116,
+            "column_max": 529,
+            "row_max": 1135,
+            "width": 129,
+            "height": 19
+        },
+        {
+            "id": 83,
+            "content": "وافق",
+            "column_min": 557,
+            "row_min": 1116,
+            "column_max": 585,
+            "row_max": 1135,
+            "width": 28,
+            "height": 19
+        },
+        {
+            "id": 84,
+            "content": "د نامه بازی های لىک برتر ادران",
+            "column_min": 1046,
+            "row_min": 1133,
+            "column_max": 1218,
+            "row_max": 1148,
+            "width": 172,
+            "height": 15
+        },
+        {
+            "id": 85,
+            "content": "كه دارد فرانسه را میخرد!",
+            "column_min": 383,
+            "row_min": 1146,
+            "column_max": 507,
+            "row_max": 1162,
+            "width": 124,
+            "height": 16
+        },
+        {
+            "id": 86,
+            "content": "= نئوم باشكاه نوكيسهاى",
+            "column_min": 507,
+            "row_min": 1139,
+            "column_max": 634,
+            "row_max": 1166,
+            "width": 127,
+            "height": 27
+        },
+        {
+            "id": 87,
+            "content": "کنبل قياس",
+            "column_min": 181,
+            "row_min": 1154,
+            "column_max": 316,
+            "row_max": 1200,
+            "width": 135,
+            "height": 46
+        },
+        {
+            "id": 88,
+            "content": "هر ژاین",
+            "column_min": 426,
+            "row_min": 1173,
+            "column_max": 468,
+            "row_max": 1188,
+            "width": 42,
+            "height": 15
+        },
+        {
+            "id": 89,
+            "content": "اكرترين بازى",
+            "column_min": 496,
+            "row_min": 1173,
+            "column_max": 555,
+            "row_max": 1188,
+            "width": 59,
+            "height": 15
+        },
+        {
+            "id": 90,
+            "content": "پیشنهاد توسط",
+            "column_min": 1005,
+            "row_min": 1184,
+            "column_max": 1080,
+            "row_max": 1210,
+            "width": 75,
+            "height": 26
+        },
+        {
+            "id": 91,
+            "content": "مطالب ببشنهادى .",
+            "column_min": 1146,
+            "row_min": 1186,
+            "column_max": 1262,
+            "row_max": 1205,
+            "width": 116,
+            "height": 19
+        },
+        {
+            "id": 92,
+            "content": "نرن افزارمالی 9",
+            "column_min": 191,
+            "row_min": 1203,
+            "column_max": 297,
+            "row_max": 1223,
+            "width": 106,
+            "height": 20
+        },
+        {
+            "id": 93,
+            "content": "حل مشكلات بارسلوناا -",
+            "column_min": 378,
+            "row_min": 1199,
+            "column_max": 489,
+            "row_max": 1218,
+            "width": 111,
+            "height": 19
+        },
+        {
+            "id": 94,
+            "content": "کشور جنکردن",
+            "column_min": 514,
+            "row_min": 1199,
+            "column_max": 581,
+            "row_max": 1218,
+            "width": 67,
+            "height": 19
+        },
+        {
+            "id": 95,
+            "content": "خلاصه واليبال ب",
+            "column_min": 756,
+            "row_min": 1206,
+            "column_max": 832,
+            "row_max": 1231,
+            "width": 76,
+            "height": 25
+        },
+        {
+            "id": 96,
+            "content": "حسابداری قیاس",
+            "column_min": 191,
+            "row_min": 1225,
+            "column_max": 297,
+            "row_max": 1244,
+            "width": 106,
+            "height": 19
+        },
+        {
+            "id": 97,
+            "content": " اسدییک : می",
+            "column_min": 553,
+            "row_min": 1225,
+            "column_max": 633,
+            "row_max": 1244,
+            "width": 80,
+            "height": 19
+        },
+        {
+            "id": 98,
+            "content": "ده مناس دازکشت *اکا",
+            "column_min": 505,
+            "row_min": 1256,
+            "column_max": 620,
+            "row_max": 1271,
+            "width": 115,
+            "height": 15
+        },
+        {
+            "id": 99,
+            "content": "داش کنىد!",
+            "column_min": 998,
+            "row_min": 1256,
+            "column_max": 1083,
+            "row_max": 1275,
+            "width": 85,
+            "height": 19
+        },
+        {
+            "id": 100,
+            "content": "جریم لازم نیست ,",
+            "column_min": 1106,
+            "row_min": 1255,
+            "column_max": 1245,
+            "row_max": 1285,
+            "width": 139,
+            "height": 30
+        },
+        {
+            "id": 101,
+            "content": "يك كلمه انريكه",
+            "column_min": 370,
+            "row_min": 1286,
+            "column_max": 441,
+            "row_max": 1301,
+            "width": 71,
+            "height": 15
+        },
+        {
+            "id": 102,
+            "content": "ه چلسی ",
+            "column_min": 570,
+            "row_min": 1286,
+            "column_max": 616,
+            "row_max": 1301,
+            "width": 46,
+            "height": 15
+        },
+        {
+            "id": 103,
+            "content": "يباترين كلهاى ديماركو براى اينتر",
+            "column_min": 666,
+            "row_min": 1282,
+            "column_max": 830,
+            "row_max": 1301,
+            "width": 164,
+            "height": 19
+        },
+        {
+            "id": 104,
+            "content": "ورح بُخشقلود گیق 10٥% جشرایم اثولاع",
+            "column_min": 1102,
+            "row_min": 1285,
+            "column_max": 1250,
+            "row_max": 1315,
+            "width": 148,
+            "height": 30
+        },
+        {
+            "id": 105,
+            "content": "دء ٠١ سالما :",
+            "column_min": 553,
+            "row_min": 1312,
+            "column_max": 616,
+            "row_max": 1327,
+            "width": 63,
+            "height": 15
+        },
+        {
+            "id": 106,
+            "content": "بارسا ویی اس جی سداردهاع ,",
+            "column_min": 365,
+            "row_min": 1335,
+            "column_max": 495,
+            "row_max": 1361,
+            "width": 130,
+            "height": 26
+        },
+        {
+            "id": 107,
+            "content": "حمله ناتهانی",
+            "column_min": 553,
+            "row_min": 1339,
+            "column_max": 616,
+            "row_max": 1358,
+            "width": 63,
+            "height": 19
+        },
+        {
+            "id": 108,
+            "content": "نیمدتمانم ن",
+            "column_min": 431,
+            "row_min": 1369,
+            "column_max": 481,
+            "row_max": 1384,
+            "width": 50,
+            "height": 15
+        },
+        {
+            "id": 109,
+            "content": "بازی دور",
+            "column_min": 579,
+            "row_min": 1369,
+            "column_max": 620,
+            "row_max": 1384,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 110,
+            "content": "همچنان باقی",
+            "column_min": 404,
+            "row_min": 1395,
+            "column_max": 468,
+            "row_max": 1415,
+            "width": 64,
+            "height": 20
+        },
+        {
+            "id": 111,
+            "content": "کریستیانو بعد",
+            "column_min": 548,
+            "row_min": 1395,
+            "column_max": 616,
+            "row_max": 1415,
+            "width": 68,
+            "height": 20
+        },
+        {
+            "id": 112,
+            "content": "گیشه روزنامه ورزشی",
+            "column_min": 735,
+            "row_min": 1407,
+            "column_max": 874,
+            "row_max": 1433,
+            "width": 139,
+            "height": 26
+        },
+        {
+            "id": 113,
+            "content": "خوبى سيرى كنيم .",
+            "column_min": 352,
+            "row_min": 1426,
+            "column_max": 437,
+            "row_max": 1441,
+            "width": 85,
+            "height": 15
+        },
+        {
+            "id": 114,
+            "content": "بتوانيم )",
+            "column_min": 457,
+            "row_min": 1426,
+            "column_max": 498,
+            "row_max": 1441,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 115,
+            "content": "حسينى : امیدوارم ",
+            "column_min": 531,
+            "row_min": 1426,
+            "column_max": 616,
+            "row_max": 1441,
+            "width": 85,
+            "height": 15
+        },
+        {
+            "id": 116,
+            "content": "يمه دیرکرد تا 1٦  ثالث بدون ٠",
+            "column_min": 983,
+            "row_min": 1418,
+            "column_max": 1150,
+            "row_max": 1445,
+            "width": 167,
+            "height": 27
+        },
+        {
+            "id": 117,
+            "content": "خرید بیم نامه ,",
+            "column_min": 1184,
+            "row_min": 1419,
+            "column_max": 1264,
+            "row_max": 1444,
+            "width": 80,
+            "height": 25
+        },
+        {
+            "id": 118,
+            "content": "دازی تازدواردها",
+            "column_min": 518,
+            "row_min": 1483,
+            "column_max": 594,
+            "row_max": 1498,
+            "width": 76,
+            "height": 15
+        },
+        {
+            "id": 119,
+            "content": "كم کردن بودند",
+            "column_min": 370,
+            "row_min": 1509,
+            "column_max": 441,
+            "row_max": 1524,
+            "width": 71,
+            "height": 15
+        },
+        {
+            "id": 120,
+            "content": "دروازدها",
+            "column_min": 452,
+            "row_min": 1509,
+            "column_max": 494,
+            "row_max": 1524,
+            "width": 42,
+            "height": 15
+        },
+        {
+            "id": 121,
+            "content": "مالفی بازهایی",
+            "column_min": 553,
+            "row_min": 1509,
+            "column_max": 616,
+            "row_max": 1524,
+            "width": 63,
+            "height": 15
+        },
+        {
+            "id": 122,
+            "content": "جدول ليگ های ایران",
+            "column_min": 1049,
+            "row_min": 1508,
+            "column_max": 1197,
+            "row_max": 1538,
+            "width": 148,
+            "height": 30
+        },
+        {
+            "id": 123,
+            "content": "اتریش !",
+            "column_min": 378,
+            "row_min": 1535,
+            "column_max": 420,
+            "row_max": 1554,
+            "width": 42,
+            "height": 19
+        },
+        {
+            "id": 124,
+            "content": "استارت",
+            "column_min": 579,
+            "row_min": 1535,
+            "column_max": 616,
+            "row_max": 1554,
+            "width": 37,
+            "height": 19
+        },
+        {
+            "id": 125,
+            "content": "خلاصه بازى النصر",
+            "column_min": 531,
+            "row_min": 1565,
+            "column_max": 616,
+            "row_max": 1581,
+            "width": 85,
+            "height": 16
+        },
+        {
+            "id": 126,
+            "content": "ليگ برتر ايران",
+            "column_min": 1181,
+            "row_min": 1557,
+            "column_max": 1262,
+            "row_max": 1576,
+            "width": 81,
+            "height": 19
+        },
+        {
+            "id": 127,
+            "content": "اسدانیا د لشت .",
+            "column_min": 391,
+            "row_min": 1592,
+            "column_max": 468,
+            "row_max": 1607,
+            "width": 77,
+            "height": 15
+        },
+        {
+            "id": 128,
+            "content": "اکام ترد ر",
+            "column_min": 535,
+            "row_min": 1592,
+            "column_max": 581,
+            "row_max": 1607,
+            "width": 46,
+            "height": 15
+        },
+        {
+            "id": 129,
+            "content": "جدول ليك برترايران .",
+            "column_min": 1068,
+            "row_min": 1605,
+            "column_max": 1170,
+            "row_max": 1624,
+            "width": 102,
+            "height": 19
+        },
+        {
+            "id": 130,
+            "content": "واليبال دئيا -",
+            "column_min": 391,
+            "row_min": 1618,
+            "column_max": 450,
+            "row_max": 1637,
+            "width": 59,
+            "height": 19
+        },
+        {
+            "id": 131,
+            "content": "عبرزيل ويك كامبك",
+            "column_min": 531,
+            "row_min": 1618,
+            "column_max": 616,
+            "row_max": 1637,
+            "width": 85,
+            "height": 19
+        },
+        {
+            "id": 132,
+            "content": "مربىثرى را از قطر استارت زد",
+            "column_min": 413,
+            "row_min": 1648,
+            "column_max": 555,
+            "row_max": 1664,
+            "width": 142,
+            "height": 16
+        },
+        {
+            "id": 133,
+            "content": "استقلال پنج شنبه",
+            "column_min": 745,
+            "row_min": 1653,
+            "column_max": 847,
+            "row_max": 1672,
+            "width": 102,
+            "height": 19
+        },
+        {
+            "id": 134,
+            "content": "آلومینیوم اراک",
+            "column_min": 1116,
+            "row_min": 1670,
+            "column_max": 1188,
+            "row_max": 1685,
+            "width": 72,
+            "height": 15
+        },
+        {
+            "id": 135,
+            "content": "فرهاد قائمى",
+            "column_min": 527,
+            "row_min": 1675,
+            "column_max": 585,
+            "row_max": 1694,
+            "width": 58,
+            "height": 19
+        },
+        {
+            "id": 136,
+            "content": "خلاصه واليبال برزيل",
+            "column_min": 518,
+            "row_min": 1705,
+            "column_max": 616,
+            "row_max": 1720,
+            "width": 98,
+            "height": 15
+        },
+        {
+            "id": 137,
+            "content": "مشاهده روزنامه ,",
+            "column_min": 775,
+            "row_min": 1701,
+            "column_max": 873,
+            "row_max": 1720,
+            "width": 98,
+            "height": 19
+        },
+        {
+            "id": 138,
+            "content": "= نكرائم ونمىدائم مقصر كيست!",
+            "column_min": 352,
+            "row_min": 1731,
+            "column_max": 507,
+            "row_max": 1751,
+            "width": 155,
+            "height": 20
+        },
+        {
+            "id": 139,
+            "content": "استقلال خوزستان",
+            "column_min": 1107,
+            "row_min": 1736,
+            "column_max": 1196,
+            "row_max": 1751,
+            "width": 89,
+            "height": 15
+        },
+        {
+            "id": 140,
+            "content": "وافق ليوريول 79",
+            "column_min": 418,
+            "row_min": 1758,
+            "column_max": 494,
+            "row_max": 1777,
+            "width": 76,
+            "height": 19
+        },
+        {
+            "id": 141,
+            "content": "بازيكنان برتر",
+            "column_min": 767,
+            "row_min": 1766,
+            "column_max": 847,
+            "row_max": 1786,
+            "width": 80,
+            "height": 20
+        },
+        {
+            "id": 142,
+            "content": "ختک . لر ;",
+            "column_min": 448,
+            "row_min": 1788,
+            "column_max": 507,
+            "row_max": 1803,
+            "width": 59,
+            "height": 15
+        },
+        {
+            "id": 143,
+            "content": "ويئكر",
+            "column_min": 588,
+            "row_min": 1788,
+            "column_max": 616,
+            "row_max": 1808,
+            "width": 28,
+            "height": 20
+        },
+        {
+            "id": 144,
+            "content": "واليبال ايران !",
+            "column_min": 553,
+            "row_min": 1819,
+            "column_max": 616,
+            "row_max": 1834,
+            "width": 63,
+            "height": 15
+        },
+        {
+            "id": 145,
+            "content": "برتر ابران",
+            "column_min": 867,
+            "row_min": 1814,
+            "column_max": 921,
+            "row_max": 1829,
+            "width": 54,
+            "height": 15
+        },
+        {
+            "id": 146,
+            "content": "خياباذى به بازيكن سابق بارسا!",
+            "column_min": 370,
+            "row_min": 1845,
+            "column_max": 516,
+            "row_max": 1860,
+            "width": 146,
+            "height": 15
+        },
+        {
+            "id": 147,
+            "content": "فروکش کرد",
+            "column_min": 391,
+            "row_min": 1871,
+            "column_max": 450,
+            "row_max": 1890,
+            "width": 59,
+            "height": 19
+        },
+        {
+            "id": 148,
+            "content": "هفته دمم لمک رت",
+            "column_min": 527,
+            "row_min": 1871,
+            "column_max": 616,
+            "row_max": 1886,
+            "width": 89,
+            "height": 15
+        },
+        {
+            "id": 149,
+            "content": "كلين شیت",
+            "column_min": 675,
+            "row_min": 1867,
+            "column_max": 738,
+            "row_max": 1886,
+            "width": 63,
+            "height": 19
+        },
+        {
+            "id": 150,
+            "content": "پاسورها",
+            "column_min": 784,
+            "row_min": 1867,
+            "column_max": 830,
+            "row_max": 1886,
+            "width": 46,
+            "height": 19
+        },
+        {
+            "id": 151,
+            "content": "چادرملو اردکان",
+            "column_min": 1112,
+            "row_min": 1867,
+            "column_max": 1188,
+            "row_max": 1886,
+            "width": 76,
+            "height": 19
+        },
+        {
+            "id": 152,
+            "content": "ولبن برد",
+            "column_min": 448,
+            "row_min": 1902,
+            "column_max": 489,
+            "row_max": 1917,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 153,
+            "content": "جانشین",
+            "column_min": 575,
+            "row_min": 1902,
+            "column_max": 616,
+            "row_max": 1917,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 154,
+            "content": "تراکتور اميرحسين حسين زاده ٠",
+            "column_min": 758,
+            "row_min": 1919,
+            "column_max": 908,
+            "row_max": 1934,
+            "width": 150,
+            "height": 15
+        },
+        {
+            "id": 155,
+            "content": "وئل سنكين",
+            "column_min": 474,
+            "row_min": 1928,
+            "column_max": 529,
+            "row_max": 1947,
+            "width": 55,
+            "height": 19
+        },
+        {
+            "id": 156,
+            "content": "ملت ها :",
+            "column_min": 557,
+            "row_min": 1928,
+            "column_max": 594,
+            "row_max": 1943,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 157,
+            "content": "ذوب آهن ",
+            "column_min": 1125,
+            "row_min": 1932,
+            "column_max": 1175,
+            "row_max": 1952,
+            "width": 50,
+            "height": 20
+        },
+        {
+            "id": 158,
+            "content": "كبايان انتظار برا",
+            "column_min": 548,
+            "row_min": 1958,
+            "column_max": 616,
+            "row_max": 1973,
+            "width": 68,
+            "height": 15
+        },
+        {
+            "id": 159,
+            "content": "على علييور '",
+            "column_min": 854,
+            "row_min": 1963,
+            "column_max": 908,
+            "row_max": 1982,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 160,
+            "content": "وکزامبورکياى ممود اتزوری !",
+            "column_min": 409,
+            "row_min": 1985,
+            "column_max": 550,
+            "row_max": 2000,
+            "width": 141,
+            "height": 15
+        },
+        {
+            "id": 161,
+            "content": "امضای ١",
+            "column_min": 579,
+            "row_min": 1985,
+            "column_max": 616,
+            "row_max": 2000,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 162,
+            "content": "شمس آذر قزوين  ",
+            "column_min": 1107,
+            "row_min": 1998,
+            "column_max": 1192,
+            "row_max": 2017,
+            "width": 85,
+            "height": 19
+        },
+        {
+            "id": 163,
+            "content": "رضائيان -",
+            "column_min": 832,
+            "row_min": 2011,
+            "column_max": 878,
+            "row_max": 2026,
+            "width": 46,
+            "height": 15
+        },
+        {
+            "id": 164,
+            "content": "ولين بازى دولار",
+            "column_min": 422,
+            "row_min": 2041,
+            "column_max": 494,
+            "row_max": 2056,
+            "width": 72,
+            "height": 15
+        },
+        {
+            "id": 165,
+            "content": "نساوی شالردان",
+            "column_min": 540,
+            "row_min": 2041,
+            "column_max": 616,
+            "row_max": 2056,
+            "width": 76,
+            "height": 15
+        },
+        {
+            "id": 166,
+            "content": "ايران ٠٣ بلژيك",
+            "column_min": 544,
+            "row_min": 2067,
+            "column_max": 616,
+            "row_max": 2087,
+            "width": 72,
+            "height": 20
+        },
+        {
+            "id": 167,
+            "content": "كاظمنان .",
+            "column_min": 837,
+            "row_min": 2102,
+            "column_max": 882,
+            "row_max": 2117,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 168,
+            "content": "گل گهرسیرجان ,",
+            "column_min": 1110,
+            "row_min": 2095,
+            "column_max": 1190,
+            "row_max": 2122,
+            "width": 80,
+            "height": 27
+        },
+        {
+            "id": 169,
+            "content": "ليگ های خارجی",
+            "column_min": 438,
+            "row_min": 2131,
+            "column_max": 548,
+            "row_max": 2159,
+            "width": 110,
+            "height": 28
+        },
+        {
+            "id": 170,
+            "content": "ضا غندی",
+            "column_min": 858,
+            "row_min": 2146,
+            "column_max": 904,
+            "row_max": 2165,
+            "width": 46,
+            "height": 19
+        },
+        {
+            "id": 171,
+            "content": "ليگ برتر انگليس",
+            "column_min": 535,
+            "row_min": 2181,
+            "column_max": 629,
+            "row_max": 2200,
+            "width": 94,
+            "height": 19
+        },
+        {
+            "id": 172,
+            "content": "ثم نژاد .",
+            "column_min": 823,
+            "row_min": 2194,
+            "column_max": 865,
+            "row_max": 2209,
+            "width": 42,
+            "height": 15
+        },
+        {
+            "id": 173,
+            "content": "جدول کامل لیگ برتر ايران ",
+            "column_min": 1055,
+            "row_min": 2203,
+            "column_max": 1205,
+            "row_max": 2222,
+            "width": 150,
+            "height": 19
+        },
+        {
+            "id": 174,
+            "content": "ليگ برترا",
+            "column_min": 487,
+            "row_min": 2225,
+            "column_max": 533,
+            "row_max": 2244,
+            "width": 46,
+            "height": 19
+        },
+        {
+            "id": 175,
+            "content": "توميسلاو اشتركالى ٠",
+            "column_min": 815,
+            "row_min": 2238,
+            "column_max": 908,
+            "row_max": 2257,
+            "width": 93,
+            "height": 19
+        },
+        {
+            "id": 176,
+            "content": "آخرین اخبار سایر ورزش ها",
+            "column_min": 1036,
+            "row_min": 2263,
+            "column_max": 1211,
+            "row_max": 2289,
+            "width": 175,
+            "height": 26
+        },
+        {
+            "id": 177,
+            "content": "دوماکوی دروژدک",
+            "column_min": 823,
+            "row_min": 2286,
+            "column_max": 908,
+            "row_max": 2301,
+            "width": 85,
+            "height": 15
+        },
+        {
+            "id": 178,
+            "content": "پربازدیدترین ها",
+            "column_min": 1079,
+            "row_min": 2315,
+            "column_max": 1168,
+            "row_max": 2341,
+            "width": 89,
+            "height": 26
+        },
+        {
+            "id": 179,
+            "content": "جديدترين ها",
+            "column_min": 1186,
+            "row_min": 2316,
+            "column_max": 1258,
+            "row_max": 2336,
+            "width": 72,
+            "height": 20
+        },
+        {
+            "id": 180,
+            "content": "عليارى ٠ ذوب آهن",
+            "column_min": 789,
+            "row_min": 2377,
+            "column_max": 882,
+            "row_max": 2397,
+            "width": 93,
+            "height": 20
+        },
+        {
+            "id": 181,
+            "content": "ممه ورزش ها",
+            "column_min": 1181,
+            "row_min": 2373,
+            "column_max": 1258,
+            "row_max": 2392,
+            "width": 77,
+            "height": 19
+        },
+        {
+            "id": 182,
+            "content": "وستهم ",
+            "column_min": 435,
+            "row_min": 2425,
+            "column_max": 472,
+            "row_max": 2440,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 183,
+            "content": "برزيل وبك كامبك شكوهمندانه به واليبال دئيا",
+            "column_min": 1029,
+            "row_min": 2421,
+            "column_max": 1249,
+            "row_max": 2436,
+            "width": 220,
+            "height": 15
+        },
+        {
+            "id": 184,
+            "content": "نگرائی فرهاد قائمى ,",
+            "column_min": 1153,
+            "row_min": 2442,
+            "column_max": 1250,
+            "row_max": 2468,
+            "width": 97,
+            "height": 26
+        },
+        {
+            "id": 185,
+            "content": "سیرجان",
+            "column_min": 758,
+            "row_min": 2473,
+            "column_max": 799,
+            "row_max": 2488,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 186,
+            "content": "مهدى تيكدرى '",
+            "column_min": 837,
+            "row_min": 2469,
+            "column_max": 908,
+            "row_max": 2488,
+            "width": 71,
+            "height": 19
+        },
+        {
+            "id": 187,
+            "content": "چين 1-",
+            "column_min": 1094,
+            "row_min": 2478,
+            "column_max": 1131,
+            "row_max": 2493,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 188,
+            "content": "خلاصه واليبال برزيل",
+            "column_min": 1151,
+            "row_min": 2478,
+            "column_max": 1249,
+            "row_max": 2493,
+            "width": 98,
+            "height": 15
+        },
+        {
+            "id": 189,
+            "content": "منجسقرسیتی",
+            "column_min": 404,
+            "row_min": 2491,
+            "column_max": 472,
+            "row_max": 2506,
+            "width": 68,
+            "height": 15
+        },
+        {
+            "id": 190,
+            "content": "ولورهميتژن -",
+            "column_min": 500,
+            "row_min": 2491,
+            "column_max": 564,
+            "row_max": 2506,
+            "width": 64,
+            "height": 15
+        },
+        {
+            "id": 191,
+            "content": "جذاب را از دست داد",
+            "column_min": 1037,
+            "row_min": 2504,
+            "column_max": 1140,
+            "row_max": 2523,
+            "width": 103,
+            "height": 19
+        },
+        {
+            "id": 192,
+            "content": "واليبال ايران ١",
+            "column_min": 1186,
+            "row_min": 2504,
+            "column_max": 1249,
+            "row_max": 2523,
+            "width": 63,
+            "height": 19
+        },
+        {
+            "id": 193,
+            "content": "حبیبى نژاد .",
+            "column_min": 823,
+            "row_min": 2517,
+            "column_max": 878,
+            "row_max": 2532,
+            "width": 55,
+            "height": 15
+        },
+        {
+            "id": 194,
+            "content": "سنکین |",
+            "column_min": 1103,
+            "row_min": 2534,
+            "column_max": 1140,
+            "row_max": 2550,
+            "width": 37,
+            "height": 16
+        },
+        {
+            "id": 195,
+            "content": "ا٢ واتها :",
+            "column_min": 1190,
+            "row_min": 2530,
+            "column_max": 1249,
+            "row_max": 2545,
+            "width": 59,
+            "height": 15
+        },
+        {
+            "id": 196,
+            "content": "عضای سقاره لوكزامبوركی پای صعود اتزوریا",
+            "column_min": 1037,
+            "row_min": 2561,
+            "column_max": 1244,
+            "row_max": 2580,
+            "width": 207,
+            "height": 19
+        },
+        {
+            "id": 197,
+            "content": "ايران ٠٣",
+            "column_min": 1208,
+            "row_min": 2587,
+            "column_max": 1249,
+            "row_max": 2606,
+            "width": 41,
+            "height": 19
+        },
+        {
+            "id": 198,
+            "content": "مشاهده ليست كامل برترين",
+            "column_min": 745,
+            "row_min": 2604,
+            "column_max": 904,
+            "row_max": 2624,
+            "width": 159,
+            "height": 20
+        },
+        {
+            "id": 199,
+            "content": "قهرمانی جهان بایک يار )",
+            "column_min": 1042,
+            "row_min": 2617,
+            "column_max": 1162,
+            "row_max": 2633,
+            "width": 120,
+            "height": 16
+        },
+        {
+            "id": 200,
+            "content": "غرش",
+            "column_min": 1221,
+            "row_min": 2617,
+            "column_max": 1249,
+            "row_max": 2633,
+            "width": 28,
+            "height": 16
+        },
+        {
+            "id": 201,
+            "content": "دوشنىه ٢٧",
+            "column_min": 479,
+            "row_min": 2652,
+            "column_max": 533,
+            "row_max": 2667,
+            "width": 54,
+            "height": 15
+        },
+        {
+            "id": 202,
+            "content": " انتقام بمائد در فينال!",
+            "column_min": 1002,
+            "row_min": 2644,
+            "column_max": 1114,
+            "row_max": 2663,
+            "width": 112,
+            "height": 19
+        },
+        {
+            "id": 203,
+            "content": "توقف دختران بسكتبال",
+            "column_min": 1138,
+            "row_min": 2644,
+            "column_max": 1249,
+            "row_max": 2663,
+            "width": 111,
+            "height": 19
+        },
+        {
+            "id": 204,
+            "content": "پپشنهاد امروز",
+            "column_min": 854,
+            "row_min": 2661,
+            "column_max": 948,
+            "row_max": 2681,
+            "width": 94,
+            "height": 20
+        },
+        {
+            "id": 205,
+            "content": "ردبول رومانيكس ",
+            "column_min": 1024,
+            "row_min": 2674,
+            "column_max": 1109,
+            "row_max": 2689,
+            "width": 85,
+            "height": 15
+        },
+        {
+            "id": 206,
+            "content": "بوتورسوار ",
+            "column_min": 1151,
+            "row_min": 2674,
+            "column_max": 1201,
+            "row_max": 2689,
+            "width": 50,
+            "height": 15
+        },
+        {
+            "id": 207,
+            "content": "در اروپا",
+            "column_min": 1081,
+            "row_min": 2700,
+            "column_max": 1118,
+            "row_max": 2720,
+            "width": 37,
+            "height": 20
+        },
+        {
+            "id": 208,
+            "content": "ماذى وسمء د لزاری",
+            "column_min": 1146,
+            "row_min": 2700,
+            "column_max": 1249,
+            "row_max": 2715,
+            "width": 103,
+            "height": 15
+        },
+        {
+            "id": 209,
+            "content": "انتخاب هوشمندانه لاغری باپودرجلبک",
+            "column_min": 667,
+            "row_min": 2703,
+            "column_max": 875,
+            "row_max": 2772,
+            "width": 208,
+            "height": 69
+        },
+        {
+            "id": 210,
+            "content": "ليگ برتر انكليس .",
+            "column_min": 404,
+            "row_min": 2722,
+            "column_max": 502,
+            "row_max": 2742,
+            "width": 98,
+            "height": 20
+        },
+        {
+            "id": 211,
+            "content": "برنامه بازى",
+            "column_min": 531,
+            "row_min": 2727,
+            "column_max": 594,
+            "row_max": 2742,
+            "width": 63,
+            "height": 15
+        },
+        {
+            "id": 212,
+            "content": "انجلس",
+            "column_min": 1007,
+            "row_min": 2757,
+            "column_max": 1044,
+            "row_max": 2772,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 213,
+            "content": "بودوی /",
+            "column_min": 1142,
+            "row_min": 2757,
+            "column_max": 1179,
+            "row_max": 2772,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 214,
+            "content": "آرزوهای ",
+            "column_min": 1208,
+            "row_min": 2757,
+            "column_max": 1249,
+            "row_max": 2772,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 215,
+            "content": "از سراسر",
+            "column_min": 575,
+            "row_min": 2779,
+            "column_max": 633,
+            "row_max": 2798,
+            "width": 58,
+            "height": 19
+        },
+        {
+            "id": 216,
+            "content": "از استقلال ",
+            "column_min": 1016,
+            "row_min": 2783,
+            "column_max": 1070,
+            "row_max": 2803,
+            "width": 54,
+            "height": 20
+        },
+        {
+            "id": 217,
+            "content": "%13٥",
+            "column_min": 677,
+            "row_min": 2790,
+            "column_max": 749,
+            "row_max": 2831,
+            "width": 72,
+            "height": 41
+        },
+        {
+            "id": 218,
+            "content": "روسای ,",
+            "column_min": 1212,
+            "row_min": 2814,
+            "column_max": 1249,
+            "row_max": 2829,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 219,
+            "content": "تففیف",
+            "column_min": 687,
+            "row_min": 2830,
+            "column_max": 748,
+            "row_max": 2856,
+            "width": 61,
+            "height": 26
+        },
+        {
+            "id": 220,
+            "content": "ماجرای درکیری در تکواندو",
+            "column_min": 1024,
+            "row_min": 2840,
+            "column_max": 1153,
+            "row_max": 2859,
+            "width": 129,
+            "height": 19
+        },
+        {
+            "id": 221,
+            "content": "شنكی که",
+            "column_min": 1168,
+            "row_min": 2866,
+            "column_max": 1218,
+            "row_max": 2886,
+            "width": 50,
+            "height": 20
+        },
+        {
+            "id": 222,
+            "content": "9)9)",
+            "column_min": 565,
+            "row_min": 2874,
+            "column_max": 634,
+            "row_max": 2904,
+            "width": 69,
+            "height": 30
+        },
+        {
+            "id": 223,
+            "content": "چربی '",
+            "column_min": 758,
+            "row_min": 2901,
+            "column_max": 791,
+            "row_max": 2916,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 224,
+            "content": "چربیسوز مثل اسید",
+            "column_min": 791,
+            "row_min": 2892,
+            "column_max": 893,
+            "row_max": 2921,
+            "width": 102,
+            "height": 29
+        },
+        {
+            "id": 225,
+            "content": "کشوری در",
+            "column_min": 985,
+            "row_min": 2897,
+            "column_max": 1035,
+            "row_max": 2912,
+            "width": 50,
+            "height": 15
+        },
+        {
+            "id": 226,
+            "content": "دون پیش ",
+            "column_min": 544,
+            "row_min": 2910,
+            "column_max": 598,
+            "row_max": 2925,
+            "width": 54,
+            "height": 15
+        },
+        {
+            "id": 227,
+            "content": "عترين مرد ايران به فدراسيون دووميدانى",
+            "column_min": 1002,
+            "row_min": 2945,
+            "column_max": 1196,
+            "row_max": 2964,
+            "width": 194,
+            "height": 19
+        },
+        {
+            "id": 228,
+            "content": "تهرلوازم خانک ,",
+            "column_min": 387,
+            "row_min": 2971,
+            "column_max": 476,
+            "row_max": 2990,
+            "width": 89,
+            "height": 19
+        },
+        {
+            "id": 229,
+            "content": "میدان آزادی",
+            "column_min": 481,
+            "row_min": 2965,
+            "column_max": 605,
+            "row_max": 3001,
+            "width": 124,
+            "height": 36
+        },
+        {
+            "id": 230,
+            "content": "ليك ملتها: ايتاليا يك قدم تا طلسم شكفى ",
+            "column_min": 1040,
+            "row_min": 2966,
+            "column_max": 1250,
+            "row_max": 2992,
+            "width": 210,
+            "height": 26
+        },
+        {
+            "id": 231,
+            "content": "ليگ ملتهاى واليبال ٢٥٢٥",
+            "column_min": 718,
+            "row_min": 2983,
+            "column_max": 896,
+            "row_max": 3009,
+            "width": 178,
+            "height": 26
+        },
+        {
+            "id": 232,
+            "content": "هزار تومان ماشين لباسشويى بخر",
+            "column_min": 361,
+            "row_min": 3015,
+            "column_max": 533,
+            "row_max": 3034,
+            "width": 172,
+            "height": 19
+        },
+        {
+            "id": 233,
+            "content": "فقط با روزى ",
+            "column_min": 548,
+            "row_min": 3015,
+            "column_max": 616,
+            "row_max": 3034,
+            "width": 68,
+            "height": 19
+        },
+        {
+            "id": 234,
+            "content": "لدک ملت ها:",
+            "column_min": 1190,
+            "row_min": 3028,
+            "column_max": 1249,
+            "row_max": 3043,
+            "width": 59,
+            "height": 15
+        },
+        {
+            "id": 235,
+            "content": "ک چهارم نهایی",
+            "column_min": 854,
+            "row_min": 3032,
+            "column_max": 943,
+            "row_max": 3052,
+            "width": 89,
+            "height": 20
+        },
+        {
+            "id": 236,
+            "content": "تمدید",
+            "column_min": 1050,
+            "row_min": 3058,
+            "column_max": 1083,
+            "row_max": 3073,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 237,
+            "content": "کردای ",
+            "column_min": 1107,
+            "row_min": 3058,
+            "column_max": 1140,
+            "row_max": 3073,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 238,
+            "content": "یک چهارم نهایی",
+            "column_min": 767,
+            "row_min": 3076,
+            "column_max": 847,
+            "row_max": 3095,
+            "width": 80,
+            "height": 19
+        },
+        {
+            "id": 239,
+            "content": "چالش ٤ كاراته كاى ايرانى",
+            "column_min": 1125,
+            "row_min": 3084,
+            "column_max": 1249,
+            "row_max": 3104,
+            "width": 124,
+            "height": 20
+        },
+        {
+            "id": 240,
+            "content": "حدوا , لنگ هاء . خارجی",
+            "column_min": 414,
+            "row_min": 3099,
+            "column_max": 564,
+            "row_max": 3129,
+            "width": 150,
+            "height": 30
+        },
+        {
+            "id": 241,
+            "content": "4th   3ru Znd 1st",
+            "column_min": 754,
+            "row_min": 3102,
+            "column_max": 847,
+            "row_max": 3117,
+            "width": 93,
+            "height": 15
+        },
+        {
+            "id": 242,
+            "content": "وی زنان",
+            "column_min": 1007,
+            "row_min": 3115,
+            "column_max": 1048,
+            "row_max": 3130,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 243,
+            "content": "و ردیای",
+            "column_min": 1107,
+            "row_min": 3115,
+            "column_max": 1144,
+            "row_max": 3130,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 244,
+            "content": "جنجال '",
+            "column_min": 1212,
+            "row_min": 3115,
+            "column_max": 1249,
+            "row_max": 3130,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 245,
+            "content": "ليگ برتر انگلیس",
+            "column_min": 535,
+            "row_min": 3150,
+            "column_max": 629,
+            "row_max": 3169,
+            "width": 94,
+            "height": 19
+        },
+        {
+            "id": 246,
+            "content": "NBA به اتهام كلاهبرداری از كازينو",
+            "column_min": 1015,
+            "row_min": 3162,
+            "column_max": 1181,
+            "row_max": 3189,
+            "width": 166,
+            "height": 27
+        },
+        {
+            "id": 247,
+            "content": "بازیكن",
+            "column_min": 1216,
+            "row_min": 3172,
+            "column_max": 1249,
+            "row_max": 3187,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 248,
+            "content": "جدول ليك برتر انكليس",
+            "column_min": 435,
+            "row_min": 3194,
+            "column_max": 546,
+            "row_max": 3213,
+            "width": 111,
+            "height": 19
+        },
+        {
+            "id": 249,
+            "content": "بارداشت شد'",
+            "column_min": 1203,
+            "row_min": 3189,
+            "column_max": 1271,
+            "row_max": 3209,
+            "width": 68,
+            "height": 20
+        },
+        {
+            "id": 250,
+            "content": "جهارم نهایی جهان `",
+            "column_min": 1007,
+            "row_min": 3220,
+            "column_max": 1100,
+            "row_max": 3235,
+            "width": 93,
+            "height": 15
+        },
+        {
+            "id": 251,
+            "content": "ويا در ب",
+            "column_min": 1116,
+            "row_min": 3220,
+            "column_max": 1153,
+            "row_max": 3235,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 252,
+            "content": "نماینده ذ",
+            "column_min": 1208,
+            "row_min": 3220,
+            "column_max": 1249,
+            "row_max": 3235,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 253,
+            "content": "اعلان تمد",
+            "column_min": 1020,
+            "row_min": 3246,
+            "column_max": 1066,
+            "row_max": 3261,
+            "width": 46,
+            "height": 15
+        },
+        {
+            "id": 254,
+            "content": "نج شنبه ٩ مرداد",
+            "column_min": 762,
+            "row_min": 3268,
+            "column_max": 847,
+            "row_max": 3283,
+            "width": 85,
+            "height": 15
+        },
+        {
+            "id": 255,
+            "content": "لمللى",
+            "column_min": 1016,
+            "row_min": 3276,
+            "column_max": 1048,
+            "row_max": 3292,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 256,
+            "content": "رایزنی جهانی ,",
+            "column_min": 1181,
+            "row_min": 3276,
+            "column_max": 1249,
+            "row_max": 3292,
+            "width": 68,
+            "height": 16
+        },
+        {
+            "id": 257,
+            "content": "استون ويلا",
+            "column_min": 492,
+            "row_min": 3294,
+            "column_max": 546,
+            "row_max": 3313,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 258,
+            "content": "ايران 9 رقيبى كه",
+            "column_min": 1168,
+            "row_min": 3303,
+            "column_max": 1249,
+            "row_max": 3322,
+            "width": 81,
+            "height": 19
+        },
+        {
+            "id": 259,
+            "content": "دخترهای كم ,",
+            "column_min": 1046,
+            "row_min": 3329,
+            "column_max": 1109,
+            "row_max": 3348,
+            "width": 63,
+            "height": 19
+        },
+        {
+            "id": 260,
+            "content": "خداحافظی ! ماله كه",
+            "column_min": 1094,
+            "row_min": 3359,
+            "column_max": 1201,
+            "row_max": 3375,
+            "width": 107,
+            "height": 16
+        },
+        {
+            "id": 261,
+            "content": "ياسور ,",
+            "column_min": 1216,
+            "row_min": 3359,
+            "column_max": 1249,
+            "row_max": 3375,
+            "width": 33,
+            "height": 16
+        },
+        {
+            "id": 262,
+            "content": "ونمايى از رقباى يسران بسكتبال دركاپ آسيا",
+            "column_min": 1033,
+            "row_min": 3386,
+            "column_max": 1244,
+            "row_max": 3405,
+            "width": 211,
+            "height": 19
+        },
+        {
+            "id": 263,
+            "content": "حذف",
+            "column_min": 837,
+            "row_min": 3407,
+            "column_max": 873,
+            "row_max": 3423,
+            "width": 36,
+            "height": 16
+        },
+        {
+            "id": 264,
+            "content": "توپ وتور",
+            "column_min": 1089,
+            "row_min": 3437,
+            "column_max": 1158,
+            "row_max": 3463,
+            "width": 69,
+            "height": 26
+        },
+        {
+            "id": 265,
+            "content": "بورنموث -",
+            "column_min": 496,
+            "row_min": 3460,
+            "column_max": 542,
+            "row_max": 3475,
+            "width": 46,
+            "height": 15
+        },
+        {
+            "id": 266,
+            "content": "باشگام , آسیا",
+            "column_min": 762,
+            "row_min": 3469,
+            "column_max": 852,
+            "row_max": 3488,
+            "width": 90,
+            "height": 19
+        },
+        {
+            "id": 267,
+            "content": "مندداا س",
+            "column_min": 998,
+            "row_min": 3473,
+            "column_max": 1044,
+            "row_max": 3488,
+            "width": 46,
+            "height": 15
+        },
+        {
+            "id": 268,
+            "content": "والييال  ",
+            "column_min": 1199,
+            "row_min": 3473,
+            "column_max": 1244,
+            "row_max": 3492,
+            "width": 45,
+            "height": 19
+        },
+        {
+            "id": 269,
+            "content": "لىگ قمرمانان آسيا دو",
+            "column_min": 671,
+            "row_min": 3503,
+            "column_max": 795,
+            "row_max": 3523,
+            "width": 124,
+            "height": 20
+        },
+        {
+            "id": 270,
+            "content": "لىگ نخىگان آسبا",
+            "column_min": 832,
+            "row_min": 3503,
+            "column_max": 930,
+            "row_max": 3523,
+            "width": 98,
+            "height": 20
+        },
+        {
+            "id": 271,
+            "content": "ساندرلند",
+            "column_min": 496,
+            "row_min": 3556,
+            "column_max": 542,
+            "row_max": 3575,
+            "width": 46,
+            "height": 19
+        },
+        {
+            "id": 272,
+            "content": "ل يالاس  ",
+            "column_min": 479,
+            "row_min": 3626,
+            "column_max": 524,
+            "row_max": 3641,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 273,
+            "content": "يكشنبه ١٧ فروردين .",
+            "column_min": 1072,
+            "row_min": 3639,
+            "column_max": 1170,
+            "row_max": 3658,
+            "width": 98,
+            "height": 19
+        },
+        {
+            "id": 274,
+            "content": "رل اردیببشت",
+            "column_min": 762,
+            "row_min": 3656,
+            "column_max": 825,
+            "row_max": 3671,
+            "width": 63,
+            "height": 15
+        },
+        {
+            "id": 275,
+            "content": "کاوازاكی",
+            "column_min": 745,
+            "row_min": 3691,
+            "column_max": 791,
+            "row_max": 3706,
+            "width": 46,
+            "height": 15
+        },
+        {
+            "id": 276,
+            "content": "لاهلی عربه",
+            "column_min": 841,
+            "row_min": 3691,
+            "column_max": 891,
+            "row_max": 3706,
+            "width": 50,
+            "height": 15
+        },
+        {
+            "id": 277,
+            "content": "منچسترسیتی",
+            "column_min": 487,
+            "row_min": 3726,
+            "column_max": 555,
+            "row_max": 3741,
+            "width": 68,
+            "height": 15
+        },
+        {
+            "id": 278,
+            "content": "خبگان آسيا",
+            "column_min": 732,
+            "row_min": 3726,
+            "column_max": 799,
+            "row_max": 3746,
+            "width": 67,
+            "height": 20
+        },
+        {
+            "id": 279,
+            "content": "نمودار حذفی",
+            "column_min": 828,
+            "row_min": 3726,
+            "column_max": 904,
+            "row_max": 3746,
+            "width": 76,
+            "height": 20
+        },
+        {
+            "id": 280,
+            "content": "ناتينكهام فار",
+            "column_min": 500,
+            "row_min": 3787,
+            "column_max": 559,
+            "row_max": 3807,
+            "width": 59,
+            "height": 20
+        },
+        {
+            "id": 281,
+            "content": "پیشنهاد توسط 11",
+            "column_min": 661,
+            "row_min": 3777,
+            "column_max": 765,
+            "row_max": 3803,
+            "width": 104,
+            "height": 26
+        },
+        {
+            "id": 282,
+            "content": "از سراسر وب",
+            "column_min": 863,
+            "row_min": 3783,
+            "column_max": 948,
+            "row_max": 3802,
+            "width": 85,
+            "height": 19
+        },
+        {
+            "id": 283,
+            "content": "پودر جلبک راز تناسب اندام دریایی",
+            "column_min": 668,
+            "row_min": 3844,
+            "column_max": 812,
+            "row_max": 3899,
+            "width": 144,
+            "height": 55
+        },
+        {
+            "id": 284,
+            "content": "٢٥",
+            "column_min": 1142,
+            "row_min": 3848,
+            "column_max": 1162,
+            "row_max": 3876,
+            "width": 20,
+            "height": 28
+        },
+        {
+            "id": 285,
+            "content": "سیرجان `",
+            "column_min": 1177,
+            "row_min": 3866,
+            "column_max": 1223,
+            "row_max": 3881,
+            "width": 46,
+            "height": 15
+        },
+        {
+            "id": 286,
+            "content": "مودار حذفى ليك برتر والييال .",
+            "column_min": 1046,
+            "row_min": 3901,
+            "column_max": 1214,
+            "row_max": 3920,
+            "width": 168,
+            "height": 19
+        },
+        {
+            "id": 287,
+            "content": "انكليس",
+            "column_min": 418,
+            "row_min": 3927,
+            "column_max": 463,
+            "row_max": 3942,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 288,
+            "content": "جدول کامل ليک",
+            "column_min": 487,
+            "row_min": 3927,
+            "column_max": 581,
+            "row_max": 3942,
+            "width": 94,
+            "height": 15
+        },
+        {
+            "id": 289,
+            "content": "خربد با ٤٥% تخفبف  {",
+            "column_min": 679,
+            "row_min": 3927,
+            "column_max": 795,
+            "row_max": 3946,
+            "width": 116,
+            "height": 19
+        },
+        {
+            "id": 290,
+            "content": "بيشنباد توسط",
+            "column_min": 1007,
+            "row_min": 3957,
+            "column_max": 1079,
+            "row_max": 3973,
+            "width": 72,
+            "height": 16
+        },
+        {
+            "id": 291,
+            "content": "طالب ييشنهادى",
+            "column_min": 1151,
+            "row_min": 3957,
+            "column_max": 1262,
+            "row_max": 3977,
+            "width": 111,
+            "height": 20
+        },
+        {
+            "id": 292,
+            "content": "جامهای حذف  باشگاه",
+            "column_min": 413,
+            "row_min": 3988,
+            "column_max": 568,
+            "row_max": 4007,
+            "width": 155,
+            "height": 19
+        },
+        {
+            "id": 293,
+            "content": "بدون رژيم 9 ورزش",
+            "column_min": 745,
+            "row_min": 4023,
+            "column_max": 843,
+            "row_max": 4038,
+            "width": 98,
+            "height": 15
+        },
+        {
+            "id": 294,
+            "content": "٥ كيلو لاغرى د",
+            "column_min": 874,
+            "row_min": 4016,
+            "column_max": 950,
+            "row_max": 4043,
+            "width": 76,
+            "height": 27
+        },
+        {
+            "id": 295,
+            "content": "٥٤٥٦ ٢",
+            "column_min": 998,
+            "row_min": 4019,
+            "column_max": 1074,
+            "row_max": 4034,
+            "width": 76,
+            "height": 15
+        },
+        {
+            "id": 296,
+            "content": "k0ldز09.",
+            "column_min": 1199,
+            "row_min": 4019,
+            "column_max": 1244,
+            "row_max": 4034,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 297,
+            "content": "جام حذف ايران",
+            "column_min": 535,
+            "row_min": 4036,
+            "column_max": 629,
+            "row_max": 4055,
+            "width": 94,
+            "height": 19
+        },
+        {
+            "id": 298,
+            "content": "لىگ قمرمانان ارویا",
+            "column_min": 745,
+            "row_min": 4106,
+            "column_max": 869,
+            "row_max": 4125,
+            "width": 124,
+            "height": 19
+        },
+        {
+            "id": 299,
+            "content": "هر خربداز دیجی کالاء شانس برد ببنکوبن ) مضامده (",
+            "column_min": 1007,
+            "row_min": 4141,
+            "column_max": 1240,
+            "row_max": 4160,
+            "width": 233,
+            "height": 19
+        },
+        {
+            "id": 300,
+            "content": "فى ايران نمودار جام ,",
+            "column_min": 435,
+            "row_min": 4184,
+            "column_max": 568,
+            "row_max": 4204,
+            "width": 133,
+            "height": 20
+        },
+        {
+            "id": 301,
+            "content": "نو ديجى كالايه بيتء پين",
+            "column_min": 1129,
+            "row_min": 4197,
+            "column_max": 1262,
+            "row_max": 4217,
+            "width": 133,
+            "height": 20
+        },
+        {
+            "id": 302,
+            "content": "جهانى ٢٠٢٦ جام مقدماتی ",
+            "column_min": 403,
+            "row_min": 4243,
+            "column_max": 578,
+            "row_max": 4275,
+            "width": 175,
+            "height": 32
+        },
+        {
+            "id": 303,
+            "content": "آمریکای",
+            "column_min": 387,
+            "row_min": 4285,
+            "column_max": 433,
+            "row_max": 4304,
+            "width": 46,
+            "height": 19
+        },
+        {
+            "id": 304,
+            "content": "بدول يخش زنده مسابقات ورژشى",
+            "column_min": 1011,
+            "row_min": 4280,
+            "column_max": 1231,
+            "row_max": 4300,
+            "width": 220,
+            "height": 20
+        },
+        {
+            "id": 305,
+            "content": "فم مانا ن",
+            "column_min": 754,
+            "row_min": 4302,
+            "column_max": 804,
+            "row_max": 4317,
+            "width": 50,
+            "height": 15
+        },
+        {
+            "id": 306,
+            "content": "نمودار حذفی",
+            "column_min": 832,
+            "row_min": 4302,
+            "column_max": 908,
+            "row_max": 4322,
+            "width": 76,
+            "height": 20
+        },
+        {
+            "id": 307,
+            "content": "سكههای تلویزیونی",
+            "column_min": 985,
+            "row_min": 4328,
+            "column_max": 1087,
+            "row_max": 4344,
+            "width": 102,
+            "height": 16
+        },
+        {
+            "id": 308,
+            "content": "A مرحله نهایی - گروه",
+            "column_min": 509,
+            "row_min": 4355,
+            "column_max": 629,
+            "row_max": 4374,
+            "width": 120,
+            "height": 19
+        },
+        {
+            "id": 309,
+            "content": "باشگاهى",
+            "column_min": 790,
+            "row_min": 4360,
+            "column_max": 854,
+            "row_max": 4389,
+            "width": 64,
+            "height": 29
+        },
+        {
+            "id": 310,
+            "content": "ينج شنبه ١٩",
+            "column_min": 1107,
+            "row_min": 4363,
+            "column_max": 1166,
+            "row_max": 4383,
+            "width": 59,
+            "height": 20
+        },
+        {
+            "id": 311,
+            "content": "مرحله نهايى ٠ تروه 4",
+            "column_min": 439,
+            "row_min": 4403,
+            "column_max": 542,
+            "row_max": 4422,
+            "width": 103,
+            "height": 19
+        },
+        {
+            "id": 312,
+            "content": "کنفرانس اروپا",
+            "column_min": 679,
+            "row_min": 4403,
+            "column_max": 760,
+            "row_max": 4422,
+            "width": 81,
+            "height": 19
+        },
+        {
+            "id": 313,
+            "content": "ليگ اروپا",
+            "column_min": 854,
+            "row_min": 4403,
+            "column_max": 908,
+            "row_max": 4422,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 314,
+            "content": "ستهم ٠ اورتون",
+            "column_min": 1090,
+            "row_min": 4394,
+            "column_max": 1162,
+            "row_max": 4413,
+            "width": 72,
+            "height": 19
+        },
+        {
+            "id": 315,
+            "content": "سه شنىه ٢٠ خرداد",
+            "column_min": 444,
+            "row_min": 4433,
+            "column_max": 537,
+            "row_max": 4448,
+            "width": 93,
+            "height": 15
+        },
+        {
+            "id": 316,
+            "content": "ورذهوث",
+            "column_min": 1064,
+            "row_min": 4438,
+            "column_max": 1105,
+            "row_max": 4453,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 317,
+            "content": "فينال",
+            "column_min": 911,
+            "row_min": 4472,
+            "column_max": 943,
+            "row_max": 4492,
+            "width": 32,
+            "height": 20
+        },
+        {
+            "id": 318,
+            "content": "مبكه ورزتر -",
+            "column_min": 976,
+            "row_min": 4481,
+            "column_max": 1026,
+            "row_max": 4496,
+            "width": 50,
+            "height": 15
+        },
+        {
+            "id": 319,
+            "content": "رانسه",
+            "column_min": 1133,
+            "row_min": 4481,
+            "column_max": 1166,
+            "row_max": 4496,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 320,
+            "content": "فرقیزستان",
+            "column_min": 505,
+            "row_min": 4503,
+            "column_max": 555,
+            "row_max": 4518,
+            "width": 50,
+            "height": 15
+        },
+        {
+            "id": 321,
+            "content": "میلان",
+            "column_min": 1072,
+            "row_min": 4534,
+            "column_max": 1105,
+            "row_max": 4549,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 322,
+            "content": "برث كلؤرى `",
+            "column_min": 1125,
+            "row_min": 4534,
+            "column_max": 1179,
+            "row_max": 4549,
+            "width": 54,
+            "height": 15
+        },
+        {
+            "id": 323,
+            "content": "اردرربشت حمارشنىه -",
+            "column_min": 749,
+            "row_min": 4551,
+            "column_max": 865,
+            "row_max": 4566,
+            "width": 116,
+            "height": 15
+        },
+        {
+            "id": 324,
+            "content": "A کرمه ",
+            "column_min": 422,
+            "row_min": 4568,
+            "column_max": 463,
+            "row_max": 4584,
+            "width": 41,
+            "height": 16
+        },
+        {
+            "id": 325,
+            "content": "جذول",
+            "column_min": 527,
+            "row_min": 4568,
+            "column_max": 559,
+            "row_max": 4584,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 326,
+            "content": "لمستان .",
+            "column_min": 1090,
+            "row_min": 4573,
+            "column_max": 1135,
+            "row_max": 4588,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 327,
+            "content": "منچستریونایلد",
+            "column_min": 714,
+            "row_min": 4586,
+            "column_max": 786,
+            "row_max": 4601,
+            "width": 72,
+            "height": 15
+        },
+        {
+            "id": 328,
+            "content": "نمودار حذف لىگ ارویا .",
+            "column_min": 749,
+            "row_min": 4621,
+            "column_max": 882,
+            "row_max": 4640,
+            "width": 133,
+            "height": 19
+        },
+        {
+            "id": 329,
+            "content": "سلونا ,",
+            "column_min": 1068,
+            "row_min": 4625,
+            "column_max": 1100,
+            "row_max": 4640,
+            "width": 32,
+            "height": 15
+        },
+        {
+            "id": 330,
+            "content": "ازبکستان",
+            "column_min": 496,
+            "row_min": 4669,
+            "column_max": 542,
+            "row_max": 4684,
+            "width": 46,
+            "height": 15
+        },
+        {
+            "id": 331,
+            "content": "پیشنهاد توسط",
+            "column_min": 691,
+            "row_min": 4673,
+            "column_max": 766,
+            "row_max": 4700,
+            "width": 75,
+            "height": 27
+        },
+        {
+            "id": 332,
+            "content": "مطالب ييشتهادى",
+            "column_min": 837,
+            "row_min": 4678,
+            "column_max": 948,
+            "row_max": 4697,
+            "width": 111,
+            "height": 19
+        },
+        {
+            "id": 333,
+            "content": "امارات `",
+            "column_min": 500,
+            "row_min": 4699,
+            "column_max": 537,
+            "row_max": 4715,
+            "width": 37,
+            "height": 16
+        },
+        {
+            "id": 334,
+            "content": "انتخاب هوشمندانه لاغری",
+            "column_min": 670,
+            "row_min": 4725,
+            "column_max": 879,
+            "row_max": 4750,
+            "width": 209,
+            "height": 25
+        },
+        {
+            "id": 335,
+            "content": "روبین كازان - اورئبورك -",
+            "column_min": 1068,
+            "row_min": 4752,
+            "column_max": 1179,
+            "row_max": 4771,
+            "width": 111,
+            "height": 19
+        },
+        {
+            "id": 336,
+            "content": "قرقیزستان",
+            "column_min": 492,
+            "row_min": 4765,
+            "column_max": 546,
+            "row_max": 4784,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 337,
+            "content": "باپودرجلبک",
+            "column_min": 674,
+            "row_min": 4755,
+            "column_max": 778,
+            "row_max": 4785,
+            "width": 104,
+            "height": 30
+        },
+        {
+            "id": 338,
+            "content": "%|3@",
+            "column_min": 682,
+            "row_min": 4811,
+            "column_max": 749,
+            "row_max": 4847,
+            "width": 67,
+            "height": 36
+        },
+        {
+            "id": 339,
+            "content": "جهانی ) آسیا (",
+            "column_min": 387,
+            "row_min": 4839,
+            "column_max": 468,
+            "row_max": 4854,
+            "width": 81,
+            "height": 15
+        },
+        {
+            "id": 340,
+            "content": "ماتی",
+            "column_min": 492,
+            "row_min": 4839,
+            "column_max": 524,
+            "row_max": 4854,
+            "width": 32,
+            "height": 15
+        },
+        {
+            "id": 341,
+            "content": "جدول کامل",
+            "column_min": 544,
+            "row_min": 4835,
+            "column_max": 612,
+            "row_max": 4854,
+            "width": 68,
+            "height": 19
+        },
+        {
+            "id": 342,
+            "content": "تففیف",
+            "column_min": 687,
+            "row_min": 4847,
+            "column_max": 748,
+            "row_max": 4873,
+            "width": 61,
+            "height": 26
+        },
+        {
+            "id": 343,
+            "content": "جدول كامل يخش",
+            "column_min": 1094,
+            "row_min": 4843,
+            "column_max": 1196,
+            "row_max": 4863,
+            "width": 102,
+            "height": 20
+        },
+        {
+            "id": 344,
+            "content": "اين جلبک چربیسوز مثل اسید چربی ",
+            "column_min": 758,
+            "row_min": 4918,
+            "column_max": 948,
+            "row_max": 4937,
+            "width": 190,
+            "height": 19
+        },
+        {
+            "id": 345,
+            "content": "چ# سایر",
+            "column_min": 224,
+            "row_min": 5135,
+            "column_max": 298,
+            "row_max": 5161,
+            "width": 74,
+            "height": 26
+        },
+        {
+            "id": 346,
+            "content": "ليگ های پرطرفدار",
+            "column_min": 364,
+            "row_min": 5135,
+            "column_max": 508,
+            "row_max": 5165,
+            "width": 144,
+            "height": 30
+        },
+        {
+            "id": 347,
+            "content": "تیم های خارجی",
+            "column_min": 565,
+            "row_min": 5135,
+            "column_max": 687,
+            "row_max": 5165,
+            "width": 122,
+            "height": 30
+        },
+        {
+            "id": 348,
+            "content": "تیم هاى داخلى",
+            "column_min": 779,
+            "row_min": 5135,
+            "column_max": 896,
+            "row_max": 5165,
+            "width": 117,
+            "height": 30
+        },
+        {
+            "id": 349,
+            "content": "سرویس ",
+            "column_min": 1037,
+            "row_min": 5140,
+            "column_max": 1100,
+            "row_max": 5160,
+            "width": 63,
+            "height": 20
+        },
+        {
+            "id": 350,
+            "content": "جام ملت هاى آسبا",
+            "column_min": 191,
+            "row_min": 5171,
+            "column_max": 293,
+            "row_max": 5186,
+            "width": 102,
+            "height": 15
+        },
+        {
+            "id": 351,
+            "content": "ایران ) خلیج فارس (",
+            "column_min": 317,
+            "row_min": 5171,
+            "column_max": 424,
+            "row_max": 5186,
+            "width": 107,
+            "height": 15
+        },
+        {
+            "id": 352,
+            "content": "جدول ليگ",
+            "column_min": 444,
+            "row_min": 5166,
+            "column_max": 502,
+            "row_max": 5186,
+            "width": 58,
+            "height": 20
+        },
+        {
+            "id": 353,
+            "content": "آث مبلان -",
+            "column_min": 658,
+            "row_min": 5171,
+            "column_max": 712,
+            "row_max": 5186,
+            "width": 54,
+            "height": 15
+        },
+        {
+            "id": 354,
+            "content": "كسوژههاى ورزشى ١",
+            "column_min": 1042,
+            "row_min": 5171,
+            "column_max": 1131,
+            "row_max": 5190,
+            "width": 89,
+            "height": 19
+        },
+        {
+            "id": 355,
+            "content": "دائلود ايلبكبشن .",
+            "column_min": 1256,
+            "row_min": 5171,
+            "column_max": 1341,
+            "row_max": 5186,
+            "width": 85,
+            "height": 15
+        },
+        {
+            "id": 356,
+            "content": "المپیک پاریس",
+            "column_min": 217,
+            "row_min": 5201,
+            "column_max": 293,
+            "row_max": 5221,
+            "width": 76,
+            "height": 20
+        },
+        {
+            "id": 357,
+            "content": "لیگ آ ادگان",
+            "column_min": 439,
+            "row_min": 5201,
+            "column_max": 502,
+            "row_max": 5216,
+            "width": 63,
+            "height": 15
+        },
+        {
+            "id": 358,
+            "content": "ميلان",
+            "column_min": 653,
+            "row_min": 5201,
+            "column_max": 686,
+            "row_max": 5221,
+            "width": 33,
+            "height": 20
+        },
+        {
+            "id": 359,
+            "content": "پرسپولیس",
+            "column_min": 863,
+            "row_min": 5201,
+            "column_max": 921,
+            "row_max": 5221,
+            "width": 58,
+            "height": 20
+        },
+        {
+            "id": 360,
+            "content": "ورزشى .",
+            "column_min": 1064,
+            "row_min": 5201,
+            "column_max": 1105,
+            "row_max": 5221,
+            "width": 41,
+            "height": 20
+        },
+        {
+            "id": 361,
+            "content": "ارتباط با ما",
+            "column_min": 1282,
+            "row_min": 5201,
+            "column_max": 1341,
+            "row_max": 5221,
+            "width": 59,
+            "height": 20
+        },
+        {
+            "id": 362,
+            "content": "بازىهاى آسيايى هانژو",
+            "column_min": 169,
+            "row_min": 5232,
+            "column_max": 293,
+            "row_max": 5251,
+            "width": 124,
+            "height": 19
+        },
+        {
+            "id": 363,
+            "content": "بليفات -",
+            "column_min": 1295,
+            "row_min": 5232,
+            "column_max": 1341,
+            "row_max": 5251,
+            "width": 46,
+            "height": 19
+        },
+        {
+            "id": 364,
+            "content": "جام جهانی",
+            "column_min": 234,
+            "row_min": 5267,
+            "column_max": 293,
+            "row_max": 5286,
+            "width": 59,
+            "height": 19
+        },
+        {
+            "id": 365,
+            "content": "لاليكا اسيائيا",
+            "column_min": 435,
+            "row_min": 5263,
+            "column_max": 502,
+            "row_max": 5282,
+            "width": 67,
+            "height": 19
+        },
+        {
+            "id": 366,
+            "content": "بايرن موئیخ .",
+            "column_min": 644,
+            "row_min": 5267,
+            "column_max": 712,
+            "row_max": 5286,
+            "width": 68,
+            "height": 19
+        },
+        {
+            "id": 367,
+            "content": "ذوب آهن",
+            "column_min": 871,
+            "row_min": 5267,
+            "column_max": 921,
+            "row_max": 5282,
+            "width": 50,
+            "height": 15
+        },
+        {
+            "id": 368,
+            "content": "ها و رقابت .",
+            "column_min": 1046,
+            "row_min": 5267,
+            "column_max": 1109,
+            "row_max": 5282,
+            "width": 63,
+            "height": 15
+        },
+        {
+            "id": 369,
+            "content": "درباره ما",
+            "column_min": 1295,
+            "row_min": 5267,
+            "column_max": 1341,
+            "row_max": 5282,
+            "width": 46,
+            "height": 15
+        },
+        {
+            "id": 370,
+            "content": "رنکینگ",
+            "column_min": 252,
+            "row_min": 5297,
+            "column_max": 293,
+            "row_max": 5317,
+            "width": 41,
+            "height": 20
+        },
+        {
+            "id": 371,
+            "content": "سپاهان ,",
+            "column_min": 876,
+            "row_min": 5297,
+            "column_max": 921,
+            "row_max": 5317,
+            "width": 45,
+            "height": 20
+        },
+        {
+            "id": 372,
+            "content": "ابزار توسعه دهندگان  ",
+            "column_min": 1229,
+            "row_min": 5297,
+            "column_max": 1341,
+            "row_max": 5317,
+            "width": 112,
+            "height": 20
+        },
+        {
+            "id": 373,
+            "content": "فهرمانان ارويا",
+            "column_min": 404,
+            "row_min": 5328,
+            "column_max": 476,
+            "row_max": 5347,
+            "width": 72,
+            "height": 19
+        },
+        {
+            "id": 374,
+            "content": "روزنامه",
+            "column_min": 1094,
+            "row_min": 5328,
+            "column_max": 1131,
+            "row_max": 5347,
+            "width": 37,
+            "height": 19
+        },
+        {
+            "id": 375,
+            "content": "فرصت هاى شفلى  ",
+            "column_min": 1242,
+            "row_min": 5328,
+            "column_max": 1341,
+            "row_max": 5347,
+            "width": 99,
+            "height": 19
+        },
+        {
+            "id": 376,
+            "content": "نقل ٥ انتقالات ايران .",
+            "column_min": 186,
+            "row_min": 5363,
+            "column_max": 293,
+            "row_max": 5378,
+            "width": 107,
+            "height": 15
+        },
+        {
+            "id": 377,
+            "content": "=خبكان آسيا",
+            "column_min": 409,
+            "row_min": 5359,
+            "column_max": 476,
+            "row_max": 5378,
+            "width": 67,
+            "height": 19
+        },
+        {
+            "id": 378,
+            "content": "ماذرید `",
+            "column_min": 649,
+            "row_min": 5363,
+            "column_max": 686,
+            "row_max": 5378,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 379,
+            "content": "نتايج زنده",
+            "column_min": 1077,
+            "row_min": 5363,
+            "column_max": 1131,
+            "row_max": 5382,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 380,
+            "content": "قوانين 9 ٥",
+            "column_min": 1290,
+            "row_min": 5363,
+            "column_max": 1341,
+            "row_max": 5378,
+            "width": 51,
+            "height": 15
+        },
+        {
+            "id": 381,
+            "content": "سن ژرمن ",
+            "column_min": 212,
+            "row_min": 5398,
+            "column_max": 267,
+            "row_max": 5413,
+            "width": 55,
+            "height": 15
+        },
+        {
+            "id": 382,
+            "content": "تهرمانان آسيا دو",
+            "column_min": 387,
+            "row_min": 5393,
+            "column_max": 476,
+            "row_max": 5409,
+            "width": 89,
+            "height": 16
+        },
+        {
+            "id": 383,
+            "content": "گل گهر",
+            "column_min": 888,
+            "row_min": 5392,
+            "column_max": 927,
+            "row_max": 5418,
+            "width": 39,
+            "height": 26
+        },
+        {
+            "id": 384,
+            "content": "  DMCA",
+            "column_min": 1299,
+            "row_min": 5393,
+            "column_max": 1341,
+            "row_max": 5409,
+            "width": 42,
+            "height": 16
+        },
+        {
+            "id": 385,
+            "content": "رتر فوتسال",
+            "column_min": 413,
+            "row_min": 5424,
+            "column_max": 476,
+            "row_max": 5443,
+            "width": 63,
+            "height": 19
+        },
+        {
+            "id": 386,
+            "content": "منچستریونایتد",
+            "column_min": 631,
+            "row_min": 5428,
+            "column_max": 712,
+            "row_max": 5443,
+            "width": 81,
+            "height": 15
+        },
+        {
+            "id": 387,
+            "content": "ومينبوم |",
+            "column_min": 867,
+            "row_min": 5428,
+            "column_max": 917,
+            "row_max": 5443,
+            "width": 50,
+            "height": 15
+        },
+        {
+            "id": 388,
+            "content": "كهى دولتى .",
+            "column_min": 1277,
+            "row_min": 5424,
+            "column_max": 1341,
+            "row_max": 5443,
+            "width": 64,
+            "height": 19
+        },
+        {
+            "id": 389,
+            "content": "خورستان -",
+            "column_min": 823,
+            "row_min": 5459,
+            "column_max": 878,
+            "row_max": 5474,
+            "width": 55,
+            "height": 15
+        },
+        {
+            "id": 390,
+            "content": "يخش زنده",
+            "column_min": 1072,
+            "row_min": 5459,
+            "column_max": 1131,
+            "row_max": 5474,
+            "width": 59,
+            "height": 15
+        },
+        {
+            "id": 391,
+            "content": "٥ ٧ ٥ ٤ 9 .",
+            "column_min": 102,
+            "row_min": 5532,
+            "column_max": 320,
+            "row_max": 5558,
+            "width": 218,
+            "height": 26
+        },
+        {
+            "id": 392,
+            "content": "كاربرى استفا",
+            "column_min": 557,
+            "row_min": 5537,
+            "column_max": 616,
+            "row_max": 5553,
+            "width": 59,
+            "height": 16
+        },
+        {
+            "id": 393,
+            "content": "عبورت يذيرش موافعت",
+            "column_min": 640,
+            "row_min": 5537,
+            "column_max": 751,
+            "row_max": 5553,
+            "width": 111,
+            "height": 16
+        },
+        {
+            "id": 394,
+            "content": "مى توائيد آز سايت ورزش",
+            "column_min": 784,
+            "row_min": 5537,
+            "column_max": 908,
+            "row_max": 5553,
+            "width": 124,
+            "height": 16
+        },
+        {
+            "id": 395,
+            "content": "تعلق به ورؤش ",
+            "column_min": 994,
+            "row_min": 5537,
+            "column_max": 1070,
+            "row_max": 5553,
+            "width": 76,
+            "height": 16
+        },
+        {
+            "id": 396,
+            "content": "معنوی اين |",
+            "column_min": 1103,
+            "row_min": 5537,
+            "column_max": 1157,
+            "row_max": 5553,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 397,
+            "content": "تمام حقدق . ورزش سه",
+            "column_min": 1194,
+            "row_min": 5537,
+            "column_max": 1319,
+            "row_max": 5553,
+            "width": 125,
+            "height": 16
+        },
+        {
+            "id": 398,
+            "content": "خبابانی '",
+            "column_min": 882,
+            "row_min": 177,
+            "column_max": 927,
+            "row_max": 203,
+            "width": 45,
+            "height": 26
+        },
+        {
+            "id": 399,
+            "content": "ئمی دانم چرا +",
+            "column_min": 551,
+            "row_min": 615,
+            "column_max": 618,
+            "row_max": 640,
+            "width": 67,
+            "height": 25
+        },
+        {
+            "id": 400,
+            "content": "سومين باخت",
+            "column_min": 551,
+            "row_min": 1008,
+            "column_max": 617,
+            "row_max": 1034,
+            "width": 66,
+            "height": 26
+        },
+        {
+            "id": 401,
+            "content": "خوزستان ",
+            "column_min": 384,
+            "row_min": 1448,
+            "column_max": 434,
+            "row_max": 1474,
+            "width": 50,
+            "height": 26
+        },
+        {
+            "id": 402,
+            "content": "= بمبه انكلي",
+            "column_min": 560,
+            "row_min": 1755,
+            "column_max": 635,
+            "row_max": 1781,
+            "width": 75,
+            "height": 26
+        },
+        {
+            "id": 403,
+            "content": "كلزنان",
+            "column_min": 886,
+            "row_min": 1863,
+            "column_max": 928,
+            "row_max": 1888,
+            "width": 42,
+            "height": 25
+        },
+        {
+            "id": 404,
+            "content": "طرف کردیم",
+            "column_min": 1078,
+            "row_min": 2444,
+            "column_max": 1136,
+            "row_max": 2467,
+            "width": 58,
+            "height": 23
+        },
+        {
+            "id": 405,
+            "content": "اميد لطيفى ~",
+            "column_min": 848,
+            "row_min": 2557,
+            "column_max": 909,
+            "row_max": 2580,
+            "width": 61,
+            "height": 23
+        },
+        {
+            "id": 406,
+            "content": "حارجی .",
+            "column_min": 1166,
+            "row_min": 2780,
+            "column_max": 1211,
+            "row_max": 2806,
+            "width": 45,
+            "height": 26
+        },
+        {
+            "id": 407,
+            "content": "شهداب یزد فولاد سیرجان",
+            "column_min": 1180,
+            "row_min": 3671,
+            "column_max": 1250,
+            "row_max": 3713,
+            "width": 70,
+            "height": 42
+        },
+        {
+            "id": 408,
+            "content": "کرهشمالی",
+            "column_min": 423,
+            "row_min": 4530,
+            "column_max": 473,
+            "row_max": 4553,
+            "width": 50,
+            "height": 23
+        },
+        {
+            "id": 409,
+            "content": "راهنما .",
+            "column_min": 1258,
+            "row_min": 5133,
+            "column_max": 1312,
+            "row_max": 5158,
+            "width": 54,
+            "height": 25
+        },
+        {
+            "id": 410,
+            "content": "انکلیس",
+            "column_min": 410,
+            "row_min": 5228,
+            "column_max": 456,
+            "row_max": 5255,
+            "width": 46,
+            "height": 27
+        },
+        {
+            "id": 411,
+            "content": "انتقالات ارويا",
+            "column_min": 188,
+            "row_min": 5325,
+            "column_max": 259,
+            "row_max": 5349,
+            "width": 71,
+            "height": 24
+        },
+        {
+            "id": 412,
+            "content": "يوونتوس",
+            "column_min": 659,
+            "row_min": 5455,
+            "column_max": 713,
+            "row_max": 5479,
+            "width": 54,
+            "height": 24
+        }
+    ]
+}

@@ -1,0 +1,79 @@
+{
+    "img_shape": [
+        1080,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "digisoc",
+            "column_min": 914,
+            "row_min": 385,
+            "column_max": 1043,
+            "row_max": 435,
+            "width": 129,
+            "height": 50
+        },
+        {
+            "id": 1,
+            "content": "L٤١٥١١ ٥٧ ١٨ق٥",
+            "column_min": 769,
+            "row_min": 489,
+            "column_max": 863,
+            "row_max": 503,
+            "width": 94,
+            "height": 14
+        },
+        {
+            "id": 2,
+            "content": "Digite ٥ ١٦ ٥٤١٦",
+            "column_min": 771,
+            "row_min": 547,
+            "column_max": 855,
+            "row_max": 561,
+            "width": 84,
+            "height": 14
+        },
+        {
+            "id": 3,
+            "content": "Esqueci Iiinha senha",
+            "column_min": 1013,
+            "row_min": 591,
+            "column_max": 1173,
+            "row_max": 609,
+            "width": 160,
+            "height": 18
+        },
+        {
+            "id": 4,
+            "content": "Entrar",
+            "column_min": 937,
+            "row_min": 671,
+            "column_max": 987,
+            "row_max": 687,
+            "width": 50,
+            "height": 16
+        },
+        {
+            "id": 5,
+            "content": "Portugues",
+            "column_min": 925,
+            "row_min": 975,
+            "column_max": 1005,
+            "row_max": 993,
+            "width": 80,
+            "height": 18
+        },
+        {
+            "id": 6,
+            "content": "Digisac 0 2022 Termos de Uso",
+            "column_min": 847,
+            "row_min": 1013,
+            "column_max": 1077,
+            "row_max": 1034,
+            "width": 230,
+            "height": 21
+        }
+    ]
+}

@@ -1,0 +1,209 @@
+{
+    "img_shape": [
+        1080,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "URSULA K. LE GUIN",
+            "column_min": 348,
+            "row_min": 6,
+            "column_max": 574,
+            "row_max": 36,
+            "width": 226,
+            "height": 30
+        },
+        {
+            "id": 1,
+            "content": "UASULA",
+            "column_min": 713,
+            "row_min": 9,
+            "column_max": 779,
+            "row_max": 29,
+            "width": 66,
+            "height": 20
+        },
+        {
+            "id": 2,
+            "content": "FICTION",
+            "column_min": 803,
+            "row_min": 9,
+            "column_max": 869,
+            "row_max": 29,
+            "width": 66,
+            "height": 20
+        },
+        {
+            "id": 3,
+            "content": "NON-FICTION BL0G",
+            "column_min": 893,
+            "row_min": 9,
+            "column_max": 1069,
+            "row_max": 29,
+            "width": 176,
+            "height": 20
+        },
+        {
+            "id": 4,
+            "content": "FESOURCES",
+            "column_min": 1093,
+            "row_min": 9,
+            "column_max": 1193,
+            "row_max": 29,
+            "width": 100,
+            "height": 20
+        },
+        {
+            "id": 5,
+            "content": "HELLO",
+            "column_min": 1217,
+            "row_min": 9,
+            "column_max": 1273,
+            "row_max": 29,
+            "width": 56,
+            "height": 20
+        },
+        {
+            "id": 6,
+            "content": "5٤^808",
+            "column_min": 1407,
+            "row_min": 11,
+            "column_max": 1459,
+            "row_max": 27,
+            "width": 52,
+            "height": 16
+        },
+        {
+            "id": 7,
+            "content": "Anthologies",
+            "column_min": 849,
+            "row_min": 135,
+            "column_max": 1064,
+            "row_max": 199,
+            "width": 215,
+            "height": 64
+        },
+        {
+            "id": 8,
+            "content": "٧»٣ ، ،»٥١٠٥ ٦، ،،٧٢",
+            "column_min": 533,
+            "row_min": 235,
+            "column_max": 631,
+            "row_max": 249,
+            "width": 98,
+            "height": 14
+        },
+        {
+            "id": 9,
+            "content": "واشدا",
+            "column_min": 1333,
+            "row_min": 230,
+            "column_max": 1400,
+            "row_max": 254,
+            "width": 67,
+            "height": 24
+        },
+        {
+            "id": 10,
+            "content": "SClENCE",
+            "column_min": 518,
+            "row_min": 250,
+            "column_max": 646,
+            "row_max": 278,
+            "width": 128,
+            "height": 28
+        },
+        {
+            "id": 11,
+            "content": "URSULULLIGUI 0335",
+            "column_min": 764,
+            "row_min": 248,
+            "column_max": 900,
+            "row_max": 306,
+            "width": 136,
+            "height": 58
+        },
+        {
+            "id": 12,
+            "content": "FI CTlON",
+            "column_min": 516,
+            "row_min": 276,
+            "column_max": 646,
+            "row_max": 306,
+            "width": 130,
+            "height": 30
+        },
+        {
+            "id": 13,
+            "content": "V9 ٧ ٤٧",
+            "column_min": 999,
+            "row_min": 218,
+            "column_max": 1161,
+            "row_max": 360,
+            "width": 162,
+            "height": 142
+        },
+        {
+            "id": 14,
+            "content": "٠ ،٢ ٢٧٢ ٤٦",
+            "column_min": 562,
+            "row_min": 440,
+            "column_max": 596,
+            "row_max": 448,
+            "width": 34,
+            "height": 8
+        },
+        {
+            "id": 15,
+            "content": "2 ٧زم",
+            "column_min": 516,
+            "row_min": 452,
+            "column_max": 538,
+            "row_max": 458,
+            "width": 22,
+            "height": 6
+        },
+        {
+            "id": 16,
+            "content": "٨٤٢٠٠ ٠ ٤٦٠٨١ ٠٢٦ ٦٧٥",
+            "column_min": 558,
+            "row_min": 450,
+            "column_max": 644,
+            "row_max": 458,
+            "width": 86,
+            "height": 8
+        },
+        {
+            "id": 17,
+            "content": "II٥ B7 LRSULA LLCUIN",
+            "column_min": 1031,
+            "row_min": 455,
+            "column_max": 1139,
+            "row_max": 467,
+            "width": 108,
+            "height": 12
+        },
+        {
+            "id": 18,
+            "content": "Copyright 2022 The Ursula K Le Guin Literary Trust",
+            "column_min": 764,
+            "row_min": 620,
+            "column_max": 1160,
+            "row_max": 644,
+            "width": 396,
+            "height": 24
+        },
+        {
+            "id": 19,
+            "content": "نأار",
+            "column_min": 1267,
+            "row_min": 349,
+            "column_max": 1381,
+            "row_max": 446,
+            "width": 114,
+            "height": 97
+        }
+    ]
+}

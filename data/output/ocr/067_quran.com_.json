@@ -1,0 +1,1789 @@
+{
+    "img_shape": [
+        5563,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "()1[8'081.0II1",
+            "column_min": 72,
+            "row_min": 20,
+            "column_max": 179,
+            "row_max": 35,
+            "width": 107,
+            "height": 15
+        },
+        {
+            "id": 1,
+            "content": "Quran.coI",
+            "column_min": 546,
+            "row_min": 81,
+            "column_max": 891,
+            "row_max": 148,
+            "width": 345,
+            "height": 67
+        },
+        {
+            "id": 2,
+            "content": "Search the Quran",
+            "column_min": 394,
+            "row_min": 181,
+            "column_max": 552,
+            "row_max": 200,
+            "width": 158,
+            "height": 19
+        },
+        {
+            "id": 3,
+            "content": "Navigate Quran",
+            "column_min": 583,
+            "row_min": 240,
+            "column_max": 736,
+            "row_max": 269,
+            "width": 153,
+            "height": 29
+        },
+        {
+            "id": 4,
+            "content": "Popula",
+            "column_min": 811,
+            "row_min": 242,
+            "column_max": 874,
+            "row_max": 261,
+            "width": 63,
+            "height": 19
+        },
+        {
+            "id": 5,
+            "content": "Start Reading",
+            "column_min": 101,
+            "row_min": 344,
+            "column_max": 311,
+            "row_max": 389,
+            "width": 210,
+            "height": 45
+        },
+        {
+            "id": 6,
+            "content": "Mv Quran",
+            "column_min": 1241,
+            "row_min": 355,
+            "column_max": 1335,
+            "row_max": 374,
+            "width": 94,
+            "height": 19
+        },
+        {
+            "id": 7,
+            "content": "Have you been missing out on Notes?",
+            "column_min": 775,
+            "row_min": 433,
+            "column_max": 1197,
+            "row_max": 464,
+            "width": 422,
+            "height": 31
+        },
+        {
+            "id": 8,
+            "content": "الفاتِخَتِا",
+            "column_min": 107,
+            "row_min": 425,
+            "column_max": 313,
+            "row_max": 537,
+            "width": 206,
+            "height": 112
+        },
+        {
+            "id": 9,
+            "content": "Achieve Your Quran Goals",
+            "column_min": 784,
+            "row_min": 515,
+            "column_max": 1075,
+            "row_max": 545,
+            "width": 291,
+            "height": 30
+        },
+        {
+            "id": 10,
+            "content": "Al Fatihah (The Opener )",
+            "column_min": 141,
+            "row_min": 554,
+            "column_max": 410,
+            "row_max": 584,
+            "width": 269,
+            "height": 30
+        },
+        {
+            "id": 11,
+            "content": "Begin",
+            "column_min": 624,
+            "row_min": 559,
+            "column_max": 678,
+            "row_max": 579,
+            "width": 54,
+            "height": 20
+        },
+        {
+            "id": 12,
+            "content": "Track Streaks Create Custom Goals Stav Consistent",
+            "column_min": 742,
+            "row_min": 559,
+            "column_max": 1217,
+            "row_max": 579,
+            "width": 475,
+            "height": 20
+        },
+        {
+            "id": 13,
+            "content": "Explore Topics",
+            "column_min": 105,
+            "row_min": 666,
+            "column_max": 324,
+            "row_max": 702,
+            "width": 219,
+            "height": 36
+        },
+        {
+            "id": 14,
+            "content": "About The Quran",
+            "column_min": 119,
+            "row_min": 735,
+            "column_max": 311,
+            "row_max": 763,
+            "width": 192,
+            "height": 28
+        },
+        {
+            "id": 15,
+            "content": "the Sunnah",
+            "column_min": 506,
+            "row_min": 736,
+            "column_max": 636,
+            "row_max": 762,
+            "width": 130,
+            "height": 26
+        },
+        {
+            "id": 16,
+            "content": "What Ramadan?",
+            "column_min": 684,
+            "row_min": 736,
+            "column_max": 892,
+            "row_max": 766,
+            "width": 208,
+            "height": 30
+        },
+        {
+            "id": 17,
+            "content": "Quran in a Year يُصِیبَنَا إِلَّا مَا قُل لِّن  کَتَبَ آللَّهُ لَنَا هُوَ Calendar",
+            "column_min": 77,
+            "row_min": 828,
+            "column_max": 1355,
+            "row_max": 1587,
+            "width": 1278,
+            "height": 759
+        },
+        {
+            "id": 18,
+            "content": "مَوْلَلنَاوَعَلَى اللَّهِ",
+            "column_min": 348,
+            "row_min": 1643,
+            "column_max": 1359,
+            "row_max": 1945,
+            "width": 1011,
+            "height": 302
+        },
+        {
+            "id": 19,
+            "content": "فَلْيَتَوَكَّلِ اُلْمُؤْمِنُونَ",
+            "column_min": 139,
+            "row_min": 1965,
+            "column_max": 1369,
+            "row_max": 2329,
+            "width": 1230,
+            "height": 364
+        },
+        {
+            "id": 20,
+            "content": "Say, \" Nothing will",
+            "column_min": 120,
+            "row_min": 2667,
+            "column_max": 270,
+            "row_max": 2686,
+            "width": 150,
+            "height": 19
+        },
+        {
+            "id": 21,
+            "content": "befa",
+            "column_min": 311,
+            "row_min": 2667,
+            "column_max": 353,
+            "row_max": 2682,
+            "width": 42,
+            "height": 15
+        },
+        {
+            "id": 22,
+            "content": "excent what hچار 4",
+            "column_min": 385,
+            "row_min": 2667,
+            "column_max": 539,
+            "row_max": 2682,
+            "width": 154,
+            "height": 15
+        },
+        {
+            "id": 23,
+            "content": "destined for us. He is OUI",
+            "column_min": 577,
+            "row_min": 2667,
+            "column_max": 783,
+            "row_max": 2686,
+            "width": 206,
+            "height": 19
+        },
+        {
+            "id": 24,
+            "content": "Drotector ",
+            "column_min": 789,
+            "row_min": 2667,
+            "column_max": 878,
+            "row_max": 2682,
+            "width": 89,
+            "height": 15
+        },
+        {
+            "id": 25,
+            "content": "اچار ٥",
+            "column_min": 929,
+            "row_min": 2667,
+            "column_max": 974,
+            "row_max": 2682,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 26,
+            "content": "+he",
+            "column_min": 1002,
+            "row_min": 2667,
+            "column_max": 1035,
+            "row_max": 2682,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 27,
+            "content": "lievers Dut their trust",
+            "column_min": 1059,
+            "row_min": 2667,
+            "column_max": 1239,
+            "row_max": 2686,
+            "width": 180,
+            "height": 19
+        },
+        {
+            "id": 28,
+            "content": "٢١٢٦٢ ٢١٥٩٢",
+            "column_min": 269,
+            "row_min": 2698,
+            "column_max": 334,
+            "row_max": 2707,
+            "width": 65,
+            "height": 9
+        },
+        {
+            "id": 29,
+            "content": "This Weeks Reading",
+            "column_min": 1136,
+            "row_min": 2731,
+            "column_max": 1301,
+            "row_max": 2757,
+            "width": 165,
+            "height": 26
+        },
+        {
+            "id": 30,
+            "content": "Learning Plans",
+            "column_min": 101,
+            "row_min": 2843,
+            "column_max": 324,
+            "row_max": 2884,
+            "width": 223,
+            "height": 41
+        },
+        {
+            "id": 31,
+            "content": "See More",
+            "column_min": 1246,
+            "row_min": 2850,
+            "column_max": 1335,
+            "row_max": 2869,
+            "width": 89,
+            "height": 19
+        },
+        {
+            "id": 32,
+            "content": "Transforming How You Approach",
+            "column_min": 252,
+            "row_min": 2926,
+            "column_max": 624,
+            "row_max": 2963,
+            "width": 372,
+            "height": 37
+        },
+        {
+            "id": 33,
+            "content": "Mindful",
+            "column_min": 702,
+            "row_min": 2940,
+            "column_max": 784,
+            "row_max": 2966,
+            "width": 82,
+            "height": 26
+        },
+        {
+            "id": 34,
+            "content": "Mindful Fasting",
+            "column_min": 814,
+            "row_min": 2926,
+            "column_max": 991,
+            "row_max": 2963,
+            "width": 177,
+            "height": 37
+        },
+        {
+            "id": 35,
+            "content": "the Salah: Praying on time, with",
+            "column_min": 254,
+            "row_min": 2962,
+            "column_max": 606,
+            "row_max": 2992,
+            "width": 352,
+            "height": 30
+        },
+        {
+            "id": 36,
+            "content": "N4SLIIIg",
+            "column_min": 703,
+            "row_min": 2967,
+            "column_max": 778,
+            "row_max": 2986,
+            "width": 75,
+            "height": 19
+        },
+        {
+            "id": 37,
+            "content": "FRfN",
+            "column_min": 1247,
+            "row_min": 2942,
+            "column_max": 1329,
+            "row_max": 2994,
+            "width": 82,
+            "height": 52
+        },
+        {
+            "id": 38,
+            "content": "Focus",
+            "column_min": 254,
+            "row_min": 2996,
+            "column_max": 327,
+            "row_max": 3022,
+            "width": 73,
+            "height": 26
+        },
+        {
+            "id": 39,
+            "content": "Start Learning",
+            "column_min": 498,
+            "row_min": 3028,
+            "column_max": 613,
+            "row_max": 3047,
+            "width": 115,
+            "height": 19
+        },
+        {
+            "id": 40,
+            "content": "Start Learning",
+            "column_min": 1059,
+            "row_min": 3028,
+            "column_max": 1174,
+            "row_max": 3047,
+            "width": 115,
+            "height": 19
+        },
+        {
+            "id": 41,
+            "content": "Community",
+            "column_min": 100,
+            "row_min": 3126,
+            "column_max": 286,
+            "row_max": 3171,
+            "width": 186,
+            "height": 45
+        },
+        {
+            "id": 42,
+            "content": "QuranReflect",
+            "column_min": 144,
+            "row_min": 3213,
+            "column_max": 298,
+            "row_max": 3249,
+            "width": 154,
+            "height": 36
+        },
+        {
+            "id": 43,
+            "content": "Read today featured Verses and Reflections",
+            "column_min": 120,
+            "row_min": 3262,
+            "column_max": 526,
+            "row_max": 3282,
+            "width": 406,
+            "height": 20
+        },
+        {
+            "id": 44,
+            "content": "lation Order",
+            "column_min": 246,
+            "row_min": 3341,
+            "column_max": 335,
+            "row_max": 3356,
+            "width": 89,
+            "height": 15
+        },
+        {
+            "id": 45,
+            "content": "SORT BY ASCENDING",
+            "column_min": 1185,
+            "row_min": 3380,
+            "column_max": 1317,
+            "row_max": 3395,
+            "width": 132,
+            "height": 15
+        },
+        {
+            "id": 46,
+            "content": ". Fatihah",
+            "column_min": 203,
+            "row_min": 3432,
+            "column_max": 261,
+            "row_max": 3447,
+            "width": 58,
+            "height": 15
+        },
+        {
+            "id": 47,
+            "content": "- Baqarah",
+            "column_min": 616,
+            "row_min": 3432,
+            "column_max": 683,
+            "row_max": 3451,
+            "width": 67,
+            "height": 19
+        },
+        {
+            "id": 48,
+            "content": "'mran",
+            "column_min": 1033,
+            "row_min": 3432,
+            "column_max": 1083,
+            "row_max": 3447,
+            "width": 50,
+            "height": 15
+        },
+        {
+            "id": 49,
+            "content": "لغذان",
+            "column_min": 1268,
+            "row_min": 3432,
+            "column_max": 1304,
+            "row_max": 3447,
+            "width": 36,
+            "height": 15
+        },
+        {
+            "id": 50,
+            "content": "٨ ٥٧٦ ٥٩٤ ٠",
+            "column_min": 838,
+            "row_min": 3455,
+            "column_max": 899,
+            "row_max": 3463,
+            "width": 61,
+            "height": 8
+        },
+        {
+            "id": 51,
+            "content": "١ ٥٥٥٥٧٦",
+            "column_min": 1251,
+            "row_min": 3455,
+            "column_max": 1312,
+            "row_max": 3463,
+            "width": 61,
+            "height": 8
+        },
+        {
+            "id": 52,
+            "content": "لقلا",
+            "column_min": 442,
+            "row_min": 3519,
+            "column_max": 474,
+            "row_max": 3534,
+            "width": 32,
+            "height": 15
+        },
+        {
+            "id": 53,
+            "content": "idah'چw - ا 4",
+            "column_min": 594,
+            "row_min": 3519,
+            "column_max": 678,
+            "row_max": 3534,
+            "width": 84,
+            "height": 15
+        },
+        {
+            "id": 54,
+            "content": "٥ ٥١٠n'am",
+            "column_min": 1011,
+            "row_min": 3519,
+            "column_max": 1083,
+            "row_max": 3534,
+            "width": 72,
+            "height": 15
+        },
+        {
+            "id": 55,
+            "content": "٥ ٢ ٧٥ ",
+            "column_min": 204,
+            "row_min": 3542,
+            "column_max": 252,
+            "row_max": 3550,
+            "width": 48,
+            "height": 8
+        },
+        {
+            "id": 56,
+            "content": "١ ٥١٦ ٦٦٤",
+            "column_min": 430,
+            "row_min": 3542,
+            "column_max": 486,
+            "row_max": 3550,
+            "width": 56,
+            "height": 8
+        },
+        {
+            "id": 57,
+            "content": "،Th٠؟ ١٠ ٧ ٦٦ ٠",
+            "column_min": 595,
+            "row_min": 3542,
+            "column_max": 669,
+            "row_max": 3550,
+            "width": 74,
+            "height": 8
+        },
+        {
+            "id": 58,
+            "content": "؟ چ ٥٧٦ ٦٥٥",
+            "column_min": 843,
+            "row_min": 3542,
+            "column_max": 899,
+            "row_max": 3550,
+            "width": 56,
+            "height": 8
+        },
+        {
+            "id": 59,
+            "content": "٦ ٤٧ ٦٤ ",
+            "column_min": 1256,
+            "row_min": 3542,
+            "column_max": 1312,
+            "row_max": 3550,
+            "width": 56,
+            "height": 8
+        },
+        {
+            "id": 60,
+            "content": "٢'٥ ٠a٤",
+            "column_min": 203,
+            "row_min": 3606,
+            "column_max": 244,
+            "row_max": 3621,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 61,
+            "content": "اچnf ٥ -ر4",
+            "column_min": 594,
+            "row_min": 3606,
+            "column_max": 661,
+            "row_max": 3621,
+            "width": 67,
+            "height": 15
+        },
+        {
+            "id": 62,
+            "content": "آالا `",
+            "column_min": 855,
+            "row_min": 3606,
+            "column_max": 887,
+            "row_max": 3621,
+            "width": 32,
+            "height": 15
+        },
+        {
+            "id": 63,
+            "content": "- Tawbah",
+            "column_min": 1033,
+            "row_min": 3606,
+            "column_max": 1096,
+            "row_max": 3621,
+            "width": 63,
+            "height": 15
+        },
+        {
+            "id": 64,
+            "content": "206 Ayahs",
+            "column_min": 424,
+            "row_min": 3627,
+            "column_max": 487,
+            "row_max": 3643,
+            "width": 63,
+            "height": 16
+        },
+        {
+            "id": 65,
+            "content": "دررر ٥٤ عاذو ",
+            "column_min": 634,
+            "row_min": 3628,
+            "column_max": 691,
+            "row_max": 3637,
+            "width": 57,
+            "height": 9
+        },
+        {
+            "id": 66,
+            "content": "٨ ٧٧٦ ؟٦،",
+            "column_min": 847,
+            "row_min": 3628,
+            "column_max": 899,
+            "row_max": 3637,
+            "width": 52,
+            "height": 9
+        },
+        {
+            "id": 67,
+            "content": "Th٨٤ ٨٦٦ ٥٠٥٠ ٠ ",
+            "column_min": 1012,
+            "row_min": 3628,
+            "column_max": 1099,
+            "row_max": 3637,
+            "width": 87,
+            "height": 9
+        },
+        {
+            "id": 68,
+            "content": " و ٧   وجاد",
+            "column_min": 1256,
+            "row_min": 3628,
+            "column_max": 1312,
+            "row_max": 3637,
+            "width": 56,
+            "height": 9
+        },
+        {
+            "id": 69,
+            "content": "Hud",
+            "column_min": 594,
+            "row_min": 3693,
+            "column_max": 631,
+            "row_max": 3708,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 70,
+            "content": "٦ ٧ ٩ ٠٨ ",
+            "column_min": 430,
+            "row_min": 3715,
+            "column_max": 478,
+            "row_max": 3724,
+            "width": 48,
+            "height": 9
+        },
+        {
+            "id": 71,
+            "content": "٥٢-Ra'd",
+            "column_min": 181,
+            "row_min": 3780,
+            "column_max": 240,
+            "row_max": 3795,
+            "width": 59,
+            "height": 15
+        },
+        {
+            "id": 72,
+            "content": "Ibrahim",
+            "column_min": 594,
+            "row_min": 3780,
+            "column_max": 657,
+            "row_max": 3795,
+            "width": 63,
+            "height": 15
+        },
+        {
+            "id": 73,
+            "content": "ارافت",
+            "column_min": 859,
+            "row_min": 3780,
+            "column_max": 896,
+            "row_max": 3799,
+            "width": 37,
+            "height": 19
+        },
+        {
+            "id": 74,
+            "content": "Al-Hijr",
+            "column_min": 1011,
+            "row_min": 3780,
+            "column_max": 1061,
+            "row_max": 3799,
+            "width": 50,
+            "height": 19
+        },
+        {
+            "id": 75,
+            "content": "h ٧w٦ 7؟",
+            "column_min": 847,
+            "row_min": 3802,
+            "column_max": 899,
+            "row_max": 3811,
+            "width": 52,
+            "height": 9
+        },
+        {
+            "id": 76,
+            "content": "٨ ٥- Nچh١",
+            "column_min": 181,
+            "row_min": 3867,
+            "column_max": 248,
+            "row_max": 3882,
+            "width": 67,
+            "height": 15
+        },
+        {
+            "id": 77,
+            "content": ",٥١-lsra",
+            "column_min": 594,
+            "row_min": 3867,
+            "column_max": 648,
+            "row_max": 3882,
+            "width": 54,
+            "height": 15
+        },
+        {
+            "id": 78,
+            "content": "٥١-Kahf",
+            "column_min": 1011,
+            "row_min": 3867,
+            "column_max": 1070,
+            "row_max": 3882,
+            "width": 59,
+            "height": 15
+        },
+        {
+            "id": 79,
+            "content": " 128 Ayahs",
+            "column_min": 424,
+            "row_min": 3888,
+            "column_max": 487,
+            "row_max": 3903,
+            "width": 63,
+            "height": 15
+        },
+        {
+            "id": 80,
+            "content": "٨ ٥٧٦ ٦٦٦",
+            "column_min": 847,
+            "row_min": 3889,
+            "column_max": 899,
+            "row_max": 3898,
+            "width": 52,
+            "height": 9
+        },
+        {
+            "id": 81,
+            "content": "Maryam",
+            "column_min": 179,
+            "row_min": 3951,
+            "column_max": 246,
+            "row_max": 3978,
+            "width": 67,
+            "height": 27
+        },
+        {
+            "id": 82,
+            "content": "جhدآ",
+            "column_min": 598,
+            "row_min": 3953,
+            "column_max": 635,
+            "row_max": 3968,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 83,
+            "content": " 98 Ayahs",
+            "column_min": 429,
+            "row_min": 3975,
+            "column_max": 487,
+            "row_max": 3990,
+            "width": 58,
+            "height": 15
+        },
+        {
+            "id": 84,
+            "content": "١ ٧١٦ ؟٦3",
+            "column_min": 843,
+            "row_min": 3976,
+            "column_max": 899,
+            "row_max": 3985,
+            "width": 56,
+            "height": 9
+        },
+        {
+            "id": 85,
+            "content": "AI- Hajj",
+            "column_min": 181,
+            "row_min": 4040,
+            "column_max": 235,
+            "row_max": 4060,
+            "width": 54,
+            "height": 20
+        },
+        {
+            "id": 86,
+            "content": "AI-Mu'minun",
+            "column_min": 592,
+            "row_min": 4036,
+            "column_max": 693,
+            "row_max": 4062,
+            "width": 101,
+            "height": 26
+        },
+        {
+            "id": 87,
+            "content": "امأثنان",
+            "column_min": 855,
+            "row_min": 4040,
+            "column_max": 896,
+            "row_max": 4055,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 88,
+            "content": "٥n٠ N٧٢",
+            "column_min": 1011,
+            "row_min": 4040,
+            "column_max": 1070,
+            "row_max": 4055,
+            "width": 59,
+            "height": 15
+        },
+        {
+            "id": 89,
+            "content": "78 Ayahs",
+            "column_min": 433,
+            "row_min": 4062,
+            "column_max": 487,
+            "row_max": 4077,
+            "width": 54,
+            "height": 15
+        },
+        {
+            "id": 90,
+            "content": "118 Ayahs",
+            "column_min": 842,
+            "row_min": 4062,
+            "column_max": 900,
+            "row_max": 4077,
+            "width": 58,
+            "height": 15
+        },
+        {
+            "id": 91,
+            "content": "Al- Furqan",
+            "column_min": 179,
+            "row_min": 4125,
+            "column_max": 259,
+            "row_max": 4150,
+            "width": 80,
+            "height": 25
+        },
+        {
+            "id": 92,
+            "content": "الراومارتا",
+            "column_min": 442,
+            "row_min": 4127,
+            "column_max": 483,
+            "row_max": 4142,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 93,
+            "content": "Ash- Shu'ara",
+            "column_min": 594,
+            "row_min": 4127,
+            "column_max": 687,
+            "row_max": 4147,
+            "width": 93,
+            "height": 20
+        },
+        {
+            "id": 94,
+            "content": "An-Naml",
+            "column_min": 1011,
+            "row_min": 4127,
+            "column_max": 1078,
+            "row_max": 4147,
+            "width": 67,
+            "height": 20
+        },
+        {
+            "id": 95,
+            "content": ". 227 Ayahs",
+            "column_min": 837,
+            "row_min": 4149,
+            "column_max": 900,
+            "row_max": 4164,
+            "width": 63,
+            "height": 15
+        },
+        {
+            "id": 96,
+            "content": "A١- Qasa5",
+            "column_min": 181,
+            "row_min": 4214,
+            "column_max": 253,
+            "row_max": 4234,
+            "width": 72,
+            "height": 20
+        },
+        {
+            "id": 97,
+            "content": "AI- ' Ankabut",
+            "column_min": 594,
+            "row_min": 4214,
+            "column_max": 687,
+            "row_max": 4234,
+            "width": 93,
+            "height": 20
+        },
+        {
+            "id": 98,
+            "content": "عَبکپوتِ",
+            "column_min": 855,
+            "row_min": 4214,
+            "column_max": 896,
+            "row_max": 4234,
+            "width": 41,
+            "height": 20
+        },
+        {
+            "id": 99,
+            "content": "Ar-Rum",
+            "column_min": 1011,
+            "row_min": 4214,
+            "column_max": 1070,
+            "row_max": 4234,
+            "width": 59,
+            "height": 20
+        },
+        {
+            "id": 100,
+            "content": "69 Ayahs",
+            "column_min": 846,
+            "row_min": 4236,
+            "column_max": 900,
+            "row_max": 4251,
+            "width": 54,
+            "height": 15
+        },
+        {
+            "id": 101,
+            "content": "60 Aya",
+            "column_min": 1259,
+            "row_min": 4236,
+            "column_max": 1304,
+            "row_max": 4251,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 102,
+            "content": "ا٦ا تا .",
+            "column_min": 442,
+            "row_min": 4301,
+            "column_max": 483,
+            "row_max": 4316,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 103,
+            "content": "As- Sajdah",
+            "column_min": 594,
+            "row_min": 4301,
+            "column_max": 674,
+            "row_max": 4321,
+            "width": 80,
+            "height": 20
+        },
+        {
+            "id": 104,
+            "content": "جورذ",
+            "column_min": 859,
+            "row_min": 4301,
+            "column_max": 891,
+            "row_max": 4321,
+            "width": 32,
+            "height": 20
+        },
+        {
+            "id": 105,
+            "content": "Al-Ahzab",
+            "column_min": 1011,
+            "row_min": 4301,
+            "column_max": 1083,
+            "row_max": 4321,
+            "width": 72,
+            "height": 20
+        },
+        {
+            "id": 106,
+            "content": "Fatir",
+            "column_min": 594,
+            "row_min": 4388,
+            "column_max": 631,
+            "row_max": 4407,
+            "width": 37,
+            "height": 19
+        },
+        {
+            "id": 107,
+            "content": "Ya-Sin",
+            "column_min": 1011,
+            "row_min": 4388,
+            "column_max": 1061,
+            "row_max": 4407,
+            "width": 50,
+            "height": 19
+        },
+        {
+            "id": 108,
+            "content": "As- Saffat",
+            "column_min": 181,
+            "row_min": 4475,
+            "column_max": 257,
+            "row_max": 4494,
+            "width": 76,
+            "height": 19
+        },
+        {
+            "id": 109,
+            "content": "الفنافات ",
+            "column_min": 437,
+            "row_min": 4475,
+            "column_max": 483,
+            "row_max": 4494,
+            "width": 46,
+            "height": 19
+        },
+        {
+            "id": 110,
+            "content": "Az- Zumar",
+            "column_min": 1011,
+            "row_min": 4475,
+            "column_max": 1087,
+            "row_max": 4494,
+            "width": 76,
+            "height": 19
+        },
+        {
+            "id": 111,
+            "content": "t the Ranks",
+            "column_min": 259,
+            "row_min": 4497,
+            "column_max": 322,
+            "row_max": 4512,
+            "width": 63,
+            "height": 15
+        },
+        {
+            "id": 112,
+            "content": "182 Ayahs",
+            "column_min": 424,
+            "row_min": 4497,
+            "column_max": 487,
+            "row_max": 4512,
+            "width": 63,
+            "height": 15
+        },
+        {
+            "id": 113,
+            "content": "Ayahs",
+            "column_min": 863,
+            "row_min": 4497,
+            "column_max": 900,
+            "row_max": 4512,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 114,
+            "content": "Ghafir",
+            "column_min": 181,
+            "row_min": 4562,
+            "column_max": 231,
+            "row_max": 4581,
+            "width": 50,
+            "height": 19
+        },
+        {
+            "id": 115,
+            "content": "Fussilat",
+            "column_min": 594,
+            "row_min": 4566,
+            "column_max": 657,
+            "row_max": 4581,
+            "width": 63,
+            "height": 15
+        },
+        {
+            "id": 116,
+            "content": "فُصنلت",
+            "column_min": 859,
+            "row_min": 4562,
+            "column_max": 896,
+            "row_max": 4581,
+            "width": 37,
+            "height": 19
+        },
+        {
+            "id": 117,
+            "content": "Ash- Shuraa",
+            "column_min": 1011,
+            "row_min": 4562,
+            "column_max": 1100,
+            "row_max": 4581,
+            "width": 89,
+            "height": 19
+        },
+        {
+            "id": 118,
+            "content": "تءل ,",
+            "column_min": 1272,
+            "row_min": 4562,
+            "column_max": 1304,
+            "row_max": 4577,
+            "width": 32,
+            "height": 15
+        },
+        {
+            "id": 119,
+            "content": "Ayahs",
+            "column_min": 450,
+            "row_min": 4584,
+            "column_max": 487,
+            "row_max": 4599,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 120,
+            "content": "Az- Zukhruf",
+            "column_min": 181,
+            "row_min": 4649,
+            "column_max": 270,
+            "row_max": 4668,
+            "width": 89,
+            "height": 19
+        },
+        {
+            "id": 121,
+            "content": "اللذأوتء",
+            "column_min": 446,
+            "row_min": 4649,
+            "column_max": 479,
+            "row_max": 4664,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 122,
+            "content": "Ad  Dukhan",
+            "column_min": 594,
+            "row_min": 4649,
+            "column_max": 683,
+            "row_max": 4668,
+            "width": 89,
+            "height": 19
+        },
+        {
+            "id": 123,
+            "content": "لثآادة .",
+            "column_min": 855,
+            "row_min": 4649,
+            "column_max": 896,
+            "row_max": 4664,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 124,
+            "content": "Al- Jathivah",
+            "column_min": 1011,
+            "row_min": 4649,
+            "column_max": 1100,
+            "row_max": 4668,
+            "width": 89,
+            "height": 19
+        },
+        {
+            "id": 125,
+            "content": "الثايتا",
+            "column_min": 1272,
+            "row_min": 4649,
+            "column_max": 1309,
+            "row_max": 4668,
+            "width": 37,
+            "height": 19
+        },
+        {
+            "id": 126,
+            "content": "of Gold",
+            "column_min": 268,
+            "row_min": 4671,
+            "column_max": 313,
+            "row_max": 4686,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 127,
+            "content": "AI- Ahqaf",
+            "column_min": 181,
+            "row_min": 4736,
+            "column_max": 253,
+            "row_max": 4755,
+            "width": 72,
+            "height": 19
+        },
+        {
+            "id": 128,
+            "content": "الذذت ذاء.",
+            "column_min": 442,
+            "row_min": 4736,
+            "column_max": 483,
+            "row_max": 4751,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 129,
+            "content": "Muhamm",
+            "column_min": 594,
+            "row_min": 4736,
+            "column_max": 665,
+            "row_max": 4755,
+            "width": 71,
+            "height": 19
+        },
+        {
+            "id": 130,
+            "content": "٦٠،7",
+            "column_min": 859,
+            "row_min": 4736,
+            "column_max": 891,
+            "row_max": 4751,
+            "width": 32,
+            "height": 15
+        },
+        {
+            "id": 131,
+            "content": "Al Fath",
+            "column_min": 1011,
+            "row_min": 4736,
+            "column_max": 1065,
+            "row_max": 4755,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 132,
+            "content": "ed Sandhills",
+            "column_min": 264,
+            "row_min": 4757,
+            "column_max": 335,
+            "row_max": 4773,
+            "width": 71,
+            "height": 16
+        },
+        {
+            "id": 133,
+            "content": "Al-Hujurat",
+            "column_min": 181,
+            "row_min": 4827,
+            "column_max": 261,
+            "row_max": 4842,
+            "width": 80,
+            "height": 15
+        },
+        {
+            "id": 134,
+            "content": "اذات",
+            "column_min": 446,
+            "row_min": 4823,
+            "column_max": 479,
+            "row_max": 4838,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 135,
+            "content": "Dharivat",
+            "column_min": 1046,
+            "row_min": 4823,
+            "column_max": 1113,
+            "row_max": 4842,
+            "width": 67,
+            "height": 19
+        },
+        {
+            "id": 136,
+            "content": "اذارخات `",
+            "column_min": 1268,
+            "row_min": 4823,
+            "column_max": 1309,
+            "row_max": 4838,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 137,
+            "content": "At-Tur",
+            "column_min": 181,
+            "row_min": 4910,
+            "column_max": 231,
+            "row_max": 4929,
+            "width": 50,
+            "height": 19
+        },
+        {
+            "id": 138,
+            "content": "An  Naim",
+            "column_min": 594,
+            "row_min": 4914,
+            "column_max": 665,
+            "row_max": 4929,
+            "width": 71,
+            "height": 15
+        },
+        {
+            "id": 139,
+            "content": "Al- Qamar",
+            "column_min": 1011,
+            "row_min": 4910,
+            "column_max": 1083,
+            "row_max": 4929,
+            "width": 72,
+            "height": 19
+        },
+        {
+            "id": 140,
+            "content": "49 Ayahs",
+            "column_min": 433,
+            "row_min": 4931,
+            "column_max": 487,
+            "row_max": 4946,
+            "width": 54,
+            "height": 15
+        },
+        {
+            "id": 141,
+            "content": "-Rahman",
+            "column_min": 203,
+            "row_min": 5001,
+            "column_max": 270,
+            "row_max": 5016,
+            "width": 67,
+            "height": 15
+        },
+        {
+            "id": 142,
+            "content": "Al Waoi'ah",
+            "column_min": 594,
+            "row_min": 4997,
+            "column_max": 678,
+            "row_max": 5016,
+            "width": 84,
+            "height": 19
+        },
+        {
+            "id": 143,
+            "content": "الواقعقَا",
+            "column_min": 855,
+            "row_min": 4997,
+            "column_max": 896,
+            "row_max": 5016,
+            "width": 41,
+            "height": 19
+        },
+        {
+            "id": 144,
+            "content": "Al- Hadid",
+            "column_min": 1011,
+            "row_min": 4997,
+            "column_max": 1078,
+            "row_max": 5016,
+            "width": 67,
+            "height": 19
+        },
+        {
+            "id": 145,
+            "content": "لج ",
+            "column_min": 1272,
+            "row_min": 4997,
+            "column_max": 1309,
+            "row_max": 5012,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 146,
+            "content": "78 Ayahs",
+            "column_min": 433,
+            "row_min": 5018,
+            "column_max": 487,
+            "row_max": 5033,
+            "width": 54,
+            "height": 15
+        },
+        {
+            "id": 147,
+            "content": "Al- Mujadila",
+            "column_min": 181,
+            "row_min": 5083,
+            "column_max": 270,
+            "row_max": 5103,
+            "width": 89,
+            "height": 20
+        },
+        {
+            "id": 148,
+            "content": "الماذةا",
+            "column_min": 442,
+            "row_min": 5083,
+            "column_max": 483,
+            "row_max": 5103,
+            "width": 41,
+            "height": 20
+        },
+        {
+            "id": 149,
+            "content": "Al Hashr",
+            "column_min": 594,
+            "row_min": 5088,
+            "column_max": 665,
+            "row_max": 5103,
+            "width": 71,
+            "height": 15
+        },
+        {
+            "id": 150,
+            "content": "Al Mumtahanah",
+            "column_min": 1011,
+            "row_min": 5083,
+            "column_max": 1130,
+            "row_max": 5103,
+            "width": 119,
+            "height": 20
+        },
+        {
+            "id": 151,
+            "content": "Saf",
+            "column_min": 207,
+            "row_min": 5170,
+            "column_max": 235,
+            "row_max": 5190,
+            "width": 28,
+            "height": 20
+        },
+        {
+            "id": 152,
+            "content": "ای ::،",
+            "column_min": 446,
+            "row_min": 5170,
+            "column_max": 479,
+            "row_max": 5185,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 153,
+            "content": "Al- Jumu ah",
+            "column_min": 594,
+            "row_min": 5175,
+            "column_max": 683,
+            "row_max": 5190,
+            "width": 89,
+            "height": 15
+        },
+        {
+            "id": 154,
+            "content": "Al Munafiqun",
+            "column_min": 1011,
+            "row_min": 5170,
+            "column_max": 1113,
+            "row_max": 5190,
+            "width": 102,
+            "height": 20
+        },
+        {
+            "id": 155,
+            "content": "ل8ا813-",
+            "column_min": 1272,
+            "row_min": 5170,
+            "column_max": 1313,
+            "row_max": 5185,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 156,
+            "content": "At Taghabun",
+            "column_min": 181,
+            "row_min": 5257,
+            "column_max": 279,
+            "row_max": 5277,
+            "width": 98,
+            "height": 20
+        },
+        {
+            "id": 157,
+            "content": "At- Talac",
+            "column_min": 594,
+            "row_min": 5257,
+            "column_max": 661,
+            "row_max": 5277,
+            "width": 67,
+            "height": 20
+        },
+        {
+            "id": 158,
+            "content": "١١؟٦٧،",
+            "column_min": 859,
+            "row_min": 5257,
+            "column_max": 896,
+            "row_max": 5272,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 159,
+            "content": "At Tahrim",
+            "column_min": 1011,
+            "row_min": 5257,
+            "column_max": 1087,
+            "row_max": 5277,
+            "width": 76,
+            "height": 20
+        },
+        {
+            "id": 160,
+            "content": "الفجنا",
+            "column_min": 1268,
+            "row_min": 5257,
+            "column_max": 1313,
+            "row_max": 5277,
+            "width": 45,
+            "height": 20
+        },
+        {
+            "id": 161,
+            "content": "18 Ayahs",
+            "column_min": 433,
+            "row_min": 5279,
+            "column_max": 487,
+            "row_max": 5294,
+            "width": 54,
+            "height": 15
+        },
+        {
+            "id": 162,
+            "content": "AI-Mulk",
+            "column_min": 181,
+            "row_min": 5344,
+            "column_max": 244,
+            "row_max": 5364,
+            "width": 63,
+            "height": 20
+        },
+        {
+            "id": 163,
+            "content": "Al- Qalam",
+            "column_min": 594,
+            "row_min": 5344,
+            "column_max": 670,
+            "row_max": 5364,
+            "width": 76,
+            "height": 20
+        },
+        {
+            "id": 164,
+            "content": "Al Haogah",
+            "column_min": 1011,
+            "row_min": 5344,
+            "column_max": 1091,
+            "row_max": 5364,
+            "width": 80,
+            "height": 20
+        },
+        {
+            "id": 165,
+            "content": " Sovereignty",
+            "column_min": 203,
+            "row_min": 5366,
+            "column_max": 274,
+            "row_max": 5381,
+            "width": 71,
+            "height": 15
+        },
+        {
+            "id": 166,
+            "content": "Al- Ma'arii",
+            "column_min": 181,
+            "row_min": 5431,
+            "column_max": 257,
+            "row_max": 5451,
+            "width": 76,
+            "height": 20
+        },
+        {
+            "id": 167,
+            "content": "معا5",
+            "column_min": 446,
+            "row_min": 5431,
+            "column_max": 479,
+            "row_max": 5451,
+            "width": 33,
+            "height": 20
+        },
+        {
+            "id": 168,
+            "content": "Nuh",
+            "column_min": 594,
+            "row_min": 5431,
+            "column_max": 631,
+            "row_max": 5451,
+            "width": 37,
+            "height": 20
+        },
+        {
+            "id": 169,
+            "content": "Al- Jinn",
+            "column_min": 1011,
+            "row_min": 5431,
+            "column_max": 1065,
+            "row_max": 5451,
+            "width": 54,
+            "height": 20
+        },
+        {
+            "id": 170,
+            "content": "| Stairways",
+            "column_min": 264,
+            "row_min": 5453,
+            "column_max": 326,
+            "row_max": 5468,
+            "width": 62,
+            "height": 15
+        },
+        {
+            "id": 171,
+            "content": "Al- Muzzammil",
+            "column_min": 181,
+            "row_min": 5518,
+            "column_max": 292,
+            "row_max": 5537,
+            "width": 111,
+            "height": 19
+        },
+        {
+            "id": 172,
+            "content": "Al Muddaththir",
+            "column_min": 594,
+            "row_min": 5522,
+            "column_max": 713,
+            "row_max": 5537,
+            "width": 119,
+            "height": 15
+        },
+        {
+            "id": 173,
+            "content": "4/-Qi",
+            "column_min": 1011,
+            "row_min": 5518,
+            "column_max": 1057,
+            "row_max": 5537,
+            "width": 46,
+            "height": 19
+        },
+        {
+            "id": 174,
+            "content": "النيامةا",
+            "column_min": 1272,
+            "row_min": 5518,
+            "column_max": 1309,
+            "row_max": 5537,
+            "width": 37,
+            "height": 19
+        },
+        {
+            "id": 175,
+            "content": "Verses about",
+            "column_min": 355,
+            "row_min": 733,
+            "column_max": 507,
+            "row_max": 769,
+            "width": 152,
+            "height": 36
+        },
+        {
+            "id": 176,
+            "content": "Yunus",
+            "column_min": 178,
+            "row_min": 3690,
+            "column_max": 232,
+            "row_max": 3715,
+            "width": 54,
+            "height": 25
+        },
+        {
+            "id": 177,
+            "content": "Al-Anbya",
+            "column_min": 1009,
+            "row_min": 3949,
+            "column_max": 1084,
+            "row_max": 3976,
+            "width": 75,
+            "height": 27
+        }
+    ]
+}

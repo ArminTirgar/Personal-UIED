@@ -1,0 +1,2019 @@
+{
+    "img_shape": [
+        6015,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Hvbrid",
+            "column_min": 436,
+            "row_min": 31,
+            "column_max": 494,
+            "row_max": 52,
+            "width": 58,
+            "height": 21
+        },
+        {
+            "id": 1,
+            "content": "CONFERENCE",
+            "column_min": 929,
+            "row_min": 45,
+            "column_max": 1039,
+            "row_max": 62,
+            "width": 110,
+            "height": 17
+        },
+        {
+            "id": 2,
+            "content": "T٤AM",
+            "column_min": 1070,
+            "row_min": 45,
+            "column_max": 1110,
+            "row_max": 62,
+            "width": 40,
+            "height": 17
+        },
+        {
+            "id": 3,
+            "content": "RCH",
+            "column_min": 1192,
+            "row_min": 45,
+            "column_max": 1222,
+            "row_max": 62,
+            "width": 30,
+            "height": 17
+        },
+        {
+            "id": 4,
+            "content": "١٤٥١ ACTIVIT",
+            "column_min": 1253,
+            "row_min": 45,
+            "column_max": 1391,
+            "row_max": 62,
+            "width": 138,
+            "height": 17
+        },
+        {
+            "id": 5,
+            "content": "CON",
+            "column_min": 1441,
+            "row_min": 45,
+            "column_max": 1481,
+            "row_max": 62,
+            "width": 40,
+            "height": 17
+        },
+        {
+            "id": 6,
+            "content": "Intellidence",
+            "column_min": 436,
+            "row_min": 55,
+            "column_max": 532,
+            "row_max": 71,
+            "width": 96,
+            "height": 16
+        },
+        {
+            "id": 7,
+            "content": "Meetings",
+            "column_min": 416,
+            "row_min": 223,
+            "column_max": 537,
+            "row_max": 255,
+            "width": 121,
+            "height": 32
+        },
+        {
+            "id": 8,
+            "content": "Hvbrid",
+            "column_min": 431,
+            "row_min": 276,
+            "column_max": 494,
+            "row_max": 292,
+            "width": 63,
+            "height": 16
+        },
+        {
+            "id": 9,
+            "content": "elligence",
+            "column_min": 520,
+            "row_min": 276,
+            "column_max": 602,
+            "row_max": 292,
+            "width": 82,
+            "height": 16
+        },
+        {
+            "id": 10,
+            "content": "FPrint Weel",
+            "column_min": 929,
+            "row_min": 295,
+            "column_max": 1020,
+            "row_max": 315,
+            "width": 91,
+            "height": 20
+        },
+        {
+            "id": 11,
+            "content": "+2 more",
+            "column_min": 868,
+            "row_min": 346,
+            "column_max": 917,
+            "row_max": 367,
+            "width": 49,
+            "height": 21
+        },
+        {
+            "id": 12,
+            "content": "HI Exec",
+            "column_min": 567,
+            "row_min": 393,
+            "column_max": 616,
+            "row_max": 409,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 13,
+            "content": "+1 more",
+            "column_min": 666,
+            "row_min": 431,
+            "column_max": 715,
+            "row_max": 447,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 14,
+            "content": "عف 2+",
+            "column_min": 562,
+            "row_min": 478,
+            "column_max": 616,
+            "row_max": 494,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 15,
+            "content": "lpm SIKS A",
+            "column_min": 642,
+            "row_min": 478,
+            "column_max": 705,
+            "row_max": 494,
+            "width": 63,
+            "height": 16
+        },
+        {
+            "id": 16,
+            "content": "+2 more",
+            "column_min": 863,
+            "row_min": 473,
+            "column_max": 917,
+            "row_max": 494,
+            "width": 54,
+            "height": 21
+        },
+        {
+            "id": 17,
+            "content": "lom SIKSIAI cour lom SIKS A",
+            "column_min": 539,
+            "row_min": 515,
+            "column_max": 705,
+            "row_max": 532,
+            "width": 166,
+            "height": 17
+        },
+        {
+            "id": 18,
+            "content": "+ Gooole",
+            "column_min": 1014,
+            "row_min": 544,
+            "column_max": 1081,
+            "row_max": 564,
+            "width": 67,
+            "height": 20
+        },
+        {
+            "id": 19,
+            "content": "December 2OI9, kick-off meeting",
+            "column_min": 449,
+            "row_min": 599,
+            "column_max": 885,
+            "row_max": 631,
+            "width": 436,
+            "height": 32
+        },
+        {
+            "id": 20,
+            "content": " kick off meetin",
+            "column_min": 467,
+            "row_min": 888,
+            "column_max": 571,
+            "row_max": 914,
+            "width": 104,
+            "height": 26
+        },
+        {
+            "id": 21,
+            "content": "/ scientists dynamically paired in teams of supervisor and cO supervisor",
+            "column_min": 622,
+            "row_min": 889,
+            "column_max": 1087,
+            "row_max": 915,
+            "width": 465,
+            "height": 26
+        },
+        {
+            "id": 22,
+            "content": "during the day we instantiated our overall project plan into 27 PhD proposals, to be",
+            "column_min": 426,
+            "row_min": 915,
+            "column_max": 973,
+            "row_max": 936,
+            "width": 547,
+            "height": 21
+        },
+        {
+            "id": 23,
+            "content": "a5 the basi5",
+            "column_min": 1004,
+            "row_min": 915,
+            "column_max": 1086,
+            "row_max": 931,
+            "width": 82,
+            "height": 16
+        },
+        {
+            "id": 24,
+            "content": "2020, consortium meeting ]٧ ٧",
+            "column_min": 445,
+            "row_min": 994,
+            "column_max": 862,
+            "row_max": 1033,
+            "width": 417,
+            "height": 39
+        },
+        {
+            "id": 25,
+            "content": "During OuI",
+            "column_min": 426,
+            "row_min": 1277,
+            "column_max": 499,
+            "row_max": 1293,
+            "width": 73,
+            "height": 16
+        },
+        {
+            "id": 26,
+            "content": "consortiu",
+            "column_min": 530,
+            "row_min": 1277,
+            "column_max": 593,
+            "row_max": 1293,
+            "width": 63,
+            "height": 16
+        },
+        {
+            "id": 27,
+            "content": "meeting fonline, of course, in these daush we had",
+            "column_min": 642,
+            "row_min": 1277,
+            "column_max": 969,
+            "row_max": 1293,
+            "width": 327,
+            "height": 16
+        },
+        {
+            "id": 28,
+            "content": "akeinote from",
+            "column_min": 464,
+            "row_min": 1314,
+            "column_max": 569,
+            "row_max": 1335,
+            "width": 105,
+            "height": 21
+        },
+        {
+            "id": 29,
+            "content": "engin",
+            "column_min": 920,
+            "row_min": 1319,
+            "column_max": 954,
+            "row_max": 1335,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 30,
+            "content": "socialitv and",
+            "column_min": 995,
+            "row_min": 1319,
+            "column_max": 1081,
+            "row_max": 1335,
+            "width": 86,
+            "height": 16
+        },
+        {
+            "id": 31,
+            "content": ".r0lah0ra",
+            "column_min": 464,
+            "row_min": 1338,
+            "column_max": 532,
+            "row_max": 1354,
+            "width": 68,
+            "height": 16
+        },
+        {
+            "id": 32,
+            "content": ",hreچk٠٥٧t groups for",
+            "column_min": 464,
+            "row_min": 1359,
+            "column_max": 604,
+            "row_max": 1384,
+            "width": 140,
+            "height": 25
+        },
+        {
+            "id": 33,
+            "content": "١h١+ ٥٣٥",
+            "column_min": 797,
+            "row_min": 1361,
+            "column_max": 856,
+            "row_max": 1377,
+            "width": 59,
+            "height": 16
+        },
+        {
+            "id": 34,
+            "content": "٨ewy / joined",
+            "column_min": 868,
+            "row_min": 1360,
+            "column_max": 956,
+            "row_max": 1383,
+            "width": 88,
+            "height": 23
+        },
+        {
+            "id": 35,
+            "content": "٢ ١ ٨١ ٢ ٨٢٤ ٥ ١٨ ٤٢١ ٤ ١٢ ٢١ ١٦٢٢٢",
+            "column_min": 986,
+            "row_min": 1367,
+            "column_max": 1146,
+            "row_max": 1376,
+            "width": 160,
+            "height": 9
+        },
+        {
+            "id": 36,
+            "content": "an٥ th",
+            "column_min": 548,
+            "row_min": 1385,
+            "column_max": 593,
+            "row_max": 1401,
+            "width": 45,
+            "height": 16
+        },
+        {
+            "id": 37,
+            "content": "` work in",
+            "column_min": 689,
+            "row_min": 1385,
+            "column_max": 743,
+            "row_max": 1401,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 38,
+            "content": "search",
+            "column_min": 788,
+            "row_min": 1385,
+            "column_max": 832,
+            "row_max": 1401,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 39,
+            "content": ". ulenarv feedback from al",
+            "column_min": 464,
+            "row_min": 1408,
+            "column_max": 630,
+            "row_max": 1424,
+            "width": 166,
+            "height": 16
+        },
+        {
+            "id": 40,
+            "content": ". Research",
+            "column_min": 675,
+            "row_min": 1408,
+            "column_max": 743,
+            "row_max": 1424,
+            "width": 68,
+            "height": 16
+        },
+        {
+            "id": 41,
+            "content": ": break",
+            "column_min": 769,
+            "row_min": 1408,
+            "column_max": 813,
+            "row_max": 1424,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 42,
+            "content": "Dlenar discussion on the tools we will",
+            "column_min": 891,
+            "row_min": 1408,
+            "column_max": 1147,
+            "row_max": 1424,
+            "width": 256,
+            "height": 16
+        },
+        {
+            "id": 43,
+            "content": "use to collaborate",
+            "column_min": 464,
+            "row_min": 1432,
+            "column_max": 588,
+            "row_max": 1448,
+            "width": 124,
+            "height": 16
+        },
+        {
+            "id": 44,
+            "content": "1vi+h ٥؟٥اح",
+            "column_min": 426,
+            "row_min": 1460,
+            "column_max": 499,
+            "row_max": 1476,
+            "width": 73,
+            "height": 16
+        },
+        {
+            "id": 45,
+            "content": "ople on line, this",
+            "column_min": 556,
+            "row_min": 1458,
+            "column_max": 665,
+            "row_max": 1482,
+            "width": 109,
+            "height": 24
+        },
+        {
+            "id": 46,
+            "content": "5igذ ' successful meeting",
+            "column_min": 826,
+            "row_min": 1456,
+            "column_max": 998,
+            "row_max": 1482,
+            "width": 172,
+            "height": 26
+        },
+        {
+            "id": 47,
+            "content": "October 2O2O, First Journal Club",
+            "column_min": 449,
+            "row_min": 1501,
+            "column_max": 876,
+            "row_max": 1533,
+            "width": 427,
+            "height": 32
+        },
+        {
+            "id": 48,
+            "content": "/20151",
+            "column_min": 1084,
+            "row_min": 1831,
+            "column_max": 1128,
+            "row_max": 1847,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 49,
+            "content": ",0٣٤55/52/٣٤",
+            "column_min": 572,
+            "row_min": 1855,
+            "column_max": 658,
+            "row_max": 1871,
+            "width": 86,
+            "height": 16
+        },
+        {
+            "id": 50,
+            "content": "From 9 October onward5,",
+            "column_min": 431,
+            "row_min": 1892,
+            "column_max": 597,
+            "row_max": 1913,
+            "width": 166,
+            "height": 21
+        },
+        {
+            "id": 51,
+            "content": "Jrnal Club",
+            "column_min": 642,
+            "row_min": 1892,
+            "column_max": 705,
+            "row_max": 1913,
+            "width": 63,
+            "height": 21
+        },
+        {
+            "id": 52,
+            "content": "١g ٥v٤٤",
+            "column_min": 764,
+            "row_min": 1897,
+            "column_max": 804,
+            "row_max": 1913,
+            "width": 40,
+            "height": 16
+        },
+        {
+            "id": 53,
+            "content": ", weeks",
+            "column_min": 840,
+            "row_min": 1897,
+            "column_max": 889,
+            "row_max": 1913,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 54,
+            "content": "PhD student presenting dlfferent",
+            "column_min": 936,
+            "row_min": 1890,
+            "column_max": 1153,
+            "row_max": 1915,
+            "width": 217,
+            "height": 25
+        },
+        {
+            "id": 55,
+            "content": "a naper  followed by disc",
+            "column_min": 426,
+            "row_min": 1916,
+            "column_max": 593,
+            "row_max": 1937,
+            "width": 167,
+            "height": 21
+        },
+        {
+            "id": 56,
+            "content": "\" Friday afternoon drinks\"",
+            "column_min": 708,
+            "row_min": 1920,
+            "column_max": 870,
+            "row_max": 1937,
+            "width": 162,
+            "height": 17
+        },
+        {
+            "id": 57,
+            "content": "20 October 2O2O Hybrid Intelligence Demonstrator Scenari0'5",
+            "column_min": 425,
+            "row_min": 1976,
+            "column_max": 1106,
+            "row_max": 2026,
+            "width": 681,
+            "height": 50
+        },
+        {
+            "id": 58,
+            "content": "consortium wide meeting fwith 70 attendants online  again",
+            "column_min": 525,
+            "row_min": 2221,
+            "column_max": 912,
+            "row_max": 2237,
+            "width": 387,
+            "height": 16
+        },
+        {
+            "id": 59,
+            "content": "these davs",
+            "column_min": 929,
+            "row_min": 2221,
+            "column_max": 1006,
+            "row_max": 2237,
+            "width": 77,
+            "height": 16
+        },
+        {
+            "id": 60,
+            "content": "develoued a",
+            "column_min": 1032,
+            "row_min": 2221,
+            "column_max": 1114,
+            "row_max": 2237,
+            "width": 82,
+            "height": 16
+        },
+        {
+            "id": 61,
+            "content": "،٢ ٥ ٦ ١٢٦٦ ١٦١",
+            "column_min": 427,
+            "row_min": 2246,
+            "column_max": 479,
+            "row_max": 2255,
+            "width": 52,
+            "height": 9
+        },
+        {
+            "id": 62,
+            "content": ": ٥f s٥main 1s and scenarios for Hybrid Intelligence demonstrators in different break out rooms, based",
+            "column_min": 478,
+            "row_min": 2238,
+            "column_max": 1134,
+            "row_max": 2266,
+            "width": 656,
+            "height": 28
+        },
+        {
+            "id": 63,
+            "content": "on inout fron",
+            "column_min": 426,
+            "row_min": 2264,
+            "column_max": 517,
+            "row_max": 2280,
+            "width": 91,
+            "height": 16
+        },
+        {
+            "id": 64,
+            "content": "Darticinants that we",
+            "column_min": 539,
+            "row_min": 2264,
+            "column_max": 668,
+            "row_max": 2280,
+            "width": 129,
+            "height": 16
+        },
+        {
+            "id": 65,
+            "content": "I through a questionnaire before the meeting",
+            "column_min": 727,
+            "row_min": 2264,
+            "column_max": 1020,
+            "row_max": 2284,
+            "width": 293,
+            "height": 20
+        },
+        {
+            "id": 66,
+            "content": "November 2O2O, Speeddating",
+            "column_min": 458,
+            "row_min": 2324,
+            "column_max": 857,
+            "row_max": 2356,
+            "width": 399,
+            "height": 32
+        },
+        {
+            "id": 67,
+            "content": "٤ ٢٦٢٥ ",
+            "column_min": 798,
+            "row_min": 2387,
+            "column_max": 859,
+            "row_max": 2396,
+            "width": 61,
+            "height": 9
+        },
+        {
+            "id": 68,
+            "content": "al huhhles +hat w»٧ج ٥٣٥",
+            "column_min": 957,
+            "row_min": 2381,
+            "column_max": 1110,
+            "row_max": 2397,
+            "width": 153,
+            "height": 16
+        },
+        {
+            "id": 69,
+            "content": "locked into, we organised speeddating session",
+            "column_min": 797,
+            "row_min": 2405,
+            "column_max": 1114,
+            "row_max": 2425,
+            "width": 317,
+            "height": 20
+        },
+        {
+            "id": 70,
+            "content": "researche",
+            "column_min": 840,
+            "row_min": 2428,
+            "column_max": 907,
+            "row_max": 2444,
+            "width": 67,
+            "height": 16
+        },
+        {
+            "id": 71,
+            "content": "23rds of them",
+            "column_min": 1037,
+            "row_min": 2428,
+            "column_max": 1142,
+            "row_max": 2444,
+            "width": 105,
+            "height": 16
+        },
+        {
+            "id": 72,
+            "content": "new arrival5",
+            "column_min": 797,
+            "row_min": 2451,
+            "column_max": 879,
+            "row_max": 2468,
+            "width": 82,
+            "height": 17
+        },
+        {
+            "id": 73,
+            "content": "unds of sueeddating sessions nsortium member they didnt know",
+            "column_min": 914,
+            "row_min": 2451,
+            "column_max": 1143,
+            "row_max": 2492,
+            "width": 229,
+            "height": 41
+        },
+        {
+            "id": 74,
+            "content": "wi+h a ran٥٥",
+            "column_min": 797,
+            "row_min": 2470,
+            "column_max": 884,
+            "row_max": 2486,
+            "width": 87,
+            "height": 16
+        },
+        {
+            "id": 75,
+            "content": "That adds un to 50 conversations Good fun",
+            "column_min": 826,
+            "row_min": 2494,
+            "column_max": 1119,
+            "row_max": 2510,
+            "width": 293,
+            "height": 16
+        },
+        {
+            "id": 76,
+            "content": "December 2O2O Hybrid Intelligence: the good, the Dad ano the ug y",
+            "column_min": 430,
+            "row_min": 2591,
+            "column_max": 1115,
+            "row_max": 2647,
+            "width": 685,
+            "height": 56
+        },
+        {
+            "id": 77,
+            "content": "Togethe",
+            "column_min": 797,
+            "row_min": 2677,
+            "column_max": 856,
+            "row_max": 2693,
+            "width": 59,
+            "height": 16
+        },
+        {
+            "id": 78,
+            "content": "-٦٢ ٢٤٢، ٥",
+            "column_min": 963,
+            "row_min": 2678,
+            "column_max": 1015,
+            "row_max": 2687,
+            "width": 52,
+            "height": 9
+        },
+        {
+            "id": 79,
+            "content": "consortiuIn on",
+            "column_min": 1018,
+            "row_min": 2677,
+            "column_max": 1114,
+            "row_max": 2693,
+            "width": 96,
+            "height": 16
+        },
+        {
+            "id": 80,
+            "content": "hics ٥f 5ocia  ٦٨0lo gi٤5\" organised an online workshop discussing 'the good Disruotiv٤",
+            "column_min": 795,
+            "row_min": 2696,
+            "column_max": 1134,
+            "row_max": 2743,
+            "width": 339,
+            "height": 47
+        },
+        {
+            "id": 81,
+            "content": "1٥ the |10t-50-2000'",
+            "column_min": 811,
+            "row_min": 2743,
+            "column_max": 945,
+            "row_max": 2759,
+            "width": 134,
+            "height": 16
+        },
+        {
+            "id": 82,
+            "content": "1tial 0f",
+            "column_min": 1056,
+            "row_min": 2743,
+            "column_max": 1100,
+            "row_max": 2759,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 83,
+            "content": "Hybrid Intelligence technicues triggered bi a livel",
+            "column_min": 797,
+            "row_min": 2762,
+            "column_max": 1128,
+            "row_max": 2782,
+            "width": 331,
+            "height": 20
+        },
+        {
+            "id": 84,
+            "content": "HI: the goprpieet badrkasno the ",
+            "column_min": 454,
+            "row_min": 2764,
+            "column_max": 651,
+            "row_max": 2803,
+            "width": 197,
+            "height": 39
+        },
+        {
+            "id": 85,
+            "content": "، ١٦ ١٢ ٢١ ٨  ٨ ١٤٤١٢ ٢١ ٨٤",
+            "column_min": 836,
+            "row_min": 2791,
+            "column_max": 977,
+            "row_max": 2800,
+            "width": 141,
+            "height": 9
+        },
+        {
+            "id": 86,
+            "content": "Organisers O",
+            "column_min": 1028,
+            "row_min": 2785,
+            "column_max": 1119,
+            "row_max": 2806,
+            "width": 91,
+            "height": 21
+        },
+        {
+            "id": 87,
+            "content": "workshon we",
+            "column_min": 821,
+            "row_min": 2809,
+            "column_max": 912,
+            "row_max": 2825,
+            "width": 91,
+            "height": 16
+        },
+        {
+            "id": 88,
+            "content": "with 34 of us activelv Darticinating",
+            "column_min": 868,
+            "row_min": 2832,
+            "column_max": 1095,
+            "row_max": 2848,
+            "width": 227,
+            "height": 16
+        },
+        {
+            "id": 89,
+            "content": "December 2O2O, Ask me Anything with Maarten de Rijke",
+            "column_min": 430,
+            "row_min": 2949,
+            "column_max": 1143,
+            "row_max": 3004,
+            "width": 713,
+            "height": 55
+        },
+        {
+            "id": 90,
+            "content": "Investigators,",
+            "column_min": 797,
+            "row_min": 3053,
+            "column_max": 889,
+            "row_max": 3074,
+            "width": 92,
+            "height": 21
+        },
+        {
+            "id": 91,
+            "content": "Id on 15 December",
+            "column_min": 905,
+            "row_min": 3053,
+            "column_max": 1030,
+            "row_max": 3069,
+            "width": 125,
+            "height": 16
+        },
+        {
+            "id": 92,
+            "content": "consorti",
+            "column_min": 797,
+            "row_min": 3076,
+            "column_max": 856,
+            "row_max": 3093,
+            "width": 59,
+            "height": 17
+        },
+        {
+            "id": 93,
+            "content": "ld ask him anjthing",
+            "column_min": 967,
+            "row_min": 3076,
+            "column_max": 1095,
+            "row_max": 3097,
+            "width": 128,
+            "height": 21
+        },
+        {
+            "id": 94,
+            "content": "Lthing",
+            "column_min": 929,
+            "row_min": 3100,
+            "column_max": 969,
+            "row_max": 3116,
+            "width": 40,
+            "height": 16
+        },
+        {
+            "id": 95,
+            "content": "from the scientific fsumbolic v5 statistical methods ",
+            "column_min": 797,
+            "row_min": 3119,
+            "column_max": 1133,
+            "row_max": 3140,
+            "width": 336,
+            "height": 21
+        },
+        {
+            "id": 96,
+            "content": "ne personal fhow to prioritize your time) to the",
+            "column_min": 830,
+            "row_min": 3142,
+            "column_max": 1133,
+            "row_max": 3163,
+            "width": 303,
+            "height": 21
+        },
+        {
+            "id": 97,
+            "content": "imorove",
+            "column_min": 905,
+            "row_min": 3166,
+            "column_max": 964,
+            "row_max": 3182,
+            "width": 59,
+            "height": 16
+        },
+        {
+            "id": 98,
+            "content": "Enioved bv",
+            "column_min": 797,
+            "row_min": 3189,
+            "column_max": 875,
+            "row_max": 3205,
+            "width": 78,
+            "height": 16
+        },
+        {
+            "id": 99,
+            "content": "١g ١a",
+            "column_min": 943,
+            "row_min": 3189,
+            "column_max": 978,
+            "row_max": 3205,
+            "width": 35,
+            "height": 16
+        },
+        {
+            "id": 100,
+            "content": "10 March 2O2٦ storyboarding scenarios",
+            "column_min": 425,
+            "row_min": 3442,
+            "column_max": 951,
+            "row_max": 3474,
+            "width": 526,
+            "height": 32
+        },
+        {
+            "id": 101,
+            "content": "Scenario demorstraio Depat l",
+            "column_min": 464,
+            "row_min": 3631,
+            "column_max": 635,
+            "row_max": 3647,
+            "width": 171,
+            "height": 16
+        },
+        {
+            "id": 102,
+            "content": "Scenario damiقnsfrator Banav 5)",
+            "column_min": 708,
+            "row_min": 3631,
+            "column_max": 875,
+            "row_max": 3652,
+            "width": 167,
+            "height": 21
+        },
+        {
+            "id": 103,
+            "content": "Scenario uemonstrator Dabat ISI",
+            "column_min": 943,
+            "row_min": 3631,
+            "column_max": 1114,
+            "row_max": 3647,
+            "width": 171,
+            "height": 16
+        },
+        {
+            "id": 104,
+            "content": "ust under 40 I",
+            "column_min": 431,
+            "row_min": 3716,
+            "column_max": 532,
+            "row_max": 3732,
+            "width": 101,
+            "height": 16
+        },
+        {
+            "id": 105,
+            "content": "lbers of the consortiumn develoued story boards for",
+            "column_min": 548,
+            "row_min": 3716,
+            "column_max": 884,
+            "row_max": 3732,
+            "width": 336,
+            "height": 16
+        },
+        {
+            "id": 106,
+            "content": "scenario 5,",
+            "column_min": 910,
+            "row_min": 3716,
+            "column_max": 983,
+            "row_max": 3732,
+            "width": 73,
+            "height": 16
+        },
+        {
+            "id": 107,
+            "content": "behavioral health",
+            "column_min": 999,
+            "row_min": 3711,
+            "column_max": 1114,
+            "row_max": 3732,
+            "width": 115,
+            "height": 21
+        },
+        {
+            "id": 108,
+            "content": "management and a debating ecucator",
+            "column_min": 426,
+            "row_min": 3734,
+            "column_max": 682,
+            "row_max": 3755,
+            "width": 256,
+            "height": 21
+        },
+        {
+            "id": 109,
+            "content": "، ٢١٢ ٤ ٨ ٢٥ ٤ ٦٨ ١٤ ١ ١٢٥٦ ٢١٦٢٢٥٢١",
+            "column_min": 780,
+            "row_min": 3740,
+            "column_max": 949,
+            "row_max": 3749,
+            "width": 169,
+            "height": 9
+        },
+        {
+            "id": 110,
+            "content": "develoument and",
+            "column_min": 948,
+            "row_min": 3734,
+            "column_max": 1067,
+            "row_max": 3755,
+            "width": 119,
+            "height": 21
+        },
+        {
+            "id": 111,
+            "content": "storvboard",
+            "column_min": 426,
+            "row_min": 3758,
+            "column_max": 503,
+            "row_max": 3774,
+            "width": 77,
+            "height": 16
+        },
+        {
+            "id": 112,
+            "content": "after which we split into break out groups and developed storyboards using online tooling",
+            "column_min": 525,
+            "row_min": 3758,
+            "column_max": 1114,
+            "row_max": 3779,
+            "width": 589,
+            "height": 21
+        },
+        {
+            "id": 113,
+            "content": "ivitv gOt",
+            "column_min": 595,
+            "row_min": 3781,
+            "column_max": 644,
+            "row_max": 3797,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 114,
+            "content": "25-26 May 2O2٦, Course on",
+            "column_min": 425,
+            "row_min": 3841,
+            "column_max": 767,
+            "row_max": 3874,
+            "width": 342,
+            "height": 33
+        },
+        {
+            "id": 115,
+            "content": "٨٥٧٣٥",
+            "column_min": 774,
+            "row_min": 3842,
+            "column_max": 851,
+            "row_max": 3863,
+            "width": 77,
+            "height": 21
+        },
+        {
+            "id": 116,
+            "content": "-symbolic systems",
+            "column_min": 855,
+            "row_min": 3836,
+            "column_max": 1102,
+            "row_max": 3876,
+            "width": 247,
+            "height": 40
+        },
+        {
+            "id": 117,
+            "content": "generate trair",
+            "column_min": 577,
+            "row_min": 3951,
+            "column_max": 658,
+            "row_max": 3967,
+            "width": 81,
+            "height": 16
+        },
+        {
+            "id": 118,
+            "content": "infer ueuuc=",
+            "column_min": 1014,
+            "row_min": 3988,
+            "column_max": 1086,
+            "row_max": 4004,
+            "width": 72,
+            "height": 16
+        },
+        {
+            "id": 119,
+            "content": ". infer decuca",
+            "column_min": 722,
+            "row_min": 4035,
+            "column_max": 799,
+            "row_max": 4051,
+            "width": 77,
+            "height": 16
+        },
+        {
+            "id": 120,
+            "content": "symbol",
+            "column_min": 896,
+            "row_min": 4035,
+            "column_max": 945,
+            "row_max": 4051,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 121,
+            "content": "symbolic systems that",
+            "column_min": 473,
+            "row_min": 4134,
+            "column_max": 621,
+            "row_max": 4155,
+            "width": 148,
+            "height": 21
+        },
+        {
+            "id": 122,
+            "content": "ine learning and reasoning are sometimes cal",
+            "column_min": 661,
+            "row_min": 4134,
+            "column_max": 954,
+            "row_max": 4155,
+            "width": 293,
+            "height": 21
+        },
+        {
+            "id": 123,
+            "content": "٠he 3 wave ٥f 4٣ after",
+            "column_min": 976,
+            "row_min": 4134,
+            "column_max": 1147,
+            "row_max": 4150,
+            "width": 171,
+            "height": 16
+        },
+        {
+            "id": 124,
+            "content": ": wav٤ : sumbolic and the second wave of machine learning methods This course",
+            "column_min": 478,
+            "row_min": 4157,
+            "column_max": 1016,
+            "row_max": 4173,
+            "width": 538,
+            "height": 16
+        },
+        {
+            "id": 125,
+            "content": "using a survey",
+            "column_min": 1028,
+            "row_min": 4157,
+            "column_max": 1128,
+            "row_max": 4178,
+            "width": 100,
+            "height": 21
+        },
+        {
+            "id": 126,
+            "content": "O-suibolic svstems  including three",
+            "column_min": 840,
+            "row_min": 4181,
+            "column_max": 1072,
+            "row_max": 4197,
+            "width": 232,
+            "height": 16
+        },
+        {
+            "id": 127,
+            "content": "lational keynote",
+            "column_min": 464,
+            "row_min": 4204,
+            "column_max": 569,
+            "row_max": 4220,
+            "width": 105,
+            "height": 16
+        },
+        {
+            "id": 128,
+            "content": "Serafini from Trento, چ3٢؟ ٨٥چ Magliacane",
+            "column_min": 871,
+            "row_min": 4198,
+            "column_max": 1149,
+            "row_max": 4226,
+            "width": 278,
+            "height": 28
+        },
+        {
+            "id": 129,
+            "content": "،١ ٤ ٢٨ ٥ ١٦٦٤٦ ٧",
+            "column_min": 465,
+            "row_min": 4229,
+            "column_max": 535,
+            "row_max": 4238,
+            "width": 70,
+            "height": 9
+        },
+        {
+            "id": 130,
+            "content": "July 2021: How",
+            "column_min": 449,
+            "row_min": 4283,
+            "column_max": 645,
+            "row_max": 4315,
+            "width": 196,
+            "height": 32
+        },
+        {
+            "id": 131,
+            "content": "are we?",
+            "column_min": 679,
+            "row_min": 4283,
+            "column_max": 786,
+            "row_max": 4315,
+            "width": 107,
+            "height": 32
+        },
+        {
+            "id": 132,
+            "content": "٥٢٧ ٥ ١٦٦٦ ١٦",
+            "column_min": 568,
+            "row_min": 4337,
+            "column_max": 629,
+            "row_max": 4346,
+            "width": 61,
+            "height": 9
+        },
+        {
+            "id": 133,
+            "content": "of 2020 fand hopefully",
+            "column_min": 642,
+            "row_min": 4331,
+            "column_max": 790,
+            "row_max": 4352,
+            "width": 148,
+            "height": 21
+        },
+        {
+            "id": 134,
+            "content": "،١+ ٥٨٥ t؟ج١ ٠ at needs to be online ) is devoted to",
+            "column_min": 811,
+            "row_min": 4326,
+            "column_max": 1120,
+            "row_max": 4355,
+            "width": 309,
+            "height": 29
+        },
+        {
+            "id": 135,
+            "content": "\"how to",
+            "column_min": 426,
+            "row_min": 4355,
+            "column_max": 480,
+            "row_max": 4371,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 136,
+            "content": ": Hvbrid",
+            "column_min": 539,
+            "row_min": 4355,
+            "column_max": 588,
+            "row_max": 4371,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 137,
+            "content": "ligence metrics  benchmarks  test environments",
+            "column_min": 619,
+            "row_min": 4355,
+            "column_max": 940,
+            "row_max": 4371,
+            "width": 321,
+            "height": 16
+        },
+        {
+            "id": 138,
+            "content": ", Answering this question",
+            "column_min": 967,
+            "row_min": 4355,
+            "column_max": 1128,
+            "row_max": 4375,
+            "width": 161,
+            "height": 20
+        },
+        {
+            "id": 139,
+            "content": "17 September 2OZ٦: First FZF consortium meeting PhDs the spotlight",
+            "column_min": 425,
+            "row_min": 4438,
+            "column_max": 1092,
+            "row_max": 4494,
+            "width": 667,
+            "height": 56
+        },
+        {
+            "id": 140,
+            "content": "The programme",
+            "column_min": 431,
+            "row_min": 4514,
+            "column_max": 536,
+            "row_max": 4531,
+            "width": 105,
+            "height": 17
+        },
+        {
+            "id": 141,
+            "content": "،٢٦١ ٥ ٨٤ ٢٨",
+            "column_min": 427,
+            "row_min": 4539,
+            "column_max": 484,
+            "row_max": 4548,
+            "width": 57,
+            "height": 9
+        },
+        {
+            "id": 142,
+            "content": "٧٢٠١»i٥٥ ٨١٥",
+            "column_min": 483,
+            "row_min": 4533,
+            "column_max": 574,
+            "row_max": 4549,
+            "width": 91,
+            "height": 16
+        },
+        {
+            "id": 143,
+            "content": "' nuts the Dh٥ stunents زn",
+            "column_min": 595,
+            "row_min": 4533,
+            "column_max": 762,
+            "row_max": 4549,
+            "width": 167,
+            "height": 16
+        },
+        {
+            "id": 144,
+            "content": "suotlight",
+            "column_min": 450,
+            "row_min": 4557,
+            "column_max": 513,
+            "row_max": 4573,
+            "width": 63,
+            "height": 16
+        },
+        {
+            "id": 145,
+            "content": "1١٥٣١ ٤",
+            "column_min": 530,
+            "row_min": 4557,
+            "column_max": 579,
+            "row_max": 4573,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 146,
+            "content": "devoted to",
+            "column_min": 614,
+            "row_min": 4557,
+            "column_max": 691,
+            "row_max": 4573,
+            "width": 77,
+            "height": 16
+        },
+        {
+            "id": 147,
+            "content": "brainstorming and exchange session between th",
+            "column_min": 426,
+            "row_min": 4580,
+            "column_max": 743,
+            "row_max": 4596,
+            "width": 317,
+            "height": 16
+        },
+        {
+            "id": 148,
+            "content": "students",
+            "column_min": 459,
+            "row_min": 4604,
+            "column_max": 517,
+            "row_max": 4620,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 149,
+            "content": "1e afternoon",
+            "column_min": 548,
+            "row_min": 4604,
+            "column_max": 630,
+            "row_max": 4620,
+            "width": 82,
+            "height": 16
+        },
+        {
+            "id": 150,
+            "content": "of the PhD students",
+            "column_min": 642,
+            "row_min": 4599,
+            "column_max": 781,
+            "row_max": 4620,
+            "width": 139,
+            "height": 21
+        },
+        {
+            "id": 151,
+            "content": "present their work, followed by a poster market with",
+            "column_min": 426,
+            "row_min": 4623,
+            "column_max": 776,
+            "row_max": 4643,
+            "width": 350,
+            "height": 20
+        },
+        {
+            "id": 152,
+            "content": "work of all PhD students",
+            "column_min": 454,
+            "row_min": 4646,
+            "column_max": 616,
+            "row_max": 4662,
+            "width": 162,
+            "height": 16
+        },
+        {
+            "id": 153,
+            "content": "22,27,28 September 2OZI: Course on Explainable Al",
+            "column_min": 424,
+            "row_min": 4752,
+            "column_max": 1093,
+            "row_max": 4791,
+            "width": 669,
+            "height": 39
+        },
+        {
+            "id": 154,
+            "content": "In Dolitics",
+            "column_min": 431,
+            "row_min": 4806,
+            "column_max": 494,
+            "row_max": 4822,
+            "width": 63,
+            "height": 16
+        },
+        {
+            "id": 155,
+            "content": "id scier",
+            "column_min": 567,
+            "row_min": 4806,
+            "column_max": 611,
+            "row_max": 4822,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 156,
+            "content": "Daid todav to the ethical and social asuects of Al the",
+            "column_min": 426,
+            "row_min": 4829,
+            "column_max": 776,
+            "row_max": 4845,
+            "width": 350,
+            "height": 16
+        },
+        {
+            "id": 157,
+            "content": "risks of big dan",
+            "column_min": 426,
+            "row_min": 4848,
+            "column_max": 522,
+            "row_max": 4869,
+            "width": 96,
+            "height": 21
+        },
+        {
+            "id": 158,
+            "content": "increasing power of",
+            "column_min": 586,
+            "row_min": 4853,
+            "column_max": 719,
+            "row_max": 4869,
+            "width": 133,
+            "height": 16
+        },
+        {
+            "id": 159,
+            "content": "incomprehensible and opaqu",
+            "column_min": 426,
+            "row_min": 4872,
+            "column_max": 616,
+            "row_max": 4892,
+            "width": 190,
+            "height": 20
+        },
+        {
+            "id": 160,
+            "content": "algorithmns which ar",
+            "column_min": 628,
+            "row_min": 4872,
+            "column_max": 757,
+            "row_max": 4888,
+            "width": 129,
+            "height": 16
+        },
+        {
+            "id": 161,
+            "content": "which make radical decisions without human",
+            "column_min": 426,
+            "row_min": 4919,
+            "column_max": 719,
+            "row_max": 4935,
+            "width": 293,
+            "height": 16
+        },
+        {
+            "id": 162,
+            "content": "vention, that may deeply influence people and",
+            "column_min": 459,
+            "row_min": 4934,
+            "column_max": 764,
+            "row_max": 4962,
+            "width": 305,
+            "height": 28
+        },
+        {
+            "id": 163,
+            "content": "future  The ca",
+            "column_min": 459,
+            "row_min": 4961,
+            "column_max": 555,
+            "row_max": 4977,
+            "width": 96,
+            "height": 16
+        },
+        {
+            "id": 164,
+            "content": ". Exulainable 4ا therefore",
+            "column_min": 581,
+            "row_min": 4961,
+            "column_max": 743,
+            "row_max": 4977,
+            "width": 162,
+            "height": 16
+        },
+        {
+            "id": 165,
+            "content": "١d5 louc",
+            "column_min": 459,
+            "row_min": 4984,
+            "column_max": 508,
+            "row_max": 5000,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 166,
+            "content": ":d over",
+            "column_min": 464,
+            "row_min": 5008,
+            "column_max": 508,
+            "row_max": 5024,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 167,
+            "content": "Oct 2OZI, joint workshop with ESDIT on Agency",
+            "column_min": 452,
+            "row_min": 5062,
+            "column_max": 1083,
+            "row_max": 5101,
+            "width": 631,
+            "height": 39
+        },
+        {
+            "id": 168,
+            "content": "worksh",
+            "column_min": 520,
+            "row_min": 5116,
+            "column_max": 569,
+            "row_max": 5132,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 169,
+            "content": "with ESD",
+            "column_min": 586,
+            "row_min": 5116,
+            "column_max": 649,
+            "row_max": 5132,
+            "width": 63,
+            "height": 16
+        },
+        {
+            "id": 170,
+            "content": "tekracht project on Technologies, tne topic of fmorall agency thics of Distruptive",
+            "column_min": 424,
+            "row_min": 5130,
+            "column_max": 730,
+            "row_max": 5183,
+            "width": 306,
+            "height": 53
+        },
+        {
+            "id": 171,
+            "content": "Deoule",
+            "column_min": 454,
+            "row_min": 5182,
+            "column_max": 503,
+            "row_max": 5198,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 172,
+            "content": "tended",
+            "column_min": 520,
+            "row_min": 5182,
+            "column_max": 564,
+            "row_max": 5198,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 173,
+            "content": "bv Vincent Mulle Pinar",
+            "column_min": 600,
+            "row_min": 5182,
+            "column_max": 757,
+            "row_max": 5198,
+            "width": 157,
+            "height": 16
+        },
+        {
+            "id": 174,
+            "content": "٥wi٨ g ٥i",
+            "column_min": 661,
+            "row_min": 5205,
+            "column_max": 715,
+            "row_max": 5221,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 175,
+            "content": "in breakout roomns",
+            "column_min": 426,
+            "row_min": 5229,
+            "column_max": 550,
+            "row_max": 5245,
+            "width": 124,
+            "height": 16
+        },
+        {
+            "id": 176,
+            "content": "Feb 2O22, vocabulary engineering",
+            "column_min": 449,
+            "row_min": 5312,
+            "column_max": 894,
+            "row_max": 5345,
+            "width": 445,
+            "height": 33
+        },
+        {
+            "id": 177,
+            "content": "44[|) ٥e",
+            "column_min": 459,
+            "row_min": 5614,
+            "column_max": 513,
+            "row_max": 5630,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 178,
+            "content": "we did a set",
+            "column_min": 586,
+            "row_min": 5614,
+            "column_max": 668,
+            "row_max": 5630,
+            "width": 82,
+            "height": 16
+        },
+        {
+            "id": 179,
+            "content": "U5 onlin . games",
+            "column_min": 727,
+            "row_min": 5614,
+            "column_max": 832,
+            "row_max": 5630,
+            "width": 105,
+            "height": 16
+        },
+        {
+            "id": 180,
+            "content": "more coherent",
+            "column_min": 920,
+            "row_min": 5614,
+            "column_max": 1020,
+            "row_max": 5630,
+            "width": 100,
+            "height": 16
+        },
+        {
+            "id": 181,
+            "content": "-eutual",
+            "column_min": 1051,
+            "row_min": 5614,
+            "column_max": 1095,
+            "row_max": 5630,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 182,
+            "content": "vocabulary to speak about Hybrid Intelligence A round of 13 parallel \"20 questions\" yielded some 150 different",
+            "column_min": 426,
+            "row_min": 5633,
+            "column_max": 1147,
+            "row_max": 5654,
+            "width": 721,
+            "height": 21
+        },
+        {
+            "id": 183,
+            "content": "terms fincluding quite a few",
+            "column_min": 426,
+            "row_min": 5656,
+            "column_max": 611,
+            "row_max": 5677,
+            "width": 185,
+            "height": 21
+        },
+        {
+            "id": 184,
+            "content": "ididates  which",
+            "column_min": 680,
+            "row_min": 5656,
+            "column_max": 776,
+            "row_max": 5672,
+            "width": 96,
+            "height": 16
+        },
+        {
+            "id": 185,
+            "content": "useful signali",
+            "column_min": 821,
+            "row_min": 5656,
+            "column_max": 907,
+            "row_max": 5672,
+            "width": 86,
+            "height": 16
+        },
+        {
+            "id": 186,
+            "content": "subsecuer round",
+            "column_min": 924,
+            "row_min": 5656,
+            "column_max": 1044,
+            "row_max": 5672,
+            "width": 120,
+            "height": 16
+        },
+        {
+            "id": 187,
+            "content": "13 parallel",
+            "column_min": 1065,
+            "row_min": 5656,
+            "column_max": 1133,
+            "row_max": 5677,
+            "width": 68,
+            "height": 21
+        },
+        {
+            "id": 188,
+            "content": "differer",
+            "column_min": 689,
+            "row_min": 5680,
+            "column_max": 734,
+            "row_max": 5696,
+            "width": 45,
+            "height": 16
+        },
+        {
+            "id": 189,
+            "content": "1er level conceuts",
+            "column_min": 769,
+            "row_min": 5680,
+            "column_max": 884,
+            "row_max": 5696,
+            "width": 115,
+            "height": 16
+        },
+        {
+            "id": 190,
+            "content": "final round of uler",
+            "column_min": 901,
+            "row_min": 5680,
+            "column_max": 1016,
+            "row_max": 5696,
+            "width": 115,
+            "height": 16
+        },
+        {
+            "id": 191,
+            "content": "Ig applied",
+            "column_min": 1075,
+            "row_min": 5680,
+            "column_max": 1138,
+            "row_max": 5696,
+            "width": 63,
+            "height": 16
+        },
+        {
+            "id": 192,
+            "content": "١٤ ٢٥ ٢٥ ؛٢",
+            "column_min": 544,
+            "row_min": 5703,
+            "column_max": 616,
+            "row_max": 5715,
+            "width": 72,
+            "height": 12
+        },
+        {
+            "id": 193,
+            "content": "٤٢٥٢٢ ٠٥٥",
+            "column_min": 755,
+            "row_min": 5703,
+            "column_max": 809,
+            "row_max": 5715,
+            "width": 54,
+            "height": 12
+        },
+        {
+            "id": 194,
+            "content": "Miro-board circle diagrams",
+            "column_min": 835,
+            "row_min": 5699,
+            "column_max": 1016,
+            "row_max": 5719,
+            "width": 181,
+            "height": 20
+        },
+        {
+            "id": 195,
+            "content": "proje",
+            "column_min": 426,
+            "row_min": 5727,
+            "column_max": 470,
+            "row_max": 5743,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 196,
+            "content": "١٨١٤٣ ٤٢ ٦ ٢",
+            "column_min": 484,
+            "row_min": 5728,
+            "column_max": 549,
+            "row_max": 5737,
+            "width": 65,
+            "height": 9
+        },
+        {
+            "id": 197,
+            "content": "Some of the clusterings of our conceptual",
+            "column_min": 805,
+            "row_min": 5719,
+            "column_max": 1087,
+            "row_max": 5748,
+            "width": 282,
+            "height": 29
+        },
+        {
+            "id": 198,
+            "content": "shown above",
+            "column_min": 426,
+            "row_min": 5746,
+            "column_max": 517,
+            "row_max": 5762,
+            "width": 91,
+            "height": 16
+        },
+        {
+            "id": 199,
+            "content": "Jly powered by WordPress | Theme Foced by aThemes ",
+            "column_min": 421,
+            "row_min": 5985,
+            "column_max": 771,
+            "row_max": 6001,
+            "width": 350,
+            "height": 16
+        },
+        {
+            "id": 200,
+            "content": "Principal",
+            "column_min": 997,
+            "row_min": 3028,
+            "column_max": 1059,
+            "row_max": 3053,
+            "width": 62,
+            "height": 25
+        }
+    ]
+}

@@ -1,0 +1,1509 @@
+{
+    "img_shape": [
+        5812,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "YBiPi",
+            "column_min": 505,
+            "row_min": 10,
+            "column_max": 679,
+            "row_max": 48,
+            "width": 174,
+            "height": 38
+        },
+        {
+            "id": 1,
+            "content": "digأkحlو",
+            "column_min": 823,
+            "row_min": 15,
+            "column_max": 942,
+            "row_max": 52,
+            "width": 119,
+            "height": 37
+        },
+        {
+            "id": 2,
+            "content": "تبت نام ,",
+            "column_min": 94,
+            "row_min": 85,
+            "column_max": 137,
+            "row_max": 100,
+            "width": 43,
+            "height": 15
+        },
+        {
+            "id": 3,
+            "content": "دیجیکالا",
+            "column_min": 1219,
+            "row_min": 69,
+            "column_max": 1349,
+            "row_max": 121,
+            "width": 130,
+            "height": 52
+        },
+        {
+            "id": 4,
+            "content": "شهر خود را انتخاب كنيد",
+            "column_min": 29,
+            "row_min": 131,
+            "column_max": 152,
+            "row_max": 158,
+            "width": 123,
+            "height": 27
+        },
+        {
+            "id": 5,
+            "content": "سوالى داريد؟",
+            "column_min": 611,
+            "row_min": 139,
+            "column_max": 677,
+            "row_max": 155,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 6,
+            "content": "إم   يرفروش ترینها",
+            "column_min": 839,
+            "row_min": 139,
+            "column_max": 936,
+            "row_max": 155,
+            "width": 97,
+            "height": 16
+        },
+        {
+            "id": 7,
+            "content": "طلاى ديجيتال",
+            "column_min": 957,
+            "row_min": 139,
+            "column_max": 1031,
+            "row_max": 155,
+            "width": 74,
+            "height": 16
+        },
+        {
+            "id": 8,
+            "content": "سویرمارکت",
+            "column_min": 1075,
+            "row_min": 139,
+            "column_max": 1131,
+            "row_max": 155,
+            "width": 56,
+            "height": 16
+        },
+        {
+            "id": 9,
+            "content": "شکفت انکیزها",
+            "column_min": 1175,
+            "row_min": 139,
+            "column_max": 1249,
+            "row_max": 155,
+            "width": 74,
+            "height": 16
+        },
+        {
+            "id": 10,
+            "content": "تیه ندید  !!",
+            "column_min": 230,
+            "row_min": 280,
+            "column_max": 287,
+            "row_max": 296,
+            "width": 57,
+            "height": 16
+        },
+        {
+            "id": 11,
+            "content": "ىت براش",
+            "column_min": 339,
+            "row_min": 280,
+            "column_max": 386,
+            "row_max": 296,
+            "width": 47,
+            "height": 16
+        },
+        {
+            "id": 12,
+            "content": "بلکینء شریک اپل!",
+            "column_min": 428,
+            "row_min": 272,
+            "column_max": 515,
+            "row_max": 300,
+            "width": 87,
+            "height": 28
+        },
+        {
+            "id": 13,
+            "content": "کیسه جمع آوری",
+            "column_min": 864,
+            "row_min": 274,
+            "column_max": 947,
+            "row_max": 300,
+            "width": 83,
+            "height": 26
+        },
+        {
+            "id": 14,
+            "content": "گردونه میلیاردی ,",
+            "column_min": 1295,
+            "row_min": 274,
+            "column_max": 1378,
+            "row_max": 299,
+            "width": 83,
+            "height": 25
+        },
+        {
+            "id": 15,
+            "content": "مسافرتی",
+            "column_min": 344,
+            "row_min": 303,
+            "column_max": 386,
+            "row_max": 318,
+            "width": 42,
+            "height": 15
+        },
+        {
+            "id": 16,
+            "content": "شارتی ٢!! -",
+            "column_min": 652,
+            "row_min": 303,
+            "column_max": 700,
+            "row_max": 318,
+            "width": 48,
+            "height": 15
+        },
+        {
+            "id": 17,
+            "content": "هرچی بخری ارسالش رایگانه",
+            "column_min": 1109,
+            "row_min": 478,
+            "column_max": 1287,
+            "row_max": 547,
+            "width": 178,
+            "height": 69
+        },
+        {
+            "id": 18,
+            "content": "FREE Dalivenli",
+            "column_min": 270,
+            "row_min": 513,
+            "column_max": 595,
+            "row_max": 688,
+            "width": 325,
+            "height": 175
+        },
+        {
+            "id": 19,
+            "content": "ازساعت ١٥ تا ١٢",
+            "column_min": 1155,
+            "row_min": 550,
+            "column_max": 1283,
+            "row_max": 579,
+            "width": 128,
+            "height": 29
+        },
+        {
+            "id": 20,
+            "content": "رايگان",
+            "column_min": 650,
+            "row_min": 637,
+            "column_max": 715,
+            "row_max": 675,
+            "width": 65,
+            "height": 38
+        },
+        {
+            "id": 21,
+            "content": "خفیف .",
+            "column_min": 230,
+            "row_min": 820,
+            "column_max": 268,
+            "row_max": 836,
+            "width": 38,
+            "height": 16
+        },
+        {
+            "id": 22,
+            "content": "للاىفيزيكى",
+            "column_min": 489,
+            "row_min": 848,
+            "column_max": 545,
+            "row_max": 863,
+            "width": 56,
+            "height": 15
+        },
+        {
+            "id": 23,
+            "content": "عیلپاردی",
+            "column_min": 1034,
+            "row_min": 848,
+            "column_max": 1072,
+            "row_max": 863,
+            "width": 38,
+            "height": 15
+        },
+        {
+            "id": 24,
+            "content": "بيشنهاد",
+            "column_min": 1259,
+            "row_min": 933,
+            "column_max": 1347,
+            "row_max": 965,
+            "width": 88,
+            "height": 32
+        },
+        {
+            "id": 25,
+            "content": "٦دگنت",
+            "column_min": 1265,
+            "row_min": 966,
+            "column_max": 1345,
+            "row_max": 986,
+            "width": 80,
+            "height": 20
+        },
+        {
+            "id": 26,
+            "content": "رنک مبورت )",
+            "column_min": 89,
+            "row_min": 1084,
+            "column_max": 155,
+            "row_max": 1099,
+            "width": 66,
+            "height": 15
+        },
+        {
+            "id": 27,
+            "content": "كرن مدد آفتاب رنك آرت ويذا",
+            "column_min": 248,
+            "row_min": 1084,
+            "column_max": 391,
+            "row_max": 1099,
+            "width": 143,
+            "height": 15
+        },
+        {
+            "id": 28,
+            "content": "كرم فدد آفتاب بدون رئك",
+            "column_min": 430,
+            "row_min": 1084,
+            "column_max": 554,
+            "row_max": 1099,
+            "width": 124,
+            "height": 15
+        },
+        {
+            "id": 29,
+            "content": "لب تاب 15،6|",
+            "column_min": 648,
+            "row_min": 1084,
+            "column_max": 722,
+            "row_max": 1099,
+            "width": 74,
+            "height": 15
+        },
+        {
+            "id": 30,
+            "content": "کوشب [ موبایا ",
+            "column_min": 816,
+            "row_min": 1084,
+            "column_max": 886,
+            "row_max": 1099,
+            "width": 70,
+            "height": 15
+        },
+        {
+            "id": 31,
+            "content": "کوشب [ موبایا  سامسونک",
+            "column_min": 925,
+            "row_min": 1084,
+            "column_max": 1049,
+            "row_max": 1099,
+            "width": 124,
+            "height": 15
+        },
+        {
+            "id": 32,
+            "content": "گوشی  موبايل. آ",
+            "column_min": 1138,
+            "row_min": 1084,
+            "column_max": 1213,
+            "row_max": 1099,
+            "width": 75,
+            "height": 15
+        },
+        {
+            "id": 33,
+            "content": "بدن آرت وينا SPFSO مدلءء",
+            "column_min": 89,
+            "row_min": 1102,
+            "column_max": 228,
+            "row_max": 1122,
+            "width": 139,
+            "height": 20
+        },
+        {
+            "id": 34,
+            "content": "SPF 50 مدل 2 محافظ .",
+            "column_min": 269,
+            "row_min": 1098,
+            "column_max": 393,
+            "row_max": 1127,
+            "width": 124,
+            "height": 29
+        },
+        {
+            "id": 35,
+            "content": "آرت وينا SPF 50 مدلء٠٠",
+            "column_min": 437,
+            "row_min": 1097,
+            "column_max": 556,
+            "row_max": 1125,
+            "width": 119,
+            "height": 28
+        },
+        {
+            "id": 36,
+            "content": "مدل Vivobook 15ء٠",
+            "column_min": 615,
+            "row_min": 1097,
+            "column_max": 724,
+            "row_max": 1124,
+            "width": 109,
+            "height": 27
+        },
+        {
+            "id": 37,
+            "content": "مدل Galaxy A26 دو سيم",
+            "column_min": 752,
+            "row_min": 1102,
+            "column_max": 886,
+            "row_max": 1122,
+            "width": 134,
+            "height": 20
+        },
+        {
+            "id": 38,
+            "content": "مدل Galaxy A56 دو سيمءء",
+            "column_min": 911,
+            "row_min": 1102,
+            "column_max": 1049,
+            "row_max": 1122,
+            "width": 138,
+            "height": 20
+        },
+        {
+            "id": 39,
+            "content": " 128 گیگابای .. ؟٨ ٥ ٧ ٤ ١ ١ ٣ ،",
+            "column_min": 1072,
+            "row_min": 1098,
+            "column_max": 1212,
+            "row_max": 1125,
+            "width": 140,
+            "height": 27
+        },
+        {
+            "id": 40,
+            "content": "٤٩٥,٥٥٥ ٠ ٢",
+            "column_min": 80,
+            "row_min": 1134,
+            "column_max": 155,
+            "row_max": 1149,
+            "width": 75,
+            "height": 15
+        },
+        {
+            "id": 41,
+            "content": "٤٤٩,٩٥٥ ٠ ٥",
+            "column_min": 248,
+            "row_min": 1134,
+            "column_max": 318,
+            "row_max": 1149,
+            "width": 70,
+            "height": 15
+        },
+        {
+            "id": 42,
+            "content": "٣٨٧,٣٥٥",
+            "column_min": 430,
+            "row_min": 1134,
+            "column_max": 486,
+            "row_max": 1149,
+            "width": 56,
+            "height": 15
+        },
+        {
+            "id": 43,
+            "content": "٤١,٩٩٩,٥٥٥",
+            "column_min": 593,
+            "row_min": 1134,
+            "column_max": 659,
+            "row_max": 1149,
+            "width": 66,
+            "height": 15
+        },
+        {
+            "id": 44,
+            "content": "٢١,٧٤٩,o٥c",
+            "column_min": 757,
+            "row_min": 1134,
+            "column_max": 822,
+            "row_max": 1149,
+            "width": 65,
+            "height": 15
+        },
+        {
+            "id": 45,
+            "content": "٣١,٩٩٩,٥٥٥",
+            "column_min": 920,
+            "row_min": 1134,
+            "column_max": 986,
+            "row_max": 1149,
+            "width": 66,
+            "height": 15
+        },
+        {
+            "id": 46,
+            "content": "٧,١٢٩,٠٥",
+            "column_min": 1084,
+            "row_min": 1134,
+            "column_max": 1140,
+            "row_max": 1149,
+            "width": 56,
+            "height": 15
+        },
+        {
+            "id": 47,
+            "content": "ممبمع٣",
+            "column_min": 920,
+            "row_min": 1156,
+            "column_max": 981,
+            "row_max": 1172,
+            "width": 61,
+            "height": 16
+        },
+        {
+            "id": 48,
+            "content": "بيش از ١٠٠ کالا ",
+            "column_min": 133,
+            "row_min": 1526,
+            "column_max": 220,
+            "row_max": 1553,
+            "width": 87,
+            "height": 27
+        },
+        {
+            "id": 49,
+            "content": "ت٧ ٦٧٥ تخفىف",
+            "column_min": 893,
+            "row_min": 1529,
+            "column_max": 981,
+            "row_max": 1544,
+            "width": 88,
+            "height": 15
+        },
+        {
+            "id": 50,
+            "content": "سگفت انگیز سوپرمارکتی",
+            "column_min": 1005,
+            "row_min": 1522,
+            "column_max": 1269,
+            "row_max": 1560,
+            "width": 264,
+            "height": 38
+        },
+        {
+            "id": 51,
+            "content": "تدبندی",
+            "column_min": 607,
+            "row_min": 1656,
+            "column_max": 673,
+            "row_max": 1676,
+            "width": 66,
+            "height": 20
+        },
+        {
+            "id": 52,
+            "content": "خرید",
+            "column_min": 784,
+            "row_min": 1656,
+            "column_max": 831,
+            "row_max": 1676,
+            "width": 47,
+            "height": 20
+        },
+        {
+            "id": 53,
+            "content": "اذار آلات 1",
+            "column_min": 48,
+            "row_min": 1833,
+            "column_max": 105,
+            "row_max": 1849,
+            "width": 57,
+            "height": 16
+        },
+        {
+            "id": 54,
+            "content": "خودرو و موتورسيكلت",
+            "column_min": 176,
+            "row_min": 1833,
+            "column_max": 287,
+            "row_max": 1853,
+            "width": 111,
+            "height": 20
+        },
+        {
+            "id": 55,
+            "content": "آرایشی بهداشتی",
+            "column_min": 366,
+            "row_min": 1833,
+            "column_max": 450,
+            "row_max": 1853,
+            "width": 84,
+            "height": 20
+        },
+        {
+            "id": 56,
+            "content": "لوازم خانكى ",
+            "column_min": 566,
+            "row_min": 1833,
+            "column_max": 627,
+            "row_max": 1853,
+            "width": 61,
+            "height": 20
+        },
+        {
+            "id": 57,
+            "content": "خانه و آشپزخانه",
+            "column_min": 720,
+            "row_min": 1833,
+            "column_max": 804,
+            "row_max": 1853,
+            "width": 84,
+            "height": 20
+        },
+        {
+            "id": 58,
+            "content": "كالاى ديجيتال",
+            "column_min": 905,
+            "row_min": 1831,
+            "column_max": 979,
+            "row_max": 1858,
+            "width": 74,
+            "height": 27
+        },
+        {
+            "id": 59,
+            "content": "محصدلات ٧",
+            "column_min": 48,
+            "row_min": 2005,
+            "column_max": 114,
+            "row_max": 2017,
+            "width": 66,
+            "height": 12
+        },
+        {
+            "id": 60,
+            "content": "اسباب بازىء كودك 9",
+            "column_min": 188,
+            "row_min": 1999,
+            "column_max": 297,
+            "row_max": 2026,
+            "width": 109,
+            "height": 27
+        },
+        {
+            "id": 61,
+            "content": "سوپر مارکت آئلاین",
+            "column_min": 356,
+            "row_min": 1996,
+            "column_max": 456,
+            "row_max": 2024,
+            "width": 100,
+            "height": 28
+        },
+        {
+            "id": 62,
+            "content": "كارت هدىه ٩ گىفت كارت",
+            "column_min": 521,
+            "row_min": 2001,
+            "column_max": 650,
+            "row_max": 2017,
+            "width": 129,
+            "height": 16
+        },
+        {
+            "id": 63,
+            "content": "ورزش 9 سفر",
+            "column_min": 730,
+            "row_min": 2005,
+            "column_max": 795,
+            "row_max": 2021,
+            "width": 65,
+            "height": 16
+        },
+        {
+            "id": 64,
+            "content": "كتابء لوازم تحرير 9 هنر",
+            "column_min": 879,
+            "row_min": 2001,
+            "column_max": 1004,
+            "row_max": 2021,
+            "width": 125,
+            "height": 20
+        },
+        {
+            "id": 65,
+            "content": "تجهیزات پزشکی 9 سلامت",
+            "column_min": 1052,
+            "row_min": 2001,
+            "column_max": 1186,
+            "row_max": 2021,
+            "width": 134,
+            "height": 20
+        },
+        {
+            "id": 66,
+            "content": "برندها محبوب تربن",
+            "column_min": 621,
+            "row_min": 2423,
+            "column_max": 786,
+            "row_max": 2443,
+            "width": 165,
+            "height": 20
+        },
+        {
+            "id": 67,
+            "content": "مشامده ",
+            "column_min": 94,
+            "row_min": 3359,
+            "column_max": 146,
+            "row_max": 3374,
+            "width": 52,
+            "height": 15
+        },
+        {
+            "id": 68,
+            "content": "كا٧ ها",
+            "column_min": 616,
+            "row_min": 3363,
+            "column_max": 668,
+            "row_max": 3383,
+            "width": 52,
+            "height": 20
+        },
+        {
+            "id": 69,
+            "content": "پرفروش ترین",
+            "column_min": 673,
+            "row_min": 3362,
+            "column_max": 792,
+            "row_max": 3394,
+            "width": 119,
+            "height": 32
+        },
+        {
+            "id": 70,
+            "content": "کیاهی",
+            "column_min": 80,
+            "row_min": 3449,
+            "column_max": 114,
+            "row_max": 3465,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 71,
+            "content": "سرو تون ما",
+            "column_min": 176,
+            "row_min": 3449,
+            "column_max": 232,
+            "row_max": 3465,
+            "width": 56,
+            "height": 16
+        },
+        {
+            "id": 72,
+            "content": "سرى ييور لايف",
+            "column_min": 398,
+            "row_min": 3449,
+            "column_max": 477,
+            "row_max": 3465,
+            "width": 79,
+            "height": 16
+        },
+        {
+            "id": 73,
+            "content": "آب آشامیدنی",
+            "column_min": 512,
+            "row_min": 3445,
+            "column_max": 582,
+            "row_max": 3465,
+            "width": 70,
+            "height": 20
+        },
+        {
+            "id": 74,
+            "content": "اسياكتى قطر 12 مائا مقدار 700 كرم",
+            "column_min": 734,
+            "row_min": 3458,
+            "column_max": 918,
+            "row_max": 3479,
+            "width": 184,
+            "height": 21
+        },
+        {
+            "id": 75,
+            "content": "رپ کوجه فرنکی /",
+            "column_min": 1179,
+            "row_min": 3463,
+            "column_max": 1263,
+            "row_max": 3479,
+            "width": 84,
+            "height": 16
+        },
+        {
+            "id": 76,
+            "content": "180 گرم",
+            "column_min": 167,
+            "row_min": 3472,
+            "column_max": 214,
+            "row_max": 3492,
+            "width": 47,
+            "height": 20
+        },
+        {
+            "id": 77,
+            "content": " 15 ليتربسته 6 عددى",
+            "column_min": 457,
+            "row_min": 3472,
+            "column_max": 582,
+            "row_max": 3492,
+            "width": 125,
+            "height": 20
+        },
+        {
+            "id": 78,
+            "content": "400 کره",
+            "column_min": 107,
+            "row_min": 3567,
+            "column_max": 150,
+            "row_max": 3583,
+            "width": 43,
+            "height": 16
+        },
+        {
+            "id": 79,
+            "content": "1 کیلوكرم",
+            "column_min": 743,
+            "row_min": 3567,
+            "column_max": 795,
+            "row_max": 3583,
+            "width": 52,
+            "height": 16
+        },
+        {
+            "id": 80,
+            "content": "كسرو ماهى تون درروغن آفتاب .",
+            "column_min": 1087,
+            "row_min": 3551,
+            "column_max": 1246,
+            "row_max": 3579,
+            "width": 159,
+            "height": 28
+        },
+        {
+            "id": 81,
+            "content": "80 1 كرم كردان شيلانه .",
+            "column_min": 1134,
+            "row_min": 3581,
+            "column_max": 1254,
+            "row_max": 3597,
+            "width": 120,
+            "height": 16
+        },
+        {
+            "id": 82,
+            "content": "پاوربانک شیائود",
+            "column_min": 843,
+            "row_min": 3658,
+            "column_max": 922,
+            "row_max": 3678,
+            "width": 79,
+            "height": 20
+        },
+        {
+            "id": 83,
+            "content": "فلوئید ضدآفتاب بیرنگ",
+            "column_min": 1128,
+            "row_min": 3657,
+            "column_max": 1251,
+            "row_max": 3681,
+            "width": 123,
+            "height": 24
+        },
+        {
+            "id": 84,
+            "content": "شک سفرد کلشک",
+            "column_min": 153,
+            "row_min": 3672,
+            "column_max": 246,
+            "row_max": 3687,
+            "width": 93,
+            "height": 15
+        },
+        {
+            "id": 85,
+            "content": "200 ميلى ليتر خامه هراز -",
+            "column_min": 457,
+            "row_min": 3671,
+            "column_max": 588,
+            "row_max": 3693,
+            "width": 131,
+            "height": 22
+        },
+        {
+            "id": 86,
+            "content": "ظرفیت 20000 ميلی آمپرساعت به .",
+            "column_min": 743,
+            "row_min": 3685,
+            "column_max": 922,
+            "row_max": 3706,
+            "width": 179,
+            "height": 21
+        },
+        {
+            "id": 87,
+            "content": "Hvaluror Acid عداء SPFSU",
+            "column_min": 1097,
+            "row_min": 3685,
+            "column_max": 1254,
+            "row_max": 3701,
+            "width": 157,
+            "height": 16
+        },
+        {
+            "id": 88,
+            "content": " در دیجی کالا مگ",
+            "column_min": 87,
+            "row_min": 4444,
+            "column_max": 175,
+            "row_max": 4473,
+            "width": 88,
+            "height": 29
+        },
+        {
+            "id": 89,
+            "content": "خواندنى ها",
+            "column_min": 1297,
+            "row_min": 4448,
+            "column_max": 1367,
+            "row_max": 4468,
+            "width": 70,
+            "height": 20
+        },
+        {
+            "id": 90,
+            "content": "اهنمای  ",
+            "column_min": 89,
+            "row_min": 4707,
+            "column_max": 132,
+            "row_max": 4723,
+            "width": 43,
+            "height": 16
+        },
+        {
+            "id": 91,
+            "content": "اسنوا و دوو; بررسى شايعه",
+            "column_min": 157,
+            "row_min": 4707,
+            "column_max": 291,
+            "row_max": 4723,
+            "width": 134,
+            "height": 16
+        },
+        {
+            "id": 92,
+            "content": "كيد بوى لكويى ياييز امسال :",
+            "column_min": 557,
+            "row_min": 4707,
+            "column_max": 700,
+            "row_max": 4723,
+            "width": 143,
+            "height": 16
+        },
+        {
+            "id": 93,
+            "content": "قرص. بدون عوارض  ",
+            "column_min": 752,
+            "row_min": 4707,
+            "column_max": 854,
+            "row_max": 4723,
+            "width": 102,
+            "height": 16
+        },
+        {
+            "id": 94,
+            "content": "كم خونی با ر",
+            "column_min": 943,
+            "row_min": 4707,
+            "column_max": 1004,
+            "row_max": 4723,
+            "width": 61,
+            "height": 16
+        },
+        {
+            "id": 95,
+            "content": "مکتل ها",
+            "column_min": 1115,
+            "row_min": 4707,
+            "column_max": 1158,
+            "row_max": 4723,
+            "width": 43,
+            "height": 16
+        },
+        {
+            "id": 96,
+            "content": "شدن موه",
+            "column_min": 1193,
+            "row_min": 4707,
+            "column_max": 1240,
+            "row_max": 4723,
+            "width": 47,
+            "height": 16
+        },
+        {
+            "id": 97,
+            "content": "بهترين قرص براى",
+            "column_min": 1279,
+            "row_min": 4707,
+            "column_max": 1372,
+            "row_max": 4723,
+            "width": 93,
+            "height": 16
+        },
+        {
+            "id": 98,
+            "content": "اورژانسی",
+            "column_min": 280,
+            "row_min": 4734,
+            "column_max": 327,
+            "row_max": 4750,
+            "width": 47,
+            "height": 16
+        },
+        {
+            "id": 99,
+            "content": "بارگشت به بالا",
+            "column_min": 67,
+            "row_min": 4862,
+            "column_max": 141,
+            "row_max": 4882,
+            "width": 74,
+            "height": 20
+        },
+        {
+            "id": 100,
+            "content": "دیجیکالا",
+            "column_min": 1218,
+            "row_min": 4855,
+            "column_max": 1342,
+            "row_max": 4893,
+            "width": 124,
+            "height": 38
+        },
+        {
+            "id": 101,
+            "content": "٧ روز هفته ٢٤ ساعته پاسحکوی شما",
+            "column_min": 934,
+            "row_min": 4907,
+            "column_max": 1122,
+            "row_max": 4927,
+            "width": 188,
+            "height": 20
+        },
+        {
+            "id": 102,
+            "content": "تلفن پشتیبائی",
+            "column_min": 1341,
+            "row_min": 4903,
+            "column_max": 1424,
+            "row_max": 4929,
+            "width": 83,
+            "height": 26
+        },
+        {
+            "id": 103,
+            "content": "بازکشت کالا",
+            "column_min": 375,
+            "row_min": 5034,
+            "column_max": 432,
+            "row_max": 5050,
+            "width": 57,
+            "height": 16
+        },
+        {
+            "id": 104,
+            "content": "سنت روز",
+            "column_min": 471,
+            "row_min": 5034,
+            "column_max": 514,
+            "row_max": 5050,
+            "width": 43,
+            "height": 16
+        },
+        {
+            "id": 105,
+            "content": "باشىدا",
+            "column_min": 235,
+            "row_min": 5102,
+            "column_max": 287,
+            "row_max": 5122,
+            "width": 52,
+            "height": 20
+        },
+        {
+            "id": 106,
+            "content": "ممراد ",
+            "column_min": 303,
+            "row_min": 5107,
+            "column_max": 341,
+            "row_max": 5122,
+            "width": 38,
+            "height": 15
+        },
+        {
+            "id": 107,
+            "content": "از دیجی کالا",
+            "column_min": 537,
+            "row_min": 5099,
+            "column_max": 620,
+            "row_max": 5132,
+            "width": 83,
+            "height": 33
+        },
+        {
+            "id": 108,
+            "content": "راهنمای",
+            "column_min": 657,
+            "row_min": 5107,
+            "column_max": 713,
+            "row_max": 5122,
+            "width": 56,
+            "height": 15
+        },
+        {
+            "id": 109,
+            "content": "شتريان .",
+            "column_min": 957,
+            "row_min": 5107,
+            "column_max": 1009,
+            "row_max": 5122,
+            "width": 52,
+            "height": 15
+        },
+        {
+            "id": 110,
+            "content": "خدمات",
+            "column_min": 1025,
+            "row_min": 5102,
+            "column_max": 1072,
+            "row_max": 5122,
+            "width": 47,
+            "height": 20
+        },
+        {
+            "id": 111,
+            "content": "دیجی کالا",
+            "column_min": 1343,
+            "row_min": 5107,
+            "column_max": 1408,
+            "row_max": 5122,
+            "width": 65,
+            "height": 15
+        },
+        {
+            "id": 112,
+            "content": "نحوه ثبت سفارش",
+            "column_min": 602,
+            "row_min": 5143,
+            "column_max": 713,
+            "row_max": 5163,
+            "width": 111,
+            "height": 20
+        },
+        {
+            "id": 113,
+            "content": "ياسخ به يرسشهاى متداول",
+            "column_min": 907,
+            "row_min": 5148,
+            "column_max": 1072,
+            "row_max": 5163,
+            "width": 165,
+            "height": 15
+        },
+        {
+            "id": 114,
+            "content": "اتاق خبر ديجىكاا",
+            "column_min": 1311,
+            "row_min": 5143,
+            "column_max": 1422,
+            "row_max": 5163,
+            "width": 111,
+            "height": 20
+        },
+        {
+            "id": 115,
+            "content": "ماا",
+            "column_min": 161,
+            "row_min": 5151,
+            "column_max": 197,
+            "row_max": 5182,
+            "width": 36,
+            "height": 31
+        },
+        {
+            "id": 116,
+            "content": "ارسال سفارش",
+            "column_min": 598,
+            "row_min": 5184,
+            "column_max": 682,
+            "row_max": 5200,
+            "width": 84,
+            "height": 16
+        },
+        {
+            "id": 117,
+            "content": "رويههاى بازگرداندن",
+            "column_min": 957,
+            "row_min": 5184,
+            "column_max": 1072,
+            "row_max": 5204,
+            "width": 115,
+            "height": 20
+        },
+        {
+            "id": 118,
+            "content": "فروش در ديجىكالا",
+            "column_min": 1306,
+            "row_min": 5184,
+            "column_max": 1422,
+            "row_max": 5204,
+            "width": 116,
+            "height": 20
+        },
+        {
+            "id": 119,
+            "content": "با ثبت ابميلء از جديدترين تخفيفها باخبر شويد",
+            "column_min": 17,
+            "row_min": 5220,
+            "column_max": 346,
+            "row_max": 5240,
+            "width": 329,
+            "height": 20
+        },
+        {
+            "id": 120,
+            "content": "شابط استفاد6",
+            "column_min": 984,
+            "row_min": 5220,
+            "column_max": 1072,
+            "row_max": 5236,
+            "width": 88,
+            "height": 16
+        },
+        {
+            "id": 121,
+            "content": "فرمتهاى شغلى",
+            "column_min": 1320,
+            "row_min": 5220,
+            "column_max": 1422,
+            "row_max": 5240,
+            "width": 102,
+            "height": 20
+        },
+        {
+            "id": 122,
+            "content": "خصوضی .",
+            "column_min": 984,
+            "row_min": 5261,
+            "column_max": 1036,
+            "row_max": 5277,
+            "width": 52,
+            "height": 16
+        },
+        {
+            "id": 123,
+            "content": "تخلف در ديجىكاا گزارش",
+            "column_min": 1270,
+            "row_min": 5256,
+            "column_max": 1427,
+            "row_max": 5282,
+            "width": 157,
+            "height": 26
+        },
+        {
+            "id": 124,
+            "content": "ایمیل",
+            "column_min": 289,
+            "row_min": 5275,
+            "column_max": 327,
+            "row_max": 5295,
+            "width": 38,
+            "height": 20
+        },
+        {
+            "id": 125,
+            "content": "گزارش باگ",
+            "column_min": 1011,
+            "row_min": 5297,
+            "column_max": 1072,
+            "row_max": 5318,
+            "width": 61,
+            "height": 21
+        },
+        {
+            "id": 126,
+            "content": "تماس با دیجی كالا",
+            "column_min": 1311,
+            "row_min": 5297,
+            "column_max": 1422,
+            "row_max": 5318,
+            "width": 111,
+            "height": 21
+        },
+        {
+            "id": 127,
+            "content": "درباره دیجیکالا",
+            "column_min": 1327,
+            "row_min": 5332,
+            "column_max": 1423,
+            "row_max": 5359,
+            "width": 96,
+            "height": 27
+        },
+        {
+            "id": 128,
+            "content": "دانلود اپلیكیشن دیجی کالا",
+            "column_min": 1103,
+            "row_min": 5420,
+            "column_max": 1342,
+            "row_max": 5456,
+            "width": 239,
+            "height": 36
+        },
+        {
+            "id": 129,
+            "content": "اپران",
+            "column_min": 1038,
+            "row_min": 5552,
+            "column_max": 1086,
+            "row_max": 5572,
+            "width": 48,
+            "height": 20
+        },
+        {
+            "id": 130,
+            "content": "كالا; بزرگترين فروشكاه اينترنتى",
+            "column_min": 1087,
+            "row_min": 5546,
+            "column_max": 1364,
+            "row_max": 5577,
+            "width": 277,
+            "height": 31
+        },
+        {
+            "id": 131,
+            "content": "دیجی",
+            "column_min": 1370,
+            "row_min": 5552,
+            "column_max": 1422,
+            "row_max": 5572,
+            "width": 52,
+            "height": 20
+        },
+        {
+            "id": 132,
+            "content": "@.",
+            "column_min": 59,
+            "row_min": 5553,
+            "column_max": 112,
+            "row_max": 5602,
+            "width": 53,
+            "height": 49
+        },
+        {
+            "id": 133,
+            "content": "شناخت شد ترین فروشگا0",
+            "column_min": 524,
+            "row_min": 5580,
+            "column_max": 661,
+            "row_max": 5607,
+            "width": 137,
+            "height": 27
+        },
+        {
+            "id": 134,
+            "content": "بزرگ تر كالابه عذوان |",
+            "column_min": 848,
+            "row_min": 5582,
+            "column_max": 951,
+            "row_max": 5607,
+            "width": 103,
+            "height": 25
+        },
+        {
+            "id": 135,
+            "content": "خريداران اينترنتى",
+            "column_min": 1070,
+            "row_min": 5583,
+            "column_max": 1163,
+            "row_max": 5604,
+            "width": 93,
+            "height": 21
+        },
+        {
+            "id": 136,
+            "content": "دیجی كالا سالعا است که به انتخاب اول",
+            "column_min": 1211,
+            "row_min": 5583,
+            "column_max": 1422,
+            "row_max": 5604,
+            "width": 211,
+            "height": 21
+        },
+        {
+            "id": 137,
+            "content": "اصل بودن كالا",
+            "column_min": 566,
+            "row_min": 5611,
+            "column_max": 636,
+            "row_max": 5631,
+            "width": 70,
+            "height": 20
+        },
+        {
+            "id": 138,
+            "content": "ترددترين تنوع كالا را دردستهبندىهاى مختلف ارائه مىدهده بلكه با خدمات بىنظيره ارسال سريع .",
+            "column_min": 675,
+            "row_min": 5611,
+            "column_max": 1167,
+            "row_max": 5631,
+            "width": 492,
+            "height": 20
+        },
+        {
+            "id": 139,
+            "content": "نيز مخسؤب فىشود  اين فروشكان",
+            "column_min": 1247,
+            "row_min": 5611,
+            "column_max": 1422,
+            "row_max": 5631,
+            "width": 175,
+            "height": 20
+        },
+        {
+            "id": 140,
+            "content": "سوپرمارکت",
+            "column_min": 62,
+            "row_min": 5742,
+            "column_max": 132,
+            "row_max": 5763,
+            "width": 70,
+            "height": 21
+        },
+        {
+            "id": 141,
+            "content": "آوازه إفروشكاه آئلاين",
+            "column_min": 398,
+            "row_min": 5765,
+            "column_max": 495,
+            "row_max": 5781,
+            "width": 97,
+            "height": 16
+        },
+        {
+            "id": 142,
+            "content": "ا آذ٠٦١ان ٠ااا",
+            "column_min": 1021,
+            "row_min": 5766,
+            "column_max": 1098,
+            "row_max": 5775,
+            "width": 77,
+            "height": 9
+        },
+        {
+            "id": 143,
+            "content": "پخ بدون آب ا",
+            "column_min": 981,
+            "row_min": 273,
+            "column_max": 1046,
+            "row_max": 300,
+            "width": 65,
+            "height": 27
+        },
+        {
+            "id": 144,
+            "content": "ارسال",
+            "column_min": 649,
+            "row_min": 610,
+            "column_max": 711,
+            "row_max": 637,
+            "width": 62,
+            "height": 27
+        },
+        {
+            "id": 145,
+            "content": "اساس",
+            "column_min": 700,
+            "row_min": 1651,
+            "column_max": 760,
+            "row_max": 1677,
+            "width": 60,
+            "height": 26
+        },
+        {
+            "id": 146,
+            "content": "800 كرمم -",
+            "column_min": 1067,
+            "row_min": 3454,
+            "column_max": 1119,
+            "row_max": 3483,
+            "width": 52,
+            "height": 29
+        },
+        {
+            "id": 147,
+            "content": "گیلوكرم",
+            "column_min": 91,
+            "row_min": 3670,
+            "column_max": 138,
+            "row_max": 3693,
+            "width": 47,
+            "height": 23
+        },
+        {
+            "id": 148,
+            "content": "رداخت  شیودسای",
+            "column_min": 600,
+            "row_min": 5216,
+            "column_max": 711,
+            "row_max": 5243,
+            "width": 111,
+            "height": 27
+        },
+        {
+            "id": 149,
+            "content": "فروشگان /",
+            "column_min": 718,
+            "row_min": 5579,
+            "column_max": 769,
+            "row_max": 5605,
+            "width": 51,
+            "height": 26
+        }
+    ]
+}

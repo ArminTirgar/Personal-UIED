@@ -1,0 +1,169 @@
+{
+    "img_shape": [
+        800,
+        435,
+        3
+    ],
+    "compos": [
+        {
+            "id": 1,
+            "class": "Compo",
+            "column_min": 146,
+            "row_min": 10,
+            "column_max": 163,
+            "row_max": 26,
+            "width": 17,
+            "height": 16
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "column_min": 147,
+            "row_min": 31,
+            "column_max": 179,
+            "row_max": 37,
+            "width": 32,
+            "height": 6
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "column_min": 146,
+            "row_min": 44,
+            "column_max": 163,
+            "row_max": 56,
+            "width": 17,
+            "height": 12
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "column_min": 216,
+            "row_min": 44,
+            "column_max": 229,
+            "row_max": 56,
+            "width": 13,
+            "height": 12
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "column_min": 206,
+            "row_min": 65,
+            "column_max": 223,
+            "row_max": 68,
+            "width": 17,
+            "height": 3
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "column_min": 184,
+            "row_min": 109,
+            "column_max": 246,
+            "row_max": 124,
+            "width": 62,
+            "height": 15
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "column_min": 194,
+            "row_min": 174,
+            "column_max": 231,
+            "row_max": 214,
+            "width": 37,
+            "height": 40
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "column_min": 186,
+            "row_min": 258,
+            "column_max": 244,
+            "row_max": 314,
+            "width": 58,
+            "height": 56
+        },
+        {
+            "id": 9,
+            "class": "Block",
+            "column_min": 146,
+            "row_min": 353,
+            "column_max": 282,
+            "row_max": 490,
+            "width": 136,
+            "height": 137
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "column_min": 195,
+            "row_min": 368,
+            "column_max": 206,
+            "row_max": 375,
+            "width": 11,
+            "height": 7
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "column_min": 208,
+            "row_min": 368,
+            "column_max": 236,
+            "row_max": 375,
+            "width": 28,
+            "height": 7
+        },
+        {
+            "id": 12,
+            "class": "Compo",
+            "column_min": 171,
+            "row_min": 388,
+            "column_max": 261,
+            "row_max": 467,
+            "width": 90,
+            "height": 79
+        },
+        {
+            "id": 13,
+            "class": "Compo",
+            "column_min": 146,
+            "row_min": 515,
+            "column_max": 282,
+            "row_max": 606,
+            "width": 136,
+            "height": 91
+        },
+        {
+            "id": 14,
+            "class": "Compo",
+            "column_min": 146,
+            "row_min": 632,
+            "column_max": 282,
+            "row_max": 723,
+            "width": 136,
+            "height": 91
+        },
+        {
+            "id": 15,
+            "class": "Compo",
+            "column_min": 146,
+            "row_min": 740,
+            "column_max": 220,
+            "row_max": 763,
+            "width": 74,
+            "height": 23
+        },
+        {
+            "id": 16,
+            "class": "Compo",
+            "column_min": 171,
+            "row_min": 388,
+            "column_max": 261,
+            "row_max": 467,
+            "width": 90,
+            "height": 79
+        }
+    ]
+}

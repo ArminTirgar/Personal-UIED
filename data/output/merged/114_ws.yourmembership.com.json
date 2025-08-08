@@ -1,0 +1,135 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 23,
+            "width": 161,
+            "position": {
+                "column_min": 318,
+                "row_min": 96,
+                "column_max": 479,
+                "row_max": 119
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 22,
+            "width": 161,
+            "position": {
+                "column_min": 318,
+                "row_min": 123,
+                "column_max": 479,
+                "row_max": 145
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 22,
+            "width": 77,
+            "position": {
+                "column_min": 320,
+                "row_min": 153,
+                "column_max": 397,
+                "row_max": 175
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 22,
+            "width": 77,
+            "position": {
+                "column_min": 400,
+                "row_min": 153,
+                "column_max": 477,
+                "row_max": 175
+            }
+        },
+        {
+            "id": 4,
+            "class": "Text",
+            "height": 10,
+            "width": 37,
+            "position": {
+                "column_min": 380,
+                "row_min": 34,
+                "column_max": 417,
+                "row_max": 44
+            },
+            "text_content": "Linkedfn"
+        },
+        {
+            "id": 5,
+            "class": "Text",
+            "height": 13,
+            "width": 84,
+            "position": {
+                "column_min": 358,
+                "row_min": 56,
+                "column_max": 442,
+                "row_max": 69
+            },
+            "text_content": "Welcome Back"
+        },
+        {
+            "id": 6,
+            "class": "Text",
+            "height": 10,
+            "width": 283,
+            "position": {
+                "column_min": 258,
+                "row_min": 72,
+                "column_max": 541,
+                "row_max": 82
+            },
+            "text_content": "Don't miss your next opportunity Sign in to stay updated on your professional world"
+        },
+        {
+            "id": 7,
+            "class": "Text",
+            "height": 11,
+            "width": 70,
+            "position": {
+                "column_min": 364,
+                "row_min": 187,
+                "column_max": 434,
+                "row_max": 198
+            },
+            "text_content": "Forgot password?"
+        },
+        {
+            "id": 8,
+            "class": "Text",
+            "height": 10,
+            "width": 93,
+            "position": {
+                "column_min": 353,
+                "row_min": 204,
+                "column_max": 446,
+                "row_max": 214
+            },
+            "text_content": "New to Linkedln? Join now"
+        },
+        {
+            "id": 9,
+            "class": "Text",
+            "height": 8,
+            "width": 405,
+            "position": {
+                "column_min": 194,
+                "row_min": 430,
+                "column_max": 599,
+                "row_max": 438
+            },
+            "text_content": "Linkedi 5 2022 User Agreement Privacy Policy Community Guidelines Cookie Policy Copyright Policy Send Fegdback Language "
+        }
+    ],
+    "img_shape": [
+        450,
+        799,
+        3
+    ]
+}

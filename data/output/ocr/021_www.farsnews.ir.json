@@ -1,0 +1,1709 @@
+{
+    "img_shape": [
+        3787,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "فارس جستجو",
+            "column_min": 250,
+            "row_min": 22,
+            "column_max": 361,
+            "row_max": 42,
+            "width": 111,
+            "height": 20
+        },
+        {
+            "id": 1,
+            "content": "پیشخوان",
+            "column_min": 985,
+            "row_min": 17,
+            "column_max": 1085,
+            "row_max": 53,
+            "width": 100,
+            "height": 36
+        },
+        {
+            "id": 2,
+            "content": "فر",
+            "column_min": 1290,
+            "row_min": 18,
+            "column_max": 1342,
+            "row_max": 46,
+            "width": 52,
+            "height": 28
+        },
+        {
+            "id": 3,
+            "content": "عضوی از فارس  هستید؟",
+            "column_min": 211,
+            "row_min": 81,
+            "column_max": 395,
+            "row_max": 116,
+            "width": 184,
+            "height": 35
+        },
+        {
+            "id": 4,
+            "content": "پیشخوان",
+            "column_min": 1276,
+            "row_min": 77,
+            "column_max": 1351,
+            "row_max": 102,
+            "width": 75,
+            "height": 25
+        },
+        {
+            "id": 5,
+            "content": "خبرهایی را",
+            "column_min": 46,
+            "row_min": 126,
+            "column_max": 104,
+            "row_max": 143,
+            "width": 58,
+            "height": 17
+        },
+        {
+            "id": 6,
+            "content": "ممين حالا تبت نام كنيد",
+            "column_min": 120,
+            "row_min": 126,
+            "column_max": 249,
+            "row_max": 143,
+            "width": 129,
+            "height": 17
+        },
+        {
+            "id": 7,
+            "content": "ک دة ارد",
+            "column_min": 253,
+            "row_min": 126,
+            "column_max": 296,
+            "row_max": 140,
+            "width": 43,
+            "height": 14
+        },
+        {
+            "id": 8,
+            "content": "هنوز ثبت",
+            "column_min": 318,
+            "row_min": 126,
+            "column_max": 373,
+            "row_max": 145,
+            "width": 55,
+            "height": 19
+        },
+        {
+            "id": 9,
+            "content": "خهدتا نر دوست داررد ,",
+            "column_min": 223,
+            "row_min": 146,
+            "column_max": 338,
+            "row_max": 160,
+            "width": 115,
+            "height": 14
+        },
+        {
+            "id": 10,
+            "content": "بببنید",
+            "column_min": 356,
+            "row_min": 149,
+            "column_max": 391,
+            "row_max": 163,
+            "width": 35,
+            "height": 14
+        },
+        {
+            "id": 11,
+            "content": "من فارس ",
+            "column_min": 1277,
+            "row_min": 140,
+            "column_max": 1354,
+            "row_max": 176,
+            "width": 77,
+            "height": 36
+        },
+        {
+            "id": 12,
+            "content": "9ر9د",
+            "column_min": 200,
+            "row_min": 191,
+            "column_max": 234,
+            "row_max": 208,
+            "width": 34,
+            "height": 17
+        },
+        {
+            "id": 13,
+            "content": "TV فارس",
+            "column_min": 1276,
+            "row_min": 211,
+            "column_max": 1351,
+            "row_max": 238,
+            "width": 75,
+            "height": 27
+        },
+        {
+            "id": 14,
+            "content": "ورود يا ثيت لاد تيما به مذزلهى مواغقت با سياست هاى حقظ حريم حصوصی",
+            "column_min": 54,
+            "row_min": 232,
+            "column_max": 391,
+            "row_max": 248,
+            "width": 337,
+            "height": 16
+        },
+        {
+            "id": 15,
+            "content": "ونا لدراء",
+            "column_min": 357,
+            "row_min": 251,
+            "column_max": 390,
+            "row_max": 260,
+            "width": 33,
+            "height": 9
+        },
+        {
+            "id": 16,
+            "content": "جستجو",
+            "column_min": 1286,
+            "row_min": 279,
+            "column_max": 1349,
+            "row_max": 307,
+            "width": 63,
+            "height": 28
+        },
+        {
+            "id": 17,
+            "content": "برگزیده اخبار",
+            "column_min": 296,
+            "row_min": 291,
+            "column_max": 399,
+            "row_max": 318,
+            "width": 103,
+            "height": 27
+        },
+        {
+            "id": 18,
+            "content": "نوزادان صاحب کارت ملی میشوند",
+            "column_min": 176,
+            "row_min": 348,
+            "column_max": 364,
+            "row_max": 367,
+            "width": 188,
+            "height": 19
+        },
+        {
+            "id": 19,
+            "content": "تنظبمات",
+            "column_min": 1283,
+            "row_min": 351,
+            "column_max": 1350,
+            "row_max": 370,
+            "width": 67,
+            "height": 19
+        },
+        {
+            "id": 20,
+            "content": "متناسب با جنگ ادراکی",
+            "column_min": 489,
+            "row_min": 358,
+            "column_max": 722,
+            "row_max": 400,
+            "width": 233,
+            "height": 42
+        },
+        {
+            "id": 21,
+            "content": "سخنگوی سپاه : آرایش | امرور کشور",
+            "column_min": 759,
+            "row_min": 360,
+            "column_max": 1103,
+            "row_max": 402,
+            "width": 344,
+            "height": 42
+        },
+        {
+            "id": 22,
+            "content": "بریکس حملهای علیه دلاراست ترامپ :",
+            "column_min": 155,
+            "row_min": 396,
+            "column_max": 363,
+            "row_max": 419,
+            "width": 208,
+            "height": 23
+        },
+        {
+            "id": 23,
+            "content": "تفییر کند",
+            "column_min": 1003,
+            "row_min": 403,
+            "column_max": 1099,
+            "row_max": 433,
+            "width": 96,
+            "height": 30
+        },
+        {
+            "id": 24,
+            "content": "ماجرای جنین های کمشده دریک بیمارستان تهران",
+            "column_min": 96,
+            "row_min": 445,
+            "column_max": 361,
+            "row_max": 465,
+            "width": 265,
+            "height": 20
+        },
+        {
+            "id": 25,
+            "content": "آمريكا تحريمهاى جديدى درارتباط با ايران اعمال كرد",
+            "column_min": 77,
+            "row_min": 492,
+            "column_max": 362,
+            "row_max": 516,
+            "width": 285,
+            "height": 24
+        },
+        {
+            "id": 26,
+            "content": "شهیدی که جشن سالگرد ازدواجش را دربیت رهبدی گرفت !",
+            "column_min": 554,
+            "row_min": 486,
+            "column_max": 919,
+            "row_max": 510,
+            "width": 365,
+            "height": 24
+        },
+        {
+            "id": 27,
+            "content": "٧ فروش گرانقیمت تاریخ لیورپول",
+            "column_min": 181,
+            "row_min": 539,
+            "column_max": 365,
+            "row_max": 564,
+            "width": 184,
+            "height": 25
+        },
+        {
+            "id": 28,
+            "content": "ئامود",
+            "column_min": 461,
+            "row_min": 547,
+            "column_max": 488,
+            "row_max": 556,
+            "width": 27,
+            "height": 9
+        },
+        {
+            "id": 29,
+            "content": "٣ ساعت بثرء",
+            "column_min": 496,
+            "row_min": 543,
+            "column_max": 566,
+            "row_max": 557,
+            "width": 70,
+            "height": 14
+        },
+        {
+            "id": 30,
+            "content": "آب تهران دراين اتاق کنترل میشود",
+            "column_min": 170,
+            "row_min": 590,
+            "column_max": 364,
+            "row_max": 610,
+            "width": 194,
+            "height": 20
+        },
+        {
+            "id": 31,
+            "content": "ثبتنام بيش از هء١ ميليون زائر در سماح",
+            "column_min": 146,
+            "row_min": 638,
+            "column_max": 358,
+            "row_max": 657,
+            "width": 212,
+            "height": 19
+        },
+        {
+            "id": 32,
+            "content": "آسیاب دشمن ؟!",
+            "column_min": 678,
+            "row_min": 637,
+            "column_max": 783,
+            "row_max": 661,
+            "width": 105,
+            "height": 24
+        },
+        {
+            "id": 33,
+            "content": "اب انسجام ملیء",
+            "column_min": 797,
+            "row_min": 641,
+            "column_max": 918,
+            "row_max": 660,
+            "width": 121,
+            "height": 19
+        },
+        {
+            "id": 34,
+            "content": "مهمان امروز خبرگزاری فارس ازبوشهر",
+            "column_min": 160,
+            "row_min": 682,
+            "column_max": 362,
+            "row_max": 710,
+            "width": 202,
+            "height": 28
+        },
+        {
+            "id": 35,
+            "content": "دردکان",
+            "column_min": 457,
+            "row_min": 694,
+            "column_max": 489,
+            "row_max": 708,
+            "width": 32,
+            "height": 14
+        },
+        {
+            "id": 36,
+            "content": "٤ ساعت پيش",
+            "column_min": 499,
+            "row_min": 694,
+            "column_max": 566,
+            "row_max": 711,
+            "width": 67,
+            "height": 17
+        },
+        {
+            "id": 37,
+            "content": "يادداشت",
+            "column_min": 323,
+            "row_min": 752,
+            "column_max": 395,
+            "row_max": 777,
+            "width": 72,
+            "height": 25
+        },
+        {
+            "id": 38,
+            "content": " ايران اقتدارا فيلم | پيام شهيدان",
+            "column_min": 723,
+            "row_min": 786,
+            "column_max": 919,
+            "row_max": 812,
+            "width": 196,
+            "height": 26
+        },
+        {
+            "id": 39,
+            "content": "خاطراتی از شهید سردار سلامی",
+            "column_min": 226,
+            "row_min": 800,
+            "column_max": 394,
+            "row_max": 820,
+            "width": 168,
+            "height": 20
+        },
+        {
+            "id": 40,
+            "content": "حسينى سیدرضا",
+            "column_min": 123,
+            "row_min": 833,
+            "column_max": 211,
+            "row_max": 847,
+            "width": 88,
+            "height": 14
+        },
+        {
+            "id": 41,
+            "content": "سپاسی",
+            "column_min": 457,
+            "row_min": 848,
+            "column_max": 492,
+            "row_max": 861,
+            "width": 35,
+            "height": 13
+        },
+        {
+            "id": 42,
+            "content": "٤ ساعت پیش ",
+            "column_min": 498,
+            "row_min": 843,
+            "column_max": 569,
+            "row_max": 862,
+            "width": 71,
+            "height": 19
+        },
+        {
+            "id": 43,
+            "content": "و سيا را کور کنید موساد",
+            "column_min": 220,
+            "row_min": 892,
+            "column_max": 348,
+            "row_max": 915,
+            "width": 128,
+            "height": 23
+        },
+        {
+            "id": 44,
+            "content": "حشمان",
+            "column_min": 348,
+            "row_min": 895,
+            "column_max": 391,
+            "row_max": 909,
+            "width": 43,
+            "height": 14
+        },
+        {
+            "id": 45,
+            "content": "ملدن  اکبری",
+            "column_min": 120,
+            "row_min": 921,
+            "column_max": 195,
+            "row_max": 946,
+            "width": 75,
+            "height": 25
+        },
+        {
+            "id": 46,
+            "content": "هدف گرفت",
+            "column_min": 578,
+            "row_min": 939,
+            "column_max": 654,
+            "row_max": 959,
+            "width": 76,
+            "height": 20
+        },
+        {
+            "id": 47,
+            "content": "راز شکل گیری سازمانی اسرائیلی که آفریقا",
+            "column_min": 666,
+            "row_min": 935,
+            "column_max": 919,
+            "row_max": 964,
+            "width": 253,
+            "height": 29
+        },
+        {
+            "id": 48,
+            "content": "مستهای ٠٠.",
+            "column_min": 138,
+            "row_min": 990,
+            "column_max": 196,
+            "row_max": 1003,
+            "width": 58,
+            "height": 13
+        },
+        {
+            "id": 49,
+            "content": "كدام اقدام اعتمادساز بالاتراز فتواى",
+            "column_min": 200,
+            "row_min": 985,
+            "column_max": 394,
+            "row_max": 1006,
+            "width": 194,
+            "height": 21
+        },
+        {
+            "id": 50,
+            "content": "افتمراد ٣ اعت ردثرا",
+            "column_min": 457,
+            "row_min": 996,
+            "column_max": 566,
+            "row_max": 1009,
+            "width": 109,
+            "height": 13
+        },
+        {
+            "id": 51,
+            "content": "ابراهیم کارخانهای",
+            "column_min": 123,
+            "row_min": 1016,
+            "column_max": 222,
+            "row_max": 1036,
+            "width": 99,
+            "height": 20
+        },
+        {
+            "id": 52,
+            "content": "برجا شكوه",
+            "column_min": 238,
+            "row_min": 1081,
+            "column_max": 314,
+            "row_max": 1101,
+            "width": 76,
+            "height": 20
+        },
+        {
+            "id": 53,
+            "content": "انستادهای,",
+            "column_min": 330,
+            "row_min": 1081,
+            "column_max": 391,
+            "row_max": 1095,
+            "width": 61,
+            "height": 14
+        },
+        {
+            "id": 54,
+            "content": "تسليم نمىشويم ترامپ برزیل : در برابر فشارهای",
+            "column_min": 617,
+            "row_min": 1088,
+            "column_max": 919,
+            "row_max": 1115,
+            "width": 302,
+            "height": 27
+        },
+        {
+            "id": 55,
+            "content": "٢ ساعت پيش",
+            "column_min": 510,
+            "row_min": 1146,
+            "column_max": 577,
+            "row_max": 1163,
+            "width": 67,
+            "height": 17
+        },
+        {
+            "id": 56,
+            "content": "حس وحال پاكستانىها وقتى ايرانى",
+            "column_min": 199,
+            "row_min": 1172,
+            "column_max": 392,
+            "row_max": 1197,
+            "width": 193,
+            "height": 25
+        },
+        {
+            "id": 57,
+            "content": "وحيد يامين پور",
+            "column_min": 123,
+            "row_min": 1206,
+            "column_max": 211,
+            "row_max": 1222,
+            "width": 88,
+            "height": 16
+        },
+        {
+            "id": 58,
+            "content": "تردد ١٥0 هزار زائر از مرز مهران",
+            "column_min": 725,
+            "row_min": 1240,
+            "column_max": 916,
+            "row_max": 1265,
+            "width": 191,
+            "height": 25
+        },
+        {
+            "id": 59,
+            "content": "حکمرانی جمهوری اسلامی ;٠٠.",
+            "column_min": 158,
+            "row_min": 1268,
+            "column_max": 314,
+            "row_max": 1287,
+            "width": 156,
+            "height": 19
+        },
+        {
+            "id": 60,
+            "content": "نظام روايت",
+            "column_min": 327,
+            "row_min": 1268,
+            "column_max": 391,
+            "row_max": 1285,
+            "width": 64,
+            "height": 17
+        },
+        {
+            "id": 61,
+            "content": "محمدمحسن دوباشی",
+            "column_min": 122,
+            "row_min": 1295,
+            "column_max": 243,
+            "row_max": 1315,
+            "width": 121,
+            "height": 20
+        },
+        {
+            "id": 62,
+            "content": "حامعة  ساعت بیشر",
+            "column_min": 457,
+            "row_min": 1297,
+            "column_max": 557,
+            "row_max": 1311,
+            "width": 100,
+            "height": 14
+        },
+        {
+            "id": 63,
+            "content": "مسیر را",
+            "column_min": 280,
+            "row_min": 1362,
+            "column_max": 323,
+            "row_max": 1376,
+            "width": 43,
+            "height": 14
+        },
+        {
+            "id": 64,
+            "content": "بگو! قدرت",
+            "column_min": 324,
+            "row_min": 1359,
+            "column_max": 394,
+            "row_max": 1379,
+            "width": 70,
+            "height": 20
+        },
+        {
+            "id": 65,
+            "content": "اردشیر زابلی زاده",
+            "column_min": 123,
+            "row_min": 1389,
+            "column_max": 211,
+            "row_max": 1409,
+            "width": 88,
+            "height": 20
+        },
+        {
+            "id": 66,
+            "content": "نخبگان براى جهش علمى كشور طلاین ' مطالبه رهبر انقلاب و فرصت",
+            "column_min": 500,
+            "row_min": 1389,
+            "column_max": 916,
+            "row_max": 1419,
+            "width": 416,
+            "height": 30
+        },
+        {
+            "id": 67,
+            "content": "علة 9 ييشرفت ؟ ساعت ييثراء",
+            "column_min": 457,
+            "row_min": 1448,
+            "column_max": 598,
+            "row_max": 1462,
+            "width": 141,
+            "height": 14
+        },
+        {
+            "id": 68,
+            "content": "فارس من",
+            "column_min": 311,
+            "row_min": 1450,
+            "column_max": 386,
+            "row_max": 1475,
+            "width": 75,
+            "height": 25
+        },
+        {
+            "id": 69,
+            "content": "٦،٧٩٢،٨٦٥ اعضا",
+            "column_min": 277,
+            "row_min": 1501,
+            "column_max": 397,
+            "row_max": 1521,
+            "width": 120,
+            "height": 20
+        },
+        {
+            "id": 70,
+            "content": " ابتکاری بهارستان در ژنو جنگ روایتها بود نشست",
+            "column_min": 595,
+            "row_min": 1539,
+            "column_max": 916,
+            "row_max": 1568,
+            "width": 321,
+            "height": 29
+        },
+        {
+            "id": 71,
+            "content": "م جلس ٣ ساعت ييثثر .",
+            "column_min": 457,
+            "row_min": 1599,
+            "column_max": 569,
+            "row_max": 1613,
+            "width": 112,
+            "height": 14
+        },
+        {
+            "id": 72,
+            "content": "آقایی فرنگی کاران نوجوان ایران در جهان",
+            "column_min": 666,
+            "row_min": 1693,
+            "column_max": 919,
+            "row_max": 1717,
+            "width": 253,
+            "height": 24
+        },
+        {
+            "id": 73,
+            "content": "مردو",
+            "column_min": 22,
+            "row_min": 1709,
+            "column_max": 48,
+            "row_max": 1722,
+            "width": 26,
+            "height": 13
+        },
+        {
+            "id": 74,
+            "content": "ورود دوباره بازرسان جاسوس آژانس",
+            "column_min": 142,
+            "row_min": 1705,
+            "column_max": 354,
+            "row_max": 1729,
+            "width": 212,
+            "height": 24
+        },
+        {
+            "id": 75,
+            "content": "برق",
+            "column_min": 22,
+            "row_min": 1729,
+            "column_max": 48,
+            "row_max": 1749,
+            "width": 26,
+            "height": 20
+        },
+        {
+            "id": 76,
+            "content": "کنید",
+            "column_min": 161,
+            "row_min": 1729,
+            "column_max": 190,
+            "row_max": 1743,
+            "width": 29,
+            "height": 14
+        },
+        {
+            "id": 77,
+            "content": "کشورمان جلوکیری اتمی",
+            "column_min": 191,
+            "row_min": 1729,
+            "column_max": 350,
+            "row_max": 1749,
+            "width": 159,
+            "height": 20
+        },
+        {
+            "id": 78,
+            "content": "ورزنشى",
+            "column_min": 457,
+            "row_min": 1750,
+            "column_max": 489,
+            "row_max": 1767,
+            "width": 32,
+            "height": 17
+        },
+        {
+            "id": 79,
+            "content": "٥ ساعت بيثر",
+            "column_min": 496,
+            "row_min": 1750,
+            "column_max": 563,
+            "row_max": 1764,
+            "width": 67,
+            "height": 14
+        },
+        {
+            "id": 80,
+            "content": "حمایت",
+            "column_min": 197,
+            "row_min": 1774,
+            "column_max": 243,
+            "row_max": 1793,
+            "width": 46,
+            "height": 19
+        },
+        {
+            "id": 81,
+            "content": "١٨٥٩",
+            "column_min": 268,
+            "row_min": 1771,
+            "column_max": 305,
+            "row_max": 1790,
+            "width": 37,
+            "height": 19
+        },
+        {
+            "id": 82,
+            "content": "فرم",
+            "column_min": 84,
+            "row_min": 1836,
+            "column_max": 125,
+            "row_max": 1856,
+            "width": 41,
+            "height": 20
+        },
+        {
+            "id": 83,
+            "content": "عملیات پهپادی علیه اسرائیل انجام دادیم + فیلم",
+            "column_min": 557,
+            "row_min": 1844,
+            "column_max": 859,
+            "row_max": 1868,
+            "width": 302,
+            "height": 24
+        },
+        {
+            "id": 84,
+            "content": "یمن : ",
+            "column_min": 877,
+            "row_min": 1848,
+            "column_max": 918,
+            "row_max": 1867,
+            "width": 41,
+            "height": 19
+        },
+        {
+            "id": 85,
+            "content": "مذما",
+            "column_min": 64,
+            "row_min": 1877,
+            "column_max": 110,
+            "row_max": 1894,
+            "width": 46,
+            "height": 17
+        },
+        {
+            "id": 86,
+            "content": "دلاي ذياث بذهان 3وفطبيسازى",
+            "column_min": 152,
+            "row_min": 1877,
+            "column_max": 350,
+            "row_max": 1897,
+            "width": 198,
+            "height": 20
+        },
+        {
+            "id": 87,
+            "content": "امرلاح طلبان",
+            "column_min": 274,
+            "row_min": 1898,
+            "column_max": 347,
+            "row_max": 1918,
+            "width": 73,
+            "height": 20
+        },
+        {
+            "id": 88,
+            "content": "یین الملل آ ساعت ييشراء",
+            "column_min": 457,
+            "row_min": 1901,
+            "column_max": 574,
+            "row_max": 1915,
+            "width": 117,
+            "height": 14
+        },
+        {
+            "id": 89,
+            "content": "کثا 399 ٧r ك",
+            "column_min": 90,
+            "row_min": 1945,
+            "column_max": 216,
+            "row_max": 1965,
+            "width": 126,
+            "height": 20
+        },
+        {
+            "id": 90,
+            "content": "فما 6 ذبر9ى",
+            "column_min": 256,
+            "row_min": 1945,
+            "column_max": 344,
+            "row_max": 1965,
+            "width": 88,
+            "height": 20
+        },
+        {
+            "id": 91,
+            "content": "را ا م كا",
+            "column_min": 179,
+            "row_min": 1996,
+            "column_max": 264,
+            "row_max": 2015,
+            "width": 85,
+            "height": 19
+        },
+        {
+            "id": 92,
+            "content": "دانست",
+            "column_min": 629,
+            "row_min": 1999,
+            "column_max": 675,
+            "row_max": 2012,
+            "width": 46,
+            "height": 13
+        },
+        {
+            "id": 93,
+            "content": "فرماندهای که دزفول را سنگر ابدی خود",
+            "column_min": 675,
+            "row_min": 1992,
+            "column_max": 920,
+            "row_max": 2020,
+            "width": 245,
+            "height": 28
+        },
+        {
+            "id": 94,
+            "content": "ايان امال  رذصس ج9رلوجعتر",
+            "column_min": 135,
+            "row_min": 2046,
+            "column_max": 338,
+            "row_max": 2066,
+            "width": 203,
+            "height": 20
+        },
+        {
+            "id": 95,
+            "content": "جامعة ساعت پیش",
+            "column_min": 457,
+            "row_min": 2052,
+            "column_max": 554,
+            "row_max": 2066,
+            "width": 97,
+            "height": 14
+        },
+        {
+            "id": 96,
+            "content": "جين دربارن خريد نفت ايران",
+            "column_min": 92,
+            "row_min": 2095,
+            "column_max": 253,
+            "row_max": 2120,
+            "width": 161,
+            "height": 25
+        },
+        {
+            "id": 97,
+            "content": "هشدار آمریکا",
+            "column_min": 267,
+            "row_min": 2093,
+            "column_max": 348,
+            "row_max": 2117,
+            "width": 81,
+            "height": 24
+        },
+        {
+            "id": 98,
+            "content": "پیشکسوت دوثثن إمدال اورالمييك زير",
+            "column_min": 74,
+            "row_min": 2137,
+            "column_max": 294,
+            "row_max": 2165,
+            "width": 220,
+            "height": 28
+        },
+        {
+            "id": 99,
+            "content": "تر",
+            "column_min": 312,
+            "row_min": 2143,
+            "column_max": 347,
+            "row_max": 2160,
+            "width": 35,
+            "height": 17
+        },
+        {
+            "id": 100,
+            "content": "تیتریک | موج جهانی فلسطين",
+            "column_min": 727,
+            "row_min": 2142,
+            "column_max": 919,
+            "row_max": 2170,
+            "width": 192,
+            "height": 28
+        },
+        {
+            "id": 101,
+            "content": "0وا 9",
+            "column_min": 297,
+            "row_min": 2164,
+            "column_max": 350,
+            "row_max": 2184,
+            "width": 53,
+            "height": 20
+        },
+        {
+            "id": 102,
+            "content": "موچ چهانی",
+            "column_min": 1004,
+            "row_min": 2167,
+            "column_max": 1072,
+            "row_max": 2187,
+            "width": 68,
+            "height": 20
+        },
+        {
+            "id": 103,
+            "content": "رسانه ها",
+            "column_min": 457,
+            "row_min": 2203,
+            "column_max": 495,
+            "row_max": 2216,
+            "width": 38,
+            "height": 13
+        },
+        {
+            "id": 104,
+            "content": "ا ساعت پیش منتخّم",
+            "column_min": 494,
+            "row_min": 2200,
+            "column_max": 604,
+            "row_max": 2219,
+            "width": 110,
+            "height": 19
+        },
+        {
+            "id": 105,
+            "content": "به خاناها بازمی گردانند فناورى هاى ايرانى بر9",
+            "column_min": 54,
+            "row_min": 2207,
+            "column_max": 352,
+            "row_max": 2235,
+            "width": 298,
+            "height": 28
+        },
+        {
+            "id": 106,
+            "content": "دورة ذبث نام ابران >وذر9",
+            "column_min": 75,
+            "row_min": 2256,
+            "column_max": 228,
+            "row_max": 2276,
+            "width": 153,
+            "height": 20
+        },
+        {
+            "id": 107,
+            "content": "خوذرو به ا9",
+            "column_min": 275,
+            "row_min": 2254,
+            "column_max": 350,
+            "row_max": 2293,
+            "width": 75,
+            "height": 39
+        },
+        {
+            "id": 108,
+            "content": "بازی می کنی ؟ دوربین مخفی | نقش کودک اسرائیلی",
+            "column_min": 589,
+            "row_min": 2296,
+            "column_max": 919,
+            "row_max": 2321,
+            "width": 330,
+            "height": 25
+        },
+        {
+            "id": 109,
+            "content": "متذار ونان براى امرجا 9 زاين",
+            "column_min": 55,
+            "row_min": 2324,
+            "column_max": 252,
+            "row_max": 2344,
+            "width": 197,
+            "height": 20
+        },
+        {
+            "id": 110,
+            "content": "م م",
+            "column_min": 262,
+            "row_min": 2327,
+            "column_max": 317,
+            "row_max": 2341,
+            "width": 55,
+            "height": 14
+        },
+        {
+            "id": 111,
+            "content": "زلزلك",
+            "column_min": 318,
+            "row_min": 2324,
+            "column_max": 350,
+            "row_max": 2344,
+            "width": 32,
+            "height": 20
+        },
+        {
+            "id": 112,
+            "content": "سیاسی لساعت ييشرا",
+            "column_min": 457,
+            "row_min": 2354,
+            "column_max": 557,
+            "row_max": 2367,
+            "width": 100,
+            "height": 13
+        },
+        {
+            "id": 113,
+            "content": "3ق رف رس (",
+            "column_min": 55,
+            "row_min": 2374,
+            "column_max": 175,
+            "row_max": 2394,
+            "width": 120,
+            "height": 20
+        },
+        {
+            "id": 114,
+            "content": "لشناساس بنكر",
+            "column_min": 244,
+            "row_min": 2374,
+            "column_max": 332,
+            "row_max": 2394,
+            "width": 88,
+            "height": 20
+        },
+        {
+            "id": 115,
+            "content": "DS؟",
+            "column_min": 1040,
+            "row_min": 2374,
+            "column_max": 1066,
+            "row_max": 2388,
+            "width": 26,
+            "height": 14
+        },
+        {
+            "id": 116,
+            "content": "بورس دريخبندانء مسئولان درخواب",
+            "column_min": 681,
+            "row_min": 2447,
+            "column_max": 919,
+            "row_max": 2472,
+            "width": 238,
+            "height": 25
+        },
+        {
+            "id": 117,
+            "content": "٦5 مراو",
+            "column_min": 458,
+            "row_min": 2505,
+            "column_max": 488,
+            "row_max": 2514,
+            "width": 30,
+            "height": 9
+        },
+        {
+            "id": 118,
+            "content": "٢ ساعت بيثرا",
+            "column_min": 499,
+            "row_min": 2504,
+            "column_max": 566,
+            "row_max": 2518,
+            "width": 67,
+            "height": 14
+        },
+        {
+            "id": 119,
+            "content": "رسوایی اپستین همچنان دامن گیر دونالد ترامپ",
+            "column_min": 617,
+            "row_min": 2597,
+            "column_max": 919,
+            "row_max": 2623,
+            "width": 302,
+            "height": 26
+        },
+        {
+            "id": 120,
+            "content": "یین الملل",
+            "column_min": 457,
+            "row_min": 2655,
+            "column_max": 503,
+            "row_max": 2669,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 121,
+            "content": "ع ساعت پیش",
+            "column_min": 510,
+            "row_min": 2652,
+            "column_max": 577,
+            "row_max": 2672,
+            "width": 67,
+            "height": 20
+        },
+        {
+            "id": 122,
+            "content": "همدان",
+            "column_min": 212,
+            "row_min": 2691,
+            "column_max": 258,
+            "row_max": 2708,
+            "width": 46,
+            "height": 17
+        },
+        {
+            "id": 123,
+            "content": "اربغين شهداى 9بدار",
+            "column_min": 256,
+            "row_min": 2685,
+            "column_max": 396,
+            "row_max": 2713,
+            "width": 140,
+            "height": 28
+        },
+        {
+            "id": 124,
+            "content": "درکرح وم",
+            "column_min": 235,
+            "row_min": 2728,
+            "column_max": 327,
+            "row_max": 2752,
+            "width": 92,
+            "height": 24
+        },
+        {
+            "id": 125,
+            "content": "اربغين",
+            "column_min": 330,
+            "row_min": 2732,
+            "column_max": 373,
+            "row_max": 2752,
+            "width": 43,
+            "height": 20
+        },
+        {
+            "id": 126,
+            "content": "بچههای مدرس ریان انتقام امیرعلی را میگیرند",
+            "column_min": 622,
+            "row_min": 2749,
+            "column_max": 919,
+            "row_max": 2774,
+            "width": 297,
+            "height": 25
+        },
+        {
+            "id": 127,
+            "content": "رامر",
+            "column_min": 220,
+            "row_min": 2774,
+            "column_max": 373,
+            "row_max": 2790,
+            "width": 153,
+            "height": 16
+        },
+        {
+            "id": 128,
+            "content": "٣ ساعت پیش | زندگی",
+            "column_min": 457,
+            "row_min": 2803,
+            "column_max": 563,
+            "row_max": 2823,
+            "width": 106,
+            "height": 20
+        },
+        {
+            "id": 129,
+            "content": "سخنكوى استقلال بلندكوى حواشى شد",
+            "column_min": 673,
+            "row_min": 2901,
+            "column_max": 918,
+            "row_max": 2921,
+            "width": 245,
+            "height": 20
+        },
+        {
+            "id": 130,
+            "content": "موضوعات داغ",
+            "column_min": 284,
+            "row_min": 2924,
+            "column_max": 395,
+            "row_max": 2954,
+            "width": 111,
+            "height": 30
+        },
+        {
+            "id": 131,
+            "content": "٣ ساعت پيش | ورزشى",
+            "column_min": 457,
+            "row_min": 2954,
+            "column_max": 566,
+            "row_max": 2974,
+            "width": 109,
+            "height": 20
+        },
+        {
+            "id": 132,
+            "content": "جامعه",
+            "column_min": 327,
+            "row_min": 2984,
+            "column_max": 364,
+            "row_max": 2998,
+            "width": 37,
+            "height": 14
+        },
+        {
+            "id": 133,
+            "content": "٤G",
+            "column_min": 1013,
+            "row_min": 2984,
+            "column_max": 1036,
+            "row_max": 3003,
+            "width": 23,
+            "height": 19
+        },
+        {
+            "id": 134,
+            "content": "خبر",
+            "column_min": 342,
+            "row_min": 3010,
+            "column_max": 364,
+            "row_max": 3024,
+            "width": 22,
+            "height": 14
+        },
+        {
+            "id": 135,
+            "content": "٥٤",
+            "column_min": 371,
+            "row_min": 3007,
+            "column_max": 394,
+            "row_max": 3024,
+            "width": 23,
+            "height": 17
+        },
+        {
+            "id": 136,
+            "content": "اقتصاد",
+            "column_min": 324,
+            "row_min": 3055,
+            "column_max": 367,
+            "row_max": 3069,
+            "width": 43,
+            "height": 14
+        },
+        {
+            "id": 137,
+            "content": "هرگونه شرارت احتمالى دشمن آماددايم برای مقابله رضایی : محسن",
+            "column_min": 489,
+            "row_min": 3049,
+            "column_max": 915,
+            "row_max": 3075,
+            "width": 426,
+            "height": 26
+        },
+        {
+            "id": 138,
+            "content": "٨٧ خبر",
+            "column_min": 348,
+            "row_min": 3081,
+            "column_max": 394,
+            "row_max": 3098,
+            "width": 46,
+            "height": 17
+        },
+        {
+            "id": 139,
+            "content": "سپاسی",
+            "column_min": 457,
+            "row_min": 3108,
+            "column_max": 492,
+            "row_max": 3122,
+            "width": 35,
+            "height": 14
+        },
+        {
+            "id": 140,
+            "content": "٤ ساعت پيش ",
+            "column_min": 498,
+            "row_min": 3105,
+            "column_max": 569,
+            "row_max": 3123,
+            "width": 71,
+            "height": 18
+        },
+        {
+            "id": 141,
+            "content": "عرب",
+            "column_min": 339,
+            "row_min": 3132,
+            "column_max": 370,
+            "row_max": 3148,
+            "width": 31,
+            "height": 16
+        },
+        {
+            "id": 142,
+            "content": "سیاست",
+            "column_min": 321,
+            "row_min": 3206,
+            "column_max": 367,
+            "row_max": 3219,
+            "width": 46,
+            "height": 13
+        },
+        {
+            "id": 143,
+            "content": "سقوط دلار آمریکا شدت گرفت",
+            "column_min": 731,
+            "row_min": 3199,
+            "column_max": 919,
+            "row_max": 3223,
+            "width": 188,
+            "height": 24
+        },
+        {
+            "id": 144,
+            "content": "٦٢ خبر",
+            "column_min": 351,
+            "row_min": 3229,
+            "column_max": 394,
+            "row_max": 3246,
+            "width": 43,
+            "height": 17
+        },
+        {
+            "id": 145,
+            "content": "افتصاد",
+            "column_min": 457,
+            "row_min": 3256,
+            "column_max": 492,
+            "row_max": 3270,
+            "width": 35,
+            "height": 14
+        },
+        {
+            "id": 146,
+            "content": "٤ ساعت پيش",
+            "column_min": 499,
+            "row_min": 3256,
+            "column_max": 566,
+            "row_max": 3273,
+            "width": 67,
+            "height": 17
+        },
+        {
+            "id": 147,
+            "content": "ورزش",
+            "column_min": 330,
+            "row_min": 3280,
+            "column_max": 370,
+            "row_max": 3299,
+            "width": 40,
+            "height": 19
+        },
+        {
+            "id": 148,
+            "content": "بیشتر",
+            "column_min": 354,
+            "row_min": 3351,
+            "column_max": 394,
+            "row_max": 3370,
+            "width": 40,
+            "height": 19
+        },
+        {
+            "id": 149,
+            "content": "ممكن است بعدها برايمان كران تمام شود",
+            "column_min": 577,
+            "row_min": 3349,
+            "column_max": 842,
+            "row_max": 3378,
+            "width": 265,
+            "height": 29
+        },
+        {
+            "id": 150,
+            "content": "تصميمى",
+            "column_min": 856,
+            "row_min": 3352,
+            "column_max": 916,
+            "row_max": 3372,
+            "width": 60,
+            "height": 20
+        },
+        {
+            "id": 151,
+            "content": "٥ ساعت پیش / سپاسی",
+            "column_min": 457,
+            "row_min": 3406,
+            "column_max": 569,
+            "row_max": 3425,
+            "width": 112,
+            "height": 19
+        },
+        {
+            "id": 152,
+            "content": "حریم خمومی",
+            "column_min": 211,
+            "row_min": 3434,
+            "column_max": 293,
+            "row_max": 3456,
+            "width": 82,
+            "height": 22
+        },
+        {
+            "id": 153,
+            "content": "سباستهای حفظ",
+            "column_min": 294,
+            "row_min": 3436,
+            "column_max": 391,
+            "row_max": 3450,
+            "width": 97,
+            "height": 14
+        },
+        {
+            "id": 154,
+            "content": "محفدظ السث",
+            "column_min": 188,
+            "row_min": 3457,
+            "column_max": 261,
+            "row_max": 3471,
+            "width": 73,
+            "height": 14
+        },
+        {
+            "id": 155,
+            "content": "حقوق براى فارس",
+            "column_min": 262,
+            "row_min": 3457,
+            "column_max": 353,
+            "row_max": 3477,
+            "width": 91,
+            "height": 20
+        },
+        {
+            "id": 156,
+            "content": "روز نوشت",
+            "column_min": 1009,
+            "row_min": 3569,
+            "column_max": 1087,
+            "row_max": 3593,
+            "width": 78,
+            "height": 24
+        },
+        {
+            "id": 157,
+            "content": "شعر ...",
+            "column_min": 555,
+            "row_min": 3623,
+            "column_max": 592,
+            "row_max": 3637,
+            "width": 37,
+            "height": 14
+        },
+        {
+            "id": 158,
+            "content": "وقتى موشك بالستيك ايرانى",
+            "column_min": 593,
+            "row_min": 3623,
+            "column_max": 746,
+            "row_max": 3643,
+            "width": 153,
+            "height": 20
+        },
+        {
+            "id": 159,
+            "content": "يک ابرروایت ازسه خط روایی درپنج ..",
+            "column_min": 871,
+            "row_min": 3623,
+            "column_max": 1080,
+            "row_max": 3643,
+            "width": 209,
+            "height": 20
+        },
+        {
+            "id": 160,
+            "content": "ابراهیم شکوری",
+            "column_min": 537,
+            "row_min": 3652,
+            "column_max": 625,
+            "row_max": 3672,
+            "width": 88,
+            "height": 20
+        },
+        {
+            "id": 161,
+            "content": "محسن مهدبإن",
+            "column_min": 871,
+            "row_min": 3655,
+            "column_max": 956,
+            "row_max": 3669,
+            "width": 85,
+            "height": 14
+        },
+        {
+            "id": 162,
+            "content": "ن ٠ ",
+            "column_min": 639,
+            "row_min": 3772,
+            "column_max": 668,
+            "row_max": 3781,
+            "width": 29,
+            "height": 9
+        },
+        {
+            "id": 163,
+            "content": "١ ٥ ٥ ،",
+            "column_min": 695,
+            "row_min": 3772,
+            "column_max": 745,
+            "row_max": 3781,
+            "width": 50,
+            "height": 9
+        },
+        {
+            "id": 164,
+            "content": "نسیییت حدی  اصىحاب وسانه",
+            "column_min": 919,
+            "row_min": 3771,
+            "column_max": 1077,
+            "row_max": 3785,
+            "width": 158,
+            "height": 14
+        },
+        {
+            "id": 165,
+            "content": "عباسی",
+            "column_min": 121,
+            "row_min": 1109,
+            "column_max": 160,
+            "row_max": 1128,
+            "width": 39,
+            "height": 19
+        },
+        {
+            "id": 166,
+            "content": "می بینند",
+            "column_min": 151,
+            "row_min": 1174,
+            "column_max": 199,
+            "row_max": 1193,
+            "width": 48,
+            "height": 19
+        },
+        {
+            "id": 167,
+            "content": "الذراطی .",
+            "column_min": 226,
+            "row_min": 1895,
+            "column_max": 275,
+            "row_max": 1922,
+            "width": 49,
+            "height": 27
+        },
+        {
+            "id": 168,
+            "content": "عكس ",
+            "column_min": 331,
+            "row_min": 2440,
+            "column_max": 380,
+            "row_max": 2460,
+            "width": 49,
+            "height": 20
+        },
+        {
+            "id": 169,
+            "content": "تماق",
+            "column_min": 354,
+            "row_min": 3452,
+            "column_max": 392,
+            "row_max": 3475,
+            "width": 38,
+            "height": 23
+        }
+    ]
+}

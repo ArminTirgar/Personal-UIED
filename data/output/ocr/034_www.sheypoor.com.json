@@ -1,0 +1,1729 @@
+{
+    "img_shape": [
+        2771,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "ثبت آکهی رايکان",
+            "column_min": 131,
+            "row_min": 40,
+            "column_max": 221,
+            "row_max": 57,
+            "width": 90,
+            "height": 17
+        },
+        {
+            "id": 1,
+            "content": "حساب من",
+            "column_min": 291,
+            "row_min": 42,
+            "column_max": 349,
+            "row_max": 57,
+            "width": 58,
+            "height": 15
+        },
+        {
+            "id": 2,
+            "content": "پیام نعا",
+            "column_min": 401,
+            "row_min": 42,
+            "column_max": 440,
+            "row_max": 59,
+            "width": 39,
+            "height": 17
+        },
+        {
+            "id": 3,
+            "content": "ذخیردها",
+            "column_min": 499,
+            "row_min": 40,
+            "column_max": 548,
+            "row_max": 57,
+            "width": 49,
+            "height": 17
+        },
+        {
+            "id": 4,
+            "content": "همهی ايران",
+            "column_min": 680,
+            "row_min": 40,
+            "column_max": 756,
+            "row_max": 59,
+            "width": 76,
+            "height": 19
+        },
+        {
+            "id": 5,
+            "content": "جستجودر سيبور",
+            "column_min": 1031,
+            "row_min": 40,
+            "column_max": 1137,
+            "row_max": 59,
+            "width": 106,
+            "height": 19
+        },
+        {
+            "id": 6,
+            "content": "شیپور",
+            "column_min": 1192,
+            "row_min": 30,
+            "column_max": 1275,
+            "row_max": 71,
+            "width": 83,
+            "height": 41
+        },
+        {
+            "id": 7,
+            "content": "سايت نیازمندی های رايگان شیپور",
+            "column_min": 1082,
+            "row_min": 108,
+            "column_max": 1324,
+            "row_max": 138,
+            "width": 242,
+            "height": 30
+        },
+        {
+            "id": 8,
+            "content": "لوازم شخصى",
+            "column_min": 123,
+            "row_min": 240,
+            "column_max": 195,
+            "row_max": 259,
+            "width": 72,
+            "height": 19
+        },
+        {
+            "id": 9,
+            "content": "لوازم موبايل  تبلت تجاری صنعتی. آداری",
+            "column_min": 228,
+            "row_min": 241,
+            "column_max": 466,
+            "row_max": 258,
+            "width": 238,
+            "height": 17
+        },
+        {
+            "id": 10,
+            "content": "لوازم الكترونيكى",
+            "column_min": 490,
+            "row_min": 241,
+            "column_max": 576,
+            "row_max": 258,
+            "width": 86,
+            "height": 17
+        },
+        {
+            "id": 11,
+            "content": "ورزش فرهنك فراغت",
+            "column_min": 602,
+            "row_min": 241,
+            "column_max": 713,
+            "row_max": 258,
+            "width": 111,
+            "height": 17
+        },
+        {
+            "id": 12,
+            "content": "لوازم خانكى",
+            "column_min": 752,
+            "row_min": 241,
+            "column_max": 814,
+            "row_max": 258,
+            "width": 62,
+            "height": 17
+        },
+        {
+            "id": 13,
+            "content": "كسب وكار",
+            "column_min": 851,
+            "row_min": 240,
+            "column_max": 913,
+            "row_max": 259,
+            "width": 62,
+            "height": 19
+        },
+        {
+            "id": 14,
+            "content": "خدمات",
+            "column_min": 921,
+            "row_min": 241,
+            "column_max": 962,
+            "row_max": 256,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 15,
+            "content": "استخدام",
+            "column_min": 1007,
+            "row_min": 241,
+            "column_max": 1057,
+            "row_max": 254,
+            "width": 50,
+            "height": 13
+        },
+        {
+            "id": 16,
+            "content": "املاک",
+            "column_min": 1142,
+            "row_min": 241,
+            "column_max": 1174,
+            "row_max": 256,
+            "width": 32,
+            "height": 15
+        },
+        {
+            "id": 17,
+            "content": "وسايل نقليه",
+            "column_min": 1245,
+            "row_min": 239,
+            "column_max": 1317,
+            "row_max": 258,
+            "width": 72,
+            "height": 19
+        },
+        {
+            "id": 18,
+            "content": "ازخودرو کلاسيک تا ماشين سنگین",
+            "column_min": 1080,
+            "row_min": 295,
+            "column_max": 1322,
+            "row_max": 323,
+            "width": 242,
+            "height": 28
+        },
+        {
+            "id": 19,
+            "content": "قيمت روز خودروى صفر",
+            "column_min": 271,
+            "row_min": 380,
+            "column_max": 416,
+            "row_max": 399,
+            "width": 145,
+            "height": 19
+        },
+        {
+            "id": 20,
+            "content": "سنگین ماشین",
+            "column_min": 732,
+            "row_min": 375,
+            "column_max": 825,
+            "row_max": 402,
+            "width": 93,
+            "height": 27
+        },
+        {
+            "id": 21,
+            "content": "خودرو",
+            "column_min": 1189,
+            "row_min": 382,
+            "column_max": 1230,
+            "row_max": 399,
+            "width": 41,
+            "height": 17
+        },
+        {
+            "id": 22,
+            "content": "مشخصات فنى خودرو",
+            "column_min": 282,
+            "row_min": 470,
+            "column_max": 414,
+            "row_max": 490,
+            "width": 132,
+            "height": 20
+        },
+        {
+            "id": 23,
+            "content": "عمرانی كشاورزی",
+            "column_min": 713,
+            "row_min": 473,
+            "column_max": 823,
+            "row_max": 490,
+            "width": 110,
+            "height": 17
+        },
+        {
+            "id": 24,
+            "content": "خودرو اقساط",
+            "column_min": 1148,
+            "row_min": 470,
+            "column_max": 1230,
+            "row_max": 490,
+            "width": 82,
+            "height": 20
+        },
+        {
+            "id": 25,
+            "content": "00-0",
+            "column_min": 858,
+            "row_min": 481,
+            "column_max": 901,
+            "row_max": 498,
+            "width": 43,
+            "height": 17
+        },
+        {
+            "id": 26,
+            "content": "مجله خودرو",
+            "column_min": 338,
+            "row_min": 566,
+            "column_max": 414,
+            "row_max": 583,
+            "width": 76,
+            "height": 17
+        },
+        {
+            "id": 27,
+            "content": "موتور سيكلت",
+            "column_min": 737,
+            "row_min": 564,
+            "column_max": 823,
+            "row_max": 583,
+            "width": 86,
+            "height": 19
+        },
+        {
+            "id": 28,
+            "content": "خودرو کلاسيك",
+            "column_min": 1139,
+            "row_min": 564,
+            "column_max": 1230,
+            "row_max": 583,
+            "width": 91,
+            "height": 19
+        },
+        {
+            "id": 29,
+            "content": "مختلف",
+            "column_min": 1072,
+            "row_min": 644,
+            "column_max": 1124,
+            "row_max": 659,
+            "width": 52,
+            "height": 15
+        },
+        {
+            "id": 30,
+            "content": "آگهی های شغلی در شهرهای",
+            "column_min": 1123,
+            "row_min": 638,
+            "column_max": 1324,
+            "row_max": 664,
+            "width": 201,
+            "height": 26
+        },
+        {
+            "id": 31,
+            "content": "استخدام",
+            "column_min": 184,
+            "row_min": 709,
+            "column_max": 246,
+            "row_max": 730,
+            "width": 62,
+            "height": 21
+        },
+        {
+            "id": 32,
+            "content": "استخدام",
+            "column_min": 585,
+            "row_min": 707,
+            "column_max": 650,
+            "row_max": 732,
+            "width": 65,
+            "height": 25
+        },
+        {
+            "id": 33,
+            "content": "استخدام",
+            "column_min": 786,
+            "row_min": 707,
+            "column_max": 849,
+            "row_max": 732,
+            "width": 63,
+            "height": 25
+        },
+        {
+            "id": 34,
+            "content": "استخدام نگهبان",
+            "column_min": 941,
+            "row_min": 708,
+            "column_max": 1052,
+            "row_max": 732,
+            "width": 111,
+            "height": 24
+        },
+        {
+            "id": 35,
+            "content": "كار در منزل",
+            "column_min": 1178,
+            "row_min": 711,
+            "column_max": 1250,
+            "row_max": 730,
+            "width": 72,
+            "height": 19
+        },
+        {
+            "id": 36,
+            "content": "در آمل",
+            "column_min": 200,
+            "row_min": 735,
+            "column_max": 243,
+            "row_max": 754,
+            "width": 43,
+            "height": 19
+        },
+        {
+            "id": 37,
+            "content": "در بابل",
+            "column_min": 397,
+            "row_min": 735,
+            "column_max": 444,
+            "row_max": 754,
+            "width": 47,
+            "height": 19
+        },
+        {
+            "id": 38,
+            "content": "در ساری",
+            "column_min": 594,
+            "row_min": 737,
+            "column_max": 646,
+            "row_max": 754,
+            "width": 52,
+            "height": 17
+        },
+        {
+            "id": 39,
+            "content": "در تهران",
+            "column_min": 795,
+            "row_min": 737,
+            "column_max": 847,
+            "row_max": 754,
+            "width": 52,
+            "height": 17
+        },
+        {
+            "id": 40,
+            "content": "در همهى ايران",
+            "column_min": 958,
+            "row_min": 737,
+            "column_max": 1046,
+            "row_max": 756,
+            "width": 88,
+            "height": 19
+        },
+        {
+            "id": 41,
+            "content": "٤٥٧٥٢I؟",
+            "column_min": 1057,
+            "row_min": 737,
+            "column_max": 1102,
+            "row_max": 752,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 42,
+            "content": "در عمهى ايران",
+            "column_min": 1159,
+            "row_min": 737,
+            "column_max": 1247,
+            "row_max": 756,
+            "width": 88,
+            "height": 19
+        },
+        {
+            "id": 43,
+            "content": "پیشنهادهای ویژه املاک",
+            "column_min": 1174,
+            "row_min": 802,
+            "column_max": 1322,
+            "row_max": 823,
+            "width": 148,
+            "height": 21
+        },
+        {
+            "id": 44,
+            "content": "خرید ويلا",
+            "column_min": 427,
+            "row_min": 886,
+            "column_max": 488,
+            "row_max": 905,
+            "width": 61,
+            "height": 19
+        },
+        {
+            "id": 45,
+            "content": "آيارتمان اجارا خانه رلهن",
+            "column_min": 719,
+            "row_min": 884,
+            "column_max": 898,
+            "row_max": 907,
+            "width": 179,
+            "height": 23
+        },
+        {
+            "id": 46,
+            "content": "فروش خانه وآيارتمان",
+            "column_min": 1113,
+            "row_min": 884,
+            "column_max": 1258,
+            "row_max": 905,
+            "width": 145,
+            "height": 21
+        },
+        {
+            "id": 47,
+            "content": "خرید",
+            "column_min": 1271,
+            "row_min": 888,
+            "column_max": 1304,
+            "row_max": 905,
+            "width": 33,
+            "height": 17
+        },
+        {
+            "id": 48,
+            "content": "خريد ويلا مازندران",
+            "column_min": 375,
+            "row_min": 937,
+            "column_max": 489,
+            "row_max": 962,
+            "width": 114,
+            "height": 25
+        },
+        {
+            "id": 49,
+            "content": "اجاره خانه درتهران",
+            "column_min": 778,
+            "row_min": 940,
+            "column_max": 897,
+            "row_max": 960,
+            "width": 119,
+            "height": 20
+        },
+        {
+            "id": 50,
+            "content": "خرید خائه در تهران",
+            "column_min": 1184,
+            "row_min": 937,
+            "column_max": 1305,
+            "row_max": 961,
+            "width": 121,
+            "height": 24
+        },
+        {
+            "id": 51,
+            "content": "شهر  قائم",
+            "column_min": 371,
+            "row_min": 994,
+            "column_max": 433,
+            "row_max": 1017,
+            "width": 62,
+            "height": 23
+        },
+        {
+            "id": 52,
+            "content": "خرید ویلا",
+            "column_min": 431,
+            "row_min": 999,
+            "column_max": 488,
+            "row_max": 1016,
+            "width": 57,
+            "height": 17
+        },
+        {
+            "id": 53,
+            "content": "اجاره خانه در سارى",
+            "column_min": 780,
+            "row_min": 996,
+            "column_max": 897,
+            "row_max": 1016,
+            "width": 117,
+            "height": 20
+        },
+        {
+            "id": 54,
+            "content": "خريد خانه در سارى",
+            "column_min": 1187,
+            "row_min": 996,
+            "column_max": 1304,
+            "row_max": 1016,
+            "width": 117,
+            "height": 20
+        },
+        {
+            "id": 55,
+            "content": "خريد ويلا رامسر",
+            "column_min": 391,
+            "row_min": 1054,
+            "column_max": 488,
+            "row_max": 1075,
+            "width": 97,
+            "height": 21
+        },
+        {
+            "id": 56,
+            "content": "اجاره خانه در آمل",
+            "column_min": 789,
+            "row_min": 1055,
+            "column_max": 897,
+            "row_max": 1074,
+            "width": 108,
+            "height": 19
+        },
+        {
+            "id": 57,
+            "content": "خانه در بابل خرید",
+            "column_min": 1193,
+            "row_min": 1053,
+            "column_max": 1305,
+            "row_max": 1076,
+            "width": 112,
+            "height": 23
+        },
+        {
+            "id": 58,
+            "content": "خريد ويلا تنكابن",
+            "column_min": 388,
+            "row_min": 1111,
+            "column_max": 488,
+            "row_max": 1131,
+            "width": 100,
+            "height": 20
+        },
+        {
+            "id": 59,
+            "content": "اجاره خانه در تنکابن",
+            "column_min": 768,
+            "row_min": 1106,
+            "column_max": 897,
+            "row_max": 1134,
+            "width": 129,
+            "height": 28
+        },
+        {
+            "id": 60,
+            "content": "خرید خانه درپردیس",
+            "column_min": 1176,
+            "row_min": 1111,
+            "column_max": 1304,
+            "row_max": 1131,
+            "width": 128,
+            "height": 20
+        },
+        {
+            "id": 61,
+            "content": "خريد ويلا خزر شهر",
+            "column_min": 375,
+            "row_min": 1170,
+            "column_max": 488,
+            "row_max": 1187,
+            "width": 113,
+            "height": 17
+        },
+        {
+            "id": 62,
+            "content": "اجاره خانه در اصفهان",
+            "column_min": 763,
+            "row_min": 1168,
+            "column_max": 899,
+            "row_max": 1187,
+            "width": 136,
+            "height": 19
+        },
+        {
+            "id": 63,
+            "content": "خرید خانه در رشت",
+            "column_min": 1189,
+            "row_min": 1168,
+            "column_max": 1304,
+            "row_max": 1187,
+            "width": 115,
+            "height": 19
+        },
+        {
+            "id": 64,
+            "content": "خريد ويلا كردان",
+            "column_min": 393,
+            "row_min": 1226,
+            "column_max": 488,
+            "row_max": 1245,
+            "width": 95,
+            "height": 19
+        },
+        {
+            "id": 65,
+            "content": "اجاره خانه درکرج",
+            "column_min": 787,
+            "row_min": 1224,
+            "column_max": 897,
+            "row_max": 1245,
+            "width": 110,
+            "height": 21
+        },
+        {
+            "id": 66,
+            "content": "خانه در آمل",
+            "column_min": 1198,
+            "row_min": 1226,
+            "column_max": 1271,
+            "row_max": 1243,
+            "width": 73,
+            "height": 17
+        },
+        {
+            "id": 67,
+            "content": "فروش فورى خودرو شما با",
+            "column_min": 683,
+            "row_min": 1325,
+            "column_max": 1015,
+            "row_max": 1369,
+            "width": 332,
+            "height": 44
+        },
+        {
+            "id": 68,
+            "content": "K/٦0DDRO :5",
+            "column_min": 131,
+            "row_min": 1365,
+            "column_max": 221,
+            "row_max": 1384,
+            "width": 90,
+            "height": 19
+        },
+        {
+            "id": 69,
+            "content": "ثبت درخواست",
+            "column_min": 257,
+            "row_min": 1359,
+            "column_max": 365,
+            "row_max": 1383,
+            "width": 108,
+            "height": 24
+        },
+        {
+            "id": 70,
+            "content": "بدون نياز به آگهی",
+            "column_min": 421,
+            "row_min": 1346,
+            "column_max": 671,
+            "row_max": 1394,
+            "width": 250,
+            "height": 48
+        },
+        {
+            "id": 71,
+            "content": "خرید پیشنهاد ثبت شد!",
+            "column_min": 1070,
+            "row_min": 1350,
+            "column_max": 1158,
+            "row_max": 1390,
+            "width": 88,
+            "height": 40
+        },
+        {
+            "id": 72,
+            "content": "خودر1٥9",
+            "column_min": 890,
+            "row_min": 1377,
+            "column_max": 1014,
+            "row_max": 1420,
+            "width": 124,
+            "height": 43
+        },
+        {
+            "id": 73,
+            "content": "شهرهای شمال ايران",
+            "column_min": 1177,
+            "row_min": 1452,
+            "column_max": 1323,
+            "row_max": 1478,
+            "width": 146,
+            "height": 26
+        },
+        {
+            "id": 74,
+            "content": "گنىل كاووس",
+            "column_min": 160,
+            "row_min": 1571,
+            "column_max": 252,
+            "row_max": 1599,
+            "width": 92,
+            "height": 28
+        },
+        {
+            "id": 75,
+            "content": "لاهیجان",
+            "column_min": 518,
+            "row_min": 1571,
+            "column_max": 585,
+            "row_max": 1595,
+            "width": 67,
+            "height": 24
+        },
+        {
+            "id": 76,
+            "content": "قائم شهر",
+            "column_min": 860,
+            "row_min": 1571,
+            "column_max": 931,
+            "row_max": 1598,
+            "width": 71,
+            "height": 27
+        },
+        {
+            "id": 77,
+            "content": "بابل",
+            "column_min": 1224,
+            "row_min": 1575,
+            "column_max": 1258,
+            "row_max": 1594,
+            "width": 34,
+            "height": 19
+        },
+        {
+            "id": 78,
+            "content": "گرگان",
+            "column_min": 182,
+            "row_min": 1686,
+            "column_max": 229,
+            "row_max": 1712,
+            "width": 47,
+            "height": 26
+        },
+        {
+            "id": 79,
+            "content": "آستارا",
+            "column_min": 354,
+            "row_min": 1688,
+            "column_max": 403,
+            "row_max": 1712,
+            "width": 49,
+            "height": 24
+        },
+        {
+            "id": 80,
+            "content": "نوشهر",
+            "column_min": 873,
+            "row_min": 1689,
+            "column_max": 921,
+            "row_max": 1709,
+            "width": 48,
+            "height": 20
+        },
+        {
+            "id": 81,
+            "content": "ساری",
+            "column_min": 1048,
+            "row_min": 1694,
+            "column_max": 1089,
+            "row_max": 1711,
+            "width": 41,
+            "height": 17
+        },
+        {
+            "id": 82,
+            "content": "جستجوهای پرطرفدار",
+            "column_min": 1168,
+            "row_min": 1763,
+            "column_max": 1322,
+            "row_max": 1792,
+            "width": 154,
+            "height": 29
+        },
+        {
+            "id": 83,
+            "content": "واكذارى حيوانا",
+            "column_min": 394,
+            "row_min": 1833,
+            "column_max": 491,
+            "row_max": 1857,
+            "width": 97,
+            "height": 24
+        },
+        {
+            "id": 84,
+            "content": "موتور سيكلت",
+            "column_min": 806,
+            "row_min": 1836,
+            "column_max": 897,
+            "row_max": 1856,
+            "width": 91,
+            "height": 20
+        },
+        {
+            "id": 85,
+            "content": "موتور چهار",
+            "column_min": 687,
+            "row_min": 1882,
+            "column_max": 754,
+            "row_max": 1901,
+            "width": 67,
+            "height": 19
+        },
+        {
+            "id": 86,
+            "content": "چرخ خیاطی",
+            "column_min": 1092,
+            "row_min": 1882,
+            "column_max": 1165,
+            "row_max": 1901,
+            "width": 73,
+            "height": 19
+        },
+        {
+            "id": 87,
+            "content": "كبوتر",
+            "column_min": 176,
+            "row_min": 1893,
+            "column_max": 210,
+            "row_max": 1912,
+            "width": 34,
+            "height": 19
+        },
+        {
+            "id": 88,
+            "content": "طوم",
+            "column_min": 302,
+            "row_min": 1895,
+            "column_max": 332,
+            "row_max": 1910,
+            "width": 30,
+            "height": 15
+        },
+        {
+            "id": 89,
+            "content": "دام 9 طیور",
+            "column_min": 397,
+            "row_min": 1895,
+            "column_max": 466,
+            "row_max": 1912,
+            "width": 69,
+            "height": 17
+        },
+        {
+            "id": 90,
+            "content": "موتور کراس",
+            "column_min": 561,
+            "row_min": 1892,
+            "column_max": 637,
+            "row_max": 1912,
+            "width": 76,
+            "height": 20
+        },
+        {
+            "id": 91,
+            "content": "موتور مینی",
+            "column_min": 804,
+            "row_min": 1895,
+            "column_max": 875,
+            "row_max": 1912,
+            "width": 71,
+            "height": 17
+        },
+        {
+            "id": 92,
+            "content": "تردمیل خانگی",
+            "column_min": 966,
+            "row_min": 1893,
+            "column_max": 1050,
+            "row_max": 1912,
+            "width": 84,
+            "height": 19
+        },
+        {
+            "id": 93,
+            "content": "طلا دست دوم",
+            "column_min": 1204,
+            "row_min": 1893,
+            "column_max": 1291,
+            "row_max": 1910,
+            "width": 87,
+            "height": 17
+        },
+        {
+            "id": 94,
+            "content": "صنعتی",
+            "column_min": 1104,
+            "row_min": 1904,
+            "column_max": 1151,
+            "row_max": 1924,
+            "width": 47,
+            "height": 20
+        },
+        {
+            "id": 95,
+            "content": "اکانت کالاف",
+            "column_min": 1092,
+            "row_min": 1949,
+            "column_max": 1165,
+            "row_max": 1966,
+            "width": 73,
+            "height": 17
+        },
+        {
+            "id": 96,
+            "content": "خط",
+            "column_min": 1254,
+            "row_min": 1949,
+            "column_max": 1278,
+            "row_max": 1964,
+            "width": 24,
+            "height": 15
+        },
+        {
+            "id": 97,
+            "content": "کربه",
+            "column_min": 178,
+            "row_min": 1962,
+            "column_max": 208,
+            "row_max": 1977,
+            "width": 30,
+            "height": 15
+        },
+        {
+            "id": 98,
+            "content": "عروس هلندى",
+            "column_min": 388,
+            "row_min": 1962,
+            "column_max": 475,
+            "row_max": 1979,
+            "width": 87,
+            "height": 17
+        },
+        {
+            "id": 99,
+            "content": "موتور تريل",
+            "column_min": 566,
+            "row_min": 1962,
+            "column_max": 635,
+            "row_max": 1979,
+            "width": 69,
+            "height": 17
+        },
+        {
+            "id": 100,
+            "content": "موتور ياكشتى",
+            "column_min": 676,
+            "row_min": 1960,
+            "column_max": 765,
+            "row_max": 1979,
+            "width": 89,
+            "height": 19
+        },
+        {
+            "id": 101,
+            "content": "موتور سنکین",
+            "column_min": 794,
+            "row_min": 1956,
+            "column_max": 882,
+            "row_max": 1985,
+            "width": 88,
+            "height": 29
+        },
+        {
+            "id": 102,
+            "content": "پلی",
+            "column_min": 1031,
+            "row_min": 1962,
+            "column_max": 1055,
+            "row_max": 1981,
+            "width": 24,
+            "height": 19
+        },
+        {
+            "id": 103,
+            "content": "دیوتی",
+            "column_min": 1109,
+            "row_min": 1975,
+            "column_max": 1148,
+            "row_max": 1992,
+            "width": 39,
+            "height": 17
+        },
+        {
+            "id": 104,
+            "content": "همراه اول",
+            "column_min": 1217,
+            "row_min": 1973,
+            "column_max": 1278,
+            "row_max": 1992,
+            "width": 61,
+            "height": 19
+        },
+        {
+            "id": 105,
+            "content": "شهرهای پربازدید",
+            "column_min": 1199,
+            "row_min": 2066,
+            "column_max": 1323,
+            "row_max": 2093,
+            "width": 124,
+            "height": 27
+        },
+        {
+            "id": 106,
+            "content": "اراک بوئين زهرا اردبیل همدان",
+            "column_min": 154,
+            "row_min": 2118,
+            "column_max": 373,
+            "row_max": 2137,
+            "width": 219,
+            "height": 19
+        },
+        {
+            "id": 107,
+            "content": "زنجان ارومیه قم شاهرود قزوین کاشمر تبریز شیراز سقز بوكان کرج مهاباد میانه مراغه سمنان مشهد",
+            "column_min": 416,
+            "row_min": 2114,
+            "column_max": 1207,
+            "row_max": 2139,
+            "width": 791,
+            "height": 25
+        },
+        {
+            "id": 108,
+            "content": "اصفهان تهران",
+            "column_min": 1219,
+            "row_min": 2118,
+            "column_max": 1321,
+            "row_max": 2137,
+            "width": 102,
+            "height": 19
+        },
+        {
+            "id": 109,
+            "content": "کاا آگهی ايليكيشن مىتوانيد فرقى نداردكه خريدار باشيد يا فروشنده: دراين سايت شیپور خدمات است . در بازار",
+            "column_min": 159,
+            "row_min": 2202,
+            "column_max": 834,
+            "row_max": 2227,
+            "width": 675,
+            "height": 25
+        },
+        {
+            "id": 110,
+            "content": "فروش كاا",
+            "column_min": 845,
+            "row_min": 2207,
+            "column_max": 912,
+            "row_max": 2224,
+            "width": 67,
+            "height": 17
+        },
+        {
+            "id": 111,
+            "content": "با موضوع نيازمندى هاى رايكان خريد پلتفرم ثبت آکهی شیپور آنلاين",
+            "column_min": 922,
+            "row_min": 2202,
+            "column_max": 1323,
+            "row_max": 2229,
+            "width": 401,
+            "height": 27
+        },
+        {
+            "id": 112,
+            "content": "لوازم شخصى ثبت",
+            "column_min": 147,
+            "row_min": 2227,
+            "column_max": 259,
+            "row_max": 2251,
+            "width": 112,
+            "height": 24
+        },
+        {
+            "id": 113,
+            "content": "تىلت",
+            "column_min": 267,
+            "row_min": 2230,
+            "column_max": 301,
+            "row_max": 2245,
+            "width": 34,
+            "height": 15
+        },
+        {
+            "id": 114,
+            "content": "استخدام خدمات كسبوكار لوازم خانكىء ورزش فرهنگ فراغت لوازم الكترونيكىء صنعتى ادارى تجارىء موبايل خدمات خودرا دردستهبندىهاى مختلف املاكء وسايل نقليه",
+            "column_min": 311,
+            "row_min": 2227,
+            "column_max": 1321,
+            "row_max": 2251,
+            "width": 1010,
+            "height": 24
+        },
+        {
+            "id": 115,
+            "content": "از استخدام تا",
+            "column_min": 159,
+            "row_min": 2254,
+            "column_max": 241,
+            "row_max": 2271,
+            "width": 82,
+            "height": 17
+        },
+        {
+            "id": 116,
+            "content": "خانه عروس تا لوازم ٠ لباس کتاب  از تبلت تا ساز موتور سيكلت  از موبايل خودرو ويلا تا محصول موردنظر خود را ييدا كنيد. ازخانه روزانه .",
+            "column_min": 252,
+            "row_min": 2250,
+            "column_max": 1091,
+            "row_max": 2276,
+            "width": 839,
+            "height": 26
+        },
+        {
+            "id": 117,
+            "content": "جدید",
+            "column_min": 1090,
+            "row_min": 2256,
+            "column_max": 1124,
+            "row_max": 2271,
+            "width": 34,
+            "height": 15
+        },
+        {
+            "id": 118,
+            "content": "كنيد: يا ازميان صدها هزار آکهی",
+            "column_min": 1123,
+            "row_min": 2249,
+            "column_max": 1323,
+            "row_max": 2275,
+            "width": 200,
+            "height": 26
+        },
+        {
+            "id": 119,
+            "content": "جا دارند .",
+            "column_min": 1085,
+            "row_min": 2278,
+            "column_max": 1137,
+            "row_max": 2295,
+            "width": 52,
+            "height": 17
+        },
+        {
+            "id": 120,
+            "content": "وكاردر منزل در کاریابی _شیپور",
+            "column_min": 1135,
+            "row_min": 2275,
+            "column_max": 1325,
+            "row_max": 2302,
+            "width": 190,
+            "height": 27
+        },
+        {
+            "id": 121,
+            "content": "فروش مشغولند. اين يعنى حجم زيادى ازافراد خرید",
+            "column_min": 131,
+            "row_min": 2300,
+            "column_max": 450,
+            "row_max": 2323,
+            "width": 319,
+            "height": 23
+        },
+        {
+            "id": 122,
+            "content": "اپ در ١١٠ شهراز سراسر ايران بىواسطه كاربر خدمت است دراين بازار بيش از ٢٩ ميليون كاربر وب و ١٤ ميليون",
+            "column_min": 467,
+            "row_min": 2299,
+            "column_max": 1118,
+            "row_max": 2323,
+            "width": 651,
+            "height": 24
+        },
+        {
+            "id": 123,
+            "content": "معامله کالا",
+            "column_min": 1129,
+            "row_min": 2302,
+            "column_max": 1198,
+            "row_max": 2317,
+            "width": 69,
+            "height": 15
+        },
+        {
+            "id": 124,
+            "content": "شیپور محل تعامل",
+            "column_min": 1209,
+            "row_min": 2302,
+            "column_max": 1321,
+            "row_max": 2321,
+            "width": 112,
+            "height": 19
+        },
+        {
+            "id": 125,
+            "content": "بإ بازار فروش کنید خدمت مورد نظرتان را پيدا استفاده ازاين يلتفرم اينترنتىء كاا",
+            "column_min": 180,
+            "row_min": 2324,
+            "column_max": 669,
+            "row_max": 2347,
+            "width": 489,
+            "height": 23
+        },
+        {
+            "id": 126,
+            "content": "شما مىتوانيد",
+            "column_min": 683,
+            "row_min": 2326,
+            "column_max": 767,
+            "row_max": 2345,
+            "width": 84,
+            "height": 19
+        },
+        {
+            "id": 127,
+            "content": "كه آكهىهاى فروشندكان را مىبينند يا آنچه راكه خريداران به دنبالش هستند آكهى",
+            "column_min": 821,
+            "row_min": 2326,
+            "column_max": 1323,
+            "row_max": 2347,
+            "width": 502,
+            "height": 21
+        },
+        {
+            "id": 128,
+            "content": "خود را به وسعت ايران افزايش دهيد . كالاهاى",
+            "column_min": 978,
+            "row_min": 2346,
+            "column_max": 1251,
+            "row_max": 2370,
+            "width": 273,
+            "height": 24
+        },
+        {
+            "id": 129,
+            "content": "محصولات",
+            "column_min": 1258,
+            "row_min": 2350,
+            "column_max": 1321,
+            "row_max": 2369,
+            "width": 63,
+            "height": 19
+        },
+        {
+            "id": 130,
+            "content": "فيلترهاى متنوع نيزكاربا شيپوررا به تجربهاى شيرين تبديل مىكند. سرعت بيشتر آسانى استفاده 9 داشتن",
+            "column_min": 683,
+            "row_min": 2370,
+            "column_max": 1322,
+            "row_max": 2395,
+            "width": 639,
+            "height": 25
+        },
+        {
+            "id": 131,
+            "content": "خدمات",
+            "column_min": 932,
+            "row_min": 2460,
+            "column_max": 979,
+            "row_max": 2475,
+            "width": 47,
+            "height": 15
+        },
+        {
+            "id": 132,
+            "content": "راهنماى مشتريان",
+            "column_min": 1046,
+            "row_min": 2460,
+            "column_max": 1157,
+            "row_max": 2479,
+            "width": 111,
+            "height": 19
+        },
+        {
+            "id": 133,
+            "content": "شیپور",
+            "column_min": 1287,
+            "row_min": 2460,
+            "column_max": 1330,
+            "row_max": 2479,
+            "width": 43,
+            "height": 19
+        },
+        {
+            "id": 134,
+            "content": "قيمت روز خودرو",
+            "column_min": 877,
+            "row_min": 2498,
+            "column_max": 980,
+            "row_max": 2518,
+            "width": 103,
+            "height": 20
+        },
+        {
+            "id": 135,
+            "content": "سوالات متداول",
+            "column_min": 1061,
+            "row_min": 2501,
+            "column_max": 1154,
+            "row_max": 2518,
+            "width": 93,
+            "height": 17
+        },
+        {
+            "id": 136,
+            "content": "درباره شیپور",
+            "column_min": 1252,
+            "row_min": 2501,
+            "column_max": 1330,
+            "row_max": 2518,
+            "width": 78,
+            "height": 17
+        },
+        {
+            "id": 137,
+            "content": "ایلیکیشن  اردروبد",
+            "column_min": 184,
+            "row_min": 2512,
+            "column_max": 265,
+            "row_max": 2530,
+            "width": 81,
+            "height": 18
+        },
+        {
+            "id": 138,
+            "content": "دانلود مستقيم",
+            "column_min": 170,
+            "row_min": 2529,
+            "column_max": 265,
+            "row_max": 2549,
+            "width": 95,
+            "height": 20
+        },
+        {
+            "id": 139,
+            "content": "مشحصات فنى خودرو",
+            "column_min": 847,
+            "row_min": 2536,
+            "column_max": 981,
+            "row_max": 2555,
+            "width": 134,
+            "height": 19
+        },
+        {
+            "id": 140,
+            "content": "پشتیبانی تماس",
+            "column_min": 1044,
+            "row_min": 2538,
+            "column_max": 1157,
+            "row_max": 2555,
+            "width": 113,
+            "height": 17
+        },
+        {
+            "id": 141,
+            "content": "بلاگ",
+            "column_min": 1300,
+            "row_min": 2536,
+            "column_max": 1330,
+            "row_max": 2553,
+            "width": 30,
+            "height": 17
+        },
+        {
+            "id": 142,
+            "content": "i05 اپلیکیشن",
+            "column_min": 198,
+            "row_min": 2566,
+            "column_max": 265,
+            "row_max": 2583,
+            "width": 67,
+            "height": 17
+        },
+        {
+            "id": 143,
+            "content": "همه فروشكاهها",
+            "column_min": 880,
+            "row_min": 2572,
+            "column_max": 979,
+            "row_max": 2592,
+            "width": 99,
+            "height": 20
+        },
+        {
+            "id": 144,
+            "content": "پشتیبانی",
+            "column_min": 1046,
+            "row_min": 2572,
+            "column_max": 1105,
+            "row_max": 2592,
+            "width": 59,
+            "height": 20
+        },
+        {
+            "id": 145,
+            "content": "رائعنما",
+            "column_min": 1116,
+            "row_min": 2575,
+            "column_max": 1157,
+            "row_max": 2590,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 146,
+            "content": "نقشه سايت",
+            "column_min": 1252,
+            "row_min": 2572,
+            "column_max": 1330,
+            "row_max": 2592,
+            "width": 78,
+            "height": 20
+        },
+        {
+            "id": 147,
+            "content": "عضه المادمد للم4",
+            "column_min": 305,
+            "row_min": 2604,
+            "column_max": 374,
+            "row_max": 2612,
+            "width": 69,
+            "height": 8
+        },
+        {
+            "id": 148,
+            "content": "لاارندن انوی",
+            "column_min": 425,
+            "row_min": 2605,
+            "column_max": 481,
+            "row_max": 2620,
+            "width": 56,
+            "height": 15
+        },
+        {
+            "id": 149,
+            "content": "١٥٤hآ١،٦",
+            "column_min": 555,
+            "row_min": 2605,
+            "column_max": 604,
+            "row_max": 2626,
+            "width": 49,
+            "height": 21
+        },
+        {
+            "id": 150,
+            "content": "٥ ٨ ،٨",
+            "column_min": 950,
+            "row_min": 2612,
+            "column_max": 976,
+            "row_max": 2621,
+            "width": 26,
+            "height": 9
+        },
+        {
+            "id": 151,
+            "content": "مقررات قوانين",
+            "column_min": 1053,
+            "row_min": 2607,
+            "column_max": 1154,
+            "row_max": 2632,
+            "width": 101,
+            "height": 25
+        },
+        {
+            "id": 152,
+            "content": "فرصت هاى",
+            "column_min": 1258,
+            "row_min": 2611,
+            "column_max": 1330,
+            "row_max": 2629,
+            "width": 72,
+            "height": 18
+        },
+        {
+            "id": 153,
+            "content": "لسب ردرم نامجاردا",
+            "column_min": 303,
+            "row_min": 2618,
+            "column_max": 377,
+            "row_max": 2632,
+            "width": 74,
+            "height": 14
+        },
+        {
+            "id": 154,
+            "content": "نن ت م بن",
+            "column_min": 424,
+            "row_min": 2618,
+            "column_max": 479,
+            "row_max": 2633,
+            "width": 55,
+            "height": 15
+        },
+        {
+            "id": 155,
+            "content": "و نسدرا",
+            "column_min": 530,
+            "row_min": 2625,
+            "column_max": 556,
+            "row_max": 2632,
+            "width": 26,
+            "height": 7
+        },
+        {
+            "id": 156,
+            "content": "للامل لت",
+            "column_min": 573,
+            "row_min": 2625,
+            "column_max": 606,
+            "row_max": 2632,
+            "width": 33,
+            "height": 7
+        },
+        {
+            "id": 157,
+            "content": "همه مارکت ها",
+            "column_min": 176,
+            "row_min": 2631,
+            "column_max": 265,
+            "row_max": 2646,
+            "width": 89,
+            "height": 15
+        },
+        {
+            "id": 158,
+            "content": "دانلود آلونك",
+            "column_min": 903,
+            "row_min": 2646,
+            "column_max": 979,
+            "row_max": 2663,
+            "width": 76,
+            "height": 17
+        },
+        {
+            "id": 159,
+            "content": "فروش سازمانى",
+            "column_min": 888,
+            "row_min": 2683,
+            "column_max": 979,
+            "row_max": 2702,
+            "width": 91,
+            "height": 19
+        },
+        {
+            "id": 160,
+            "content": "in",
+            "column_min": 236,
+            "row_min": 2730,
+            "column_max": 263,
+            "row_max": 2755,
+            "width": 27,
+            "height": 25
+        },
+        {
+            "id": 161,
+            "content": "للو",
+            "column_min": 963,
+            "row_min": 2738,
+            "column_max": 985,
+            "row_max": 2747,
+            "width": 22,
+            "height": 9
+        },
+        {
+            "id": 162,
+            "content": "كليه حقوق اين سايت متعلق به شركت نت تجارت اهورا ) شيپورا",
+            "column_min": 990,
+            "row_min": 2735,
+            "column_max": 1323,
+            "row_max": 2754,
+            "width": 333,
+            "height": 19
+        },
+        {
+            "id": 163,
+            "content": "استخدام",
+            "column_min": 384,
+            "row_min": 708,
+            "column_max": 447,
+            "row_max": 730,
+            "width": 63,
+            "height": 22
+        },
+        {
+            "id": 164,
+            "content": "خرید",
+            "column_min": 1269,
+            "row_min": 1224,
+            "column_max": 1305,
+            "row_max": 1247,
+            "width": 36,
+            "height": 23
+        },
+        {
+            "id": 165,
+            "content": "کاربردی",
+            "column_min": 1252,
+            "row_min": 1833,
+            "column_max": 1308,
+            "row_max": 1860,
+            "width": 56,
+            "height": 27
+        },
+        {
+            "id": 166,
+            "content": "چرخ",
+            "column_min": 704,
+            "row_min": 1904,
+            "column_max": 736,
+            "row_max": 1926,
+            "width": 32,
+            "height": 22
+        },
+        {
+            "id": 167,
+            "content": "دانمی",
+            "column_min": 1213,
+            "row_min": 1947,
+            "column_max": 1255,
+            "row_max": 1969,
+            "width": 42,
+            "height": 22
+        },
+        {
+            "id": 168,
+            "content": "استیشن",
+            "column_min": 972,
+            "row_min": 1956,
+            "column_max": 1028,
+            "row_max": 1980,
+            "width": 56,
+            "height": 24
+        },
+        {
+            "id": 169,
+            "content": "می کنند .",
+            "column_min": 769,
+            "row_min": 2321,
+            "column_max": 822,
+            "row_max": 2348,
+            "width": 53,
+            "height": 27
+        },
+        {
+            "id": 170,
+            "content": "مشاوران",
+            "column_min": 893,
+            "row_min": 2607,
+            "column_max": 950,
+            "row_max": 2630,
+            "width": 57,
+            "height": 23
+        },
+        {
+            "id": 171,
+            "content": "شغلی",
+            "column_min": 1216,
+            "row_min": 2605,
+            "column_max": 1260,
+            "row_max": 2630,
+            "width": 44,
+            "height": 25
+        }
+    ]
+}

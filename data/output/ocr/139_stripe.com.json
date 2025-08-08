@@ -1,0 +1,209 @@
+{
+    "img_shape": [
+        1080,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Bruno Bernardino",
+            "column_min": 535,
+            "row_min": 213,
+            "column_max": 665,
+            "row_max": 229,
+            "width": 130,
+            "height": 16
+        },
+        {
+            "id": 1,
+            "content": "with card Pay",
+            "column_min": 1035,
+            "row_min": 203,
+            "column_max": 1176,
+            "row_max": 233,
+            "width": 141,
+            "height": 30
+        },
+        {
+            "id": 2,
+            "content": "Email",
+            "column_min": 1039,
+            "row_min": 251,
+            "column_max": 1079,
+            "row_max": 267,
+            "width": 40,
+            "height": 16
+        },
+        {
+            "id": 3,
+            "content": "Luis bridge Porto Portugal 2021.02.14",
+            "column_min": 497,
+            "row_min": 263,
+            "column_max": 845,
+            "row_max": 288,
+            "width": 348,
+            "height": 25
+        },
+        {
+            "id": 4,
+            "content": "&3,00",
+            "column_min": 495,
+            "row_min": 293,
+            "column_max": 617,
+            "row_max": 331,
+            "width": 122,
+            "height": 38
+        },
+        {
+            "id": 5,
+            "content": "Card information",
+            "column_min": 1039,
+            "row_min": 327,
+            "column_max": 1153,
+            "row_max": 343,
+            "width": 114,
+            "height": 16
+        },
+        {
+            "id": 6,
+            "content": "Original PNG file  2360 x 1640 in pixels",
+            "column_min": 496,
+            "row_min": 336,
+            "column_max": 780,
+            "row_max": 360,
+            "width": 284,
+            "height": 24
+        },
+        {
+            "id": 7,
+            "content": "1234 1234 1234 1234",
+            "column_min": 1051,
+            "row_min": 361,
+            "column_max": 1211,
+            "row_max": 377,
+            "width": 160,
+            "height": 16
+        },
+        {
+            "id": 8,
+            "content": "|٠1١٠1 ٧٧",
+            "column_min": 1051,
+            "row_min": 397,
+            "column_max": 1109,
+            "row_max": 413,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 9,
+            "content": "CVC",
+            "column_min": 1241,
+            "row_min": 397,
+            "column_max": 1275,
+            "row_max": 413,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 10,
+            "content": "Name on card",
+            "column_min": 1039,
+            "row_min": 441,
+            "column_max": 1133,
+            "row_max": 457,
+            "width": 94,
+            "height": 16
+        },
+        {
+            "id": 11,
+            "content": "Country or reglon",
+            "column_min": 1039,
+            "row_min": 519,
+            "column_max": 1155,
+            "row_max": 535,
+            "width": 116,
+            "height": 16
+        },
+        {
+            "id": 12,
+            "content": "United States",
+            "column_min": 1051,
+            "row_min": 549,
+            "column_max": 1149,
+            "row_max": 565,
+            "width": 98,
+            "height": 16
+        },
+        {
+            "id": 13,
+            "content": "Z|P",
+            "column_min": 1051,
+            "row_min": 587,
+            "column_max": 1077,
+            "row_max": 601,
+            "width": 26,
+            "height": 14
+        },
+        {
+            "id": 14,
+            "content": "Save my info for secure 1 click checkout",
+            "column_min": 1078,
+            "row_min": 648,
+            "column_max": 1372,
+            "row_max": 672,
+            "width": 294,
+            "height": 24
+        },
+        {
+            "id": 15,
+            "content": "Pay faster on Bruno Bernardino and thousands of",
+            "column_min": 1079,
+            "row_min": 673,
+            "column_max": 1401,
+            "row_max": 693,
+            "width": 322,
+            "height": 20
+        },
+        {
+            "id": 16,
+            "content": "٥٥ ١؟",
+            "column_min": 1079,
+            "row_min": 695,
+            "column_max": 1113,
+            "row_max": 707,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 17,
+            "content": "Pay",
+            "column_min": 1215,
+            "row_min": 767,
+            "column_max": 1247,
+            "row_max": 785,
+            "width": 32,
+            "height": 18
+        },
+        {
+            "id": 18,
+            "content": "Powered by stipg",
+            "column_min": 499,
+            "row_min": 785,
+            "column_max": 611,
+            "row_max": 801,
+            "width": 112,
+            "height": 16
+        },
+        {
+            "id": 19,
+            "content": "Terms   P١i»acy",
+            "column_min": 637,
+            "row_min": 785,
+            "column_max": 733,
+            "row_max": 803,
+            "width": 96,
+            "height": 18
+        }
+    ]
+}

@@ -1,0 +1,398 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 20,
+            "width": 105,
+            "position": {
+                "column_min": 0,
+                "row_min": 124,
+                "column_max": 105,
+                "row_max": 144
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 24,
+            "width": 151,
+            "position": {
+                "column_min": 316,
+                "row_min": 124,
+                "column_max": 467,
+                "row_max": 148
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 15,
+            "width": 121,
+            "position": {
+                "column_min": 194,
+                "row_min": 149,
+                "column_max": 315,
+                "row_max": 164
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 14,
+            "width": 53,
+            "position": {
+                "column_min": 99,
+                "row_min": 191,
+                "column_max": 152,
+                "row_max": 205
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 64,
+            "width": 64,
+            "position": {
+                "column_min": 201,
+                "row_min": 404,
+                "column_max": 265,
+                "row_max": 468
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 65,
+            "width": 64,
+            "position": {
+                "column_min": 268,
+                "row_min": 404,
+                "column_max": 332,
+                "row_max": 469
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 64,
+            "width": 64,
+            "position": {
+                "column_min": 134,
+                "row_min": 404,
+                "column_max": 198,
+                "row_max": 468
+            }
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 64,
+            "width": 64,
+            "position": {
+                "column_min": 201,
+                "row_min": 472,
+                "column_max": 265,
+                "row_max": 536
+            }
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 64,
+            "width": 64,
+            "position": {
+                "column_min": 134,
+                "row_min": 472,
+                "column_max": 198,
+                "row_max": 536
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 64,
+            "width": 64,
+            "position": {
+                "column_min": 268,
+                "row_min": 472,
+                "column_max": 332,
+                "row_max": 536
+            }
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 91,
+            "width": 91,
+            "position": {
+                "column_min": 276,
+                "row_min": 600,
+                "column_max": 367,
+                "row_max": 691
+            }
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "height": 14,
+            "width": 31,
+            "position": {
+                "column_min": 99,
+                "row_min": 602,
+                "column_max": 130,
+                "row_max": 616
+            }
+        },
+        {
+            "id": 12,
+            "class": "Compo",
+            "height": 11,
+            "width": 44,
+            "position": {
+                "column_min": 101,
+                "row_min": 658,
+                "column_max": 145,
+                "row_max": 669
+            }
+        },
+        {
+            "id": 13,
+            "class": "Compo",
+            "height": 25,
+            "width": 404,
+            "position": {
+                "column_min": 0,
+                "row_min": 722,
+                "column_max": 404,
+                "row_max": 747
+            }
+        },
+        {
+            "id": 14,
+            "class": "Text",
+            "height": 5,
+            "width": 16,
+            "position": {
+                "column_min": 222,
+                "row_min": 12,
+                "column_max": 238,
+                "row_max": 17
+            },
+            "text_content": "0٥٧٥ 19"
+        },
+        {
+            "id": 15,
+            "class": "Text",
+            "height": 6,
+            "width": 30,
+            "position": {
+                "column_min": 247,
+                "row_min": 11,
+                "column_max": 277,
+                "row_max": 17
+            },
+            "text_content": "CIVINC AREAS v"
+        },
+        {
+            "id": 16,
+            "class": "Text",
+            "height": 5,
+            "width": 29,
+            "position": {
+                "column_min": 286,
+                "row_min": 12,
+                "column_max": 315,
+                "row_max": 17
+            },
+            "text_content": "CRANTMAKINC"
+        },
+        {
+            "id": 17,
+            "class": "Text",
+            "height": 6,
+            "width": 24,
+            "position": {
+                "column_min": 326,
+                "row_min": 11,
+                "column_max": 350,
+                "row_max": 17
+            },
+            "text_content": "ABOUT US v"
+        },
+        {
+            "id": 18,
+            "class": "Text",
+            "height": 5,
+            "width": 18,
+            "position": {
+                "column_min": 359,
+                "row_min": 12,
+                "column_max": 377,
+                "row_max": 17
+            },
+            "text_content": "FINDINCS"
+        },
+        {
+            "id": 19,
+            "class": "Text",
+            "height": 36,
+            "width": 373,
+            "position": {
+                "column_min": 47,
+                "row_min": 56,
+                "column_max": 420,
+                "row_max": 92
+            },
+            "text_content": "Sunlight Civing believes a childs economic status should not define their future We are dedicated to supporting nonprofits that ensure young children and their families living in poverty in greater Silicon Valley have accesS to the resources ٨٥٥d٠ they"
+        },
+        {
+            "id": 20,
+            "class": "Text",
+            "height": 48,
+            "width": 271,
+            "position": {
+                "column_min": 98,
+                "row_min": 213,
+                "column_max": 369,
+                "row_max": 261
+            },
+            "text_content": "Too many families in Silicon Valley do not have access to basic resources  Current research suggests that safe and affordable housing  physical safety healthy food and quality health care are vital for families to achieve stability Resources that address these needs can have a significant impact on improved health and social and economic outcomes for families  In particular  young children see exponential benefits from having access to these resources These findings compel US to give "
+        },
+        {
+            "id": 21,
+            "class": "Text",
+            "height": 56,
+            "width": 265,
+            "position": {
+                "column_min": 98,
+                "row_min": 267,
+                "column_max": 363,
+                "row_max": 323
+            },
+            "text_content": "As one of the three sister organizations in the Wildcard Giving family  Sunlight Giving s grantmaking works in tandem with Acton Family Giving s empathy building initiative and Solidarity Giving s stand for social justice  Together the three philanthropic entities support countryand beyond They share a commitment to the philanthropic values of in service to the public trust, upholding transparency in grantmaking providing general and flexible operating support continuing to learn and adapt and trusting grantees and the communities SeIVe. being they communities across the"
+        },
+        {
+            "id": 22,
+            "class": "Text",
+            "height": 10,
+            "width": 64,
+            "position": {
+                "column_min": 102,
+                "row_min": 328,
+                "column_max": 166,
+                "row_max": 338
+            },
+            "text_content": "Tegan and Brian Acton"
+        },
+        {
+            "id": 23,
+            "class": "Text",
+            "height": 15,
+            "width": 166,
+            "position": {
+                "column_min": 98,
+                "row_min": 625,
+                "column_max": 264,
+                "row_max": 640
+            },
+            "text_content": "Sunlight Giving seeks to build vibrant diverse and safe communities where all families have access to stable shelter"
+        },
+        {
+            "id": 24,
+            "class": "Text",
+            "height": 9,
+            "width": 150,
+            "position": {
+                "column_min": 98,
+                "row_min": 641,
+                "column_max": 248,
+                "row_max": 650
+            },
+            "text_content": "food security quality health care, joy and opportunity"
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 6,
+            "width": 39,
+            "position": {
+                "column_min": 106,
+                "row_min": 768,
+                "column_max": 145,
+                "row_max": 774
+            },
+            "text_content": "855 El Criinio Real Buiting "
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 4,
+            "width": 14,
+            "position": {
+                "column_min": 147,
+                "row_min": 769,
+                "column_max": 161,
+                "row_max": 773
+            },
+            "text_content": "50|[9 200"
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 19,
+            "width": 76,
+            "position": {
+                "column_min": 291,
+                "row_min": 766,
+                "column_max": 367,
+                "row_max": 785
+            },
+            "text_content": "wildcord giving Sunlitht  is pait f thg Mildcaid Giving faniy ٨ذd sistgr organizations 63ving tomulgmgnts thg work of Dur tu"
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 4,
+            "width": 27,
+            "position": {
+                "column_min": 106,
+                "row_min": 774,
+                "column_max": 133,
+                "row_max": 778
+            },
+            "text_content": "P3٥ 4/0, 0٩ 94301"
+        },
+        {
+            "id": 29,
+            "class": "Text",
+            "height": 4,
+            "width": 8,
+            "position": {
+                "column_min": 109,
+                "row_min": 782,
+                "column_max": 117,
+                "row_max": 786
+            },
+            "text_content": "2022"
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 6,
+            "width": 21,
+            "position": {
+                "column_min": 117,
+                "row_min": 781,
+                "column_max": 138,
+                "row_max": 787
+            },
+            "text_content": "Sunlight  ٨9أم٧أی"
+        }
+    ],
+    "img_shape": [
+        800,
+        468,
+        3
+    ]
+}

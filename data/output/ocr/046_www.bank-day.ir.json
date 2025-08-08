@@ -1,0 +1,589 @@
+{
+    "img_shape": [
+        1745,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "٥ دی جت )همراه بانک ( ط دی نت ) اینترنت بانک (",
+            "column_min": 170,
+            "row_min": 10,
+            "column_max": 502,
+            "row_max": 36,
+            "width": 332,
+            "height": 26
+        },
+        {
+            "id": 1,
+            "content": "1F٠F o٥/",
+            "column_min": 1135,
+            "row_min": 15,
+            "column_max": 1203,
+            "row_max": 33,
+            "width": 68,
+            "height": 18
+        },
+        {
+            "id": 2,
+            "content": "پنجشنبه",
+            "column_min": 1219,
+            "row_min": 13,
+            "column_max": 1279,
+            "row_max": 38,
+            "width": 60,
+            "height": 25
+        },
+        {
+            "id": 3,
+            "content": "سنوالات متداول",
+            "column_min": 443,
+            "row_min": 93,
+            "column_max": 533,
+            "row_max": 109,
+            "width": 90,
+            "height": 16
+        },
+        {
+            "id": 4,
+            "content": "بارار سرمایه",
+            "column_min": 553,
+            "row_min": 93,
+            "column_max": 619,
+            "row_max": 109,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 5,
+            "content": "بائکداری الکتروئيك",
+            "column_min": 637,
+            "row_min": 88,
+            "column_max": 748,
+            "row_max": 113,
+            "width": 111,
+            "height": 25
+        },
+        {
+            "id": 6,
+            "content": "خدمات بائكى",
+            "column_min": 767,
+            "row_min": 91,
+            "column_max": 845,
+            "row_max": 109,
+            "width": 78,
+            "height": 18
+        },
+        {
+            "id": 7,
+            "content": "سهام داران دی ارثباط",
+            "column_min": 865,
+            "row_min": 90,
+            "column_max": 1015,
+            "row_max": 111,
+            "width": 150,
+            "height": 21
+        },
+        {
+            "id": 8,
+            "content": "درباره دی",
+            "column_min": 1033,
+            "row_min": 93,
+            "column_max": 1089,
+            "row_max": 109,
+            "width": 56,
+            "height": 16
+        },
+        {
+            "id": 9,
+            "content": "0734Nk ٥٧ بانک دیء بانک ارزش آفرین",
+            "column_min": 1104,
+            "row_min": 63,
+            "column_max": 1276,
+            "row_max": 134,
+            "width": 172,
+            "height": 71
+        },
+        {
+            "id": 10,
+            "content": "ماهسان دست شماست کنترل",
+            "column_min": 878,
+            "row_min": 280,
+            "column_max": 1239,
+            "row_max": 460,
+            "width": 361,
+            "height": 180
+        },
+        {
+            "id": 11,
+            "content": "Ctr|",
+            "column_min": 238,
+            "row_min": 412,
+            "column_max": 310,
+            "row_max": 444,
+            "width": 72,
+            "height": 32
+        },
+        {
+            "id": 12,
+            "content": "$",
+            "column_min": 532,
+            "row_min": 410,
+            "column_max": 558,
+            "row_max": 444,
+            "width": 26,
+            "height": 34
+        },
+        {
+            "id": 13,
+            "content": "تسبیلات تا سقف 1٥ میلیارد ریال دریافت",
+            "column_min": 894,
+            "row_min": 475,
+            "column_max": 1219,
+            "row_max": 509,
+            "width": 325,
+            "height": 34
+        },
+        {
+            "id": 14,
+            "content": "اقساط 7٥ ماهد",
+            "column_min": 898,
+            "row_min": 510,
+            "column_max": 1024,
+            "row_max": 534,
+            "width": 126,
+            "height": 24
+        },
+        {
+            "id": 15,
+            "content": "مد نرخ تسبیلات ٨ در",
+            "column_min": 1037,
+            "row_min": 512,
+            "column_max": 1218,
+            "row_max": 542,
+            "width": 181,
+            "height": 30
+        },
+        {
+            "id": 16,
+            "content": "ف_",
+            "column_min": 981,
+            "row_min": 759,
+            "column_max": 1053,
+            "row_max": 801,
+            "width": 72,
+            "height": 42
+        },
+        {
+            "id": 17,
+            "content": "قرارداد تسهیلاتی",
+            "column_min": 232,
+            "row_min": 824,
+            "column_max": 344,
+            "row_max": 848,
+            "width": 112,
+            "height": 24
+        },
+        {
+            "id": 18,
+            "content": "جت",
+            "column_min": 445,
+            "row_min": 829,
+            "column_max": 473,
+            "row_max": 843,
+            "width": 28,
+            "height": 14
+        },
+        {
+            "id": 19,
+            "content": "استعلام چک پپچک",
+            "column_min": 591,
+            "row_min": 827,
+            "column_max": 719,
+            "row_max": 847,
+            "width": 128,
+            "height": 20
+        },
+        {
+            "id": 20,
+            "content": "شعب بانک دی",
+            "column_min": 785,
+            "row_min": 826,
+            "column_max": 886,
+            "row_max": 847,
+            "width": 101,
+            "height": 21
+        },
+        {
+            "id": 21,
+            "content": "محاسبه شماره سبا",
+            "column_min": 959,
+            "row_min": 827,
+            "column_max": 1077,
+            "row_max": 845,
+            "width": 118,
+            "height": 18
+        },
+        {
+            "id": 22,
+            "content": "محاسبه اقساط",
+            "column_min": 1153,
+            "row_min": 827,
+            "column_max": 1249,
+            "row_max": 843,
+            "width": 96,
+            "height": 16
+        },
+        {
+            "id": 23,
+            "content": " پکدیا",
+            "column_min": 1061,
+            "row_min": 975,
+            "column_max": 1119,
+            "row_max": 993,
+            "width": 58,
+            "height": 18
+        },
+        {
+            "id": 24,
+            "content": "امضاى تفاهم نامه »ديبا كارت اعتبارى « ميان بانك ایثارگران بنیادشهید دی امور",
+            "column_min": 196,
+            "row_min": 1136,
+            "column_max": 510,
+            "row_max": 1181,
+            "width": 314,
+            "height": 45
+        },
+        {
+            "id": 25,
+            "content": "شعب کشیک بانک دی در روز پنجشنبه",
+            "column_min": 589,
+            "row_min": 1135,
+            "column_max": 834,
+            "row_max": 1160,
+            "width": 245,
+            "height": 25
+        },
+        {
+            "id": 26,
+            "content": "حساب بانكى به ديگران",
+            "column_min": 944,
+            "row_min": 1134,
+            "column_max": 1096,
+            "row_max": 1160,
+            "width": 152,
+            "height": 26
+        },
+        {
+            "id": 27,
+            "content": "اجاره یا واگذاری کارت ممنوع !",
+            "column_min": 1106,
+            "row_min": 1134,
+            "column_max": 1248,
+            "row_max": 1177,
+            "width": 142,
+            "height": 43
+        },
+        {
+            "id": 28,
+            "content": "اوحدىء معاون رئيس جمهور 9",
+            "column_min": 195,
+            "row_min": 1204,
+            "column_max": 363,
+            "row_max": 1223,
+            "width": 168,
+            "height": 19
+        },
+        {
+            "id": 29,
+            "content": "لم",
+            "column_min": 366,
+            "row_min": 1208,
+            "column_max": 394,
+            "row_max": 1216,
+            "width": 28,
+            "height": 8
+        },
+        {
+            "id": 30,
+            "content": "حمور",
+            "column_min": 397,
+            "row_min": 1207,
+            "column_max": 433,
+            "row_max": 1221,
+            "width": 36,
+            "height": 14
+        },
+        {
+            "id": 31,
+            "content": "مراسمی",
+            "column_min": 444,
+            "row_min": 1203,
+            "column_max": 493,
+            "row_max": 1223,
+            "width": 49,
+            "height": 20
+        },
+        {
+            "id": 32,
+            "content": "ساعت فعاليت شعب كشيک بائك دى دررور اسامی",
+            "column_min": 583,
+            "row_min": 1203,
+            "column_max": 880,
+            "row_max": 1223,
+            "width": 297,
+            "height": 20
+        },
+        {
+            "id": 33,
+            "content": "كارت بائكى هموطنان راجارۀ درپى ائتشار اخباری مبنی بر",
+            "column_min": 943,
+            "row_min": 1201,
+            "column_max": 1247,
+            "row_max": 1224,
+            "width": 304,
+            "height": 23
+        },
+        {
+            "id": 34,
+            "content": "امور ایثارگرانء  برات کریمی  مدیرعامل رنیس بنیادشهید",
+            "column_min": 198,
+            "row_min": 1226,
+            "column_max": 507,
+            "row_max": 1250,
+            "width": 309,
+            "height": 24
+        },
+        {
+            "id": 35,
+            "content": "مرداد اعلام شد بنجشنبه",
+            "column_min": 731,
+            "row_min": 1231,
+            "column_max": 877,
+            "row_max": 1249,
+            "width": 146,
+            "height": 18
+        },
+        {
+            "id": 36,
+            "content": "مشاهد0 موارد سودجویان نوسط برخی ازکلا هبرداران",
+            "column_min": 937,
+            "row_min": 1228,
+            "column_max": 1249,
+            "row_max": 1249,
+            "width": 312,
+            "height": 21
+        },
+        {
+            "id": 37,
+            "content": "مدبران ارشد بنياد شهيد جمعی از معاونان بائک دی",
+            "column_min": 201,
+            "row_min": 1255,
+            "column_max": 507,
+            "row_max": 1275,
+            "width": 306,
+            "height": 20
+        },
+        {
+            "id": 38,
+            "content": "متعدد اعمال مجرمائه  بائک دى به مشتربان خود سشدار",
+            "column_min": 937,
+            "row_min": 1255,
+            "column_max": 1247,
+            "row_max": 1275,
+            "width": 310,
+            "height": 20
+        },
+        {
+            "id": 39,
+            "content": "تفاعم نامه صدور دیبا كارت اعتباریء   وبزه خائواده معزز",
+            "column_min": 213,
+            "row_min": 1281,
+            "column_max": 509,
+            "row_max": 1301,
+            "width": 296,
+            "height": 20
+        },
+        {
+            "id": 40,
+            "content": "امثدا شد",
+            "column_min": 359,
+            "row_min": 1307,
+            "column_max": 413,
+            "row_max": 1323,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 41,
+            "content": "_ ایثارگران",
+            "column_min": 411,
+            "row_min": 1304,
+            "column_max": 468,
+            "row_max": 1328,
+            "width": 57,
+            "height": 24
+        },
+        {
+            "id": 42,
+            "content": "شهدا",
+            "column_min": 477,
+            "row_min": 1309,
+            "column_max": 507,
+            "row_max": 1325,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 43,
+            "content": "حبر",
+            "column_min": 419,
+            "row_min": 1347,
+            "column_max": 443,
+            "row_max": 1363,
+            "width": 24,
+            "height": 16
+        },
+        {
+            "id": 44,
+            "content": "ادار",
+            "column_min": 483,
+            "row_min": 1345,
+            "column_max": 509,
+            "row_max": 1359,
+            "width": 26,
+            "height": 14
+        },
+        {
+            "id": 45,
+            "content": "حبر",
+            "column_min": 789,
+            "row_min": 1347,
+            "column_max": 813,
+            "row_max": 1363,
+            "width": 24,
+            "height": 16
+        },
+        {
+            "id": 46,
+            "content": "ادام",
+            "column_min": 847,
+            "row_min": 1345,
+            "column_max": 879,
+            "row_max": 1359,
+            "width": 32,
+            "height": 14
+        },
+        {
+            "id": 47,
+            "content": "اداد",
+            "column_min": 1225,
+            "row_min": 1345,
+            "column_max": 1249,
+            "row_max": 1359,
+            "width": 24,
+            "height": 14
+        },
+        {
+            "id": 48,
+            "content": "اخبار",
+            "column_min": 703,
+            "row_min": 1441,
+            "column_max": 737,
+            "row_max": 1459,
+            "width": 34,
+            "height": 18
+        },
+        {
+            "id": 49,
+            "content": "بانک تلفن",
+            "column_min": 300,
+            "row_min": 1582,
+            "column_max": 383,
+            "row_max": 1611,
+            "width": 83,
+            "height": 29
+        },
+        {
+            "id": 50,
+            "content": "کارت های قدیه",
+            "column_min": 641,
+            "row_min": 1584,
+            "column_max": 760,
+            "row_max": 1610,
+            "width": 119,
+            "height": 26
+        },
+        {
+            "id": 51,
+            "content": "٢٨٩٣٥-٥٢١",
+            "column_min": 1029,
+            "row_min": 1585,
+            "column_max": 1115,
+            "row_max": 1605,
+            "width": 86,
+            "height": 20
+        },
+        {
+            "id": 52,
+            "content": "خدمات بائلى به صورت",
+            "column_min": 295,
+            "row_min": 1621,
+            "column_max": 425,
+            "row_max": 1639,
+            "width": 130,
+            "height": 18
+        },
+        {
+            "id": 53,
+            "content": "ليست كامل طرح هاى كارت هديه",
+            "column_min": 607,
+            "row_min": 1621,
+            "column_max": 795,
+            "row_max": 1641,
+            "width": 188,
+            "height": 20
+        },
+        {
+            "id": 54,
+            "content": "بشتيبانى ٢٣٧ مركز ارتباط بادى",
+            "column_min": 981,
+            "row_min": 1619,
+            "column_max": 1165,
+            "row_max": 1639,
+            "width": 184,
+            "height": 20
+        },
+        {
+            "id": 55,
+            "content": "اسامی مرداد",
+            "column_min": 832,
+            "row_min": 1138,
+            "column_max": 880,
+            "row_max": 1178,
+            "width": 48,
+            "height": 40
+        },
+        {
+            "id": 56,
+            "content": "خبر",
+            "column_min": 1156,
+            "row_min": 1344,
+            "column_max": 1184,
+            "row_max": 1363,
+            "width": 28,
+            "height": 19
+        },
+        {
+            "id": 57,
+            "content": "رافنی",
+            "column_min": 255,
+            "row_min": 1616,
+            "column_max": 294,
+            "row_max": 1641,
+            "width": 39,
+            "height": 25
+        }
+    ]
+}

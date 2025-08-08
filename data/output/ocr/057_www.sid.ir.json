@@ -1,0 +1,1549 @@
+{
+    "img_shape": [
+        3127,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "عصئمد",
+            "column_min": 602,
+            "row_min": 6,
+            "column_max": 650,
+            "row_max": 18,
+            "width": 48,
+            "height": 12
+        },
+        {
+            "id": 1,
+            "content": "فيلم آموزشى وكارگاههاى",
+            "column_min": 654,
+            "row_min": 0,
+            "column_max": 854,
+            "row_max": 27,
+            "width": 200,
+            "height": 27
+        },
+        {
+            "id": 2,
+            "content": "ججال",
+            "column_min": 1264,
+            "row_min": 42,
+            "column_max": 1293,
+            "row_max": 54,
+            "width": 29,
+            "height": 12
+        },
+        {
+            "id": 3,
+            "content": "SID",
+            "column_min": 130,
+            "row_min": 32,
+            "column_max": 223,
+            "row_max": 84,
+            "width": 93,
+            "height": 52
+        },
+        {
+            "id": 4,
+            "content": "٤٨",
+            "column_min": 228,
+            "row_min": 64,
+            "column_max": 250,
+            "row_max": 81,
+            "width": 22,
+            "height": 17
+        },
+        {
+            "id": 5,
+            "content": "/SSN: 2588-4824",
+            "column_min": 773,
+            "row_min": 57,
+            "column_max": 907,
+            "row_max": 76,
+            "width": 134,
+            "height": 19
+        },
+        {
+            "id": 6,
+            "content": "جهاد دانشگاهی کارگا0ها طرح ها همایش ها علمی اطلاعات مرکز پايگاه نشررات اصلی مبفحة",
+            "column_min": 915,
+            "row_min": 51,
+            "column_max": 1225,
+            "row_max": 96,
+            "width": 310,
+            "height": 45
+        },
+        {
+            "id": 7,
+            "content": "سایت قدیم",
+            "column_min": 436,
+            "row_min": 71,
+            "column_max": 521,
+            "row_max": 100,
+            "width": 85,
+            "height": 29
+        },
+        {
+            "id": 8,
+            "content": "نسحه عضويت در خبرنامه",
+            "column_min": 519,
+            "row_min": 77,
+            "column_max": 697,
+            "row_max": 96,
+            "width": 178,
+            "height": 19
+        },
+        {
+            "id": 9,
+            "content": "دربارا ساختار ` بلاگ",
+            "column_min": 792,
+            "row_min": 77,
+            "column_max": 914,
+            "row_max": 93,
+            "width": 122,
+            "height": 16
+        },
+        {
+            "id": 10,
+            "content": "نویسندگان",
+            "column_min": 275,
+            "row_min": 220,
+            "column_max": 359,
+            "row_max": 249,
+            "width": 84,
+            "height": 29
+        },
+        {
+            "id": 11,
+            "content": "طرح ها",
+            "column_min": 494,
+            "row_min": 226,
+            "column_max": 543,
+            "row_max": 247,
+            "width": 49,
+            "height": 21
+        },
+        {
+            "id": 12,
+            "content": "همایش ها",
+            "column_min": 683,
+            "row_min": 226,
+            "column_max": 758,
+            "row_max": 245,
+            "width": 75,
+            "height": 19
+        },
+        {
+            "id": 13,
+            "content": "نشریات",
+            "column_min": 893,
+            "row_min": 226,
+            "column_max": 951,
+            "row_max": 245,
+            "width": 58,
+            "height": 19
+        },
+        {
+            "id": 14,
+            "content": "مقالات",
+            "column_min": 1098,
+            "row_min": 226,
+            "column_max": 1149,
+            "row_max": 242,
+            "width": 51,
+            "height": 16
+        },
+        {
+            "id": 15,
+            "content": "ميان 1,000,000 مقاله جستجو",
+            "column_min": 763,
+            "row_min": 306,
+            "column_max": 947,
+            "row_max": 325,
+            "width": 184,
+            "height": 19
+        },
+        {
+            "id": 16,
+            "content": "عتوان",
+            "column_min": 1047,
+            "row_min": 309,
+            "column_max": 1088,
+            "row_max": 325,
+            "width": 41,
+            "height": 16
+        },
+        {
+            "id": 17,
+            "content": "موضوعات داغ",
+            "column_min": 1143,
+            "row_min": 476,
+            "column_max": 1250,
+            "row_max": 502,
+            "width": 107,
+            "height": 26
+        },
+        {
+            "id": 18,
+            "content": "ليست عناوين موضوعات داغء نيمه اول 1403",
+            "column_min": 1007,
+            "row_min": 502,
+            "column_max": 1249,
+            "row_max": 521,
+            "width": 242,
+            "height": 19
+        },
+        {
+            "id": 19,
+            "content": "بانک",
+            "column_min": 292,
+            "row_min": 575,
+            "column_max": 323,
+            "row_max": 592,
+            "width": 31,
+            "height": 17
+        },
+        {
+            "id": 20,
+            "content": "بانک",
+            "column_min": 592,
+            "row_min": 575,
+            "column_max": 623,
+            "row_max": 592,
+            "width": 31,
+            "height": 17
+        },
+        {
+            "id": 21,
+            "content": "بانک",
+            "column_min": 895,
+            "row_min": 575,
+            "column_max": 924,
+            "row_max": 592,
+            "width": 29,
+            "height": 17
+        },
+        {
+            "id": 22,
+            "content": "بانک",
+            "column_min": 1193,
+            "row_min": 575,
+            "column_max": 1224,
+            "row_max": 592,
+            "width": 31,
+            "height": 17
+        },
+        {
+            "id": 23,
+            "content": "نويسندگان",
+            "column_min": 255,
+            "row_min": 595,
+            "column_max": 323,
+            "row_max": 614,
+            "width": 68,
+            "height": 19
+        },
+        {
+            "id": 24,
+            "content": "طرح ها",
+            "column_min": 580,
+            "row_min": 597,
+            "column_max": 621,
+            "row_max": 614,
+            "width": 41,
+            "height": 17
+        },
+        {
+            "id": 25,
+            "content": "عمایش های علمی",
+            "column_min": 812,
+            "row_min": 595,
+            "column_max": 921,
+            "row_max": 614,
+            "width": 109,
+            "height": 19
+        },
+        {
+            "id": 26,
+            "content": "نشریات",
+            "column_min": 1172,
+            "row_min": 592,
+            "column_max": 1226,
+            "row_max": 617,
+            "width": 54,
+            "height": 25
+        },
+        {
+            "id": 27,
+            "content": "1,200,000+",
+            "column_min": 199,
+            "row_min": 619,
+            "column_max": 327,
+            "row_max": 657,
+            "width": 128,
+            "height": 38
+        },
+        {
+            "id": 28,
+            "content": "18,500+",
+            "column_min": 532,
+            "row_min": 617,
+            "column_max": 628,
+            "row_max": 655,
+            "width": 96,
+            "height": 38
+        },
+        {
+            "id": 29,
+            "content": "145,000+",
+            "column_min": 817,
+            "row_min": 617,
+            "column_max": 928,
+            "row_max": 657,
+            "width": 111,
+            "height": 40
+        },
+        {
+            "id": 30,
+            "content": "821,000+",
+            "column_min": 1118,
+            "row_min": 619,
+            "column_max": 1229,
+            "row_max": 657,
+            "width": 111,
+            "height": 38
+        },
+        {
+            "id": 31,
+            "content": "نویسند0",
+            "column_min": 270,
+            "row_min": 658,
+            "column_max": 321,
+            "row_max": 672,
+            "width": 51,
+            "height": 14
+        },
+        {
+            "id": 32,
+            "content": "عنوان طرح",
+            "column_min": 555,
+            "row_min": 658,
+            "column_max": 623,
+            "row_max": 675,
+            "width": 68,
+            "height": 17
+        },
+        {
+            "id": 33,
+            "content": "مقاله همايشی",
+            "column_min": 834,
+            "row_min": 656,
+            "column_max": 924,
+            "row_max": 675,
+            "width": 90,
+            "height": 19
+        },
+        {
+            "id": 34,
+            "content": "مقاله نشریدای",
+            "column_min": 1134,
+            "row_min": 658,
+            "column_max": 1222,
+            "row_max": 675,
+            "width": 88,
+            "height": 17
+        },
+        {
+            "id": 35,
+            "content": "بانک",
+            "column_min": 292,
+            "row_min": 692,
+            "column_max": 323,
+            "row_max": 709,
+            "width": 31,
+            "height": 17
+        },
+        {
+            "id": 36,
+            "content": "بانک",
+            "column_min": 592,
+            "row_min": 692,
+            "column_max": 623,
+            "row_max": 709,
+            "width": 31,
+            "height": 17
+        },
+        {
+            "id": 37,
+            "content": "بانک",
+            "column_min": 893,
+            "row_min": 690,
+            "column_max": 924,
+            "row_max": 709,
+            "width": 31,
+            "height": 19
+        },
+        {
+            "id": 38,
+            "content": "بانک",
+            "column_min": 1193,
+            "row_min": 690,
+            "column_max": 1224,
+            "row_max": 709,
+            "width": 31,
+            "height": 19
+        },
+        {
+            "id": 39,
+            "content": "كزارش هاى بازديد",
+            "column_min": 213,
+            "row_min": 712,
+            "column_max": 323,
+            "row_max": 731,
+            "width": 110,
+            "height": 19
+        },
+        {
+            "id": 40,
+            "content": "كزارش تحليل استنادى",
+            "column_min": 487,
+            "row_min": 712,
+            "column_max": 623,
+            "row_max": 731,
+            "width": 136,
+            "height": 19
+        },
+        {
+            "id": 41,
+            "content": "نشريات بينالمللى",
+            "column_min": 812,
+            "row_min": 712,
+            "column_max": 924,
+            "row_max": 731,
+            "width": 112,
+            "height": 19
+        },
+        {
+            "id": 42,
+            "content": "مراكز تخصصی",
+            "column_min": 1134,
+            "row_min": 711,
+            "column_max": 1224,
+            "row_max": 732,
+            "width": 90,
+            "height": 21
+        },
+        {
+            "id": 43,
+            "content": "2022+",
+            "column_min": 551,
+            "row_min": 734,
+            "column_max": 628,
+            "row_max": 772,
+            "width": 77,
+            "height": 38
+        },
+        {
+            "id": 44,
+            "content": "CAR",
+            "column_min": 663,
+            "row_min": 748,
+            "column_max": 692,
+            "row_max": 763,
+            "width": 29,
+            "height": 15
+        },
+        {
+            "id": 45,
+            "content": "300+",
+            "column_min": 861,
+            "row_min": 734,
+            "column_max": 926,
+            "row_max": 770,
+            "width": 65,
+            "height": 36
+        },
+        {
+            "id": 46,
+            "content": "100+",
+            "column_min": 1165,
+            "row_min": 738,
+            "column_max": 1223,
+            "row_max": 769,
+            "width": 58,
+            "height": 31
+        },
+        {
+            "id": 47,
+            "content": "مشاهده گزارش",
+            "column_min": 228,
+            "row_min": 773,
+            "column_max": 323,
+            "row_max": 792,
+            "width": 95,
+            "height": 19
+        },
+        {
+            "id": 48,
+            "content": "مشاهده گزارش",
+            "column_min": 529,
+            "row_min": 773,
+            "column_max": 621,
+            "row_max": 792,
+            "width": 92,
+            "height": 19
+        },
+        {
+            "id": 49,
+            "content": "نشریه بین المللی",
+            "column_min": 822,
+            "row_min": 773,
+            "column_max": 924,
+            "row_max": 792,
+            "width": 102,
+            "height": 19
+        },
+        {
+            "id": 50,
+            "content": "مرکز تخصصی",
+            "column_min": 1136,
+            "row_min": 772,
+            "column_max": 1222,
+            "row_max": 792,
+            "width": 86,
+            "height": 20
+        },
+        {
+            "id": 51,
+            "content": "جديدترين خدمات تخصصى مركز",
+            "column_min": 1065,
+            "row_min": 873,
+            "column_max": 1299,
+            "row_max": 899,
+            "width": 234,
+            "height": 26
+        },
+        {
+            "id": 52,
+            "content": "1402/01/15",
+            "column_min": 1115,
+            "row_min": 934,
+            "column_max": 1180,
+            "row_max": 948,
+            "width": 65,
+            "height": 14
+        },
+        {
+            "id": 53,
+            "content": "تبليفات هوشمند",
+            "column_min": 458,
+            "row_min": 949,
+            "column_max": 575,
+            "row_max": 970,
+            "width": 117,
+            "height": 21
+        },
+        {
+            "id": 54,
+            "content": "مندى از محتواهاى آموزشى بهره",
+            "column_min": 827,
+            "row_min": 953,
+            "column_max": 1048,
+            "row_max": 979,
+            "width": 221,
+            "height": 26
+        },
+        {
+            "id": 55,
+            "content": "ثبت نام کارگاه",
+            "column_min": 1078,
+            "row_min": 954,
+            "column_max": 1180,
+            "row_max": 975,
+            "width": 102,
+            "height": 21
+        },
+        {
+            "id": 56,
+            "content": "٦ ٠ ٠٠٠ ",
+            "column_min": 298,
+            "row_min": 972,
+            "column_max": 332,
+            "row_max": 979,
+            "width": 34,
+            "height": 7
+        },
+        {
+            "id": 57,
+            "content": "درپربازدید ترین دستا و دهاء معرفی برنّد تذممی",
+            "column_min": 336,
+            "row_min": 969,
+            "column_max": 572,
+            "row_max": 987,
+            "width": 236,
+            "height": 18
+        },
+        {
+            "id": 58,
+            "content": "متن تصویر",
+            "column_min": 604,
+            "row_min": 997,
+            "column_max": 699,
+            "row_max": 1021,
+            "width": 95,
+            "height": 24
+        },
+        {
+            "id": 59,
+            "content": "ما",
+            "column_min": 1220,
+            "row_min": 998,
+            "column_max": 1242,
+            "row_max": 1014,
+            "width": 22,
+            "height": 16
+        },
+        {
+            "id": 60,
+            "content": "کارگاه",
+            "column_min": 1241,
+            "row_min": 992,
+            "column_max": 1291,
+            "row_max": 1018,
+            "width": 50,
+            "height": 26
+        },
+        {
+            "id": 61,
+            "content": "تبليغات فوشمند",
+            "column_min": 492,
+            "row_min": 1017,
+            "column_max": 575,
+            "row_max": 1031,
+            "width": 83,
+            "height": 14
+        },
+        {
+            "id": 62,
+            "content": "حندا سانه آر",
+            "column_min": 622,
+            "row_min": 1021,
+            "column_max": 676,
+            "row_max": 1030,
+            "width": 54,
+            "height": 9
+        },
+        {
+            "id": 63,
+            "content": "كاركاه هاى آموزشى",
+            "column_min": 1086,
+            "row_min": 1015,
+            "column_max": 1180,
+            "row_max": 1031,
+            "width": 94,
+            "height": 16
+        },
+        {
+            "id": 64,
+            "content": "آموزشی محتوای",
+            "column_min": 1218,
+            "row_min": 1018,
+            "column_max": 1290,
+            "row_max": 1036,
+            "width": 72,
+            "height": 18
+        },
+        {
+            "id": 65,
+            "content": "نمايه سازى درپايگاه هاى معتبربين المللى",
+            "column_min": 271,
+            "row_min": 1060,
+            "column_max": 563,
+            "row_max": 1084,
+            "width": 292,
+            "height": 24
+        },
+        {
+            "id": 66,
+            "content": "گزارش هاى تحليلى",
+            "column_min": 955,
+            "row_min": 1060,
+            "column_max": 1089,
+            "row_max": 1084,
+            "width": 134,
+            "height": 24
+        },
+        {
+            "id": 67,
+            "content": "SCOPUS نمايه سازى نشريات درپايگاه",
+            "column_min": 303,
+            "row_min": 1116,
+            "column_max": 566,
+            "row_max": 1145,
+            "width": 263,
+            "height": 29
+        },
+        {
+            "id": 68,
+            "content": "علم سنجى استخراج كزارش هاى تحليل داده",
+            "column_min": 866,
+            "row_min": 1120,
+            "column_max": 1171,
+            "row_max": 1141,
+            "width": 305,
+            "height": 21
+        },
+        {
+            "id": 69,
+            "content": "طلاعات علم مرکز",
+            "column_min": 1023,
+            "row_min": 1258,
+            "column_max": 1164,
+            "row_max": 1282,
+            "width": 141,
+            "height": 24
+        },
+        {
+            "id": 70,
+            "content": "خدمات تخصم",
+            "column_min": 1183,
+            "row_min": 1259,
+            "column_max": 1286,
+            "row_max": 1276,
+            "width": 103,
+            "height": 17
+        },
+        {
+            "id": 71,
+            "content": "AD",
+            "column_min": 845,
+            "row_min": 1404,
+            "column_max": 950,
+            "row_max": 1468,
+            "width": 105,
+            "height": 64
+        },
+        {
+            "id": 72,
+            "content": "١٤",
+            "column_min": 1120,
+            "row_min": 1361,
+            "column_max": 1256,
+            "row_max": 1510,
+            "width": 136,
+            "height": 149
+        },
+        {
+            "id": 73,
+            "content": "مقالات همایش سازی",
+            "column_min": 177,
+            "row_min": 1591,
+            "column_max": 327,
+            "row_max": 1620,
+            "width": 150,
+            "height": 29
+        },
+        {
+            "id": 74,
+            "content": "نمایه",
+            "column_min": 326,
+            "row_min": 1596,
+            "column_max": 365,
+            "row_max": 1615,
+            "width": 39,
+            "height": 19
+        },
+        {
+            "id": 75,
+            "content": "هاى آموزشی",
+            "column_min": 507,
+            "row_min": 1596,
+            "column_max": 597,
+            "row_max": 1615,
+            "width": 90,
+            "height": 19
+        },
+        {
+            "id": 76,
+            "content": "تبليغات هوشمند",
+            "column_min": 812,
+            "row_min": 1596,
+            "column_max": 929,
+            "row_max": 1615,
+            "width": 117,
+            "height": 19
+        },
+        {
+            "id": 77,
+            "content": "دوره هاى آموزشی",
+            "column_min": 1069,
+            "row_min": 1592,
+            "column_max": 1196,
+            "row_max": 1619,
+            "width": 127,
+            "height": 27
+        },
+        {
+            "id": 78,
+            "content": "كارگاد",
+            "column_min": 1227,
+            "row_min": 1594,
+            "column_max": 1271,
+            "row_max": 1615,
+            "width": 44,
+            "height": 21
+        },
+        {
+            "id": 79,
+            "content": "نمايه سازى آرشيو وفيلم ارايه مقاله هاى مسرفی",
+            "column_min": 152,
+            "row_min": 1782,
+            "column_max": 386,
+            "row_max": 1799,
+            "width": 234,
+            "height": 17
+        },
+        {
+            "id": 80,
+            "content": "دانلود فيلم هاى آموزشى",
+            "column_min": 521,
+            "row_min": 1782,
+            "column_max": 636,
+            "row_max": 1799,
+            "width": 115,
+            "height": 17
+        },
+        {
+            "id": 81,
+            "content": "مشا سذن",
+            "column_min": 646,
+            "row_min": 1782,
+            "column_max": 685,
+            "row_max": 1794,
+            "width": 39,
+            "height": 12
+        },
+        {
+            "id": 82,
+            "content": "رویدادهای خذمات علمی' ععرفى برند محصولات",
+            "column_min": 752,
+            "row_min": 1780,
+            "column_max": 985,
+            "row_max": 1799,
+            "width": 233,
+            "height": 19
+        },
+        {
+            "id": 83,
+            "content": "راستای نحمن دار",
+            "column_min": 1059,
+            "row_min": 1780,
+            "column_max": 1146,
+            "row_max": 1799,
+            "width": 87,
+            "height": 19
+        },
+        {
+            "id": 84,
+            "content": "ذوره هاى",
+            "column_min": 1149,
+            "row_min": 1784,
+            "column_max": 1193,
+            "row_max": 1799,
+            "width": 44,
+            "height": 15
+        },
+        {
+            "id": 85,
+            "content": "بركزارى كاركان .",
+            "column_min": 1215,
+            "row_min": 1782,
+            "column_max": 1283,
+            "row_max": 1799,
+            "width": 68,
+            "height": 17
+        },
+        {
+            "id": 86,
+            "content": "فابليت اعطاى كواهى",
+            "column_min": 174,
+            "row_min": 1797,
+            "column_max": 272,
+            "row_max": 1813,
+            "width": 98,
+            "height": 16
+        },
+        {
+            "id": 87,
+            "content": "نمايشهاى بركزار",
+            "column_min": 306,
+            "row_min": 1799,
+            "column_max": 384,
+            "row_max": 1813,
+            "width": 78,
+            "height": 14
+        },
+        {
+            "id": 88,
+            "content": "هاى تخممى ",
+            "column_min": 535,
+            "row_min": 1798,
+            "column_max": 601,
+            "row_max": 1812,
+            "width": 66,
+            "height": 14
+        },
+        {
+            "id": 89,
+            "content": "طلاعاب ( ىشحات باذك هاى در پربازدید مقالات علمى با موضوعات مرتبط تدمدحا ترئر ( تعورت",
+            "column_min": 751,
+            "row_min": 1799,
+            "column_max": 987,
+            "row_max": 1830,
+            "width": 236,
+            "height": 31
+        },
+        {
+            "id": 90,
+            "content": "عشاء ضيات علم  دانشجب یارن ` لم ( بانمند ساآرى",
+            "column_min": 1049,
+            "row_min": 1799,
+            "column_max": 1288,
+            "row_max": 1811,
+            "width": 239,
+            "height": 12
+        },
+        {
+            "id": 91,
+            "content": "تبت درخواست",
+            "column_min": 221,
+            "row_min": 2051,
+            "column_max": 318,
+            "row_max": 2070,
+            "width": 97,
+            "height": 19
+        },
+        {
+            "id": 92,
+            "content": "تبت درخواست",
+            "column_min": 519,
+            "row_min": 2051,
+            "column_max": 621,
+            "row_max": 2070,
+            "width": 102,
+            "height": 19
+        },
+        {
+            "id": 93,
+            "content": "تبت درخواست",
+            "column_min": 819,
+            "row_min": 2051,
+            "column_max": 921,
+            "row_max": 2070,
+            "width": 102,
+            "height": 19
+        },
+        {
+            "id": 94,
+            "content": "تبت درخواست",
+            "column_min": 1120,
+            "row_min": 2051,
+            "column_max": 1222,
+            "row_max": 2070,
+            "width": 102,
+            "height": 19
+        },
+        {
+            "id": 95,
+            "content": "ويرايش متون سرويس ترجمه",
+            "column_min": 162,
+            "row_min": 2393,
+            "column_max": 377,
+            "row_max": 2412,
+            "width": 215,
+            "height": 19
+        },
+        {
+            "id": 96,
+            "content": "خدمات تحلیل دادگان",
+            "column_min": 496,
+            "row_min": 2389,
+            "column_max": 644,
+            "row_max": 2413,
+            "width": 148,
+            "height": 24
+        },
+        {
+            "id": 97,
+            "content": "نمايه سازى نشريات",
+            "column_min": 802,
+            "row_min": 2393,
+            "column_max": 939,
+            "row_max": 2412,
+            "width": 137,
+            "height": 19
+        },
+        {
+            "id": 98,
+            "content": "نمایه سازی طرح هاى پژوهشی",
+            "column_min": 1066,
+            "row_min": 2393,
+            "column_max": 1273,
+            "row_max": 2414,
+            "width": 207,
+            "height": 21
+        },
+        {
+            "id": 99,
+            "content": "( Strs )",
+            "column_min": 248,
+            "row_min": 2415,
+            "column_max": 291,
+            "row_max": 2431,
+            "width": 43,
+            "height": 16
+        },
+        {
+            "id": 100,
+            "content": "پايان",
+            "column_min": 150,
+            "row_min": 2581,
+            "column_max": 179,
+            "row_max": 2595,
+            "width": 29,
+            "height": 14
+        },
+        {
+            "id": 101,
+            "content": "ویرايش مقالات",
+            "column_min": 184,
+            "row_min": 2578,
+            "column_max": 262,
+            "row_max": 2595,
+            "width": 78,
+            "height": 17
+        },
+        {
+            "id": 102,
+            "content": "تذدداتا لرجدن",
+            "column_min": 268,
+            "row_min": 2582,
+            "column_max": 332,
+            "row_max": 2591,
+            "width": 64,
+            "height": 9
+        },
+        {
+            "id": 103,
+            "content": "ارایه امکان",
+            "column_min": 336,
+            "row_min": 2577,
+            "column_max": 386,
+            "row_max": 2595,
+            "width": 50,
+            "height": 18
+        },
+        {
+            "id": 104,
+            "content": "مبوت",
+            "column_min": 454,
+            "row_min": 2582,
+            "column_max": 483,
+            "row_max": 2591,
+            "width": 29,
+            "height": 9
+        },
+        {
+            "id": 105,
+            "content": "شاع علم ستج",
+            "column_min": 556,
+            "row_min": 2582,
+            "column_max": 627,
+            "row_max": 2591,
+            "width": 71,
+            "height": 9
+        },
+        {
+            "id": 106,
+            "content": "اراپه کزارش",
+            "column_min": 629,
+            "row_min": 2578,
+            "column_max": 687,
+            "row_max": 2595,
+            "width": 58,
+            "height": 17
+        },
+        {
+            "id": 107,
+            "content": "نمايه سازى مقاله هاى نشريات معرفی ويژه اركان",
+            "column_min": 753,
+            "row_min": 2578,
+            "column_max": 985,
+            "row_max": 2595,
+            "width": 232,
+            "height": 17
+        },
+        {
+            "id": 108,
+            "content": "و رن نامه",
+            "column_min": 1055,
+            "row_min": 2582,
+            "column_max": 1111,
+            "row_max": 2591,
+            "width": 56,
+            "height": 9
+        },
+        {
+            "id": 109,
+            "content": "نمایه سازى طرح هاى پژوسشی امکان",
+            "column_min": 1110,
+            "row_min": 2576,
+            "column_max": 1283,
+            "row_max": 2595,
+            "width": 173,
+            "height": 19
+        },
+        {
+            "id": 110,
+            "content": "موضوعى مختلف متناسب وبای",
+            "column_min": 152,
+            "row_min": 2593,
+            "column_max": 297,
+            "row_max": 2613,
+            "width": 145,
+            "height": 20
+        },
+        {
+            "id": 111,
+            "content": "حوزه",
+            "column_min": 297,
+            "row_min": 2595,
+            "column_max": 321,
+            "row_max": 2610,
+            "width": 24,
+            "height": 15
+        },
+        {
+            "id": 112,
+            "content": "داءة",
+            "column_min": 363,
+            "row_min": 2595,
+            "column_max": 384,
+            "row_max": 2607,
+            "width": 21,
+            "height": 12
+        },
+        {
+            "id": 113,
+            "content": "جهت ارتقای سدستین",
+            "column_min": 455,
+            "row_min": 2595,
+            "column_max": 516,
+            "row_max": 2624,
+            "width": 61,
+            "height": 29
+        },
+        {
+            "id": 114,
+            "content": "سفارشی. ارایه خدمات مساوره",
+            "column_min": 543,
+            "row_min": 2595,
+            "column_max": 682,
+            "row_max": 2610,
+            "width": 139,
+            "height": 15
+        },
+        {
+            "id": 115,
+            "content": "بانك نشريات علمى تردن  كأبور.",
+            "column_min": 754,
+            "row_min": 2592,
+            "column_max": 902,
+            "row_max": 2612,
+            "width": 148,
+            "height": 20
+        },
+        {
+            "id": 116,
+            "content": "نربا زدید",
+            "column_min": 902,
+            "row_min": 2598,
+            "column_max": 939,
+            "row_max": 2610,
+            "width": 37,
+            "height": 12
+        },
+        {
+            "id": 117,
+            "content": "علم ,",
+            "column_min": 951,
+            "row_min": 2595,
+            "column_max": 980,
+            "row_max": 2607,
+            "width": 29,
+            "height": 12
+        },
+        {
+            "id": 118,
+            "content": "دفء",
+            "column_min": 1069,
+            "row_min": 2595,
+            "column_max": 1100,
+            "row_max": 2607,
+            "width": 31,
+            "height": 12
+        },
+        {
+            "id": 119,
+            "content": "حمايت شده از سوى سازمانها مای",
+            "column_min": 1110,
+            "row_min": 2593,
+            "column_max": 1269,
+            "row_max": 2610,
+            "width": 159,
+            "height": 17
+        },
+        {
+            "id": 120,
+            "content": "علد [",
+            "column_min": 155,
+            "row_min": 2612,
+            "column_max": 179,
+            "row_max": 2624,
+            "width": 24,
+            "height": 12
+        },
+        {
+            "id": 121,
+            "content": "همايش هاى مستبر",
+            "column_min": 182,
+            "row_min": 2612,
+            "column_max": 272,
+            "row_max": 2627,
+            "width": 90,
+            "height": 15
+        },
+        {
+            "id": 122,
+            "content": "استاندارهای مجلات",
+            "column_min": 282,
+            "row_min": 2609,
+            "column_max": 375,
+            "row_max": 2625,
+            "width": 93,
+            "height": 16
+        },
+        {
+            "id": 123,
+            "content": "مراکز علصح[",
+            "column_min": 516,
+            "row_min": 2612,
+            "column_max": 570,
+            "row_max": 2624,
+            "width": 54,
+            "height": 12
+        },
+        {
+            "id": 124,
+            "content": "جايكاه علمی دانشكاه",
+            "column_min": 587,
+            "row_min": 2610,
+            "column_max": 687,
+            "row_max": 2627,
+            "width": 100,
+            "height": 17
+        },
+        {
+            "id": 125,
+            "content": "دانش فنى",
+            "column_min": 1115,
+            "row_min": 2610,
+            "column_max": 1166,
+            "row_max": 2627,
+            "width": 51,
+            "height": 17
+        },
+        {
+            "id": 126,
+            "content": "محصولات",
+            "column_min": 1176,
+            "row_min": 2612,
+            "column_max": 1222,
+            "row_max": 2624,
+            "width": 46,
+            "height": 12
+        },
+        {
+            "id": 127,
+            "content": "مستبر بين المللى تفادم هاى رنبه يندى",
+            "column_min": 482,
+            "row_min": 2626,
+            "column_max": 655,
+            "row_max": 2644,
+            "width": 173,
+            "height": 18
+        },
+        {
+            "id": 128,
+            "content": "ثبت درخواست",
+            "column_min": 218,
+            "row_min": 2847,
+            "column_max": 321,
+            "row_max": 2866,
+            "width": 103,
+            "height": 19
+        },
+        {
+            "id": 129,
+            "content": "ثبت درخواست",
+            "column_min": 519,
+            "row_min": 2847,
+            "column_max": 621,
+            "row_max": 2866,
+            "width": 102,
+            "height": 19
+        },
+        {
+            "id": 130,
+            "content": "ثبت درخواست",
+            "column_min": 819,
+            "row_min": 2847,
+            "column_max": 921,
+            "row_max": 2864,
+            "width": 102,
+            "height": 17
+        },
+        {
+            "id": 131,
+            "content": "ثبت درخواست",
+            "column_min": 1118,
+            "row_min": 2843,
+            "column_max": 1223,
+            "row_max": 2867,
+            "width": 105,
+            "height": 24
+        },
+        {
+            "id": 132,
+            "content": "تبليغات",
+            "column_min": 1240,
+            "row_min": 2996,
+            "column_max": 1298,
+            "row_max": 3015,
+            "width": 58,
+            "height": 19
+        },
+        {
+            "id": 133,
+            "content": "، ٢٦ ١ ٧٧٢١٠ ٧ ٠١٧٢٦ ٣ ٠ ٢٧ ٧٥ ٤٢٠ ",
+            "column_min": 302,
+            "row_min": 3041,
+            "column_max": 410,
+            "row_max": 3048,
+            "width": 108,
+            "height": 7
+        },
+        {
+            "id": 134,
+            "content": "INFECTIDUS DISEASES",
+            "column_min": 301,
+            "row_min": 3050,
+            "column_max": 411,
+            "row_max": 3062,
+            "width": 110,
+            "height": 12
+        },
+        {
+            "id": 135,
+            "content": "ملباوره علمى وتخصمنى",
+            "column_min": 126,
+            "row_min": 3060,
+            "column_max": 262,
+            "row_max": 3079,
+            "width": 136,
+            "height": 19
+        },
+        {
+            "id": 136,
+            "content": "جالث",
+            "column_min": 631,
+            "row_min": 3060,
+            "column_max": 663,
+            "row_max": 3076,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 137,
+            "content": "فصهق بری لنشر هرپظهنر",
+            "column_min": 734,
+            "row_min": 3055,
+            "column_max": 853,
+            "row_max": 3074,
+            "width": 119,
+            "height": 19
+        },
+        {
+            "id": 138,
+            "content": "جشنوارهتخفیفاتی",
+            "column_min": 888,
+            "row_min": 3057,
+            "column_max": 1002,
+            "row_max": 3076,
+            "width": 114,
+            "height": 19
+        },
+        {
+            "id": 139,
+            "content": "ترجمه تخممى",
+            "column_min": 1060,
+            "row_min": 3063,
+            "column_max": 1149,
+            "row_max": 3081,
+            "width": 89,
+            "height": 18
+        },
+        {
+            "id": 140,
+            "content": "AJID",
+            "column_min": 304,
+            "row_min": 3067,
+            "column_max": 388,
+            "row_max": 3105,
+            "width": 84,
+            "height": 38
+        },
+        {
+            "id": 141,
+            "content": "پروژه هسای",
+            "column_min": 449,
+            "row_min": 3083,
+            "column_max": 541,
+            "row_max": 3111,
+            "width": 92,
+            "height": 28
+        },
+        {
+            "id": 142,
+            "content": "مصنوعی پژوهیار",
+            "column_min": 590,
+            "row_min": 3082,
+            "column_max": 672,
+            "row_max": 3101,
+            "width": 82,
+            "height": 19
+        },
+        {
+            "id": 143,
+            "content": "خدمات دانشگاهی",
+            "column_min": 885,
+            "row_min": 3079,
+            "column_max": 1003,
+            "row_max": 3108,
+            "width": 118,
+            "height": 29
+        },
+        {
+            "id": 144,
+            "content": "مشاوره",
+            "column_min": 1190,
+            "row_min": 3057,
+            "column_max": 1296,
+            "row_max": 3101,
+            "width": 106,
+            "height": 44
+        },
+        {
+            "id": 145,
+            "content": "ويرايش  بذبرش وجاپ",
+            "column_min": 128,
+            "row_min": 3094,
+            "column_max": 262,
+            "row_max": 3115,
+            "width": 134,
+            "height": 21
+        },
+        {
+            "id": 146,
+            "content": "ويرايش متون",
+            "column_min": 1069,
+            "row_min": 3096,
+            "column_max": 1149,
+            "row_max": 3113,
+            "width": 80,
+            "height": 17
+        },
+        {
+            "id": 147,
+            "content": "٦،٦ -ات",
+            "column_min": 458,
+            "row_min": 3113,
+            "column_max": 540,
+            "row_max": 3125,
+            "width": 82,
+            "height": 12
+        },
+        {
+            "id": 148,
+            "content": " ٤٥ ٩",
+            "column_min": 890,
+            "row_min": 3113,
+            "column_max": 946,
+            "row_max": 3125,
+            "width": 56,
+            "height": 12
+        },
+        {
+            "id": 149,
+            "content": "تما ریر ,",
+            "column_min": 730,
+            "row_min": 76,
+            "column_max": 768,
+            "row_max": 92,
+            "width": 38,
+            "height": 16
+        },
+        {
+            "id": 150,
+            "content": "فیلم",
+            "column_min": 595,
+            "row_min": 1591,
+            "column_max": 636,
+            "row_max": 1619,
+            "width": 41,
+            "height": 28
+        },
+        {
+            "id": 151,
+            "content": "تدمی",
+            "column_min": 476,
+            "row_min": 1780,
+            "column_max": 506,
+            "row_max": 1796,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 152,
+            "content": "محفمان ",
+            "column_min": 1143,
+            "row_min": 1811,
+            "column_max": 1183,
+            "row_max": 1828,
+            "width": 40,
+            "height": 17
+        },
+        {
+            "id": 153,
+            "content": "کاوی '",
+            "column_min": 495,
+            "row_min": 2577,
+            "column_max": 524,
+            "row_max": 2595,
+            "width": 29,
+            "height": 18
+        }
+    ]
+}

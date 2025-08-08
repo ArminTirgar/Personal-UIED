@@ -1,0 +1,1779 @@
+{
+    "img_shape": [
+        3761,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "٥ )Pay",
+            "column_min": 216,
+            "row_min": 35,
+            "column_max": 285,
+            "row_max": 73,
+            "width": 69,
+            "height": 38
+        },
+        {
+            "id": 1,
+            "content": "تماس با",
+            "column_min": 386,
+            "row_min": 46,
+            "column_max": 438,
+            "row_max": 62,
+            "width": 52,
+            "height": 16
+        },
+        {
+            "id": 2,
+            "content": "افزونه",
+            "column_min": 472,
+            "row_min": 43,
+            "column_max": 509,
+            "row_max": 62,
+            "width": 37,
+            "height": 19
+        },
+        {
+            "id": 3,
+            "content": "راهنماى API يرداخت",
+            "column_min": 527,
+            "row_min": 43,
+            "column_max": 647,
+            "row_max": 59,
+            "width": 120,
+            "height": 16
+        },
+        {
+            "id": 4,
+            "content": "يرسش هاى متداول",
+            "column_min": 665,
+            "row_min": 46,
+            "column_max": 776,
+            "row_max": 62,
+            "width": 111,
+            "height": 16
+        },
+        {
+            "id": 5,
+            "content": "راهکارها",
+            "column_min": 795,
+            "row_min": 43,
+            "column_max": 844,
+            "row_max": 62,
+            "width": 49,
+            "height": 19
+        },
+        {
+            "id": 6,
+            "content": "محصونات",
+            "column_min": 854,
+            "row_min": 46,
+            "column_max": 914,
+            "row_max": 59,
+            "width": 60,
+            "height": 13
+        },
+        {
+            "id": 7,
+            "content": "آیدی پی چیست ؟",
+            "column_min": 928,
+            "row_min": 41,
+            "column_max": 1039,
+            "row_max": 66,
+            "width": 111,
+            "height": 25
+        },
+        {
+            "id": 8,
+            "content": "ثبت نام",
+            "column_min": 1100,
+            "row_min": 43,
+            "column_max": 1149,
+            "row_max": 62,
+            "width": 49,
+            "height": 19
+        },
+        {
+            "id": 9,
+            "content": "9رفذ",
+            "column_min": 1200,
+            "row_min": 46,
+            "column_max": 1229,
+            "row_max": 59,
+            "width": 29,
+            "height": 13
+        },
+        {
+            "id": 10,
+            "content": "جدید قرن انتقال به",
+            "column_min": 1007,
+            "row_min": 230,
+            "column_max": 1260,
+            "row_max": 284,
+            "width": 253,
+            "height": 54
+        },
+        {
+            "id": 11,
+            "content": "SIDPay",
+            "column_min": 583,
+            "row_min": 254,
+            "column_max": 689,
+            "row_max": 298,
+            "width": 106,
+            "height": 44
+        },
+        {
+            "id": 12,
+            "content": "آیدی پیء شپو جدید پرداخت",
+            "column_min": 1053,
+            "row_min": 304,
+            "column_max": 1258,
+            "row_max": 324,
+            "width": 205,
+            "height": 20
+        },
+        {
+            "id": 13,
+            "content": "IDPay ir/ alil",
+            "column_min": 199,
+            "row_min": 373,
+            "column_max": 358,
+            "row_max": 411,
+            "width": 159,
+            "height": 38
+        },
+        {
+            "id": 14,
+            "content": "ساخت دركاه يرداخت",
+            "column_min": 903,
+            "row_min": 398,
+            "column_max": 1020,
+            "row_max": 418,
+            "width": 117,
+            "height": 20
+        },
+        {
+            "id": 15,
+            "content": "دائلود اپلیکیشن",
+            "column_min": 1118,
+            "row_min": 401,
+            "column_max": 1211,
+            "row_max": 421,
+            "width": 93,
+            "height": 20
+        },
+        {
+            "id": 16,
+            "content": "١١/٠٤",
+            "column_min": 204,
+            "row_min": 483,
+            "column_max": 241,
+            "row_max": 500,
+            "width": 37,
+            "height": 17
+        },
+        {
+            "id": 17,
+            "content": "٣٥٣٤٢١",
+            "column_min": 630,
+            "row_min": 483,
+            "column_max": 688,
+            "row_max": 500,
+            "width": 58,
+            "height": 17
+        },
+        {
+            "id": 18,
+            "content": "راحت ترین راه برای دریافت پول",
+            "column_min": 179,
+            "row_min": 608,
+            "column_max": 470,
+            "row_max": 646,
+            "width": 291,
+            "height": 38
+        },
+        {
+            "id": 19,
+            "content": "ميليون تومان پول پرداخت كذبد",
+            "column_min": 182,
+            "row_min": 697,
+            "column_max": 368,
+            "row_max": 725,
+            "width": 186,
+            "height": 28
+        },
+        {
+            "id": 20,
+            "content": "سقف",
+            "column_min": 386,
+            "row_min": 701,
+            "column_max": 421,
+            "row_max": 715,
+            "width": 35,
+            "height": 14
+        },
+        {
+            "id": 21,
+            "content": "راحتی",
+            "column_min": 445,
+            "row_min": 701,
+            "column_max": 485,
+            "row_max": 720,
+            "width": 40,
+            "height": 19
+        },
+        {
+            "id": 22,
+            "content": "مفة",
+            "column_min": 520,
+            "row_min": 705,
+            "column_max": 543,
+            "row_max": 714,
+            "width": 23,
+            "height": 9
+        },
+        {
+            "id": 23,
+            "content": "با آیدی پی همیشه",
+            "column_min": 559,
+            "row_min": 700,
+            "column_max": 671,
+            "row_max": 724,
+            "width": 112,
+            "height": 24
+        },
+        {
+            "id": 24,
+            "content": "ایدی پی کنید",
+            "column_min": 184,
+            "row_min": 736,
+            "column_max": 262,
+            "row_max": 756,
+            "width": 78,
+            "height": 20
+        },
+        {
+            "id": 25,
+            "content": "تبدیل  بانکی را ;",
+            "column_min": 278,
+            "row_min": 731,
+            "column_max": 364,
+            "row_max": 759,
+            "width": 86,
+            "height": 28
+        },
+        {
+            "id": 26,
+            "content": "حساب خود",
+            "column_min": 392,
+            "row_min": 736,
+            "column_max": 459,
+            "row_max": 753,
+            "width": 67,
+            "height": 17
+        },
+        {
+            "id": 27,
+            "content": "شماره شیا",
+            "column_min": 184,
+            "row_min": 757,
+            "column_max": 241,
+            "row_max": 770,
+            "width": 57,
+            "height": 13
+        },
+        {
+            "id": 28,
+            "content": "جای شماره کارت 9 برای دریافت پول",
+            "column_min": 254,
+            "row_min": 757,
+            "column_max": 471,
+            "row_max": 776,
+            "width": 217,
+            "height": 19
+        },
+        {
+            "id": 29,
+            "content": "ردهید, مثلا :",
+            "column_min": 184,
+            "row_min": 777,
+            "column_max": 253,
+            "row_max": 791,
+            "width": 69,
+            "height": 14
+        },
+        {
+            "id": 30,
+            "content": "دیگران",
+            "column_min": 254,
+            "row_min": 777,
+            "column_max": 297,
+            "row_max": 797,
+            "width": 43,
+            "height": 20
+        },
+        {
+            "id": 31,
+            "content": "خود آیدی پنا",
+            "column_min": 322,
+            "row_min": 776,
+            "column_max": 401,
+            "row_max": 796,
+            "width": 79,
+            "height": 20
+        },
+        {
+            "id": 32,
+            "content": "IDPay irmostafa",
+            "column_min": 184,
+            "row_min": 818,
+            "column_max": 294,
+            "row_max": 835,
+            "width": 110,
+            "height": 17
+        },
+        {
+            "id": 33,
+            "content": "طلاعات بيشتر",
+            "column_min": 184,
+            "row_min": 901,
+            "column_max": 262,
+            "row_max": 920,
+            "width": 78,
+            "height": 19
+        },
+        {
+            "id": 34,
+            "content": "نصب کنید :",
+            "column_min": 576,
+            "row_min": 1026,
+            "column_max": 657,
+            "row_max": 1050,
+            "width": 81,
+            "height": 24
+        },
+        {
+            "id": 35,
+            "content": "اپلیکیشن آیدی پی را دریافت",
+            "column_min": 667,
+            "row_min": 1025,
+            "column_max": 865,
+            "row_max": 1055,
+            "width": 198,
+            "height": 30
+        },
+        {
+            "id": 36,
+            "content": "برای کرییان 03ا",
+            "column_min": 236,
+            "row_min": 1094,
+            "column_max": 289,
+            "row_max": 1109,
+            "width": 53,
+            "height": 15
+        },
+        {
+            "id": 37,
+            "content": "مايکت",
+            "column_min": 526,
+            "row_min": 1102,
+            "column_max": 592,
+            "row_max": 1130,
+            "width": 66,
+            "height": 28
+        },
+        {
+            "id": 38,
+            "content": "ازال",
+            "column_min": 822,
+            "row_min": 1090,
+            "column_max": 878,
+            "row_max": 1128,
+            "width": 56,
+            "height": 38
+        },
+        {
+            "id": 39,
+            "content": "دریافت از",
+            "column_min": 877,
+            "row_min": 1103,
+            "column_max": 926,
+            "row_max": 1117,
+            "width": 49,
+            "height": 14
+        },
+        {
+            "id": 40,
+            "content": "Google  Play",
+            "column_min": 1095,
+            "row_min": 1094,
+            "column_max": 1197,
+            "row_max": 1126,
+            "width": 102,
+            "height": 32
+        },
+        {
+            "id": 41,
+            "content": "تان را ايجاد كنيد! شخصی پرداخت در 3 شماره درگاه آسان",
+            "column_min": 459,
+            "row_min": 1260,
+            "column_max": 984,
+            "row_max": 1299,
+            "width": 525,
+            "height": 39
+        },
+        {
+            "id": 42,
+            "content": "بسازید خودتان",
+            "column_min": 629,
+            "row_min": 1305,
+            "column_max": 748,
+            "row_max": 1330,
+            "width": 119,
+            "height": 25
+        },
+        {
+            "id": 43,
+            "content": "IDPay",
+            "column_min": 306,
+            "row_min": 1409,
+            "column_max": 397,
+            "row_max": 1452,
+            "width": 91,
+            "height": 43
+        },
+        {
+            "id": 44,
+            "content": "ارسال لینک به ديگران",
+            "column_min": 241,
+            "row_min": 1493,
+            "column_max": 436,
+            "row_max": 1526,
+            "width": 195,
+            "height": 33
+        },
+        {
+            "id": 45,
+            "content": "درگاه حساب",
+            "column_min": 609,
+            "row_min": 1493,
+            "column_max": 740,
+            "row_max": 1527,
+            "width": 131,
+            "height": 34
+        },
+        {
+            "id": 46,
+            "content": "ساخت",
+            "column_min": 745,
+            "row_min": 1500,
+            "column_max": 806,
+            "row_max": 1520,
+            "width": 61,
+            "height": 20
+        },
+        {
+            "id": 47,
+            "content": "ثبت نام در سايت",
+            "column_min": 997,
+            "row_min": 1499,
+            "column_max": 1156,
+            "row_max": 1526,
+            "width": 159,
+            "height": 27
+        },
+        {
+            "id": 48,
+            "content": "ارسال لينك",
+            "column_min": 189,
+            "row_min": 1544,
+            "column_max": 256,
+            "row_max": 1561,
+            "width": 67,
+            "height": 17
+        },
+        {
+            "id": 49,
+            "content": "تیما امادۀ است",
+            "column_min": 278,
+            "row_min": 1544,
+            "column_max": 365,
+            "row_max": 1558,
+            "width": 87,
+            "height": 14
+        },
+        {
+            "id": 50,
+            "content": "درگاه برداحت سحصی",
+            "column_min": 367,
+            "row_min": 1538,
+            "column_max": 494,
+            "row_max": 1562,
+            "width": 127,
+            "height": 24
+        },
+        {
+            "id": 51,
+            "content": "عرر",
+            "column_min": 493,
+            "row_min": 1545,
+            "column_max": 514,
+            "row_max": 1554,
+            "width": 21,
+            "height": 9
+        },
+        {
+            "id": 52,
+            "content": "کامل اطلاعات فردى خود بعد از تابيد شماره موبایلتان",
+            "column_min": 563,
+            "row_min": 1541,
+            "column_max": 876,
+            "row_max": 1561,
+            "width": 313,
+            "height": 20
+        },
+        {
+            "id": 53,
+            "content": "بالای صفحة",
+            "column_min": 924,
+            "row_min": 1544,
+            "column_max": 997,
+            "row_max": 1561,
+            "width": 73,
+            "height": 17
+        },
+        {
+            "id": 54,
+            "content": "درگاه  نارنجی بر روی دکمه کنید . پس از وارد كردن شماره موبايل کلیک ا خ تا ثدت",
+            "column_min": 1006,
+            "row_min": 1541,
+            "column_max": 1252,
+            "row_max": 1584,
+            "width": 246,
+            "height": 43
+        },
+        {
+            "id": 55,
+            "content": "ديكران ميتوانيد پول دريافت كنيد آيدى يى خود",
+            "column_min": 219,
+            "row_min": 1565,
+            "column_max": 500,
+            "row_max": 1584,
+            "width": 281,
+            "height": 19
+        },
+        {
+            "id": 56,
+            "content": "شماره حسابتان ثبت نام",
+            "column_min": 560,
+            "row_min": 1562,
+            "column_max": 694,
+            "row_max": 1582,
+            "width": 134,
+            "height": 20
+        },
+        {
+            "id": 57,
+            "content": "وارد كردن شماره شبا",
+            "column_min": 707,
+            "row_min": 1565,
+            "column_max": 823,
+            "row_max": 1584,
+            "width": 116,
+            "height": 19
+        },
+        {
+            "id": 58,
+            "content": "نموده",
+            "column_min": 845,
+            "row_min": 1565,
+            "column_max": 882,
+            "row_max": 1584,
+            "width": 37,
+            "height": 19
+        },
+        {
+            "id": 59,
+            "content": "شما تماس",
+            "column_min": 928,
+            "row_min": 1562,
+            "column_max": 994,
+            "row_max": 1581,
+            "width": 66,
+            "height": 19
+        },
+        {
+            "id": 60,
+            "content": "تكميل نمابید , خود",
+            "column_min": 660,
+            "row_min": 1588,
+            "column_max": 782,
+            "row_max": 1605,
+            "width": 122,
+            "height": 17
+        },
+        {
+            "id": 61,
+            "content": "خوانده .",
+            "column_min": 942,
+            "row_min": 1588,
+            "column_max": 982,
+            "row_max": 1602,
+            "width": 40,
+            "height": 14
+        },
+        {
+            "id": 62,
+            "content": "٨ ٧٠",
+            "column_min": 987,
+            "row_min": 1589,
+            "column_max": 1010,
+            "row_max": 1598,
+            "width": 23,
+            "height": 9
+        },
+        {
+            "id": 63,
+            "content": "صورت صوتى براى",
+            "column_min": 1012,
+            "row_min": 1588,
+            "column_max": 1111,
+            "row_max": 1608,
+            "width": 99,
+            "height": 20
+        },
+        {
+            "id": 64,
+            "content": "تایید",
+            "column_min": 1127,
+            "row_min": 1588,
+            "column_max": 1158,
+            "row_max": 1602,
+            "width": 31,
+            "height": 14
+        },
+        {
+            "id": 65,
+            "content": "5 7-",
+            "column_min": 1190,
+            "row_min": 1589,
+            "column_max": 1216,
+            "row_max": 1598,
+            "width": 26,
+            "height": 9
+        },
+        {
+            "id": 66,
+            "content": "گرفته",
+            "column_min": 1218,
+            "row_min": 1585,
+            "column_max": 1252,
+            "row_max": 1605,
+            "width": 34,
+            "height": 20
+        },
+        {
+            "id": 67,
+            "content": "شود .",
+            "column_min": 1074,
+            "row_min": 1612,
+            "column_max": 1102,
+            "row_max": 1625,
+            "width": 28,
+            "height": 13
+        },
+        {
+            "id": 68,
+            "content": "آیدی پی چیست ؟",
+            "column_min": 1093,
+            "row_min": 1768,
+            "column_max": 1260,
+            "row_max": 1808,
+            "width": 167,
+            "height": 40
+        },
+        {
+            "id": 69,
+            "content": "کارت خوان مجازیاست. آیدی پی ] پِ [ يک سیستم درگاه پرداخت جهت دریافت پول مناسب برای شرکت هاء نمایندگی های راحت ترین بهترین سخصی",
+            "column_min": 732,
+            "row_min": 1830,
+            "column_max": 1259,
+            "row_max": 1879,
+            "width": 527,
+            "height": 49
+        },
+        {
+            "id": 70,
+            "content": "MOSTAFA :آيدى بى",
+            "column_min": 477,
+            "row_min": 1850,
+            "column_max": 568,
+            "row_max": 1866,
+            "width": 91,
+            "height": 16
+        },
+        {
+            "id": 71,
+            "content": "فروشندگان  كالا",
+            "column_min": 748,
+            "row_min": 1882,
+            "column_max": 850,
+            "row_max": 1902,
+            "width": 102,
+            "height": 20
+        },
+        {
+            "id": 72,
+            "content": "ساختمان   كترينك",
+            "column_min": 880,
+            "row_min": 1882,
+            "column_max": 994,
+            "row_max": 1902,
+            "width": 114,
+            "height": 20
+        },
+        {
+            "id": 73,
+            "content": "خانگی  مدیران",
+            "column_min": 999,
+            "row_min": 1881,
+            "column_max": 1100,
+            "row_max": 1906,
+            "width": 101,
+            "height": 25
+        },
+        {
+            "id": 74,
+            "content": "وام",
+            "column_min": 1103,
+            "row_min": 1885,
+            "column_max": 1126,
+            "row_max": 1899,
+            "width": 23,
+            "height": 14
+        },
+        {
+            "id": 75,
+            "content": "صندوق های",
+            "column_min": 1132,
+            "row_min": 1881,
+            "column_max": 1218,
+            "row_max": 1906,
+            "width": 86,
+            "height": 25
+        },
+        {
+            "id": 76,
+            "content": "بیمه ",
+            "column_min": 1224,
+            "row_min": 1885,
+            "column_max": 1255,
+            "row_max": 1899,
+            "width": 31,
+            "height": 14
+        },
+        {
+            "id": 77,
+            "content": "غدمات .",
+            "column_min": 1206,
+            "row_min": 1905,
+            "column_max": 1252,
+            "row_max": 1919,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 78,
+            "content": "يرداخت به مسطفى البيارى",
+            "column_min": 392,
+            "row_min": 1932,
+            "column_max": 500,
+            "row_max": 1946,
+            "width": 108,
+            "height": 14
+        },
+        {
+            "id": 79,
+            "content": "صفحه پرداخت شخصی",
+            "column_min": 745,
+            "row_min": 1937,
+            "column_max": 895,
+            "row_max": 1964,
+            "width": 150,
+            "height": 27
+        },
+        {
+            "id": 80,
+            "content": "یک",
+            "column_min": 901,
+            "row_min": 1941,
+            "column_max": 923,
+            "row_max": 1960,
+            "width": 22,
+            "height": 19
+        },
+        {
+            "id": 81,
+            "content": "آيدی",
+            "column_min": 1006,
+            "row_min": 1941,
+            "column_max": 1041,
+            "row_max": 1960,
+            "width": 35,
+            "height": 19
+        },
+        {
+            "id": 82,
+            "content": "حساب اپجاد یک",
+            "column_min": 1103,
+            "row_min": 1941,
+            "column_max": 1214,
+            "row_max": 1960,
+            "width": 111,
+            "height": 19
+        },
+        {
+            "id": 83,
+            "content": "شفا",
+            "column_min": 1227,
+            "row_min": 1941,
+            "column_max": 1255,
+            "row_max": 1954,
+            "width": 28,
+            "height": 13
+        },
+        {
+            "id": 84,
+            "content": "مبلغ ) ضروری ( رپال",
+            "column_min": 397,
+            "row_min": 1969,
+            "column_max": 492,
+            "row_max": 1994,
+            "width": 95,
+            "height": 25
+        },
+        {
+            "id": 85,
+            "content": "توانيد براى مشتريانتان يك لينك ارسال نماييد مر فروشگان برداخت  شما هدايت شده مفح بعد",
+            "column_min": 732,
+            "row_min": 1963,
+            "column_max": 1064,
+            "row_max": 2013,
+            "width": 332,
+            "height": 50
+        },
+        {
+            "id": 86,
+            "content": "فردء ازاین",
+            "column_min": 1082,
+            "row_min": 1963,
+            "column_max": 1153,
+            "row_max": 1988,
+            "width": 71,
+            "height": 25
+        },
+        {
+            "id": 87,
+            "content": "منحصر",
+            "column_min": 1168,
+            "row_min": 1967,
+            "column_max": 1214,
+            "row_max": 1981,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 88,
+            "content": "روی ان کلیک مشتری",
+            "column_min": 1074,
+            "row_min": 1988,
+            "column_max": 1235,
+            "row_max": 2010,
+            "width": 161,
+            "height": 22
+        },
+        {
+            "id": 89,
+            "content": "نام وام دتوادلى برداعت تننئه زئمرورعما",
+            "column_min": 427,
+            "row_min": 2014,
+            "column_max": 538,
+            "row_max": 2028,
+            "width": 111,
+            "height": 14
+        },
+        {
+            "id": 90,
+            "content": "شود ,",
+            "column_min": 877,
+            "row_min": 2017,
+            "column_max": 908,
+            "row_max": 2031,
+            "width": 31,
+            "height": 14
+        },
+        {
+            "id": 91,
+            "content": "پيامكى براى طرفين ارسال مى",
+            "column_min": 911,
+            "row_min": 2013,
+            "column_max": 1095,
+            "row_max": 2038,
+            "width": 184,
+            "height": 25
+        },
+        {
+            "id": 92,
+            "content": "واریز",
+            "column_min": 1103,
+            "row_min": 2017,
+            "column_max": 1138,
+            "row_max": 2037,
+            "width": 35,
+            "height": 20
+        },
+        {
+            "id": 93,
+            "content": "حساب شما",
+            "column_min": 1136,
+            "row_min": 2017,
+            "column_max": 1208,
+            "row_max": 2031,
+            "width": 72,
+            "height": 14
+        },
+        {
+            "id": 94,
+            "content": "وجه",
+            "column_min": 1227,
+            "row_min": 2017,
+            "column_max": 1255,
+            "row_max": 2031,
+            "width": 28,
+            "height": 14
+        },
+        {
+            "id": 95,
+            "content": "عدديا ممادع دلمد",
+            "column_min": 478,
+            "row_min": 2050,
+            "column_max": 537,
+            "row_max": 2059,
+            "width": 59,
+            "height": 9
+        },
+        {
+            "id": 96,
+            "content": "خودم برای",
+            "column_min": 733,
+            "row_min": 2049,
+            "column_max": 803,
+            "row_max": 2069,
+            "width": 70,
+            "height": 20
+        },
+        {
+            "id": 97,
+            "content": "mostafa نام كاربرى",
+            "column_min": 821,
+            "row_min": 2049,
+            "column_max": 953,
+            "row_max": 2069,
+            "width": 132,
+            "height": 20
+        },
+        {
+            "id": 98,
+            "content": "IDPay ir سايت",
+            "column_min": 954,
+            "row_min": 2044,
+            "column_max": 1056,
+            "row_max": 2072,
+            "width": 102,
+            "height": 28
+        },
+        {
+            "id": 99,
+            "content": "نام",
+            "column_min": 1080,
+            "row_min": 2049,
+            "column_max": 1102,
+            "row_max": 2069,
+            "width": 22,
+            "height": 20
+        },
+        {
+            "id": 100,
+            "content": "ثیت",
+            "column_min": 1106,
+            "row_min": 2049,
+            "column_max": 1135,
+            "row_max": 2063,
+            "width": 29,
+            "height": 14
+        },
+        {
+            "id": 101,
+            "content": "هنگام",
+            "column_min": 1139,
+            "row_min": 2049,
+            "column_max": 1179,
+            "row_max": 2069,
+            "width": 40,
+            "height": 20
+        },
+        {
+            "id": 102,
+            "content": "مثلا",
+            "column_min": 1230,
+            "row_min": 2049,
+            "column_max": 1258,
+            "row_max": 2066,
+            "width": 28,
+            "height": 17
+        },
+        {
+            "id": 103,
+            "content": "بابت يا لزتيحات ) لقياتا -",
+            "column_min": 463,
+            "row_min": 2082,
+            "column_max": 541,
+            "row_max": 2095,
+            "width": 78,
+            "height": 13
+        },
+        {
+            "id": 104,
+            "content": "می کنم  انتخاب",
+            "column_min": 1155,
+            "row_min": 2070,
+            "column_max": 1259,
+            "row_max": 2096,
+            "width": 104,
+            "height": 26
+        },
+        {
+            "id": 105,
+            "content": "ولدامه",
+            "column_min": 419,
+            "row_min": 2117,
+            "column_max": 444,
+            "row_max": 2131,
+            "width": 25,
+            "height": 14
+        },
+        {
+            "id": 106,
+            "content": "يک فروشگاه IDPay ir mostafa من دارای یک درگاه  آدرس IDPay irmostafa shop الکترونیک کند . پرداخت مبلغ دلخواه مى تواند صفحه آدرس پرداخت سخصی حالا وارد شدن کسی مستم همين راحتى !إإ اين",
+            "column_min": 733,
+            "row_min": 2104,
+            "column_max": 1260,
+            "row_max": 2182,
+            "width": 527,
+            "height": 78
+        },
+        {
+            "id": 107,
+            "content": "رمنسلم",
+            "column_min": 399,
+            "row_min": 2186,
+            "column_max": 428,
+            "row_max": 2194,
+            "width": 29,
+            "height": 8
+        },
+        {
+            "id": 108,
+            "content": "برای",
+            "column_min": 733,
+            "row_min": 2193,
+            "column_max": 764,
+            "row_max": 2213,
+            "width": 31,
+            "height": 20
+        },
+        {
+            "id": 109,
+            "content": "صفحه پرسش هاى متداول مراجعه کنید",
+            "column_min": 795,
+            "row_min": 2193,
+            "column_max": 1049,
+            "row_max": 2213,
+            "width": 254,
+            "height": 20
+        },
+        {
+            "id": 110,
+            "content": "درصورت داشتن هرکونه سوال",
+            "column_min": 1071,
+            "row_min": 2193,
+            "column_max": 1255,
+            "row_max": 2213,
+            "width": 184,
+            "height": 20
+        },
+        {
+            "id": 111,
+            "content": "ما تماس حاصل فرماييد . مشاوره  رايگان",
+            "column_min": 1000,
+            "row_min": 2217,
+            "column_max": 1258,
+            "row_max": 2237,
+            "width": 258,
+            "height": 20
+        },
+        {
+            "id": 112,
+            "content": "مزايا وامكانات آيدى پى",
+            "column_min": 611,
+            "row_min": 2412,
+            "column_max": 831,
+            "row_max": 2450,
+            "width": 220,
+            "height": 38
+        },
+        {
+            "id": 113,
+            "content": "آيدى پى استفاده ميكنيد وقتى",
+            "column_min": 617,
+            "row_min": 2455,
+            "column_max": 845,
+            "row_max": 2481,
+            "width": 228,
+            "height": 26
+        },
+        {
+            "id": 114,
+            "content": "10:٨5",
+            "column_min": 634,
+            "row_min": 2553,
+            "column_max": 658,
+            "row_max": 2562,
+            "width": 24,
+            "height": 9
+        },
+        {
+            "id": 115,
+            "content": "!",
+            "column_min": 335,
+            "row_min": 2554,
+            "column_max": 366,
+            "row_max": 2587,
+            "width": 31,
+            "height": 33
+        },
+        {
+            "id": 116,
+            "content": "DPay",
+            "column_min": 713,
+            "row_min": 2578,
+            "column_max": 756,
+            "row_max": 2598,
+            "width": 43,
+            "height": 20
+        },
+        {
+            "id": 117,
+            "content": "فايل ساخت فروشگاه كالا",
+            "column_min": 253,
+            "row_min": 2618,
+            "column_max": 454,
+            "row_max": 2646,
+            "width": 201,
+            "height": 28
+        },
+        {
+            "id": 118,
+            "content": "٢٥,٠٥٥ی",
+            "column_min": 760,
+            "row_min": 2625,
+            "column_max": 809,
+            "row_max": 2639,
+            "width": 49,
+            "height": 14
+        },
+        {
+            "id": 119,
+            "content": "کيف پول الكترونيک آيدی پى",
+            "column_min": 979,
+            "row_min": 2618,
+            "column_max": 1194,
+            "row_max": 2646,
+            "width": 215,
+            "height": 28
+        },
+        {
+            "id": 120,
+            "content": "بسازید  آيدى پى فروشگاه الكتروئيك خود مستقیم پرداخت كالايا فايل ايجاد كنيد. IDPay irmostafa/shop :مثلا",
+            "column_min": 189,
+            "row_min": 2657,
+            "column_max": 445,
+            "row_max": 2721,
+            "width": 256,
+            "height": 64
+        },
+        {
+            "id": 121,
+            "content": "ا استفاده",
+            "column_min": 454,
+            "row_min": 2658,
+            "column_max": 512,
+            "row_max": 2674,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 122,
+            "content": "سريع شارژ 9 پىمى تونيد خيلى راحت با کیف پول آیدی بسته اينترنت بخريده قبض يرداخت كنيدء بليط مترؤ",
+            "column_min": 924,
+            "row_min": 2656,
+            "column_max": 1251,
+            "row_max": 2701,
+            "width": 327,
+            "height": 45
+        },
+        {
+            "id": 123,
+            "content": "ایتم بری",
+            "column_min": 448,
+            "row_min": 2684,
+            "column_max": 521,
+            "row_max": 2701,
+            "width": 73,
+            "height": 17
+        },
+        {
+            "id": 124,
+            "content": "کنیل",
+            "column_min": 983,
+            "row_min": 2705,
+            "column_max": 1011,
+            "row_max": 2718,
+            "width": 28,
+            "height": 13
+        },
+        {
+            "id": 125,
+            "content": "پرداخت تاکسر اتوبوس بخريدء كرايه",
+            "column_min": 1011,
+            "row_min": 2702,
+            "column_max": 1217,
+            "row_max": 2724,
+            "width": 206,
+            "height": 22
+        },
+        {
+            "id": 126,
+            "content": "ساخت لینک پرداخت",
+            "column_min": 277,
+            "row_min": 2851,
+            "column_max": 433,
+            "row_max": 2875,
+            "width": 156,
+            "height": 24
+        },
+        {
+            "id": 127,
+            "content": "جابه جايى وجه تا 50 ميليون تومان",
+            "column_min": 955,
+            "row_min": 2848,
+            "column_max": 1218,
+            "row_max": 2875,
+            "width": 263,
+            "height": 27
+        },
+        {
+            "id": 128,
+            "content": "مبلغ دلخواه بسازيد قابلیت پرداخت ميتوانيد يك ليئك",
+            "column_min": 189,
+            "row_min": 2890,
+            "column_max": 521,
+            "row_max": 2909,
+            "width": 332,
+            "height": 19
+        },
+        {
+            "id": 129,
+            "content": "ذر لر",
+            "column_min": 930,
+            "row_min": 2893,
+            "column_max": 964,
+            "row_max": 2906,
+            "width": 34,
+            "height": 13
+        },
+        {
+            "id": 130,
+            "content": " احراز هويت شما ميتوائيد بوت تاييد مدارک",
+            "column_min": 965,
+            "row_min": 2890,
+            "column_max": 1223,
+            "row_max": 2909,
+            "width": 258,
+            "height": 19
+        },
+        {
+            "id": 131,
+            "content": "IDPayirmostafa/l ٥0مثلا: ٥٥",
+            "column_min": 260,
+            "row_min": 2910,
+            "column_max": 444,
+            "row_max": 2927,
+            "width": 184,
+            "height": 17
+        },
+        {
+            "id": 132,
+            "content": "50 ميليون تومان پول دريافت كنيد.",
+            "column_min": 958,
+            "row_min": 2909,
+            "column_max": 1159,
+            "row_max": 2935,
+            "width": 201,
+            "height": 26
+        },
+        {
+            "id": 133,
+            "content": "تراکنش",
+            "column_min": 1168,
+            "row_min": 2913,
+            "column_max": 1214,
+            "row_max": 2927,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 134,
+            "content": "پی اپليكيشن موبايل آيدى .",
+            "column_min": 600,
+            "row_min": 3099,
+            "column_max": 844,
+            "row_max": 3139,
+            "width": 244,
+            "height": 40
+        },
+        {
+            "id": 135,
+            "content": "پرداخت پول اپ موبایل آیدی پی راحت ترین راه  برای دریافت",
+            "column_min": 509,
+            "row_min": 3142,
+            "column_max": 933,
+            "row_max": 3170,
+            "width": 424,
+            "height": 28
+        },
+        {
+            "id": 136,
+            "content": "١٥t ٠ذ١ ٠١٠ 5را٠",
+            "column_min": 238,
+            "row_min": 3235,
+            "column_max": 311,
+            "row_max": 3243,
+            "width": 73,
+            "height": 8
+        },
+        {
+            "id": 137,
+            "content": "مايکت",
+            "column_min": 526,
+            "row_min": 3238,
+            "column_max": 592,
+            "row_max": 3266,
+            "width": 66,
+            "height": 28
+        },
+        {
+            "id": 138,
+            "content": "الال",
+            "column_min": 823,
+            "row_min": 3233,
+            "column_max": 877,
+            "row_max": 3266,
+            "width": 54,
+            "height": 33
+        },
+        {
+            "id": 139,
+            "content": "دریافت از",
+            "column_min": 880,
+            "row_min": 3242,
+            "column_max": 926,
+            "row_max": 3256,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 140,
+            "content": "Google  Play",
+            "column_min": 1095,
+            "row_min": 3233,
+            "column_max": 1197,
+            "row_max": 3265,
+            "width": 102,
+            "height": 32
+        },
+        {
+            "id": 141,
+            "content": "لاداد 5ADAD",
+            "column_min": 773,
+            "row_min": 3407,
+            "column_max": 827,
+            "row_max": 3445,
+            "width": 54,
+            "height": 38
+        },
+        {
+            "id": 142,
+            "content": "سامان كيس",
+            "column_min": 595,
+            "row_min": 3422,
+            "column_max": 659,
+            "row_max": 3438,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 143,
+            "content": "بلاک",
+            "column_min": 451,
+            "row_min": 3477,
+            "column_max": 482,
+            "row_max": 3494,
+            "width": 31,
+            "height": 17
+        },
+        {
+            "id": 144,
+            "content": "صفحه اصلی",
+            "column_min": 774,
+            "row_min": 3477,
+            "column_max": 847,
+            "row_max": 3494,
+            "width": 73,
+            "height": 17
+        },
+        {
+            "id": 145,
+            "content": "واحد پشتیبانی :",
+            "column_min": 1042,
+            "row_min": 3477,
+            "column_max": 1132,
+            "row_max": 3497,
+            "width": 90,
+            "height": 20
+        },
+        {
+            "id": 146,
+            "content": "چیست ؟",
+            "column_min": 379,
+            "row_min": 3503,
+            "column_max": 430,
+            "row_max": 3523,
+            "width": 51,
+            "height": 20
+        },
+        {
+            "id": 147,
+            "content": "آیدی",
+            "column_min": 451,
+            "row_min": 3504,
+            "column_max": 485,
+            "row_max": 3523,
+            "width": 34,
+            "height": 19
+        },
+        {
+            "id": 148,
+            "content": "٥7٧ ٥",
+            "column_min": 714,
+            "row_min": 3508,
+            "column_max": 758,
+            "row_max": 3517,
+            "width": 44,
+            "height": 9
+        },
+        {
+            "id": 149,
+            "content": "شرایط قوانین",
+            "column_min": 762,
+            "row_min": 3504,
+            "column_max": 850,
+            "row_max": 3523,
+            "width": 88,
+            "height": 19
+        },
+        {
+            "id": 150,
+            "content": "٥٥٥٥ ٤٣ ٥٢١",
+            "column_min": 1039,
+            "row_min": 3504,
+            "column_max": 1114,
+            "row_max": 3521,
+            "width": 75,
+            "height": 17
+        },
+        {
+            "id": 151,
+            "content": "دريافت شماره شبا",
+            "column_min": 380,
+            "row_min": 3533,
+            "column_max": 479,
+            "row_max": 3550,
+            "width": 99,
+            "height": 17
+        },
+        {
+            "id": 152,
+            "content": "حريم خصوصى",
+            "column_min": 762,
+            "row_min": 3533,
+            "column_max": 847,
+            "row_max": 3551,
+            "width": 85,
+            "height": 18
+        },
+        {
+            "id": 153,
+            "content": "AP يرداخت",
+            "column_min": 363,
+            "row_min": 3560,
+            "column_max": 429,
+            "row_max": 3576,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 154,
+            "content": "راهنمای",
+            "column_min": 433,
+            "row_min": 3563,
+            "column_max": 479,
+            "row_max": 3576,
+            "width": 46,
+            "height": 13
+        },
+        {
+            "id": 155,
+            "content": "دربارن -",
+            "column_min": 812,
+            "row_min": 3563,
+            "column_max": 850,
+            "row_max": 3579,
+            "width": 38,
+            "height": 16
+        },
+        {
+            "id": 156,
+            "content": "افزونه هاى يلاكين",
+            "column_min": 369,
+            "row_min": 3589,
+            "column_max": 482,
+            "row_max": 3609,
+            "width": 113,
+            "height": 20
+        },
+        {
+            "id": 157,
+            "content": "دانلود اپلیکیشن",
+            "column_min": 389,
+            "row_min": 3616,
+            "column_max": 482,
+            "row_max": 3635,
+            "width": 93,
+            "height": 19
+        },
+        {
+            "id": 158,
+            "content": "پرسش های متداول",
+            "column_min": 736,
+            "row_min": 3618,
+            "column_max": 847,
+            "row_max": 3635,
+            "width": 111,
+            "height": 17
+        },
+        {
+            "id": 159,
+            "content": "شاپرک بائک مرکزی",
+            "column_min": 184,
+            "row_min": 3718,
+            "column_max": 283,
+            "row_max": 3735,
+            "width": 99,
+            "height": 17
+        },
+        {
+            "id": 160,
+            "content": "يرداخت",
+            "column_min": 298,
+            "row_min": 3718,
+            "column_max": 341,
+            "row_max": 3732,
+            "width": 43,
+            "height": 14
+        },
+        {
+            "id": 161,
+            "content": "آیدی",
+            "column_min": 360,
+            "row_min": 3718,
+            "column_max": 391,
+            "row_max": 3735,
+            "width": 31,
+            "height": 17
+        },
+        {
+            "id": 162,
+            "content": "ناتید.",
+            "column_min": 777,
+            "row_min": 3715,
+            "column_max": 809,
+            "row_max": 3729,
+            "width": 32,
+            "height": 14
+        },
+        {
+            "id": 163,
+            "content": "ابدن",
+            "column_min": 827,
+            "row_min": 3718,
+            "column_max": 853,
+            "row_max": 3732,
+            "width": 26,
+            "height": 14
+        },
+        {
+            "id": 164,
+            "content": "بنیان  وِب کاران دانش",
+            "column_min": 856,
+            "row_min": 3713,
+            "column_max": 967,
+            "row_max": 3735,
+            "width": 111,
+            "height": 22
+        },
+        {
+            "id": 165,
+            "content": "ندکت",
+            "column_min": 968,
+            "row_min": 3715,
+            "column_max": 1002,
+            "row_max": 3729,
+            "width": 34,
+            "height": 14
+        },
+        {
+            "id": 166,
+            "content": "متعلق",
+            "column_min": 1018,
+            "row_min": 3718,
+            "column_max": 1052,
+            "row_max": 3732,
+            "width": 34,
+            "height": 14
+        },
+        {
+            "id": 167,
+            "content": "معنوی",
+            "column_min": 1109,
+            "row_min": 3718,
+            "column_max": 1146,
+            "row_max": 3732,
+            "width": 37,
+            "height": 14
+        },
+        {
+            "id": 168,
+            "content": "حقوق مادى",
+            "column_min": 1156,
+            "row_min": 3718,
+            "column_max": 1220,
+            "row_max": 3735,
+            "width": 64,
+            "height": 17
+        },
+        {
+            "id": 169,
+            "content": "آپدی",
+            "column_min": 771,
+            "row_min": 1304,
+            "column_max": 814,
+            "row_max": 1330,
+            "width": 43,
+            "height": 26
+        },
+        {
+            "id": 170,
+            "content": "داستن",
+            "column_min": 921,
+            "row_min": 1936,
+            "column_max": 972,
+            "row_max": 1965,
+            "width": 51,
+            "height": 29
+        },
+        {
+            "id": 171,
+            "content": "کاربری",
+            "column_min": 1059,
+            "row_min": 1938,
+            "column_max": 1104,
+            "row_max": 1965,
+            "width": 45,
+            "height": 27
+        },
+        {
+            "id": 172,
+            "content": "آدرس",
+            "column_min": 1215,
+            "row_min": 1961,
+            "column_max": 1260,
+            "row_max": 1988,
+            "width": 45,
+            "height": 27
+        },
+        {
+            "id": 173,
+            "content": "IDPay",
+            "column_min": 1048,
+            "row_min": 3378,
+            "column_max": 1184,
+            "row_max": 3448,
+            "width": 136,
+            "height": 70
+        },
+        {
+            "id": 174,
+            "content": "پرداخت",
+            "column_min": 320,
+            "row_min": 3585,
+            "column_max": 369,
+            "row_max": 3607,
+            "width": 49,
+            "height": 22
+        },
+        {
+            "id": 175,
+            "content": "تماس",
+            "column_min": 808,
+            "row_min": 3586,
+            "column_max": 847,
+            "row_max": 3606,
+            "width": 39,
+            "height": 20
+        },
+        {
+            "id": 176,
+            "content": "تمامی ",
+            "column_min": 1218,
+            "row_min": 3713,
+            "column_max": 1260,
+            "row_max": 3738,
+            "width": 42,
+            "height": 25
+        }
+    ]
+}

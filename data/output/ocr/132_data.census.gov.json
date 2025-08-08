@@ -1,0 +1,209 @@
+{
+    "img_shape": [
+        1080,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "An official website of the United States government  Hees hسعoL",
+            "column_min": 63,
+            "row_min": 1,
+            "column_max": 463,
+            "row_max": 17,
+            "width": 400,
+            "height": 16
+        },
+        {
+            "id": 1,
+            "content": "Help us build better data censusgov Take our survey herel",
+            "column_min": 43,
+            "row_min": 29,
+            "column_max": 423,
+            "row_max": 49,
+            "width": 380,
+            "height": 20
+        },
+        {
+            "id": 2,
+            "content": "Welcome to the new data census goV website",
+            "column_min": 43,
+            "row_min": 69,
+            "column_max": 293,
+            "row_max": 87,
+            "width": 250,
+            "height": 18
+        },
+        {
+            "id": 3,
+            "content": "Micrudata H٤١٥ FA0",
+            "column_min": 1657,
+            "row_min": 69,
+            "column_max": 1805,
+            "row_max": 85,
+            "width": 148,
+            "height": 16
+        },
+        {
+            "id": 4,
+            "content": "Feedback",
+            "column_min": 1823,
+            "row_min": 71,
+            "column_max": 1881,
+            "row_max": 85,
+            "width": 58,
+            "height": 14
+        },
+        {
+            "id": 5,
+            "content": "Unitgd Slates CefSus  ٧٥٥٥٧",
+            "column_min": 38,
+            "row_min": 105,
+            "column_max": 145,
+            "row_max": 146,
+            "width": 107,
+            "height": 41
+        },
+        {
+            "id": 6,
+            "content": "Tables",
+            "column_min": 1673,
+            "row_min": 119,
+            "column_max": 1719,
+            "row_max": 135,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 7,
+            "content": "Maps",
+            "column_min": 1755,
+            "row_min": 118,
+            "column_max": 1797,
+            "row_max": 138,
+            "width": 42,
+            "height": 20
+        },
+        {
+            "id": 8,
+            "content": "Pages",
+            "column_min": 1835,
+            "row_min": 119,
+            "column_max": 1879,
+            "row_max": 137,
+            "width": 44,
+            "height": 18
+        },
+        {
+            "id": 9,
+            "content": "Explore Census Data The Census Bureau is the leading source of quality data about the nations people and economy",
+            "column_min": 665,
+            "row_min": 313,
+            "column_max": 1257,
+            "row_max": 383,
+            "width": 592,
+            "height": 70
+        },
+        {
+            "id": 10,
+            "content": "Find Tables Maps, and more",
+            "column_min": 693,
+            "row_min": 405,
+            "column_max": 903,
+            "row_max": 425,
+            "width": 210,
+            "height": 20
+        },
+        {
+            "id": 11,
+            "content": "AUvanced Search",
+            "column_min": 823,
+            "row_min": 457,
+            "column_max": 919,
+            "row_max": 471,
+            "width": 96,
+            "height": 14
+        },
+        {
+            "id": 12,
+            "content": "Help",
+            "column_min": 967,
+            "row_min": 455,
+            "column_max": 995,
+            "row_max": 471,
+            "width": 28,
+            "height": 16
+        },
+        {
+            "id": 13,
+            "content": "Feedback",
+            "column_min": 1042,
+            "row_min": 454,
+            "column_max": 1101,
+            "row_max": 472,
+            "width": 59,
+            "height": 18
+        },
+        {
+            "id": 14,
+            "content": "Tables",
+            "column_min": 680,
+            "row_min": 720,
+            "column_max": 756,
+            "row_max": 746,
+            "width": 76,
+            "height": 26
+        },
+        {
+            "id": 15,
+            "content": "Check out our new table display which allows you to dynamically add geographies topics  or any applicable filters You can reorder pin and hide columns allwith simple drag and drop functionality Tab through different tables to make sure you found the right one, customize it, and then download multiple vintages of it quickly If you dont see ة functionality you need, find Or have comment, drop Us line at census data@census goV ٥U9-",
+            "column_min": 680,
+            "row_min": 755,
+            "column_max": 1841,
+            "row_max": 807,
+            "width": 1161,
+            "height": 52
+        },
+        {
+            "id": 16,
+            "content": "MIEW TABLES",
+            "column_min": 741,
+            "row_min": 837,
+            "column_max": 823,
+            "row_max": 855,
+            "width": 82,
+            "height": 18
+        },
+        {
+            "id": 17,
+            "content": "Data Drofiles",
+            "column_min": 78,
+            "row_min": 1058,
+            "column_max": 220,
+            "row_max": 1080,
+            "width": 142,
+            "height": 22
+        },
+        {
+            "id": 18,
+            "content": "Mans and Visualizations",
+            "column_min": 678,
+            "row_min": 1057,
+            "column_max": 938,
+            "row_max": 1080,
+            "width": 260,
+            "height": 23
+        },
+        {
+            "id": 19,
+            "content": "Industrv and NICS codes",
+            "column_min": 1262,
+            "row_min": 1058,
+            "column_max": 1546,
+            "row_max": 1080,
+            "width": 284,
+            "height": 22
+        }
+    ]
+}

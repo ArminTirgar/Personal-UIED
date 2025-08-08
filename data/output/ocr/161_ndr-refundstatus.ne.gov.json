@@ -1,0 +1,409 @@
+{
+    "img_shape": [
+        1080,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Official Nebraska sovernment Website",
+            "column_min": 37,
+            "row_min": 8,
+            "column_max": 345,
+            "row_max": 25,
+            "width": 308,
+            "height": 17
+        },
+        {
+            "id": 1,
+            "content": "Exit",
+            "column_min": 771,
+            "row_min": 31,
+            "column_max": 801,
+            "row_max": 47,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 2,
+            "content": "Department of Revenue NebFile for Individuals",
+            "column_min": 13,
+            "row_min": 35,
+            "column_max": 415,
+            "row_max": 97,
+            "width": 402,
+            "height": 62
+        },
+        {
+            "id": 3,
+            "content": "NEBRASKA",
+            "column_min": 599,
+            "row_min": 47,
+            "column_max": 795,
+            "row_max": 87,
+            "width": 196,
+            "height": 40
+        },
+        {
+            "id": 4,
+            "content": "Good Life Great Service",
+            "column_min": 611,
+            "row_min": 91,
+            "column_max": 791,
+            "row_max": 111,
+            "width": 180,
+            "height": 20
+        },
+        {
+            "id": 5,
+            "content": "Income Tax Refund Status",
+            "column_min": 254,
+            "row_min": 138,
+            "column_max": 560,
+            "row_max": 164,
+            "width": 306,
+            "height": 26
+        },
+        {
+            "id": 6,
+            "content": "Getting Started",
+            "column_min": 106,
+            "row_min": 176,
+            "column_max": 272,
+            "row_max": 202,
+            "width": 166,
+            "height": 26
+        },
+        {
+            "id": 7,
+            "content": "Income Tax Refund Status",
+            "column_min": 452,
+            "row_min": 174,
+            "column_max": 724,
+            "row_max": 198,
+            "width": 272,
+            "height": 24
+        },
+        {
+            "id": 8,
+            "content": "Social Security Number",
+            "column_min": 387,
+            "row_min": 213,
+            "column_max": 585,
+            "row_max": 231,
+            "width": 198,
+            "height": 18
+        },
+        {
+            "id": 9,
+            "content": "Step 1 Enter your social",
+            "column_min": 70,
+            "row_min": 219,
+            "column_max": 284,
+            "row_max": 244,
+            "width": 214,
+            "height": 25
+        },
+        {
+            "id": 10,
+            "content": "(Digits only no dashesl",
+            "column_min": 601,
+            "row_min": 233,
+            "column_max": 787,
+            "row_max": 251,
+            "width": 186,
+            "height": 18
+        },
+        {
+            "id": 11,
+            "content": "securIty number WIth no",
+            "column_min": 75,
+            "row_min": 243,
+            "column_max": 273,
+            "row_max": 259,
+            "width": 198,
+            "height": 16
+        },
+        {
+            "id": 12,
+            "content": "dashes",
+            "column_min": 73,
+            "row_min": 257,
+            "column_max": 135,
+            "row_max": 277,
+            "width": 62,
+            "height": 20
+        },
+        {
+            "id": 13,
+            "content": "Filing Status",
+            "column_min": 481,
+            "row_min": 271,
+            "column_max": 585,
+            "row_max": 289,
+            "width": 104,
+            "height": 18
+        },
+        {
+            "id": 14,
+            "content": "Select One",
+            "column_min": 607,
+            "row_min": 273,
+            "column_max": 679,
+            "row_max": 287,
+            "width": 72,
+            "height": 14
+        },
+        {
+            "id": 15,
+            "content": "Step 2. Select your filing",
+            "column_min": 71,
+            "row_min": 288,
+            "column_max": 283,
+            "row_max": 314,
+            "width": 212,
+            "height": 26
+        },
+        {
+            "id": 16,
+            "content": "Select your  filing status",
+            "column_min": 601,
+            "row_min": 285,
+            "column_max": 796,
+            "row_max": 310,
+            "width": 195,
+            "height": 25
+        },
+        {
+            "id": 17,
+            "content": "status",
+            "column_min": 75,
+            "row_min": 313,
+            "column_max": 127,
+            "row_max": 329,
+            "width": 52,
+            "height": 16
+        },
+        {
+            "id": 18,
+            "content": "Refund Amounti",
+            "column_min": 451,
+            "row_min": 329,
+            "column_max": 585,
+            "row_max": 345,
+            "width": 134,
+            "height": 16
+        },
+        {
+            "id": 19,
+            "content": "Step 3 Enter your expected",
+            "column_min": 71,
+            "row_min": 339,
+            "column_max": 312,
+            "row_max": 365,
+            "width": 241,
+            "height": 26
+        },
+        {
+            "id": 20,
+            "content": "(Nearest whole dollarl",
+            "column_min": 601,
+            "row_min": 347,
+            "column_max": 783,
+            "row_max": 365,
+            "width": 182,
+            "height": 18
+        },
+        {
+            "id": 21,
+            "content": "refund amount to the nearest",
+            "column_min": 75,
+            "row_min": 363,
+            "column_max": 317,
+            "row_max": 379,
+            "width": 242,
+            "height": 16
+        },
+        {
+            "id": 22,
+            "content": "dollar ",
+            "column_min": 75,
+            "row_min": 381,
+            "column_max": 127,
+            "row_max": 397,
+            "width": 52,
+            "height": 16
+        },
+        {
+            "id": 23,
+            "content": "NOTE: This status report is only for your current",
+            "column_min": 369,
+            "row_min": 403,
+            "column_max": 761,
+            "row_max": 421,
+            "width": 392,
+            "height": 18
+        },
+        {
+            "id": 24,
+            "content": "Step 4. Check the m not a checkbox, and then robot",
+            "column_min": 71,
+            "row_min": 409,
+            "column_max": 310,
+            "row_max": 451,
+            "width": 239,
+            "height": 42
+        },
+        {
+            "id": 25,
+            "content": "year original return  It WII not search for prior year",
+            "column_min": 367,
+            "row_min": 419,
+            "column_max": 785,
+            "row_max": 437,
+            "width": 418,
+            "height": 18
+        },
+        {
+            "id": 26,
+            "content": "refunds or for refunds from amended returns",
+            "column_min": 367,
+            "row_min": 435,
+            "column_max": 735,
+            "row_max": 451,
+            "width": 368,
+            "height": 16
+        },
+        {
+            "id": 27,
+            "content": "follow the instructions",
+            "column_min": 75,
+            "row_min": 449,
+            "column_max": 254,
+            "row_max": 467,
+            "width": 179,
+            "height": 18
+        },
+        {
+            "id": 28,
+            "content": "Step 5. Click the \"Check Refund Status Dutton ",
+            "column_min": 71,
+            "row_min": 479,
+            "column_max": 280,
+            "row_max": 519,
+            "width": 209,
+            "height": 40
+        },
+        {
+            "id": 29,
+            "content": "|٨ not robot",
+            "column_min": 477,
+            "row_min": 519,
+            "column_max": 573,
+            "row_max": 533,
+            "width": 96,
+            "height": 14
+        },
+        {
+            "id": 30,
+            "content": "In response to of identity theft and in an effort to reduce refund fraud the rising instances",
+            "column_min": 72,
+            "row_min": 530,
+            "column_max": 332,
+            "row_max": 589,
+            "width": 260,
+            "height": 59
+        },
+        {
+            "id": 31,
+            "content": "IECAPTCHA",
+            "column_min": 659,
+            "row_min": 533,
+            "column_max": 719,
+            "row_max": 547,
+            "width": 60,
+            "height": 14
+        },
+        {
+            "id": 32,
+            "content": "٦٢٣٦٦٢",
+            "column_min": 692,
+            "row_min": 548,
+            "column_max": 716,
+            "row_max": 554,
+            "width": 24,
+            "height": 6
+        },
+        {
+            "id": 33,
+            "content": "795",
+            "column_min": 658,
+            "row_min": 548,
+            "column_max": 684,
+            "row_max": 556,
+            "width": 26,
+            "height": 8
+        },
+        {
+            "id": 34,
+            "content": "Department has implemented",
+            "column_min": 76,
+            "row_min": 587,
+            "column_max": 319,
+            "row_max": 607,
+            "width": 243,
+            "height": 20
+        },
+        {
+            "id": 35,
+            "content": "Check Rerund Status",
+            "column_min": 443,
+            "row_min": 601,
+            "column_max": 581,
+            "row_max": 615,
+            "width": 138,
+            "height": 14
+        },
+        {
+            "id": 36,
+            "content": "Reset",
+            "column_min": 613,
+            "row_min": 601,
+            "column_max": 653,
+            "row_max": 615,
+            "width": 40,
+            "height": 14
+        },
+        {
+            "id": 37,
+            "content": "fraud detection and verification processes designed taxpayers filing Nebraska returns  Please allow a minimum of 30 days to receive your refund if you e- file an error free return  For to رrotect a",
+            "column_min": 72,
+            "row_min": 605,
+            "column_max": 330,
+            "row_max": 733,
+            "width": 258,
+            "height": 128
+        },
+        {
+            "id": 38,
+            "content": "paper returns minimumn of three months to receive your refund if you file Your generally be issued by July 1Sth, if your return is filed by the April 1 Sth due WilI please allow a an error-Tree return refund",
+            "column_min": 74,
+            "row_min": 731,
+            "column_max": 322,
+            "row_max": 862,
+            "width": 248,
+            "height": 131
+        },
+        {
+            "id": 39,
+            "content": "uate",
+            "column_min": 75,
+            "row_min": 861,
+            "column_max": 115,
+            "row_max": 877,
+            "width": 40,
+            "height": 16
+        }
+    ]
+}

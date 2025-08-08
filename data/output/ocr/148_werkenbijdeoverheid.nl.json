@@ -1,0 +1,269 @@
+{
+    "img_shape": [
+        1294,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Werken bij de Overheid",
+            "column_min": 338,
+            "row_min": 14,
+            "column_max": 540,
+            "row_max": 38,
+            "width": 202,
+            "height": 24
+        },
+        {
+            "id": 1,
+            "content": "Vacatures",
+            "column_min": 1193,
+            "row_min": 17,
+            "column_max": 1263,
+            "row_max": 35,
+            "width": 70,
+            "height": 18
+        },
+        {
+            "id": 2,
+            "content": "Stages",
+            "column_min": 1300,
+            "row_min": 18,
+            "column_max": 1351,
+            "row_max": 38,
+            "width": 51,
+            "height": 20
+        },
+        {
+            "id": 3,
+            "content": "Over deze site",
+            "column_min": 1387,
+            "row_min": 19,
+            "column_max": 1489,
+            "row_max": 35,
+            "width": 102,
+            "height": 16
+        },
+        {
+            "id": 4,
+            "content": "Conact",
+            "column_min": 1527,
+            "row_min": 19,
+            "column_max": 1585,
+            "row_max": 35,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 5,
+            "content": "Hoe Contact",
+            "column_min": 528,
+            "row_min": 348,
+            "column_max": 637,
+            "row_max": 365,
+            "width": 109,
+            "height": 17
+        },
+        {
+            "id": 6,
+            "content": "Contact",
+            "column_min": 558,
+            "row_min": 424,
+            "column_max": 664,
+            "row_max": 454,
+            "width": 106,
+            "height": 30
+        },
+        {
+            "id": 7,
+            "content": "Mul hier je gegevens in dan nemen we contact met ie op",
+            "column_min": 561,
+            "row_min": 473,
+            "column_max": 955,
+            "row_max": 493,
+            "width": 394,
+            "height": 20
+        },
+        {
+            "id": 8,
+            "content": "Een kopie van het bericht wordt naar het opgegeven emailadres verzonden",
+            "column_min": 558,
+            "row_min": 492,
+            "column_max": 1088,
+            "row_max": 516,
+            "width": 530,
+            "height": 24
+        },
+        {
+            "id": 9,
+            "content": "Are ioeneten ziزn verpiicht",
+            "column_min": 561,
+            "row_min": 535,
+            "column_max": 775,
+            "row_max": 553,
+            "width": 214,
+            "height": 18
+        },
+        {
+            "id": 10,
+            "content": "Naam",
+            "column_min": 579,
+            "row_min": 645,
+            "column_max": 631,
+            "row_max": 663,
+            "width": 52,
+            "height": 18
+        },
+        {
+            "id": 11,
+            "content": "Emailadres",
+            "column_min": 989,
+            "row_min": 643,
+            "column_max": 1089,
+            "row_max": 663,
+            "width": 100,
+            "height": 20
+        },
+        {
+            "id": 12,
+            "content": "Jan",
+            "column_min": 571,
+            "row_min": 693,
+            "column_max": 603,
+            "row_max": 713,
+            "width": 32,
+            "height": 20
+        },
+        {
+            "id": 13,
+            "content": "voorbeeldgmail nl",
+            "column_min": 979,
+            "row_min": 693,
+            "column_max": 1129,
+            "row_max": 713,
+            "width": 150,
+            "height": 20
+        },
+        {
+            "id": 14,
+            "content": "Vraag of opmerking",
+            "column_min": 576,
+            "row_min": 765,
+            "column_max": 746,
+            "row_max": 792,
+            "width": 170,
+            "height": 27
+        },
+        {
+            "id": 15,
+            "content": "Vul hier je vraag of opmerking in",
+            "column_min": 580,
+            "row_min": 824,
+            "column_max": 842,
+            "row_max": 848,
+            "width": 262,
+            "height": 24
+        },
+        {
+            "id": 16,
+            "content": "٦٢٢٦٢٢",
+            "column_min": 1890,
+            "row_min": 1054,
+            "column_max": 1914,
+            "row_max": 1060,
+            "width": 24,
+            "height": 6
+        },
+        {
+            "id": 17,
+            "content": "Versturen",
+            "column_min": 584,
+            "row_min": 1114,
+            "column_max": 651,
+            "row_max": 1131,
+            "width": 67,
+            "height": 17
+        },
+        {
+            "id": 18,
+            "content": "٥P٥ ١",
+            "column_min": 481,
+            "row_min": 1251,
+            "column_max": 517,
+            "row_max": 1265,
+            "width": 36,
+            "height": 14
+        },
+        {
+            "id": 19,
+            "content": "Copyright",
+            "column_min": 567,
+            "row_min": 1251,
+            "column_max": 633,
+            "row_max": 1269,
+            "width": 66,
+            "height": 18
+        },
+        {
+            "id": 20,
+            "content": "Cooki٤5",
+            "column_min": 683,
+            "row_min": 1251,
+            "column_max": 735,
+            "row_max": 1265,
+            "width": 52,
+            "height": 14
+        },
+        {
+            "id": 21,
+            "content": "Feedback",
+            "column_min": 785,
+            "row_min": 1251,
+            "column_max": 851,
+            "row_max": 1267,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 22,
+            "content": "Privacyverklaring",
+            "column_min": 900,
+            "row_min": 1248,
+            "column_max": 1009,
+            "row_max": 1269,
+            "width": 109,
+            "height": 21
+        },
+        {
+            "id": 23,
+            "content": "Kwetsbaarheid melden",
+            "column_min": 1059,
+            "row_min": 1251,
+            "column_max": 1203,
+            "row_max": 1267,
+            "width": 144,
+            "height": 16
+        },
+        {
+            "id": 24,
+            "content": "Toegankelijkheidsverklaring",
+            "column_min": 1253,
+            "row_min": 1251,
+            "column_max": 1429,
+            "row_max": 1269,
+            "width": 176,
+            "height": 18
+        },
+        {
+            "id": 25,
+            "content": "F٦»٥٥",
+            "column_min": 1854,
+            "row_min": 1050,
+            "column_max": 1884,
+            "row_max": 1062,
+            "width": 30,
+            "height": 12
+        }
+    ]
+}

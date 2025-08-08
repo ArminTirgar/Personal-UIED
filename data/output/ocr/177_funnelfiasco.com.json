@@ -1,0 +1,79 @@
+{
+    "img_shape": [
+        15824,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "BBelors Fiassier",
+            "column_min": 525,
+            "row_min": 80,
+            "column_max": 735,
+            "row_max": 154,
+            "width": 210,
+            "height": 74
+        },
+        {
+            "id": 1,
+            "content": "FUNH FIASGO",
+            "column_min": 470,
+            "row_min": 346,
+            "column_max": 1458,
+            "row_max": 494,
+            "width": 988,
+            "height": 148
+        },
+        {
+            "id": 2,
+            "content": "Book Review: Pleading Out",
+            "column_min": 528,
+            "row_min": 627,
+            "column_max": 942,
+            "row_max": 670,
+            "width": 414,
+            "height": 43
+        },
+        {
+            "id": 3,
+            "content": "business",
+            "column_min": 899,
+            "row_min": 2358,
+            "column_max": 1041,
+            "row_max": 2401,
+            "width": 142,
+            "height": 43
+        },
+        {
+            "id": 4,
+            "content": "عتدعن2 سفمءوملهمشعوسه gونعملا نسفل فسمعُفعفع فءً ققق لمعم",
+            "column_min": 613,
+            "row_min": 4766,
+            "column_max": 1092,
+            "row_max": 4826,
+            "width": 479,
+            "height": 60
+        },
+        {
+            "id": 5,
+            "content": "Pهt ءiتدعفدعمنعه نفمنسفagge",
+            "column_min": 527,
+            "row_min": 12927,
+            "column_max": 795,
+            "row_max": 12984,
+            "width": 268,
+            "height": 57
+        },
+        {
+            "id": 6,
+            "content": "Fedora fedor",
+            "column_min": 1010,
+            "row_min": 15474,
+            "column_max": 1214,
+            "row_max": 15517,
+            "width": 204,
+            "height": 43
+        }
+    ]
+}

@@ -1,0 +1,1009 @@
+{
+    "img_shape": [
+        5640,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "اعلائات",
+            "column_min": 567,
+            "row_min": 65,
+            "column_max": 609,
+            "row_max": 80,
+            "width": 42,
+            "height": 15
+        },
+        {
+            "id": 1,
+            "content": "اركان اتاق تهران",
+            "column_min": 642,
+            "row_min": 65,
+            "column_max": 728,
+            "row_max": 84,
+            "width": 86,
+            "height": 19
+        },
+        {
+            "id": 2,
+            "content": "اتقاق بازرگانی صنایح معادن وکشادرزی تران : COMMERCI",
+            "column_min": 1130,
+            "row_min": 46,
+            "column_max": 1293,
+            "row_max": 93,
+            "width": 163,
+            "height": 47
+        },
+        {
+            "id": 3,
+            "content": "چند رسانه",
+            "column_min": 250,
+            "row_min": 175,
+            "column_max": 313,
+            "row_max": 194,
+            "width": 63,
+            "height": 19
+        },
+        {
+            "id": 4,
+            "content": "٤ وب سايت خبری",
+            "column_min": 434,
+            "row_min": 169,
+            "column_max": 574,
+            "row_max": 195,
+            "width": 140,
+            "height": 26
+        },
+        {
+            "id": 5,
+            "content": "خدمات مشاوره ",
+            "column_min": 655,
+            "row_min": 175,
+            "column_max": 754,
+            "row_max": 194,
+            "width": 99,
+            "height": 19
+        },
+        {
+            "id": 6,
+            "content": "خدمات عضویت",
+            "column_min": 871,
+            "row_min": 175,
+            "column_max": 970,
+            "row_max": 194,
+            "width": 99,
+            "height": 19
+        },
+        {
+            "id": 7,
+            "content": "میز خدمات",
+            "column_min": 1100,
+            "row_min": 175,
+            "column_max": 1173,
+            "row_max": 190,
+            "width": 73,
+            "height": 15
+        },
+        {
+            "id": 8,
+            "content": "يژوهش ها وكزارش هاى اقتصادى",
+            "column_min": 316,
+            "row_min": 320,
+            "column_max": 538,
+            "row_max": 340,
+            "width": 222,
+            "height": 20
+        },
+        {
+            "id": 9,
+            "content": "خدادهاى اقتصادى",
+            "column_min": 611,
+            "row_min": 320,
+            "column_max": 732,
+            "row_max": 340,
+            "width": 121,
+            "height": 20
+        },
+        {
+            "id": 10,
+            "content": "خدمات آموزشى  ",
+            "column_min": 805,
+            "row_min": 320,
+            "column_max": 908,
+            "row_max": 340,
+            "width": 103,
+            "height": 20
+        },
+        {
+            "id": 11,
+            "content": "صادرات آمار واردات",
+            "column_min": 981,
+            "row_min": 320,
+            "column_max": 1120,
+            "row_max": 340,
+            "width": 139,
+            "height": 20
+        },
+        {
+            "id": 12,
+            "content": "صادراتی صنعت مبلمان تخصصی چهارمین نمایشگاه بین Export Exhibition ٤٧٢٨i١٧٢٤ Industry المللی سی 9 34ih International Specialized",
+            "column_min": 465,
+            "row_min": 466,
+            "column_max": 1130,
+            "row_max": 529,
+            "width": 665,
+            "height": 63
+        },
+        {
+            "id": 13,
+            "content": "OFFI 4xP020 25",
+            "column_min": 588,
+            "row_min": 539,
+            "column_max": 746,
+            "row_max": 588,
+            "width": 158,
+            "height": 49
+        },
+        {
+            "id": 14,
+            "content": "^ مردادماه",
+            "column_min": 845,
+            "row_min": 536,
+            "column_max": 926,
+            "row_max": 556,
+            "width": 81,
+            "height": 20
+        },
+        {
+            "id": 15,
+            "content": "[9 @32?",
+            "column_min": 1015,
+            "row_min": 535,
+            "column_max": 1099,
+            "row_max": 583,
+            "width": 84,
+            "height": 48
+        },
+        {
+            "id": 16,
+            "content": ".ارل 30",
+            "column_min": 800,
+            "row_min": 563,
+            "column_max": 851,
+            "row_max": 578,
+            "width": 51,
+            "height": 15
+        },
+        {
+            "id": 17,
+            "content": "2Au9. 2025",
+            "column_min": 862,
+            "row_min": 563,
+            "column_max": 952,
+            "row_max": 582,
+            "width": 90,
+            "height": 19
+        },
+        {
+            "id": 18,
+            "content": "OEIICELOU",
+            "column_min": 604,
+            "row_min": 930,
+            "column_max": 863,
+            "row_max": 982,
+            "width": 259,
+            "height": 52
+        },
+        {
+            "id": 19,
+            "content": "مبلمان . صنعت .",
+            "column_min": 483,
+            "row_min": 1005,
+            "column_max": 579,
+            "row_max": 1028,
+            "width": 96,
+            "height": 23
+        },
+        {
+            "id": 20,
+            "content": "ازكاهش تقاضا تا ايجاد محدوديت براى تامين مواد اوليه",
+            "column_min": 597,
+            "row_min": 1007,
+            "column_max": 953,
+            "row_max": 1033,
+            "width": 356,
+            "height": 26
+        },
+        {
+            "id": 21,
+            "content": "بن الملا",
+            "column_min": 329,
+            "row_min": 1135,
+            "column_max": 419,
+            "row_max": 1155,
+            "width": 90,
+            "height": 20
+        },
+        {
+            "id": 22,
+            "content": "چهارمین نمایشگاه",
+            "column_min": 421,
+            "row_min": 1130,
+            "column_max": 601,
+            "row_max": 1160,
+            "width": 180,
+            "height": 30
+        },
+        {
+            "id": 23,
+            "content": "سیا",
+            "column_min": 624,
+            "row_min": 1140,
+            "column_max": 666,
+            "row_max": 1159,
+            "width": 42,
+            "height": 19
+        },
+        {
+            "id": 24,
+            "content": "ادراتی صنعت مبلمان",
+            "column_min": 311,
+            "row_min": 1162,
+            "column_max": 507,
+            "row_max": 1181,
+            "width": 196,
+            "height": 19
+        },
+        {
+            "id": 25,
+            "content": "نخصه",
+            "column_min": 607,
+            "row_min": 1162,
+            "column_max": 661,
+            "row_max": 1177,
+            "width": 54,
+            "height": 15
+        },
+        {
+            "id": 26,
+            "content": "OFFIGE عی 8ادراتی صنقت مبلمان بريا میشود",
+            "column_min": 284,
+            "row_min": 1205,
+            "column_max": 491,
+            "row_max": 1253,
+            "width": 207,
+            "height": 48
+        },
+        {
+            "id": 27,
+            "content": "٥٥ سیوچهارمین نمایشگاه بینالملالی ق",
+            "column_min": 509,
+            "row_min": 1200,
+            "column_max": 689,
+            "row_max": 1253,
+            "width": 180,
+            "height": 53
+        },
+        {
+            "id": 28,
+            "content": "اتاق تهران",
+            "column_min": 756,
+            "row_min": 1201,
+            "column_max": 811,
+            "row_max": 1221,
+            "width": 55,
+            "height": 20
+        },
+        {
+            "id": 29,
+            "content": "نمايندكى بازركانى ١١",
+            "column_min": 928,
+            "row_min": 1201,
+            "column_max": 1027,
+            "row_max": 1221,
+            "width": 99,
+            "height": 20
+        },
+        {
+            "id": 30,
+            "content": "شترك براى توسعه مناسبات اقتصادى ايران 9",
+            "column_min": 756,
+            "row_min": 1281,
+            "column_max": 1036,
+            "row_max": 1300,
+            "width": 280,
+            "height": 19
+        },
+        {
+            "id": 31,
+            "content": "تشکیل کارگروه",
+            "column_min": 1046,
+            "row_min": 1275,
+            "column_max": 1143,
+            "row_max": 1301,
+            "width": 97,
+            "height": 26
+        },
+        {
+            "id": 32,
+            "content": "حضور اتاق تهران دررويداد فعالان صنعت مبلمان .",
+            "column_min": 333,
+            "row_min": 1303,
+            "column_max": 639,
+            "row_max": 1322,
+            "width": 306,
+            "height": 19
+        },
+        {
+            "id": 33,
+            "content": "روسيه .",
+            "column_min": 928,
+            "row_min": 1307,
+            "column_max": 970,
+            "row_max": 1322,
+            "width": 42,
+            "height": 15
+        },
+        {
+            "id": 34,
+            "content": "آرشيو اخبار",
+            "column_min": 681,
+            "row_min": 1413,
+            "column_max": 754,
+            "row_max": 1433,
+            "width": 73,
+            "height": 20
+        },
+        {
+            "id": 35,
+            "content": "خدمات اتاق بازرگانى تهران",
+            "column_min": 614,
+            "row_min": 1584,
+            "column_max": 821,
+            "row_max": 1614,
+            "width": 207,
+            "height": 30
+        },
+        {
+            "id": 36,
+            "content": "مشاه١ه هم4",
+            "column_min": 677,
+            "row_min": 1995,
+            "column_max": 763,
+            "row_max": 2010,
+            "width": 86,
+            "height": 15
+        },
+        {
+            "id": 37,
+            "content": "اتاق",
+            "column_min": 726,
+            "row_min": 2171,
+            "column_max": 763,
+            "row_max": 2190,
+            "width": 37,
+            "height": 19
+        },
+        {
+            "id": 38,
+            "content": "اعلانات",
+            "column_min": 690,
+            "row_min": 2607,
+            "column_max": 750,
+            "row_max": 2622,
+            "width": 60,
+            "height": 15
+        },
+        {
+            "id": 39,
+            "content": "] مرکزتماس آ ٦٨٦٦",
+            "column_min": 85,
+            "row_min": 2762,
+            "column_max": 275,
+            "row_max": 2910,
+            "width": 190,
+            "height": 148
+        },
+        {
+            "id": 40,
+            "content": "استوديو اتاق تهران",
+            "column_min": 641,
+            "row_min": 3477,
+            "column_max": 796,
+            "row_max": 3509,
+            "width": 155,
+            "height": 32
+        },
+        {
+            "id": 41,
+            "content": "١٨٦٦",
+            "column_min": 41,
+            "row_min": 3874,
+            "column_max": 117,
+            "row_max": 3911,
+            "width": 76,
+            "height": 37
+        },
+        {
+            "id": 42,
+            "content": "مشاهده :",
+            "column_min": 704,
+            "row_min": 4286,
+            "column_max": 763,
+            "row_max": 4301,
+            "width": 59,
+            "height": 15
+        },
+        {
+            "id": 43,
+            "content": "اتاق های",
+            "column_min": 619,
+            "row_min": 4459,
+            "column_max": 694,
+            "row_max": 4487,
+            "width": 75,
+            "height": 28
+        },
+        {
+            "id": 44,
+            "content": "کتاب نشریات",
+            "column_min": 695,
+            "row_min": 4462,
+            "column_max": 820,
+            "row_max": 4482,
+            "width": 125,
+            "height": 20
+        },
+        {
+            "id": 45,
+            "content": "مطالعات اقتصااع [",
+            "column_min": 549,
+            "row_min": 4537,
+            "column_max": 648,
+            "row_max": 4552,
+            "width": 99,
+            "height": 15
+        },
+        {
+            "id": 46,
+            "content": "كارخانه ووياسازى `",
+            "column_min": 805,
+            "row_min": 4647,
+            "column_max": 891,
+            "row_max": 4662,
+            "width": 86,
+            "height": 15
+        },
+        {
+            "id": 47,
+            "content": "برتدکازى بقاراشای",
+            "column_min": 575,
+            "row_min": 4686,
+            "column_max": 645,
+            "row_max": 4712,
+            "width": 70,
+            "height": 26
+        },
+        {
+            "id": 48,
+            "content": "بهترين داستان برئده مىشود",
+            "column_min": 258,
+            "row_min": 4881,
+            "column_max": 415,
+            "row_max": 4900,
+            "width": 157,
+            "height": 19
+        },
+        {
+            "id": 49,
+            "content": "معناى خود كسب وكاراست",
+            "column_min": 479,
+            "row_min": 4881,
+            "column_max": 635,
+            "row_max": 4900,
+            "width": 156,
+            "height": 19
+        },
+        {
+            "id": 50,
+            "content": "برئد سازی",
+            "column_min": 651,
+            "row_min": 4885,
+            "column_max": 706,
+            "row_max": 4900,
+            "width": 55,
+            "height": 15
+        },
+        {
+            "id": 51,
+            "content": "كارخائه روباسازى",
+            "column_min": 800,
+            "row_min": 4881,
+            "column_max": 895,
+            "row_max": 4900,
+            "width": 95,
+            "height": 19
+        },
+        {
+            "id": 52,
+            "content": "اندیشه های  بنیادی جان لاک",
+            "column_min": 1021,
+            "row_min": 4881,
+            "column_max": 1181,
+            "row_max": 4900,
+            "width": 160,
+            "height": 19
+        },
+        {
+            "id": 53,
+            "content": "مشاهده",
+            "column_min": 717,
+            "row_min": 5048,
+            "column_max": 772,
+            "row_max": 5068,
+            "width": 55,
+            "height": 20
+        },
+        {
+            "id": 54,
+            "content": "خدمات  منتاوره ",
+            "column_min": 233,
+            "row_min": 5186,
+            "column_max": 322,
+            "row_max": 5211,
+            "width": 89,
+            "height": 25
+        },
+        {
+            "id": 55,
+            "content": "رخدادهاى اقتصادى",
+            "column_min": 540,
+            "row_min": 5189,
+            "column_max": 648,
+            "row_max": 5209,
+            "width": 108,
+            "height": 20
+        },
+        {
+            "id": 56,
+            "content": "هينت ئمايندگان",
+            "column_min": 880,
+            "row_min": 5189,
+            "column_max": 974,
+            "row_max": 5209,
+            "width": 94,
+            "height": 20
+        },
+        {
+            "id": 57,
+            "content": "اتاق بازرگانی صنایح معادن ولشاوررمیتران oF cOMMERCE",
+            "column_min": 1090,
+            "row_min": 5197,
+            "column_max": 1271,
+            "row_max": 5252,
+            "width": 181,
+            "height": 55
+        },
+        {
+            "id": 58,
+            "content": "يايكاه اطلاع رسائى مزايده ها 9, مداقصات ",
+            "column_min": 98,
+            "row_min": 5222,
+            "column_max": 327,
+            "row_max": 5245,
+            "width": 229,
+            "height": 23
+        },
+        {
+            "id": 59,
+            "content": "سایت خبری `",
+            "column_min": 554,
+            "row_min": 5229,
+            "column_max": 626,
+            "row_max": 5244,
+            "width": 72,
+            "height": 15
+        },
+        {
+            "id": 60,
+            "content": "نماس با ما",
+            "column_min": 911,
+            "row_min": 5229,
+            "column_max": 974,
+            "row_max": 5244,
+            "width": 63,
+            "height": 15
+        },
+        {
+            "id": 61,
+            "content": "فرصت های تجاری",
+            "column_min": 216,
+            "row_min": 5259,
+            "column_max": 328,
+            "row_max": 5286,
+            "width": 112,
+            "height": 27
+        },
+        {
+            "id": 62,
+            "content": "و كزارشات اقتصادع ,",
+            "column_min": 474,
+            "row_min": 5264,
+            "column_max": 587,
+            "row_max": 5279,
+            "width": 113,
+            "height": 15
+        },
+        {
+            "id": 63,
+            "content": "پژوهش",
+            "column_min": 602,
+            "row_min": 5264,
+            "column_max": 648,
+            "row_max": 5284,
+            "width": 46,
+            "height": 20
+        },
+        {
+            "id": 64,
+            "content": "درا و٥ ,",
+            "column_min": 937,
+            "row_min": 5264,
+            "column_max": 974,
+            "row_max": 5279,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 65,
+            "content": "خدمات عضويت",
+            "column_min": 232,
+            "row_min": 5299,
+            "column_max": 322,
+            "row_max": 5319,
+            "width": 90,
+            "height": 20
+        },
+        {
+            "id": 66,
+            "content": "صادرات آمار واردات",
+            "column_min": 853,
+            "row_min": 5299,
+            "column_max": 974,
+            "row_max": 5319,
+            "width": 121,
+            "height": 20
+        },
+        {
+            "id": 67,
+            "content": "»مجلس وكلاى تجاره به عنوان اولين نهاد",
+            "column_min": 1052,
+            "row_min": 5290,
+            "column_max": 1287,
+            "row_max": 5310,
+            "width": 235,
+            "height": 20
+        },
+        {
+            "id": 68,
+            "content": "حامى تجار ايران شكل كرفت , اين نهاد بعدها به اتاق",
+            "column_min": 1052,
+            "row_min": 5312,
+            "column_max": 1349,
+            "row_max": 5332,
+            "width": 297,
+            "height": 20
+        },
+        {
+            "id": 69,
+            "content": "امور نشکا,",
+            "column_min": 263,
+            "row_min": 5339,
+            "column_max": 322,
+            "row_max": 5354,
+            "width": 59,
+            "height": 15
+        },
+        {
+            "id": 70,
+            "content": "ICC الملل",
+            "column_min": 422,
+            "row_min": 5334,
+            "column_max": 485,
+            "row_max": 5354,
+            "width": 63,
+            "height": 20
+        },
+        {
+            "id": 71,
+            "content": "بازرگاف [",
+            "column_min": 510,
+            "row_min": 5339,
+            "column_max": 556,
+            "row_max": 5354,
+            "width": 46,
+            "height": 15
+        },
+        {
+            "id": 72,
+            "content": "کمیته ادرائ",
+            "column_min": 580,
+            "row_min": 5334,
+            "column_max": 648,
+            "row_max": 5354,
+            "width": 68,
+            "height": 20
+        },
+        {
+            "id": 73,
+            "content": "خدمات آمورُش ",
+            "column_min": 884,
+            "row_min": 5334,
+            "column_max": 974,
+            "row_max": 5354,
+            "width": 90,
+            "height": 20
+        },
+        {
+            "id": 74,
+            "content": "فتصاد  ايران بورخان   تاريخ",
+            "column_min": 1052,
+            "row_min": 5339,
+            "column_max": 1212,
+            "row_max": 5359,
+            "width": 160,
+            "height": 20
+        },
+        {
+            "id": 75,
+            "content": "بازرگانى  ",
+            "column_min": 1303,
+            "row_min": 5339,
+            "column_max": 1349,
+            "row_max": 5359,
+            "width": 46,
+            "height": 20
+        },
+        {
+            "id": 76,
+            "content": "فعالدت",
+            "column_min": 1149,
+            "row_min": 5361,
+            "column_max": 1190,
+            "row_max": 5376,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 77,
+            "content": "نمامی",
+            "column_min": 1197,
+            "row_min": 5361,
+            "column_max": 1234,
+            "row_max": 5381,
+            "width": 37,
+            "height": 20
+        },
+        {
+            "id": 78,
+            "content": "=دارئد ",
+            "column_min": 1272,
+            "row_min": 5361,
+            "column_max": 1305,
+            "row_max": 5381,
+            "width": 33,
+            "height": 20
+        },
+        {
+            "id": 79,
+            "content": "اعتقالد `",
+            "column_min": 1312,
+            "row_min": 5361,
+            "column_max": 1349,
+            "row_max": 5376,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 80,
+            "content": "استفاده ازهوش مصنوعى",
+            "column_min": 87,
+            "row_min": 5374,
+            "column_max": 230,
+            "row_max": 5394,
+            "width": 143,
+            "height": 20
+        },
+        {
+            "id": 81,
+            "content": "خدمات آئلاين",
+            "column_min": 245,
+            "row_min": 5374,
+            "column_max": 322,
+            "row_max": 5394,
+            "width": 77,
+            "height": 20
+        },
+        {
+            "id": 82,
+            "content": "شورای كفتگو دولت و بخش خصوصى",
+            "column_min": 439,
+            "row_min": 5374,
+            "column_max": 648,
+            "row_max": 5394,
+            "width": 209,
+            "height": 20
+        },
+        {
+            "id": 83,
+            "content": "كتاب هاى منتشرشده ونشريات",
+            "column_min": 796,
+            "row_min": 5374,
+            "column_max": 974,
+            "row_max": 5394,
+            "width": 178,
+            "height": 20
+        },
+        {
+            "id": 84,
+            "content": "شکل",
+            "column_min": 1052,
+            "row_min": 5387,
+            "column_max": 1084,
+            "row_max": 5403,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 85,
+            "content": "ممين -",
+            "column_min": 1113,
+            "row_min": 5387,
+            "column_max": 1151,
+            "row_max": 5403,
+            "width": 38,
+            "height": 16
+        },
+        {
+            "id": 86,
+            "content": "بازرکائی کشور /",
+            "column_min": 1166,
+            "row_min": 5387,
+            "column_max": 1252,
+            "row_max": 5403,
+            "width": 86,
+            "height": 16
+        },
+        {
+            "id": 87,
+            "content": "تحصصی -",
+            "column_min": 1294,
+            "row_min": 5387,
+            "column_max": 1349,
+            "row_max": 5403,
+            "width": 55,
+            "height": 16
+        },
+        {
+            "id": 88,
+            "content": "EMC International",
+            "column_min": 210,
+            "row_min": 5396,
+            "column_max": 335,
+            "row_max": 5411,
+            "width": 125,
+            "height": 15
+        },
+        {
+            "id": 89,
+            "content": "ل فته است .",
+            "column_min": 1285,
+            "row_min": 5409,
+            "column_max": 1349,
+            "row_max": 5425,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 90,
+            "content": "معادن 9 كشاوررى تهران",
+            "column_min": 131,
+            "row_min": 5586,
+            "column_max": 252,
+            "row_max": 5601,
+            "width": 121,
+            "height": 15
+        },
+        {
+            "id": 91,
+            "content": ")وزرا (٠ روبروى كوچه ٢١ ام يلاك ٨٢، اتاق بازركانى",
+            "column_min": 294,
+            "row_min": 5581,
+            "column_max": 547,
+            "row_max": 5601,
+            "width": 253,
+            "height": 20
+        },
+        {
+            "id": 92,
+            "content": "خالد اسلامبولى",
+            "column_min": 547,
+            "row_min": 5576,
+            "column_max": 628,
+            "row_max": 5604,
+            "width": 81,
+            "height": 28
+        },
+        {
+            "id": 93,
+            "content": "تهران '",
+            "column_min": 646,
+            "row_min": 5586,
+            "column_max": 679,
+            "row_max": 5601,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 94,
+            "content": "info I@l tccim J ir ٤",
+            "column_min": 760,
+            "row_min": 5576,
+            "column_max": 931,
+            "row_max": 5602,
+            "width": 171,
+            "height": 26
+        },
+        {
+            "id": 95,
+            "content": "٨٨٧٢٥٤٦١",
+            "column_min": 999,
+            "row_min": 5586,
+            "column_max": 1071,
+            "row_max": 5601,
+            "width": 72,
+            "height": 15
+        },
+        {
+            "id": 96,
+            "content": "٤٤ ١٨",
+            "column_min": 1294,
+            "row_min": 5581,
+            "column_max": 1327,
+            "row_max": 5596,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 97,
+            "content": "١٥١١٩١٧٦١٣",
+            "column_min": 593,
+            "row_min": 5603,
+            "column_max": 661,
+            "row_max": 5623,
+            "width": 68,
+            "height": 20
+        },
+        {
+            "id": 98,
+            "content": "درباره ما",
+            "column_min": 494,
+            "row_min": 62,
+            "column_max": 549,
+            "row_max": 87,
+            "width": 55,
+            "height": 25
+        },
+        {
+            "id": 99,
+            "content": "تهران",
+            "column_min": 674,
+            "row_min": 2168,
+            "column_max": 725,
+            "row_max": 2197,
+            "width": 51,
+            "height": 29
+        }
+    ]
+}

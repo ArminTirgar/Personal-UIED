@@ -1,0 +1,1039 @@
+{
+    "img_shape": [
+        3008,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "بازارِ دانلود",
+            "column_min": 114,
+            "row_min": 22,
+            "column_max": 180,
+            "row_max": 44,
+            "width": 66,
+            "height": 22
+        },
+        {
+            "id": 1,
+            "content": "جست وجو در بازار",
+            "column_min": 339,
+            "row_min": 27,
+            "column_max": 421,
+            "row_max": 43,
+            "width": 82,
+            "height": 16
+        },
+        {
+            "id": 2,
+            "content": "محله",
+            "column_min": 704,
+            "row_min": 27,
+            "column_max": 738,
+            "row_max": 40,
+            "width": 34,
+            "height": 13
+        },
+        {
+            "id": 3,
+            "content": "تبليغات در بازار",
+            "column_min": 765,
+            "row_min": 24,
+            "column_max": 868,
+            "row_max": 45,
+            "width": 103,
+            "height": 21
+        },
+        {
+            "id": 4,
+            "content": "دهندگان بارار",
+            "column_min": 894,
+            "row_min": 22,
+            "column_max": 985,
+            "row_max": 43,
+            "width": 91,
+            "height": 21
+        },
+        {
+            "id": 5,
+            "content": "توسعه ",
+            "column_min": 983,
+            "row_min": 27,
+            "column_max": 1030,
+            "row_max": 40,
+            "width": 47,
+            "height": 13
+        },
+        {
+            "id": 6,
+            "content": "يسىتیبانی",
+            "column_min": 1061,
+            "row_min": 24,
+            "column_max": 1124,
+            "row_max": 43,
+            "width": 63,
+            "height": 19
+        },
+        {
+            "id": 7,
+            "content": "باری",
+            "column_min": 1152,
+            "row_min": 27,
+            "column_max": 1183,
+            "row_max": 45,
+            "width": 31,
+            "height": 18
+        },
+        {
+            "id": 8,
+            "content": "م0 برنا",
+            "column_min": 1211,
+            "row_min": 24,
+            "column_max": 1251,
+            "row_max": 43,
+            "width": 40,
+            "height": 19
+        },
+        {
+            "id": 9,
+            "content": "!زال",
+            "column_min": 1302,
+            "row_min": 23,
+            "column_max": 1343,
+            "row_max": 51,
+            "width": 41,
+            "height": 28
+        },
+        {
+            "id": 10,
+            "content": "٥٥٥ ٠ ٥٦ ٥٥٠ ٠",
+            "column_min": 1223,
+            "row_min": 85,
+            "column_max": 1279,
+            "row_max": 99,
+            "width": 56,
+            "height": 14
+        },
+        {
+            "id": 11,
+            "content": "٢٩",
+            "column_min": 81,
+            "row_min": 100,
+            "column_max": 106,
+            "row_max": 118,
+            "width": 25,
+            "height": 18
+        },
+        {
+            "id": 12,
+            "content": "CS",
+            "column_min": 646,
+            "row_min": 78,
+            "column_max": 711,
+            "row_max": 126,
+            "width": 65,
+            "height": 48
+        },
+        {
+            "id": 13,
+            "content": "PDF",
+            "column_min": 826,
+            "row_min": 97,
+            "column_max": 861,
+            "row_max": 113,
+            "width": 35,
+            "height": 16
+        },
+        {
+            "id": 14,
+            "content": "٥٥",
+            "column_min": 1148,
+            "row_min": 88,
+            "column_max": 1190,
+            "row_max": 109,
+            "width": 42,
+            "height": 21
+        },
+        {
+            "id": 15,
+            "content": "%",
+            "column_min": 355,
+            "row_min": 113,
+            "column_max": 382,
+            "row_max": 138,
+            "width": 27,
+            "height": 25
+        },
+        {
+            "id": 16,
+            "content": "ادات ایان",
+            "column_min": 400,
+            "row_min": 116,
+            "column_max": 452,
+            "row_max": 130,
+            "width": 52,
+            "height": 14
+        },
+        {
+            "id": 17,
+            "content": "2071",
+            "column_min": 1387,
+            "row_min": 161,
+            "column_max": 1439,
+            "row_max": 177,
+            "width": 52,
+            "height": 16
+        },
+        {
+            "id": 18,
+            "content": "C++",
+            "column_min": 1068,
+            "row_min": 177,
+            "column_max": 1107,
+            "row_max": 196,
+            "width": 39,
+            "height": 19
+        },
+        {
+            "id": 19,
+            "content": "٢٨",
+            "column_min": 1220,
+            "row_min": 174,
+            "column_max": 1261,
+            "row_max": 204,
+            "width": 41,
+            "height": 30
+        },
+        {
+            "id": 20,
+            "content": "٢؟ا",
+            "column_min": 171,
+            "row_min": 186,
+            "column_max": 211,
+            "row_max": 213,
+            "width": 40,
+            "height": 27
+        },
+        {
+            "id": 21,
+            "content": "٩٧رررارف",
+            "column_min": 2,
+            "row_min": 209,
+            "column_max": 47,
+            "row_max": 218,
+            "width": 45,
+            "height": 9
+        },
+        {
+            "id": 22,
+            "content": "اگگ دگید",
+            "column_min": 400,
+            "row_min": 273,
+            "column_max": 463,
+            "row_max": 290,
+            "width": 63,
+            "height": 17
+        },
+        {
+            "id": 23,
+            "content": "باذلقچارت",
+            "column_min": 168,
+            "row_min": 283,
+            "column_max": 212,
+            "row_max": 299,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 24,
+            "content": "٠٨٢ ٨٩؛ ؟ ٢٨٢٥،",
+            "column_min": 401,
+            "row_min": 289,
+            "column_max": 462,
+            "row_max": 298,
+            "width": 61,
+            "height": 9
+        },
+        {
+            "id": 25,
+            "content": "000",
+            "column_min": 1150,
+            "row_min": 283,
+            "column_max": 1187,
+            "row_max": 299,
+            "width": 37,
+            "height": 16
+        },
+        {
+            "id": 26,
+            "content": ".PPTx",
+            "column_min": 1392,
+            "row_min": 417,
+            "column_max": 1439,
+            "row_max": 433,
+            "width": 47,
+            "height": 16
+        },
+        {
+            "id": 27,
+            "content": "Illill",
+            "column_min": 1393,
+            "row_min": 432,
+            "column_max": 1437,
+            "row_max": 457,
+            "width": 44,
+            "height": 25
+        },
+        {
+            "id": 28,
+            "content": "زبان _ فارسی بازار بزرگترين استور كامل ترين مرجع بازىها برنامة هاى اندرويد درايران",
+            "column_min": 499,
+            "row_min": 577,
+            "column_max": 941,
+            "row_max": 654,
+            "width": 442,
+            "height": 77
+        },
+        {
+            "id": 29,
+            "content": "نسخه اندرويد",
+            "column_min": 631,
+            "row_min": 708,
+            "column_max": 722,
+            "row_max": 727,
+            "width": 91,
+            "height": 19
+        },
+        {
+            "id": 30,
+            "content": "TV نسخه اندرويد",
+            "column_min": 645,
+            "row_min": 779,
+            "column_max": 760,
+            "row_max": 800,
+            "width": 115,
+            "height": 21
+        },
+        {
+            "id": 31,
+            "content": "/--٠-~ - ٠ - ~٠- -",
+            "column_min": 727,
+            "row_min": 1425,
+            "column_max": 835,
+            "row_max": 1441,
+            "width": 108,
+            "height": 16
+        },
+        {
+            "id": 32,
+            "content": " + _ ٠",
+            "column_min": 747,
+            "row_min": 1567,
+            "column_max": 794,
+            "row_max": 1576,
+            "width": 47,
+            "height": 9
+        },
+        {
+            "id": 33,
+            "content": "-جی _~",
+            "column_min": 795,
+            "row_min": 1566,
+            "column_max": 837,
+            "row_max": 1580,
+            "width": 42,
+            "height": 14
+        },
+        {
+            "id": 34,
+            "content": "برترين برنامهها 9 بازىها",
+            "column_min": 551,
+            "row_min": 1712,
+            "column_max": 888,
+            "row_max": 1753,
+            "width": 337,
+            "height": 41
+        },
+        {
+            "id": 35,
+            "content": "بیستر",
+            "column_min": 208,
+            "row_min": 1810,
+            "column_max": 245,
+            "row_max": 1826,
+            "width": 37,
+            "height": 16
+        },
+        {
+            "id": 36,
+            "content": "برترين بازىهاى رايگان",
+            "column_min": 1104,
+            "row_min": 1805,
+            "column_max": 1256,
+            "row_max": 1832,
+            "width": 152,
+            "height": 27
+        },
+        {
+            "id": 37,
+            "content": "٤٥٢٢٤٠",
+            "column_min": 178,
+            "row_min": 1981,
+            "column_max": 223,
+            "row_max": 1990,
+            "width": 45,
+            "height": 9
+        },
+        {
+            "id": 38,
+            "content": "باغ گلشیفتة :",
+            "column_min": 277,
+            "row_min": 1974,
+            "column_max": 356,
+            "row_max": 1999,
+            "width": 79,
+            "height": 25
+        },
+        {
+            "id": 39,
+            "content": "منح باز: بازى چ .",
+            "column_min": 389,
+            "row_min": 1980,
+            "column_max": 482,
+            "row_max": 1998,
+            "width": 93,
+            "height": 18
+        },
+        {
+            "id": 40,
+            "content": "Hills of Steel",
+            "column_min": 511,
+            "row_min": 1977,
+            "column_max": 590,
+            "row_max": 1993,
+            "width": 79,
+            "height": 16
+        },
+        {
+            "id": 41,
+            "content": "چت منچیکو",
+            "column_min": 661,
+            "row_min": 1977,
+            "column_max": 738,
+            "row_max": 1996,
+            "width": 77,
+            "height": 19
+        },
+        {
+            "id": 42,
+            "content": "لذد )بازی",
+            "column_min": 786,
+            "row_min": 1980,
+            "column_max": 839,
+            "row_max": 1996,
+            "width": 53,
+            "height": 16
+        },
+        {
+            "id": 43,
+            "content": "گیم",
+            "column_min": 840,
+            "row_min": 1975,
+            "column_max": 868,
+            "row_max": 1996,
+            "width": 28,
+            "height": 21
+        },
+        {
+            "id": 44,
+            "content": "نبرد / مپراتوری",
+            "column_min": 913,
+            "row_min": 1980,
+            "column_max": 995,
+            "row_max": 1998,
+            "width": 82,
+            "height": 18
+        },
+        {
+            "id": 45,
+            "content": "باسور حکم",
+            "column_min": 1054,
+            "row_min": 1980,
+            "column_max": 1124,
+            "row_max": 1996,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 46,
+            "content": "هم",
+            "column_min": 1174,
+            "row_min": 1980,
+            "column_max": 1199,
+            "row_max": 1996,
+            "width": 25,
+            "height": 16
+        },
+        {
+            "id": 47,
+            "content": "امتیازی",
+            "column_min": 189,
+            "row_min": 2001,
+            "column_max": 228,
+            "row_max": 2017,
+            "width": 39,
+            "height": 16
+        },
+        {
+            "id": 48,
+            "content": "تفننى",
+            "column_min": 323,
+            "row_min": 2001,
+            "column_max": 355,
+            "row_max": 2017,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 49,
+            "content": "تفننی",
+            "column_min": 450,
+            "row_min": 2001,
+            "column_max": 485,
+            "row_max": 2017,
+            "width": 35,
+            "height": 16
+        },
+        {
+            "id": 50,
+            "content": "اکسن",
+            "column_min": 579,
+            "row_min": 2001,
+            "column_max": 612,
+            "row_max": 2017,
+            "width": 33,
+            "height": 16
+        },
+        {
+            "id": 51,
+            "content": "استراتزی",
+            "column_min": 950,
+            "row_min": 2001,
+            "column_max": 997,
+            "row_max": 2017,
+            "width": 47,
+            "height": 16
+        },
+        {
+            "id": 52,
+            "content": "تفننی",
+            "column_min": 1089,
+            "row_min": 2001,
+            "column_max": 1124,
+            "row_max": 2017,
+            "width": 35,
+            "height": 16
+        },
+        {
+            "id": 53,
+            "content": "تفننی",
+            "column_min": 1218,
+            "row_min": 2001,
+            "column_max": 1251,
+            "row_max": 2017,
+            "width": 33,
+            "height": 16
+        },
+        {
+            "id": 54,
+            "content": "بیستر",
+            "column_min": 208,
+            "row_min": 2078,
+            "column_max": 247,
+            "row_max": 2094,
+            "width": 39,
+            "height": 16
+        },
+        {
+            "id": 55,
+            "content": "برترين برنامه هاى رايگان",
+            "column_min": 1095,
+            "row_min": 2073,
+            "column_max": 1256,
+            "row_max": 2100,
+            "width": 161,
+            "height": 27
+        },
+        {
+            "id": 56,
+            "content": "شیپور :",
+            "column_min": 183,
+            "row_min": 2247,
+            "column_max": 229,
+            "row_max": 2268,
+            "width": 46,
+            "height": 21
+        },
+        {
+            "id": 57,
+            "content": "Android Auto",
+            "column_min": 255,
+            "row_min": 2247,
+            "column_max": 339,
+            "row_max": 2261,
+            "width": 84,
+            "height": 14
+        },
+        {
+            "id": 58,
+            "content": "Gboard th٤",
+            "column_min": 384,
+            "row_min": 2247,
+            "column_max": 463,
+            "row_max": 2261,
+            "width": 79,
+            "height": 14
+        },
+        {
+            "id": 59,
+            "content": "آبانک",
+            "column_min": 577,
+            "row_min": 2245,
+            "column_max": 612,
+            "row_max": 2261,
+            "width": 35,
+            "height": 16
+        },
+        {
+            "id": 60,
+            "content": "نوبيتكس : خررء",
+            "column_min": 645,
+            "row_min": 2247,
+            "column_max": 738,
+            "row_max": 2264,
+            "width": 93,
+            "height": 17
+        },
+        {
+            "id": 61,
+            "content": "نئوباذ ٠ سپینو",
+            "column_min": 776,
+            "row_min": 2245,
+            "column_max": 868,
+            "row_max": 2266,
+            "width": 92,
+            "height": 21
+        },
+        {
+            "id": 62,
+            "content": "Google Drive",
+            "column_min": 915,
+            "row_min": 2245,
+            "column_max": 995,
+            "row_max": 2264,
+            "width": 80,
+            "height": 19
+        },
+        {
+            "id": 63,
+            "content": "ایرانسل",
+            "column_min": 1075,
+            "row_min": 2247,
+            "column_max": 1124,
+            "row_max": 2264,
+            "width": 49,
+            "height": 17
+        },
+        {
+            "id": 64,
+            "content": "همراد من )ايلدء",
+            "column_min": 1157,
+            "row_min": 2245,
+            "column_max": 1251,
+            "row_max": 2264,
+            "width": 94,
+            "height": 19
+        },
+        {
+            "id": 65,
+            "content": "رفت",
+            "column_min": 330,
+            "row_min": 2269,
+            "column_max": 355,
+            "row_max": 2285,
+            "width": 25,
+            "height": 16
+        },
+        {
+            "id": 66,
+            "content": "ابزارها",
+            "column_min": 450,
+            "row_min": 2269,
+            "column_max": 480,
+            "row_max": 2285,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 67,
+            "content": "امور مالی",
+            "column_min": 560,
+            "row_min": 2269,
+            "column_max": 612,
+            "row_max": 2285,
+            "width": 52,
+            "height": 16
+        },
+        {
+            "id": 68,
+            "content": "مالی اموا",
+            "column_min": 689,
+            "row_min": 2268,
+            "column_max": 739,
+            "row_max": 2285,
+            "width": 50,
+            "height": 17
+        },
+        {
+            "id": 69,
+            "content": "امور مالی",
+            "column_min": 816,
+            "row_min": 2269,
+            "column_max": 868,
+            "row_max": 2285,
+            "width": 52,
+            "height": 16
+        },
+        {
+            "id": 70,
+            "content": "ابزارها",
+            "column_min": 962,
+            "row_min": 2269,
+            "column_max": 997,
+            "row_max": 2285,
+            "width": 35,
+            "height": 16
+        },
+        {
+            "id": 71,
+            "content": "ابزارها",
+            "column_min": 1089,
+            "row_min": 2269,
+            "column_max": 1124,
+            "row_max": 2285,
+            "width": 35,
+            "height": 16
+        },
+        {
+            "id": 72,
+            "content": "ابزارها",
+            "column_min": 1218,
+            "row_min": 2269,
+            "column_max": 1253,
+            "row_max": 2285,
+            "width": 35,
+            "height": 16
+        },
+        {
+            "id": 73,
+            "content": "پرمخاطبترين فروشگاه ايرانى برنامهها و بازىهاى موبايلى دنياى اندرويد بازار نخستين",
+            "column_min": 739,
+            "row_min": 2717,
+            "column_max": 1388,
+            "row_max": 2747,
+            "width": 649,
+            "height": 30
+        },
+        {
+            "id": 74,
+            "content": "دانلود اپليكيشن بازار",
+            "column_min": 223,
+            "row_min": 2731,
+            "column_max": 366,
+            "row_max": 2756,
+            "width": 143,
+            "height": 25
+        },
+        {
+            "id": 75,
+            "content": "پرمخاطب ترین اپاستور )اندرویدا فارسی زبانان",
+            "column_min": 142,
+            "row_min": 2755,
+            "column_max": 365,
+            "row_max": 2774,
+            "width": 223,
+            "height": 19
+        },
+        {
+            "id": 76,
+            "content": "دهيد بازار مجهزبه سير انجام سادكى خريد درون برنامةاى",
+            "column_min": 563,
+            "row_min": 2759,
+            "column_max": 898,
+            "row_max": 2778,
+            "width": 335,
+            "height": 19
+        },
+        {
+            "id": 77,
+            "content": "ترافيک نیمبها نصب کنید",
+            "column_min": 924,
+            "row_min": 2760,
+            "column_max": 1072,
+            "row_max": 2778,
+            "width": 148,
+            "height": 18
+        },
+        {
+            "id": 78,
+            "content": "بدون ديتا خارجى ديتادار",
+            "column_min": 1094,
+            "row_min": 2758,
+            "column_max": 1246,
+            "row_max": 2779,
+            "width": 152,
+            "height": 21
+        },
+        {
+            "id": 79,
+            "content": "مبدها هزار بازى ايرانى",
+            "column_min": 1258,
+            "row_min": 2762,
+            "column_max": 1385,
+            "row_max": 2778,
+            "width": 127,
+            "height": 16
+        },
+        {
+            "id": 80,
+            "content": "كارير اعلام مىكندكه آن برنامه را از دستكاه",
+            "column_min": 565,
+            "row_min": 2781,
+            "column_max": 814,
+            "row_max": 2799,
+            "width": 249,
+            "height": 18
+        },
+        {
+            "id": 81,
+            "content": "برنا مه ی مخرب  سناسابی",
+            "column_min": 830,
+            "row_min": 2778,
+            "column_max": 973,
+            "row_max": 2801,
+            "width": 143,
+            "height": 23
+        },
+        {
+            "id": 82,
+            "content": "محض",
+            "column_min": 971,
+            "row_min": 2783,
+            "column_max": 1011,
+            "row_max": 2799,
+            "width": 40,
+            "height": 16
+        },
+        {
+            "id": 83,
+            "content": "توسط آنتى ويروسها بررسى كرده امنیت است که برنامه ها",
+            "column_min": 1040,
+            "row_min": 2781,
+            "column_max": 1387,
+            "row_max": 2799,
+            "width": 347,
+            "height": 18
+        },
+        {
+            "id": 84,
+            "content": "TV نسخه اندرويد",
+            "column_min": 88,
+            "row_min": 2797,
+            "column_max": 186,
+            "row_max": 2816,
+            "width": 98,
+            "height": 19
+        },
+        {
+            "id": 85,
+            "content": "دانلود نسخه اندرويد",
+            "column_min": 229,
+            "row_min": 2797,
+            "column_max": 348,
+            "row_max": 2816,
+            "width": 119,
+            "height": 19
+        },
+        {
+            "id": 86,
+            "content": "خود ياک كند",
+            "column_min": 1310,
+            "row_min": 2802,
+            "column_max": 1387,
+            "row_max": 2821,
+            "width": 77,
+            "height": 19
+        },
+        {
+            "id": 87,
+            "content": "دانلود بازار",
+            "column_min": 13,
+            "row_min": 2922,
+            "column_max": 87,
+            "row_max": 2943,
+            "width": 74,
+            "height": 21
+        },
+        {
+            "id": 88,
+            "content": "اسکن",
+            "column_min": 55,
+            "row_min": 2945,
+            "column_max": 90,
+            "row_max": 2962,
+            "width": 35,
+            "height": 17
+        },
+        {
+            "id": 89,
+            "content": "بازار",
+            "column_min": 403,
+            "row_min": 2974,
+            "column_max": 428,
+            "row_max": 2990,
+            "width": 25,
+            "height": 16
+        },
+        {
+            "id": 90,
+            "content": "تدلیفات",
+            "column_min": 447,
+            "row_min": 2974,
+            "column_max": 494,
+            "row_max": 2987,
+            "width": 47,
+            "height": 13
+        },
+        {
+            "id": 91,
+            "content": "محلة",
+            "column_min": 711,
+            "row_min": 2974,
+            "column_max": 743,
+            "row_max": 2987,
+            "width": 32,
+            "height": 13
+        },
+        {
+            "id": 92,
+            "content": "١١١ ٦ ٨ ٩ ٥",
+            "column_min": 862,
+            "row_min": 2975,
+            "column_max": 909,
+            "row_max": 2984,
+            "width": 47,
+            "height": 9
+        },
+        {
+            "id": 93,
+            "content": "سرایط",
+            "column_min": 913,
+            "row_min": 2971,
+            "column_max": 950,
+            "row_max": 2990,
+            "width": 37,
+            "height": 19
+        },
+        {
+            "id": 94,
+            "content": "توسعة دهندگان بازار",
+            "column_min": 1065,
+            "row_min": 2971,
+            "column_max": 1187,
+            "row_max": 2990,
+            "width": 122,
+            "height": 19
+        },
+        {
+            "id": 95,
+            "content": "بازار",
+            "column_min": 1329,
+            "row_min": 2974,
+            "column_max": 1354,
+            "row_max": 2990,
+            "width": 25,
+            "height": 16
+        },
+        {
+            "id": 96,
+            "content": "؛٧٢",
+            "column_min": 982,
+            "row_min": 85,
+            "column_max": 1008,
+            "row_max": 97,
+            "width": 26,
+            "height": 12
+        },
+        {
+            "id": 97,
+            "content": "دانلود",
+            "column_min": 720,
+            "row_min": 704,
+            "column_max": 770,
+            "row_max": 728,
+            "width": 50,
+            "height": 24
+        },
+        {
+            "id": 98,
+            "content": "گلمراد",
+            "column_min": 1208,
+            "row_min": 1973,
+            "column_max": 1253,
+            "row_max": 1998,
+            "width": 45,
+            "height": 25
+        },
+        {
+            "id": 99,
+            "content": "ژذنا ج",
+            "column_min": 704,
+            "row_min": 1998,
+            "column_max": 738,
+            "row_max": 2015,
+            "width": 34,
+            "height": 17
+        },
+        {
+            "id": 100,
+            "content": "تفنندا",
+            "column_min": 832,
+            "row_min": 1998,
+            "column_max": 866,
+            "row_max": 2015,
+            "width": 34,
+            "height": 17
+        },
+        {
+            "id": 101,
+            "content": "خربل",
+            "column_min": 199,
+            "row_min": 2267,
+            "column_max": 226,
+            "row_max": 2283,
+            "width": 27,
+            "height": 16
+        },
+        {
+            "id": 102,
+            "content": "رمدب",
+            "column_min": 1354,
+            "row_min": 2972,
+            "column_max": 1385,
+            "row_max": 2987,
+            "width": 31,
+            "height": 15
+        }
+    ]
+}

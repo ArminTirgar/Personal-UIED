@@ -1,0 +1,1289 @@
+{
+    "img_shape": [
+        7543,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "ت نام | ورود",
+            "column_min": 158,
+            "row_min": 69,
+            "column_max": 236,
+            "row_max": 89,
+            "width": 78,
+            "height": 20
+        },
+        {
+            "id": 1,
+            "content": "نرم افزار های پرکاربرد",
+            "column_min": 139,
+            "row_min": 139,
+            "column_max": 284,
+            "row_max": 167,
+            "width": 145,
+            "height": 28
+        },
+        {
+            "id": 2,
+            "content": "خبرخوان ٧",
+            "column_min": 494,
+            "row_min": 140,
+            "column_max": 572,
+            "row_max": 160,
+            "width": 78,
+            "height": 20
+        },
+        {
+            "id": 3,
+            "content": "صوت ٧",
+            "column_min": 894,
+            "row_min": 140,
+            "column_max": 949,
+            "row_max": 160,
+            "width": 55,
+            "height": 20
+        },
+        {
+            "id": 4,
+            "content": "كرم افْزار ٧",
+            "column_min": 1260,
+            "row_min": 140,
+            "column_max": 1332,
+            "row_max": 160,
+            "width": 72,
+            "height": 20
+        },
+        {
+            "id": 5,
+            "content": "(eS جT UPDATE ",
+            "column_min": 105,
+            "row_min": 211,
+            "column_max": 230,
+            "row_max": 230,
+            "width": 125,
+            "height": 19
+        },
+        {
+            "id": 6,
+            "content": "نظرات : ٣٨٥٢١",
+            "column_min": 339,
+            "row_min": 204,
+            "column_max": 432,
+            "row_max": 231,
+            "width": 93,
+            "height": 27
+        },
+        {
+            "id": 7,
+            "content": "٣٢٣١٦٩",
+            "column_min": 488,
+            "row_min": 205,
+            "column_max": 543,
+            "row_max": 224,
+            "width": 55,
+            "height": 19
+        },
+        {
+            "id": 8,
+            "content": "IFآخرین بروزرسانی : ٥٤/٥/٠٨",
+            "column_min": 644,
+            "row_min": 199,
+            "column_max": 840,
+            "row_max": 238,
+            "width": 196,
+            "height": 39
+        },
+        {
+            "id": 9,
+            "content": "مشاهده ٥ دانلهد :٠١٦ ١١٧ ٧٩٠",
+            "column_min": 924,
+            "row_min": 205,
+            "column_max": 1114,
+            "row_max": 224,
+            "width": 190,
+            "height": 19
+        },
+        {
+            "id": 10,
+            "content": "تعداد برنامه ها : ٩٧٤٨",
+            "column_min": 1168,
+            "row_min": 199,
+            "column_max": 1312,
+            "row_max": 236,
+            "width": 144,
+            "height": 37
+        },
+        {
+            "id": 11,
+            "content": "NODBZRUS",
+            "column_min": 143,
+            "row_min": 290,
+            "column_max": 251,
+            "row_max": 339,
+            "width": 108,
+            "height": 49
+        },
+        {
+            "id": 12,
+            "content": "ESET Antivirus",
+            "column_min": 763,
+            "row_min": 303,
+            "column_max": 934,
+            "row_max": 344,
+            "width": 171,
+            "height": 41
+        },
+        {
+            "id": 13,
+            "content": "اکانت های | بر9زرساز",
+            "column_min": 353,
+            "row_min": 326,
+            "column_max": 540,
+            "row_max": 367,
+            "width": 187,
+            "height": 41
+        },
+        {
+            "id": 14,
+            "content": "ویژه سافت گذر",
+            "column_min": 191,
+            "row_min": 377,
+            "column_max": 292,
+            "row_max": 410,
+            "width": 101,
+            "height": 33
+        },
+        {
+            "id": 15,
+            "content": "خريد از اینجا",
+            "column_min": 764,
+            "row_min": 363,
+            "column_max": 909,
+            "row_max": 396,
+            "width": 145,
+            "height": 33
+        },
+        {
+            "id": 16,
+            "content": "آنتى ويروس هوشمند نود",
+            "column_min": 1003,
+            "row_min": 355,
+            "column_max": 1324,
+            "row_max": 404,
+            "width": 321,
+            "height": 49
+        },
+        {
+            "id": 17,
+            "content": "هاى يركا ربرد",
+            "column_min": 1130,
+            "row_min": 464,
+            "column_max": 1209,
+            "row_max": 484,
+            "width": 79,
+            "height": 20
+        },
+        {
+            "id": 18,
+            "content": "دانلود نرم ]",
+            "column_min": 1236,
+            "row_min": 464,
+            "column_max": 1303,
+            "row_max": 484,
+            "width": 67,
+            "height": 20
+        },
+        {
+            "id": 19,
+            "content": "دسته بندى مشاغل",
+            "column_min": 1189,
+            "row_min": 806,
+            "column_max": 1303,
+            "row_max": 826,
+            "width": 114,
+            "height": 20
+        },
+        {
+            "id": 20,
+            "content": "مشاهده بقیه @٤",
+            "column_min": 546,
+            "row_min": 1182,
+            "column_max": 656,
+            "row_max": 1210,
+            "width": 110,
+            "height": 28
+        },
+        {
+            "id": 21,
+            "content": "تازه های دنبای فناوری",
+            "column_min": 1112,
+            "row_min": 1189,
+            "column_max": 1256,
+            "row_max": 1209,
+            "width": 144,
+            "height": 20
+        },
+        {
+            "id": 22,
+            "content": "کلیک کنیدص",
+            "column_min": 164,
+            "row_min": 1230,
+            "column_max": 266,
+            "row_max": 1250,
+            "width": 102,
+            "height": 20
+        },
+        {
+            "id": 23,
+            "content": "اخبار ئرم افزار",
+            "column_min": 989,
+            "row_min": 1242,
+            "column_max": 1067,
+            "row_max": 1262,
+            "width": 78,
+            "height": 20
+        },
+        {
+            "id": 24,
+            "content": "با پشتیبانی از",
+            "column_min": 604,
+            "row_min": 1276,
+            "column_max": 715,
+            "row_max": 1304,
+            "width": 111,
+            "height": 28
+        },
+        {
+            "id": 25,
+            "content": "let Download Manager نسخه حدىد Manifest 3 كروم منتشرشدا",
+            "column_min": 769,
+            "row_min": 1270,
+            "column_max": 1068,
+            "row_max": 1322,
+            "width": 299,
+            "height": 52
+        },
+        {
+            "id": 26,
+            "content": "Internet Download",
+            "column_min": 1162,
+            "row_min": 1267,
+            "column_max": 1289,
+            "row_max": 1306,
+            "width": 127,
+            "height": 39
+        },
+        {
+            "id": 27,
+            "content": "افزونه كروم خود را براى يشذ خود را تا 0 برابر را رفع کرده است ائه نرخه 42 6 ?4 1,|",
+            "column_min": 546,
+            "row_min": 1330,
+            "column_max": 884,
+            "row_max": 1375,
+            "width": 338,
+            "height": 45
+        },
+        {
+            "id": 28,
+            "content": "لود اينترنتى )IDM( با |",
+            "column_min": 882,
+            "row_min": 1330,
+            "column_max": 1008,
+            "row_max": 1350,
+            "width": 126,
+            "height": 20
+        },
+        {
+            "id": 29,
+            "content": "88 پیشنهاد سافت گذر",
+            "column_min": 310,
+            "row_min": 1341,
+            "column_max": 455,
+            "row_max": 1369,
+            "width": 145,
+            "height": 28
+        },
+        {
+            "id": 30,
+            "content": "; Manifest 3 دهروviساذ ,",
+            "column_min": 924,
+            "row_min": 1348,
+            "column_max": 1067,
+            "row_max": 1368,
+            "width": 143,
+            "height": 20
+        },
+        {
+            "id": 31,
+            "content": "uرalsigويسى سi oans onich par ",
+            "column_min": 202,
+            "row_min": 1403,
+            "column_max": 369,
+            "row_max": 1448,
+            "width": 167,
+            "height": 45
+        },
+        {
+            "id": 32,
+            "content": "پیشرفته برای تجرب ای سریع و",
+            "column_min": 662,
+            "row_min": 1463,
+            "column_max": 821,
+            "row_max": 1496,
+            "width": 159,
+            "height": 33
+        },
+        {
+            "id": 33,
+            "content": "جديد براى كنترل هوشمند ايفترنت د",
+            "column_min": 1011,
+            "row_min": 1465,
+            "column_max": 1198,
+            "row_max": 1492,
+            "width": 187,
+            "height": 27
+        },
+        {
+            "id": 34,
+            "content": "کاملی اززندگی پیامبر اکرم -",
+            "column_min": 145,
+            "row_min": 1494,
+            "column_max": 267,
+            "row_max": 1522,
+            "width": 122,
+            "height": 28
+        },
+        {
+            "id": 35,
+            "content": "٥ Shotcut 25, D7",
+            "column_min": 729,
+            "row_min": 1601,
+            "column_max": 820,
+            "row_max": 1615,
+            "width": 91,
+            "height": 14
+        },
+        {
+            "id": 36,
+            "content": "ابزار قدرتمند فشرد سازی",
+            "column_min": 1065,
+            "row_min": 1601,
+            "column_max": 1197,
+            "row_max": 1621,
+            "width": 132,
+            "height": 20
+        },
+        {
+            "id": 37,
+            "content": "قابليتهاى ييشرفته براى ويرايش حرفهاى ",
+            "column_min": 605,
+            "row_min": 1619,
+            "column_max": 820,
+            "row_max": 1639,
+            "width": 215,
+            "height": 20
+        },
+        {
+            "id": 38,
+            "content": "Image و طراحانة معرفى",
+            "column_min": 1065,
+            "row_min": 1619,
+            "column_max": 1197,
+            "row_max": 1639,
+            "width": 132,
+            "height": 20
+        },
+        {
+            "id": 39,
+            "content": "فیrم c0 ز13",
+            "column_min": 332,
+            "row_min": 1647,
+            "column_max": 391,
+            "row_max": 1688,
+            "width": 59,
+            "height": 41
+        },
+        {
+            "id": 40,
+            "content": "نايل های زائد",
+            "column_min": 717,
+            "row_min": 1696,
+            "column_max": 784,
+            "row_max": 1715,
+            "width": 67,
+            "height": 19
+        },
+        {
+            "id": 41,
+            "content": "نظارت بهتر بر ر",
+            "column_min": 1118,
+            "row_min": 1696,
+            "column_max": 1197,
+            "row_max": 1715,
+            "width": 79,
+            "height": 19
+        },
+        {
+            "id": 42,
+            "content": " Zen مروركر",
+            "column_min": 759,
+            "row_min": 1749,
+            "column_max": 820,
+            "row_max": 1768,
+            "width": 61,
+            "height": 19
+        },
+        {
+            "id": 43,
+            "content": "ائلدد تا 600 دصدنا قابلىت",
+            "column_min": 1047,
+            "row_min": 1766,
+            "column_max": 1191,
+            "row_max": 1786,
+            "width": 144,
+            "height": 20
+        },
+        {
+            "id": 44,
+            "content": "معروفترین ابرار فایروال",
+            "column_min": 281,
+            "row_min": 1849,
+            "column_max": 389,
+            "row_max": 1869,
+            "width": 108,
+            "height": 20
+        },
+        {
+            "id": 45,
+            "content": "مشاهده بقیه @٤",
+            "column_min": 522,
+            "row_min": 1871,
+            "column_max": 638,
+            "row_max": 1899,
+            "width": 116,
+            "height": 28
+        },
+        {
+            "id": 46,
+            "content": "فهرست نرم افزارهاى وي",
+            "column_min": 1171,
+            "row_min": 1872,
+            "column_max": 1315,
+            "row_max": 1892,
+            "width": 144,
+            "height": 20
+        },
+        {
+            "id": 47,
+            "content": "ناثیردکوررسیر",
+            "column_min": 327,
+            "row_min": 1894,
+            "column_max": 386,
+            "row_max": 1935,
+            "width": 59,
+            "height": 41
+        },
+        {
+            "id": 48,
+            "content": "منندهب  متمتبکا",
+            "column_min": 164,
+            "row_min": 2091,
+            "column_max": 242,
+            "row_max": 2110,
+            "width": 78,
+            "height": 19
+        },
+        {
+            "id": 49,
+            "content": "خراج و تبديل",
+            "column_min": 594,
+            "row_min": 2256,
+            "column_max": 655,
+            "row_max": 2275,
+            "width": 61,
+            "height": 19
+        },
+        {
+            "id": 50,
+            "content": "درایور مکس ",
+            "column_min": 794,
+            "row_min": 2256,
+            "column_max": 855,
+            "row_max": 2275,
+            "width": 61,
+            "height": 19
+        },
+        {
+            "id": 51,
+            "content": " Chroma 1iainaoa ",
+            "column_min": 987,
+            "row_min": 2230,
+            "column_max": 1104,
+            "row_max": 2271,
+            "width": 117,
+            "height": 41
+        },
+        {
+            "id": 52,
+            "content": "اده کردن از",
+            "column_min": 164,
+            "row_min": 2320,
+            "column_max": 213,
+            "row_max": 2340,
+            "width": 49,
+            "height": 20
+        },
+        {
+            "id": 53,
+            "content": "بفَاَيلَ های تَُم َورَكَزذن وح",
+            "column_min": 272,
+            "row_min": 2317,
+            "column_max": 392,
+            "row_max": 2367,
+            "width": 120,
+            "height": 50
+        },
+        {
+            "id": 54,
+            "content": "مبدل فرمت هاى مختلف ويديوئى اى",
+            "column_min": 535,
+            "row_min": 2462,
+            "column_max": 702,
+            "row_max": 2481,
+            "width": 167,
+            "height": 19
+        },
+        {
+            "id": 55,
+            "content": "مبدل فايل های سی اسوی",
+            "column_min": 765,
+            "row_min": 2462,
+            "column_max": 884,
+            "row_max": 2481,
+            "width": 119,
+            "height": 19
+        },
+        {
+            "id": 56,
+            "content": "1a٨03mfa tatan raf",
+            "column_min": 950,
+            "row_min": 2435,
+            "column_max": 1105,
+            "row_max": 2484,
+            "width": 155,
+            "height": 49
+        },
+        {
+            "id": 57,
+            "content": "فهرست بازى ها -",
+            "column_min": 1209,
+            "row_min": 2576,
+            "column_max": 1317,
+            "row_max": 2613,
+            "width": 108,
+            "height": 37
+        },
+        {
+            "id": 58,
+            "content": "ىن تموتر براى كامبيوتر",
+            "column_min": 564,
+            "row_min": 2780,
+            "column_max": 661,
+            "row_max": 2794,
+            "width": 97,
+            "height": 14
+        },
+        {
+            "id": 59,
+            "content": "جنگ صلییی نسخه بارساری شده ",
+            "column_min": 741,
+            "row_min": 2774,
+            "column_max": 884,
+            "row_max": 2794,
+            "width": 143,
+            "height": 20
+        },
+        {
+            "id": 60,
+            "content": "ليس آعنى براى كامپيوتر",
+            "column_min": 977,
+            "row_min": 2780,
+            "column_max": 1085,
+            "row_max": 2794,
+            "width": 108,
+            "height": 14
+        },
+        {
+            "id": 61,
+            "content": "كشن وماجراجویی برای کامپیوتر",
+            "column_min": 1163,
+            "row_min": 2751,
+            "column_max": 1306,
+            "row_max": 2789,
+            "width": 143,
+            "height": 38
+        },
+        {
+            "id": 62,
+            "content": "تنک. براى كامىموق .",
+            "column_min": 965,
+            "row_min": 2969,
+            "column_max": 1049,
+            "row_max": 2982,
+            "width": 84,
+            "height": 13
+        },
+        {
+            "id": 63,
+            "content": "Waterfox 6 5 11 Win Mac Linu",
+            "column_min": 175,
+            "row_min": 3045,
+            "column_max": 331,
+            "row_max": 3059,
+            "width": 156,
+            "height": 14
+        },
+        {
+            "id": 64,
+            "content": "` No Mans Sky - Beacor",
+            "column_min": 953,
+            "row_min": 3151,
+            "column_max": 1073,
+            "row_max": 3171,
+            "width": 120,
+            "height": 20
+        },
+        {
+            "id": 65,
+            "content": "کاهده بقیه @=",
+            "column_min": 522,
+            "row_min": 3292,
+            "column_max": 620,
+            "row_max": 3319,
+            "width": 98,
+            "height": 27
+        },
+        {
+            "id": 66,
+            "content": "فهرست ابليكبشن هاى اندرويد  ",
+            "column_min": 1124,
+            "row_min": 3293,
+            "column_max": 1315,
+            "row_max": 3312,
+            "width": 191,
+            "height": 19
+        },
+        {
+            "id": 67,
+            "content": "rsof nuri0k 4.2",
+            "column_min": 768,
+            "row_min": 3444,
+            "column_max": 863,
+            "row_max": 3485,
+            "width": 95,
+            "height": 41
+        },
+        {
+            "id": 68,
+            "content": "كت اوت لوك ائدرويد",
+            "column_min": 759,
+            "row_min": 3487,
+            "column_max": 849,
+            "row_max": 3507,
+            "width": 90,
+            "height": 20
+        },
+        {
+            "id": 69,
+            "content": "١nn",
+            "column_min": 390,
+            "row_min": 3702,
+            "column_max": 451,
+            "row_max": 3757,
+            "width": 61,
+            "height": 55
+        },
+        {
+            "id": 70,
+            "content": "تحاق",
+            "column_min": 881,
+            "row_min": 4011,
+            "column_max": 974,
+            "row_max": 4038,
+            "width": 93,
+            "height": 27
+        },
+        {
+            "id": 71,
+            "content": "ماى الكتروليكى",
+            "column_min": 234,
+            "row_min": 4029,
+            "column_max": 301,
+            "row_max": 4049,
+            "width": 67,
+            "height": 20
+        },
+        {
+            "id": 72,
+            "content": "هده بقیه 0=",
+            "column_min": 523,
+            "row_min": 4141,
+            "column_max": 613,
+            "row_max": 4161,
+            "width": 90,
+            "height": 20
+        },
+        {
+            "id": 73,
+            "content": "بربیت و اخلطايًا سخ هابا موضوع فلسفه |",
+            "column_min": 213,
+            "row_min": 4268,
+            "column_max": 387,
+            "row_max": 4313,
+            "width": 174,
+            "height": 45
+        },
+        {
+            "id": 74,
+            "content": "دوره أموانش كامل بايتون",
+            "column_min": 770,
+            "row_min": 4348,
+            "column_max": 879,
+            "row_max": 4367,
+            "width": 109,
+            "height": 19
+        },
+        {
+            "id": 75,
+            "content": "مورشر   فتوشاب",
+            "column_min": 1000,
+            "row_min": 4348,
+            "column_max": 1061,
+            "row_max": 4367,
+            "width": 61,
+            "height": 19
+        },
+        {
+            "id": 76,
+            "content": "دكتر ميثم مطيعى با موضوع سيره و",
+            "column_min": 145,
+            "row_min": 4435,
+            "column_max": 308,
+            "row_max": 4462,
+            "width": 163,
+            "height": 27
+        },
+        {
+            "id": 77,
+            "content": "@ Python Pro Bc",
+            "column_min": 994,
+            "row_min": 4518,
+            "column_max": 1073,
+            "row_max": 4538,
+            "width": 79,
+            "height": 20
+        },
+        {
+            "id": 78,
+            "content": "مورش ائكلیر",
+            "column_min": 829,
+            "row_min": 4542,
+            "column_max": 884,
+            "row_max": 4562,
+            "width": 55,
+            "height": 20
+        },
+        {
+            "id": 79,
+            "content": "است گذاری عمومی ",
+            "column_min": 240,
+            "row_min": 4636,
+            "column_max": 325,
+            "row_max": 4656,
+            "width": 85,
+            "height": 20
+        },
+        {
+            "id": 80,
+            "content": "ifatelectnician",
+            "column_min": 816,
+            "row_min": 4705,
+            "column_max": 898,
+            "row_max": 4746,
+            "width": 82,
+            "height": 41
+        },
+        {
+            "id": 81,
+            "content": "آموزش ويدذفأويى MySOt به",
+            "column_min": 1181,
+            "row_min": 4705,
+            "column_max": 1299,
+            "row_max": 4746,
+            "width": 118,
+            "height": 41
+        },
+        {
+            "id": 82,
+            "content": "تمالحات",
+            "column_min": 887,
+            "row_min": 4859,
+            "column_max": 974,
+            "row_max": 4887,
+            "width": 87,
+            "height": 28
+        },
+        {
+            "id": 83,
+            "content": "مشاهده بقیه ٥",
+            "column_min": 523,
+            "row_min": 4990,
+            "column_max": 637,
+            "row_max": 5010,
+            "width": 114,
+            "height": 20
+        },
+        {
+            "id": 84,
+            "content": "فهرست موسيقى ويادكست",
+            "column_min": 1142,
+            "row_min": 4990,
+            "column_max": 1315,
+            "row_max": 5010,
+            "width": 173,
+            "height": 20
+        },
+        {
+            "id": 85,
+            "content": "آهنگ کاتیوشا - نسخۀ",
+            "column_min": 608,
+            "row_min": 5341,
+            "column_max": 706,
+            "row_max": 5379,
+            "width": 98,
+            "height": 38
+        },
+        {
+            "id": 86,
+            "content": "نگهای بىكلام أرامش يخش  ",
+            "column_min": 1165,
+            "row_min": 5349,
+            "column_max": 1297,
+            "row_max": 5369,
+            "width": 132,
+            "height": 20
+        },
+        {
+            "id": 87,
+            "content": " ا ",
+            "column_min": 888,
+            "row_min": 5709,
+            "column_max": 967,
+            "row_max": 5728,
+            "width": 79,
+            "height": 19
+        },
+        {
+            "id": 88,
+            "content": "=@",
+            "column_min": 522,
+            "row_min": 5832,
+            "column_max": 561,
+            "row_max": 5859,
+            "width": 39,
+            "height": 27
+        },
+        {
+            "id": 89,
+            "content": "قران کریم بر سرط هاَُ اتَریستاهٔ",
+            "column_min": 546,
+            "row_min": 5981,
+            "column_max": 702,
+            "row_max": 6035,
+            "width": 156,
+            "height": 54
+        },
+        {
+            "id": 90,
+            "content": "نماز و روزه حی",
+            "column_min": 1023,
+            "row_min": 5991,
+            "column_max": 1092,
+            "row_max": 6024,
+            "width": 69,
+            "height": 33
+        },
+        {
+            "id": 91,
+            "content": "شعارهاى ائقلاب 57 ايران  ",
+            "column_min": 765,
+            "row_min": 6192,
+            "column_max": 879,
+            "row_max": 6212,
+            "width": 114,
+            "height": 20
+        },
+        {
+            "id": 92,
+            "content": "شوراى ملى ايران  ",
+            "column_min": 959,
+            "row_min": 6198,
+            "column_max": 1038,
+            "row_max": 6218,
+            "width": 79,
+            "height": 20
+        },
+        {
+            "id": 93,
+            "content": "صاوير ديوار نوشته هاى",
+            "column_min": 788,
+            "row_min": 6216,
+            "column_max": 890,
+            "row_max": 6235,
+            "width": 102,
+            "height": 19
+        },
+        {
+            "id": 94,
+            "content": "ندگائی آيت الله قاضی  ",
+            "column_min": 564,
+            "row_min": 6422,
+            "column_max": 666,
+            "row_max": 6442,
+            "width": 102,
+            "height": 20
+        },
+        {
+            "id": 95,
+            "content": "هاى جدید باع داری -",
+            "column_min": 971,
+            "row_min": 6422,
+            "column_max": 1067,
+            "row_max": 6442,
+            "width": 96,
+            "height": 20
+        },
+        {
+            "id": 96,
+            "content": " والس خَو3اّم یدریاره",
+            "column_min": 1192,
+            "row_min": 6395,
+            "column_max": 1288,
+            "row_max": 6445,
+            "width": 96,
+            "height": 50
+        },
+        {
+            "id": 97,
+            "content": "NODRZRUS",
+            "column_min": 143,
+            "row_min": 6578,
+            "column_max": 251,
+            "row_max": 6627,
+            "width": 108,
+            "height": 49
+        },
+        {
+            "id": 98,
+            "content": "ESET Antivirus",
+            "column_min": 764,
+            "row_min": 6592,
+            "column_max": 927,
+            "row_max": 6619,
+            "width": 163,
+            "height": 27
+        },
+        {
+            "id": 99,
+            "content": "9یر 9",
+            "column_min": 246,
+            "row_min": 6628,
+            "column_max": 289,
+            "row_max": 6648,
+            "width": 43,
+            "height": 20
+        },
+        {
+            "id": 100,
+            "content": "کانت عای بروزرسانی آنت",
+            "column_min": 310,
+            "row_min": 6621,
+            "column_max": 538,
+            "row_max": 6649,
+            "width": 228,
+            "height": 28
+        },
+        {
+            "id": 101,
+            "content": "محصول ویژه سافت گذر",
+            "column_min": 186,
+            "row_min": 6668,
+            "column_max": 349,
+            "row_max": 6696,
+            "width": 163,
+            "height": 28
+        },
+        {
+            "id": 102,
+            "content": "اینجا خرید",
+            "column_min": 764,
+            "row_min": 6651,
+            "column_max": 915,
+            "row_max": 6684,
+            "width": 151,
+            "height": 33
+        },
+        {
+            "id": 103,
+            "content": "هوشمند نود",
+            "column_min": 1004,
+            "row_min": 6650,
+            "column_max": 1163,
+            "row_max": 6691,
+            "width": 159,
+            "height": 41
+        },
+        {
+            "id": 104,
+            "content": "9یر9س",
+            "column_min": 1170,
+            "row_min": 6657,
+            "column_max": 1263,
+            "row_max": 6684,
+            "width": 93,
+            "height": 27
+        },
+        {
+            "id": 105,
+            "content": "آنتی",
+            "column_min": 1262,
+            "row_min": 6637,
+            "column_max": 1324,
+            "row_max": 6692,
+            "width": 62,
+            "height": 55
+        },
+        {
+            "id": 106,
+            "content": "نوبسی 9",
+            "column_min": 1148,
+            "row_min": 6852,
+            "column_max": 1209,
+            "row_max": 6872,
+            "width": 61,
+            "height": 20
+        },
+        {
+            "id": 107,
+            "content": "وبدیوگرا",
+            "column_min": 440,
+            "row_min": 6876,
+            "column_max": 496,
+            "row_max": 6895,
+            "width": 56,
+            "height": 19
+        },
+        {
+            "id": 108,
+            "content": "گرافیک",
+            "column_min": 944,
+            "row_min": 6855,
+            "column_max": 1005,
+            "row_max": 6904,
+            "width": 61,
+            "height": 49
+        },
+        {
+            "id": 109,
+            "content": "بميل خودتو واردكن .",
+            "column_min": 387,
+            "row_min": 7017,
+            "column_max": 513,
+            "row_max": 7037,
+            "width": 126,
+            "height": 20
+        },
+        {
+            "id": 110,
+            "content": "_ خبرنامه  زودترازهمه باخبرباش !",
+            "column_min": 667,
+            "row_min": 7002,
+            "column_max": 1047,
+            "row_max": 7051,
+            "width": 380,
+            "height": 49
+        },
+        {
+            "id": 111,
+            "content": "عضویت",
+            "column_min": 1070,
+            "row_min": 7016,
+            "column_max": 1162,
+            "row_max": 7044,
+            "width": 92,
+            "height": 28
+        },
+        {
+            "id": 112,
+            "content": "با سافت گذر",
+            "column_min": 239,
+            "row_min": 7134,
+            "column_max": 337,
+            "row_max": 7161,
+            "width": 98,
+            "height": 27
+        },
+        {
+            "id": 113,
+            "content": "رسانة ای",
+            "column_min": 482,
+            "row_min": 7141,
+            "column_max": 543,
+            "row_max": 7160,
+            "width": 61,
+            "height": 19
+        },
+        {
+            "id": 114,
+            "content": "هاى موبایل",
+            "column_min": 706,
+            "row_min": 7141,
+            "column_max": 790,
+            "row_max": 7160,
+            "width": 84,
+            "height": 19
+        },
+        {
+            "id": 115,
+            "content": "بازى ها `",
+            "column_min": 994,
+            "row_min": 7141,
+            "column_max": 1055,
+            "row_max": 7160,
+            "width": 61,
+            "height": 19
+        },
+        {
+            "id": 116,
+            "content": "استراتژیک",
+            "column_min": 1000,
+            "row_min": 7235,
+            "column_max": 1055,
+            "row_max": 7255,
+            "width": 55,
+            "height": 20
+        },
+        {
+            "id": 117,
+            "content": " )فارسی (  ",
+            "column_min": 1212,
+            "row_min": 7270,
+            "column_max": 1273,
+            "row_max": 7290,
+            "width": 61,
+            "height": 20
+        },
+        {
+            "id": 118,
+            "content": "قوانين 9 مقررات .",
+            "column_min": 246,
+            "row_min": 7335,
+            "column_max": 336,
+            "row_max": 7355,
+            "width": 90,
+            "height": 20
+        },
+        {
+            "id": 119,
+            "content": "بازيهاى كنسولى",
+            "column_min": 971,
+            "row_min": 7335,
+            "column_max": 1055,
+            "row_max": 7355,
+            "width": 84,
+            "height": 20
+        },
+        {
+            "id": 120,
+            "content": "٤ry) ازيابى اطلاعات",
+            "column_min": 1189,
+            "row_min": 7335,
+            "column_max": 1291,
+            "row_max": 7355,
+            "width": 102,
+            "height": 20
+        },
+        {
+            "id": 121,
+            "content": "تشاهده بقيه",
+            "column_min": 505,
+            "row_min": 7371,
+            "column_max": 572,
+            "row_max": 7390,
+            "width": 67,
+            "height": 19
+        },
+        {
+            "id": 122,
+            "content": "مشاهده بقيه",
+            "column_min": 983,
+            "row_min": 7371,
+            "column_max": 1055,
+            "row_max": 7390,
+            "width": 72,
+            "height": 19
+        },
+        {
+            "id": 123,
+            "content": "تشاهده بقيه",
+            "column_min": 1224,
+            "row_min": 7371,
+            "column_max": 1291,
+            "row_max": 7390,
+            "width": 67,
+            "height": 19
+        },
+        {
+            "id": 124,
+            "content": "ليه حقوق سابت",
+            "column_min": 393,
+            "row_min": 7488,
+            "column_max": 484,
+            "row_max": 7508,
+            "width": 91,
+            "height": 20
+        },
+        {
+            "id": 125,
+            "content": "وینافت گذر",
+            "column_min": 1079,
+            "row_min": 24,
+            "column_max": 1276,
+            "row_max": 124,
+            "width": 197,
+            "height": 100
+        },
+        {
+            "id": 126,
+            "content": ". POPUCOM",
+            "column_min": 1204,
+            "row_min": 3142,
+            "column_max": 1269,
+            "row_max": 3176,
+            "width": 65,
+            "height": 34
+        },
+        {
+            "id": 127,
+            "content": "عضویت",
+            "column_min": 149,
+            "row_min": 7008,
+            "column_max": 215,
+            "row_max": 7041,
+            "width": 66,
+            "height": 33
+        }
+    ]
+}

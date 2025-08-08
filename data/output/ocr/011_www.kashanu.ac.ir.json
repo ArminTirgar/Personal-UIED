@@ -1,0 +1,1629 @@
+{
+    "img_shape": [
+        3169,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "En   العربيه",
+            "column_min": 167,
+            "row_min": 10,
+            "column_max": 247,
+            "row_max": 36,
+            "width": 80,
+            "height": 26
+        },
+        {
+            "id": 1,
+            "content": "ثبت نام",
+            "column_min": 419,
+            "row_min": 13,
+            "column_max": 463,
+            "row_max": 30,
+            "width": 44,
+            "height": 17
+        },
+        {
+            "id": 2,
+            "content": "9رود",
+            "column_min": 496,
+            "row_min": 16,
+            "column_max": 525,
+            "row_max": 33,
+            "width": 29,
+            "height": 17
+        },
+        {
+            "id": 3,
+            "content": "= دسترسى لسريع",
+            "column_min": 162,
+            "row_min": 46,
+            "column_max": 260,
+            "row_max": 67,
+            "width": 98,
+            "height": 21
+        },
+        {
+            "id": 4,
+            "content": "دانشگاه کاثان Universit y of Fashan",
+            "column_min": 997,
+            "row_min": 17,
+            "column_max": 1154,
+            "row_max": 85,
+            "width": 157,
+            "height": 68
+        },
+        {
+            "id": 5,
+            "content": "ونش کاو کاثان",
+            "column_min": 1212,
+            "row_min": 66,
+            "column_max": 1277,
+            "row_max": 91,
+            "width": 65,
+            "height": 25
+        },
+        {
+            "id": 6,
+            "content": "رسبری",
+            "column_min": 313,
+            "row_min": 117,
+            "column_max": 350,
+            "row_max": 129,
+            "width": 37,
+            "height": 12
+        },
+        {
+            "id": 7,
+            "content": "نهاد",
+            "column_min": 350,
+            "row_min": 115,
+            "column_max": 374,
+            "row_max": 132,
+            "width": 24,
+            "height": 17
+        },
+        {
+            "id": 8,
+            "content": "هدنت",
+            "column_min": 437,
+            "row_min": 115,
+            "column_max": 471,
+            "row_max": 127,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 9,
+            "content": "اعضای",
+            "column_min": 474,
+            "row_min": 115,
+            "column_max": 515,
+            "row_max": 132,
+            "width": 41,
+            "height": 17
+        },
+        {
+            "id": 10,
+            "content": "فن آوری پارک علم",
+            "column_min": 543,
+            "row_min": 112,
+            "column_max": 654,
+            "row_max": 132,
+            "width": 111,
+            "height": 20
+        },
+        {
+            "id": 11,
+            "content": "واحدهای پژوهشی",
+            "column_min": 684,
+            "row_min": 115,
+            "column_max": 790,
+            "row_max": 132,
+            "width": 106,
+            "height": 17
+        },
+        {
+            "id": 12,
+            "content": "پژوهشکدهها",
+            "column_min": 799,
+            "row_min": 109,
+            "column_max": 876,
+            "row_max": 134,
+            "width": 77,
+            "height": 25
+        },
+        {
+            "id": 13,
+            "content": "مددژ \" ادا",
+            "column_min": 905,
+            "row_min": 115,
+            "column_max": 961,
+            "row_max": 127,
+            "width": 56,
+            "height": 12
+        },
+        {
+            "id": 14,
+            "content": "دائش کدهها",
+            "column_min": 991,
+            "row_min": 112,
+            "column_max": 1055,
+            "row_max": 129,
+            "width": 64,
+            "height": 17
+        },
+        {
+            "id": 15,
+            "content": "ريالست دانشكاه",
+            "column_min": 1085,
+            "row_min": 112,
+            "column_max": 1169,
+            "row_max": 129,
+            "width": 84,
+            "height": 17
+        },
+        {
+            "id": 16,
+            "content": "درباره دائشگاه",
+            "column_min": 1202,
+            "row_min": 112,
+            "column_max": 1280,
+            "row_max": 132,
+            "width": 78,
+            "height": 20
+        },
+        {
+            "id": 17,
+            "content": "اطلاعرت",
+            "column_min": 469,
+            "row_min": 543,
+            "column_max": 511,
+            "row_max": 555,
+            "width": 42,
+            "height": 12
+        },
+        {
+            "id": 18,
+            "content": "دانشگان",
+            "column_min": 1216,
+            "row_min": 539,
+            "column_max": 1262,
+            "row_max": 557,
+            "width": 46,
+            "height": 18
+        },
+        {
+            "id": 19,
+            "content": "هینت  ) اعضای  کارکنان  کاشان سلف آگهی مزایده عمومی اجاره تاريخ IFoF oF/ol تا غیر هیئت علمی ( دائشگاه",
+            "column_min": 206,
+            "row_min": 578,
+            "column_max": 503,
+            "row_max": 621,
+            "width": 297,
+            "height": 43
+        },
+        {
+            "id": 20,
+            "content": "مان",
+            "column_min": 355,
+            "row_min": 622,
+            "column_max": 377,
+            "row_max": 637,
+            "width": 22,
+            "height": 15
+        },
+        {
+            "id": 21,
+            "content": "وررت",
+            "column_min": 390,
+            "row_min": 622,
+            "column_max": 419,
+            "row_max": 634,
+            "width": 29,
+            "height": 12
+        },
+        {
+            "id": 22,
+            "content": "٣ ١٤٠٥/٠٤",
+            "column_min": 434,
+            "row_min": 620,
+            "column_max": 498,
+            "row_max": 637,
+            "width": 64,
+            "height": 17
+        },
+        {
+            "id": 23,
+            "content": "مردان پمارشنبه",
+            "column_min": 199,
+            "row_min": 647,
+            "column_max": 268,
+            "row_max": 659,
+            "width": 69,
+            "height": 12
+        },
+        {
+            "id": 24,
+            "content": "حق تصرف مالکائه ) اذن",
+            "column_min": 189,
+            "row_min": 674,
+            "column_max": 313,
+            "row_max": 703,
+            "width": 124,
+            "height": 29
+        },
+        {
+            "id": 25,
+            "content": "بذورن",
+            "column_min": 315,
+            "row_min": 684,
+            "column_max": 345,
+            "row_max": 696,
+            "width": 30,
+            "height": 12
+        },
+        {
+            "id": 26,
+            "content": "شرايط واكذارى موقت آکهی درانتفاع ( سلف مكمل شماره",
+            "column_min": 345,
+            "row_min": 676,
+            "column_max": 503,
+            "row_max": 721,
+            "width": 158,
+            "height": 45
+        },
+        {
+            "id": 27,
+            "content": "IF٠F تابستان نوبت دوم",
+            "column_min": 187,
+            "row_min": 702,
+            "column_max": 330,
+            "row_max": 718,
+            "width": 143,
+            "height": 16
+        },
+        {
+            "id": 28,
+            "content": "I٤٠F سه شتبه ٣١ تير",
+            "column_min": 182,
+            "row_min": 726,
+            "column_max": 265,
+            "row_max": 738,
+            "width": 83,
+            "height": 12
+        },
+        {
+            "id": 29,
+            "content": "مرداد ١٤٠٤",
+            "column_min": 652,
+            "row_min": 751,
+            "column_max": 706,
+            "row_max": 766,
+            "width": 54,
+            "height": 15
+        },
+        {
+            "id": 30,
+            "content": "چهارشنبه",
+            "column_min": 721,
+            "row_min": 751,
+            "column_max": 766,
+            "row_max": 768,
+            "width": 45,
+            "height": 17
+        },
+        {
+            "id": 31,
+            "content": "مرداد ١٤٠٤",
+            "column_min": 902,
+            "row_min": 751,
+            "column_max": 954,
+            "row_max": 766,
+            "width": 52,
+            "height": 15
+        },
+        {
+            "id": 32,
+            "content": "چهارشنبه",
+            "column_min": 971,
+            "row_min": 751,
+            "column_max": 1016,
+            "row_max": 768,
+            "width": 45,
+            "height": 17
+        },
+        {
+            "id": 33,
+            "content": "تبذده ٥٧ ررداد",
+            "column_min": 1179,
+            "row_min": 749,
+            "column_max": 1246,
+            "row_max": 763,
+            "width": 67,
+            "height": 14
+        },
+        {
+            "id": 34,
+            "content": "نوبت",
+            "column_min": 177,
+            "row_min": 764,
+            "column_max": 211,
+            "row_max": 778,
+            "width": 34,
+            "height": 14
+        },
+        {
+            "id": 35,
+            "content": "اجاره سلف مکمل عجوه , آکهی قرایط مزایده شماره",
+            "column_min": 220,
+            "row_min": 760,
+            "column_max": 498,
+            "row_max": 780,
+            "width": 278,
+            "height": 20
+        },
+        {
+            "id": 36,
+            "content": "١ F٠F دوم - تابستان",
+            "column_min": 397,
+            "row_min": 780,
+            "column_max": 501,
+            "row_max": 801,
+            "width": 104,
+            "height": 21
+        },
+        {
+            "id": 37,
+            "content": "بایستههای دانشگاه در حضور آیت",
+            "column_min": 557,
+            "row_min": 772,
+            "column_max": 745,
+            "row_max": 797,
+            "width": 188,
+            "height": 25
+        },
+        {
+            "id": 38,
+            "content": "مور دانشجویان ازمعاونت سازمان تمدیر",
+            "column_min": 815,
+            "row_min": 773,
+            "column_max": 1032,
+            "row_max": 797,
+            "width": 217,
+            "height": 24
+        },
+        {
+            "id": 39,
+            "content": "علم : سرط پیشروت حوزه پیوند عالم",
+            "column_min": 1078,
+            "row_min": 776,
+            "column_max": 1280,
+            "row_max": 793,
+            "width": 202,
+            "height": 17
+        },
+        {
+            "id": 40,
+            "content": "جوادی املی",
+            "column_min": 692,
+            "row_min": 796,
+            "column_max": 761,
+            "row_max": 815,
+            "width": 69,
+            "height": 19
+        },
+        {
+            "id": 41,
+            "content": "دانشکاه کاشان دانشجویی",
+            "column_min": 887,
+            "row_min": 793,
+            "column_max": 1032,
+            "row_max": 815,
+            "width": 145,
+            "height": 22
+        },
+        {
+            "id": 42,
+            "content": "داشد !",
+            "column_min": 1066,
+            "row_min": 796,
+            "column_max": 1097,
+            "row_max": 808,
+            "width": 31,
+            "height": 12
+        },
+        {
+            "id": 43,
+            "content": "سپودی علم باید زذدن دانشگاه",
+            "column_min": 1098,
+            "row_min": 793,
+            "column_max": 1280,
+            "row_max": 813,
+            "width": 182,
+            "height": 20
+        },
+        {
+            "id": 44,
+            "content": "I٤٠F سه شتيه ٣١ تير",
+            "column_min": 181,
+            "row_min": 805,
+            "column_max": 265,
+            "row_max": 822,
+            "width": 84,
+            "height": 17
+        },
+        {
+            "id": 45,
+            "content": "آکهی مزایده بوخه های دانش جوپی",
+            "column_min": 313,
+            "row_min": 839,
+            "column_max": 498,
+            "row_max": 860,
+            "width": 185,
+            "height": 21
+        },
+        {
+            "id": 46,
+            "content": "urihد",
+            "column_min": 232,
+            "row_min": 868,
+            "column_max": 262,
+            "row_max": 876,
+            "width": 30,
+            "height": 8
+        },
+        {
+            "id": 47,
+            "content": "مناقصه عمومی ) دو مرحله ای ( خرید سنگ پروژه ساختمان پژوهشکده فرش دانشگاه کاشان آکهی ",
+            "column_min": 159,
+            "row_min": 896,
+            "column_max": 505,
+            "row_max": 943,
+            "width": 346,
+            "height": 47
+        },
+        {
+            "id": 48,
+            "content": "سء شنبه",
+            "column_min": 229,
+            "row_min": 947,
+            "column_max": 265,
+            "row_max": 959,
+            "width": 36,
+            "height": 12
+        },
+        {
+            "id": 49,
+            "content": "طبخ سلف مرکزی ) دائشجویی ( دانشگاه کاشان سال عموم غذای  )دو مرحله ای( خرید مواد اولیه مزاقم آگهی توزیع",
+            "column_min": 179,
+            "row_min": 978,
+            "column_max": 503,
+            "row_max": 1023,
+            "width": 324,
+            "height": 45
+        },
+        {
+            "id": 50,
+            "content": "IFoF-IFتحصيلى ٠٥",
+            "column_min": 392,
+            "row_min": 1021,
+            "column_max": 501,
+            "row_max": 1038,
+            "width": 109,
+            "height": 17
+        },
+        {
+            "id": 51,
+            "content": "بلشفيه",
+            "column_min": 729,
+            "row_min": 1031,
+            "column_max": 763,
+            "row_max": 1043,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 52,
+            "content": "چهارشنبه آ٥ مرداد ٤٠٤",
+            "column_min": 910,
+            "row_min": 1031,
+            "column_max": 1016,
+            "row_max": 1045,
+            "width": 106,
+            "height": 14
+        },
+        {
+            "id": 53,
+            "content": "٠٤٠٤ آ٠ مرداد  00",
+            "column_min": 1136,
+            "row_min": 1028,
+            "column_max": 1239,
+            "row_max": 1045,
+            "width": 103,
+            "height": 17
+        },
+        {
+            "id": 54,
+            "content": "٣ ٥٠",
+            "column_min": 1242,
+            "row_min": 1032,
+            "column_max": 1265,
+            "row_max": 1039,
+            "width": 23,
+            "height": 7
+        },
+        {
+            "id": 55,
+            "content": "IF٠F تير YF سه شنبه",
+            "column_min": 182,
+            "row_min": 1044,
+            "column_max": 266,
+            "row_max": 1060,
+            "width": 84,
+            "height": 16
+        },
+        {
+            "id": 56,
+            "content": "بهره برداری تصقیدخانه",
+            "column_min": 561,
+            "row_min": 1053,
+            "column_max": 686,
+            "row_max": 1073,
+            "width": 125,
+            "height": 20
+        },
+        {
+            "id": 57,
+            "content": "پراگیری تکمیل کداسان دانشگان",
+            "column_min": 694,
+            "row_min": 1050,
+            "column_max": 780,
+            "row_max": 1094,
+            "width": 86,
+            "height": 44
+        },
+        {
+            "id": 58,
+            "content": "خير آ| براى دانشجويان خوابكاه مىاسازد",
+            "column_min": 811,
+            "row_min": 1053,
+            "column_max": 1030,
+            "row_max": 1073,
+            "width": 219,
+            "height": 20
+        },
+        {
+            "id": 59,
+            "content": "دانشجویان پیامهای تشكر متقابل شوراى صنفى دانشجويان صمیمانه رئیس",
+            "column_min": 1056,
+            "row_min": 1050,
+            "column_max": 1280,
+            "row_max": 1092,
+            "width": 224,
+            "height": 42
+        },
+        {
+            "id": 60,
+            "content": "IFoF كارتابستان",
+            "column_min": 164,
+            "row_min": 1080,
+            "column_max": 253,
+            "row_max": 1100,
+            "width": 89,
+            "height": 20
+        },
+        {
+            "id": 61,
+            "content": "اعت",
+            "column_min": 256,
+            "row_min": 1083,
+            "column_max": 293,
+            "row_max": 1095,
+            "width": 37,
+            "height": 12
+        },
+        {
+            "id": 62,
+            "content": "برای  کاتان دانشگاه",
+            "column_min": 293,
+            "row_min": 1077,
+            "column_max": 402,
+            "row_max": 1101,
+            "width": 109,
+            "height": 24
+        },
+        {
+            "id": 63,
+            "content": "اطلاعیه شماره",
+            "column_min": 419,
+            "row_min": 1080,
+            "column_max": 501,
+            "row_max": 1097,
+            "width": 82,
+            "height": 17
+        },
+        {
+            "id": 64,
+            "content": "دوشنبه ٢٣ تير",
+            "column_min": 204,
+            "row_min": 1108,
+            "column_max": 263,
+            "row_max": 1120,
+            "width": 59,
+            "height": 12
+        },
+        {
+            "id": 65,
+            "content": "دوم آزمون کنکور لدمراسری دوبت",
+            "column_min": 176,
+            "row_min": 1137,
+            "column_max": 350,
+            "row_max": 1161,
+            "width": 174,
+            "height": 24
+        },
+        {
+            "id": 66,
+            "content": "داوطلبان",
+            "column_min": 348,
+            "row_min": 1142,
+            "column_max": 399,
+            "row_max": 1159,
+            "width": 51,
+            "height": 17
+        },
+        {
+            "id": 67,
+            "content": "توصید های لازم",
+            "column_min": 414,
+            "row_min": 1142,
+            "column_max": 501,
+            "row_max": 1162,
+            "width": 87,
+            "height": 20
+        },
+        {
+            "id": 68,
+            "content": "IF٠F سال",
+            "column_min": 447,
+            "row_min": 1160,
+            "column_max": 503,
+            "row_max": 1179,
+            "width": 56,
+            "height": 19
+        },
+        {
+            "id": 69,
+            "content": "IFF يكشنبه ٢٢ تير",
+            "column_min": 184,
+            "row_min": 1187,
+            "column_max": 263,
+            "row_max": 1199,
+            "width": 79,
+            "height": 12
+        },
+        {
+            "id": 70,
+            "content": "اجاره سلف مکمل شماره عموء ن",
+            "column_min": 221,
+            "row_min": 1221,
+            "column_max": 389,
+            "row_max": 1238,
+            "width": 168,
+            "height": 17
+        },
+        {
+            "id": 71,
+            "content": "شرایط مزایده آلهی",
+            "column_min": 392,
+            "row_min": 1216,
+            "column_max": 503,
+            "row_max": 1245,
+            "width": 111,
+            "height": 29
+        },
+        {
+            "id": 72,
+            "content": "علمی ارلقاءر",
+            "column_min": 605,
+            "row_min": 1176,
+            "column_max": 751,
+            "row_max": 1241,
+            "width": 146,
+            "height": 65
+        },
+        {
+            "id": 73,
+            "content": "IF٠F آ تيرF د وشتبه",
+            "column_min": 187,
+            "row_min": 1246,
+            "column_max": 260,
+            "row_max": 1258,
+            "width": 73,
+            "height": 12
+        },
+        {
+            "id": 74,
+            "content": "آكهى شرايط واكذارى موقت بدون حق تصرف مالكائهزاذن",
+            "column_min": 189,
+            "row_min": 1281,
+            "column_max": 498,
+            "row_max": 1300,
+            "width": 309,
+            "height": 19
+        },
+        {
+            "id": 75,
+            "content": "شماره  مکمل ارران ! درانتفاع (",
+            "column_min": 350,
+            "row_min": 1298,
+            "column_max": 503,
+            "row_max": 1321,
+            "width": 153,
+            "height": 23
+        },
+        {
+            "id": 76,
+            "content": "IFoF ثير FF ينجشنبه",
+            "column_min": 667,
+            "row_min": 1306,
+            "column_max": 766,
+            "row_max": 1325,
+            "width": 99,
+            "height": 19
+        },
+        {
+            "id": 77,
+            "content": "IFeF ٢ ليرF ينجشنبه",
+            "column_min": 917,
+            "row_min": 1308,
+            "column_max": 1016,
+            "row_max": 1325,
+            "width": 99,
+            "height": 17
+        },
+        {
+            "id": 78,
+            "content": "IFeF بمعه ٢٧ تير",
+            "column_min": 1179,
+            "row_min": 1308,
+            "column_max": 1263,
+            "row_max": 1323,
+            "width": 84,
+            "height": 15
+        },
+        {
+            "id": 79,
+            "content": "پپارشنیه 11 تیر",
+            "column_min": 204,
+            "row_min": 1328,
+            "column_max": 263,
+            "row_max": 1340,
+            "width": 59,
+            "height": 12
+        },
+        {
+            "id": 80,
+            "content": "اخبار حدید هیأت ممیزه",
+            "column_min": 650,
+            "row_min": 1330,
+            "column_max": 778,
+            "row_max": 1350,
+            "width": 128,
+            "height": 20
+        },
+        {
+            "id": 81,
+            "content": "زقابت ٣٣٤٣ داوطلب درنوبت دوم آزمون سراسری لسال IF٠F حوزه امتحانى دانشكاه",
+            "column_min": 801,
+            "row_min": 1331,
+            "column_max": 1032,
+            "row_max": 1372,
+            "width": 231,
+            "height": 41
+        },
+        {
+            "id": 82,
+            "content": "يكمين نشست هيئت امنّای دانشگاه کاشان نیت کزارش",
+            "column_min": 1075,
+            "row_min": 1332,
+            "column_max": 1280,
+            "row_max": 1373,
+            "width": 205,
+            "height": 41
+        },
+        {
+            "id": 83,
+            "content": "دانشگان  کاتان",
+            "column_min": 223,
+            "row_min": 1356,
+            "column_max": 307,
+            "row_max": 1381,
+            "width": 84,
+            "height": 25
+        },
+        {
+            "id": 84,
+            "content": "حذرا",
+            "column_min": 419,
+            "row_min": 1363,
+            "column_max": 449,
+            "row_max": 1375,
+            "width": 30,
+            "height": 12
+        },
+        {
+            "id": 85,
+            "content": "پسادلتری",
+            "column_min": 308,
+            "row_min": 1363,
+            "column_max": 364,
+            "row_max": 1380,
+            "width": 56,
+            "height": 17
+        },
+        {
+            "id": 86,
+            "content": "فراخوان",
+            "column_min": 452,
+            "row_min": 1363,
+            "column_max": 498,
+            "row_max": 1380,
+            "width": 46,
+            "height": 17
+        },
+        {
+            "id": 87,
+            "content": "0 آرشیو اخبار",
+            "column_min": 536,
+            "row_min": 1407,
+            "column_max": 612,
+            "row_max": 1427,
+            "width": 76,
+            "height": 20
+        },
+        {
+            "id": 88,
+            "content": "ترم تابستان سال تحصيلى IF٠F-Fo٣ ادانشكاه اطلاعیه برگزاری",
+            "column_min": 167,
+            "row_min": 1417,
+            "column_max": 497,
+            "row_max": 1444,
+            "width": 330,
+            "height": 27
+        },
+        {
+            "id": 89,
+            "content": "کاشان",
+            "column_min": 466,
+            "row_min": 1442,
+            "column_max": 503,
+            "row_max": 1459,
+            "width": 37,
+            "height": 17
+        },
+        {
+            "id": 90,
+            "content": "IFسF دوشنيه ٠٢ تير",
+            "column_min": 187,
+            "row_min": 1467,
+            "column_max": 260,
+            "row_max": 1479,
+            "width": 73,
+            "height": 12
+        },
+        {
+            "id": 91,
+            "content": "0 آرشيو اطلاعی ",
+            "column_min": 164,
+            "row_min": 1491,
+            "column_max": 251,
+            "row_max": 1511,
+            "width": 87,
+            "height": 20
+        },
+        {
+            "id": 92,
+            "content": "ذزن",
+            "column_min": 330,
+            "row_min": 1727,
+            "column_max": 362,
+            "row_max": 1748,
+            "width": 32,
+            "height": 21
+        },
+        {
+            "id": 93,
+            "content": "نشب مزدی صساعی ارل",
+            "column_min": 325,
+            "row_min": 1754,
+            "column_max": 402,
+            "row_max": 1766,
+            "width": 77,
+            "height": 12
+        },
+        {
+            "id": 94,
+            "content": "|٥٥|3٥ 5٧٢٢ of Mathematical Chemistr  ١",
+            "column_min": 154,
+            "row_min": 1762,
+            "column_max": 320,
+            "row_max": 1782,
+            "width": 166,
+            "height": 20
+        },
+        {
+            "id": 95,
+            "content": "٨te ٢٠١»٨ ٧ ٦ر١م٥ ٨٥٧٨١",
+            "column_min": 185,
+            "row_min": 1785,
+            "column_max": 306,
+            "row_max": 1794,
+            "width": 121,
+            "height": 9
+        },
+        {
+            "id": 96,
+            "content": "سامانه نشریات دانشگاه کاشان",
+            "column_min": 238,
+            "row_min": 1802,
+            "column_max": 408,
+            "row_max": 1826,
+            "width": 170,
+            "height": 24
+        },
+        {
+            "id": 97,
+            "content": "دسترسى آزاد به اطلاعات",
+            "column_min": 451,
+            "row_min": 1800,
+            "column_max": 588,
+            "row_max": 1826,
+            "width": 137,
+            "height": 26
+        },
+        {
+            "id": 98,
+            "content": "سامانه ملى انتشار",
+            "column_min": 595,
+            "row_min": 1806,
+            "column_max": 699,
+            "row_max": 1825,
+            "width": 104,
+            "height": 19
+        },
+        {
+            "id": 99,
+            "content": "دانشكاه كاشان دررنسانه",
+            "column_min": 860,
+            "row_min": 1806,
+            "column_max": 988,
+            "row_max": 1825,
+            "width": 128,
+            "height": 19
+        },
+        {
+            "id": 100,
+            "content": "فبرنامه الكترونيكى روابط عمومى",
+            "column_min": 1103,
+            "row_min": 1806,
+            "column_max": 1280,
+            "row_max": 1825,
+            "width": 177,
+            "height": 19
+        },
+        {
+            "id": 101,
+            "content": "اسانة",
+            "column_min": 1234,
+            "row_min": 1902,
+            "column_max": 1266,
+            "row_max": 1914,
+            "width": 32,
+            "height": 12
+        },
+        {
+            "id": 102,
+            "content": "افتخاران ودسئا زردها",
+            "column_min": 1202,
+            "row_min": 2068,
+            "column_max": 1283,
+            "row_max": 2088,
+            "width": 81,
+            "height": 20
+        },
+        {
+            "id": 103,
+            "content": "توانست ايم",
+            "column_min": 181,
+            "row_min": 2072,
+            "column_max": 276,
+            "row_max": 2103,
+            "width": 95,
+            "height": 31
+        },
+        {
+            "id": 104,
+            "content": "فعاليت دقرگ",
+            "column_min": 195,
+            "row_min": 2153,
+            "column_max": 268,
+            "row_max": 2170,
+            "width": 73,
+            "height": 17
+        },
+        {
+            "id": 105,
+            "content": "عمده ترين دستاوردها",
+            "column_min": 283,
+            "row_min": 2155,
+            "column_max": 404,
+            "row_max": 2172,
+            "width": 121,
+            "height": 17
+        },
+        {
+            "id": 106,
+            "content": "دستاوردهای",
+            "column_min": 486,
+            "row_min": 2155,
+            "column_max": 555,
+            "row_max": 2172,
+            "width": 69,
+            "height": 17
+        },
+        {
+            "id": 107,
+            "content": "عمده ترین فعالیت",
+            "column_min": 588,
+            "row_min": 2152,
+            "column_max": 694,
+            "row_max": 2172,
+            "width": 106,
+            "height": 20
+        },
+        {
+            "id": 108,
+            "content": "نظامهای   ر تبه بندی",
+            "column_min": 772,
+            "row_min": 2150,
+            "column_max": 881,
+            "row_max": 2174,
+            "width": 109,
+            "height": 24
+        },
+        {
+            "id": 109,
+            "content": "دانشگاه کاشان",
+            "column_min": 900,
+            "row_min": 2152,
+            "column_max": 983,
+            "row_max": 2172,
+            "width": 83,
+            "height": 20
+        },
+        {
+            "id": 110,
+            "content": "افتخارات دانشگاه كاشان",
+            "column_min": 1068,
+            "row_min": 2152,
+            "column_max": 1201,
+            "row_max": 2172,
+            "width": 133,
+            "height": 20
+        },
+        {
+            "id": 111,
+            "content": "دستا9ردها",
+            "column_min": 1212,
+            "row_min": 2155,
+            "column_max": 1271,
+            "row_max": 2169,
+            "width": 59,
+            "height": 14
+        },
+        {
+            "id": 112,
+            "content": "٧ ٣٥ ١",
+            "column_min": 348,
+            "row_min": 2177,
+            "column_max": 379,
+            "row_max": 2192,
+            "width": 31,
+            "height": 15
+        },
+        {
+            "id": 113,
+            "content": "١ ٧٦ ١",
+            "column_min": 637,
+            "row_min": 2177,
+            "column_max": 669,
+            "row_max": 2192,
+            "width": 32,
+            "height": 15
+        },
+        {
+            "id": 114,
+            "content": "١٠ ٠ ١  ، ١١ ا١ ",
+            "column_min": 897,
+            "row_min": 2177,
+            "column_max": 981,
+            "row_max": 2192,
+            "width": 84,
+            "height": 15
+        },
+        {
+            "id": 115,
+            "content": "دانشگان تحصیل",
+            "column_min": 1199,
+            "row_min": 2256,
+            "column_max": 1308,
+            "row_max": 2276,
+            "width": 109,
+            "height": 20
+        },
+        {
+            "id": 116,
+            "content": "رشتههای تحصیلی",
+            "column_min": 294,
+            "row_min": 2294,
+            "column_max": 403,
+            "row_max": 2318,
+            "width": 109,
+            "height": 24
+        },
+        {
+            "id": 117,
+            "content": "جدسنجوی دام رشته",
+            "column_min": 303,
+            "row_min": 2333,
+            "column_max": 384,
+            "row_max": 2348,
+            "width": 81,
+            "height": 15
+        },
+        {
+            "id": 118,
+            "content": "انتخاب پردیس  دانشکده / گروه",
+            "column_min": 219,
+            "row_min": 2380,
+            "column_max": 389,
+            "row_max": 2400,
+            "width": 170,
+            "height": 20
+        },
+        {
+            "id": 119,
+            "content": "کارشناسی",
+            "column_min": 1226,
+            "row_min": 2404,
+            "column_max": 1284,
+            "row_max": 2425,
+            "width": 58,
+            "height": 21
+        },
+        {
+            "id": 120,
+            "content": "تمويم آموزسى دانشناه",
+            "column_min": 942,
+            "row_min": 2544,
+            "column_max": 1063,
+            "row_max": 2560,
+            "width": 121,
+            "height": 16
+        },
+        {
+            "id": 121,
+            "content": "گزارش",
+            "column_min": 273,
+            "row_min": 2563,
+            "column_max": 312,
+            "row_max": 2583,
+            "width": 39,
+            "height": 20
+        },
+        {
+            "id": 122,
+            "content": "مبان",
+            "column_min": 570,
+            "row_min": 2568,
+            "column_max": 600,
+            "row_max": 2580,
+            "width": 30,
+            "height": 12
+        },
+        {
+            "id": 123,
+            "content": "سامانه علمسنجى اعضاى هيئت  علمیا",
+            "column_min": 683,
+            "row_min": 2562,
+            "column_max": 890,
+            "row_max": 2588,
+            "width": 207,
+            "height": 26
+        },
+        {
+            "id": 124,
+            "content": "771 7879",
+            "column_min": 981,
+            "row_min": 2633,
+            "column_max": 1023,
+            "row_max": 2645,
+            "width": 42,
+            "height": 12
+        },
+        {
+            "id": 125,
+            "content": "دانشگاه 04",
+            "column_min": 243,
+            "row_min": 2644,
+            "column_max": 321,
+            "row_max": 2677,
+            "width": 78,
+            "height": 33
+        },
+        {
+            "id": 126,
+            "content": "تقالی",
+            "column_min": 677,
+            "row_min": 2645,
+            "column_max": 711,
+            "row_max": 2662,
+            "width": 34,
+            "height": 17
+        },
+        {
+            "id": 127,
+            "content": "نام دانشجویان اتباع",
+            "column_min": 758,
+            "row_min": 2644,
+            "column_max": 845,
+            "row_max": 2679,
+            "width": 87,
+            "height": 35
+        },
+        {
+            "id": 128,
+            "content": "آموزشی دانشكاه تقویم",
+            "column_min": 1041,
+            "row_min": 2658,
+            "column_max": 1172,
+            "row_max": 2683,
+            "width": 131,
+            "height": 25
+        },
+        {
+            "id": 129,
+            "content": "لتادخانه  مرکزع",
+            "column_min": 266,
+            "row_min": 2811,
+            "column_max": 345,
+            "row_max": 2825,
+            "width": 79,
+            "height": 14
+        },
+        {
+            "id": 130,
+            "content": "داد ش دان کاسان نوذاوری",
+            "column_min": 495,
+            "row_min": 2807,
+            "column_max": 612,
+            "row_max": 2832,
+            "width": 117,
+            "height": 25
+        },
+        {
+            "id": 131,
+            "content": "بارک عم",
+            "column_min": 617,
+            "row_min": 2811,
+            "column_max": 666,
+            "row_max": 2828,
+            "width": 49,
+            "height": 17
+        },
+        {
+            "id": 132,
+            "content": "انتشارات دانشکان كاشان",
+            "column_min": 798,
+            "row_min": 2811,
+            "column_max": 921,
+            "row_max": 2828,
+            "width": 123,
+            "height": 17
+        },
+        {
+            "id": 133,
+            "content": "(7.7.0) قناوری انتقال",
+            "column_min": 1071,
+            "row_min": 2808,
+            "column_max": 1179,
+            "row_max": 2832,
+            "width": 108,
+            "height": 24
+        },
+        {
+            "id": 134,
+            "content": "تماس با ",
+            "column_min": 660,
+            "row_min": 2903,
+            "column_max": 711,
+            "row_max": 2927,
+            "width": 51,
+            "height": 24
+        },
+        {
+            "id": 135,
+            "content": "درباره دانشكاه",
+            "column_min": 919,
+            "row_min": 2905,
+            "column_max": 1001,
+            "row_max": 2924,
+            "width": 82,
+            "height": 19
+        },
+        {
+            "id": 136,
+            "content": "بلوار قطب راوندى کیلومتر نشانی :  کاشان",
+            "column_min": 442,
+            "row_min": 2938,
+            "column_max": 681,
+            "row_max": 2962,
+            "width": 239,
+            "height": 24
+        },
+        {
+            "id": 137,
+            "content": "پيام رسان های رسمی دانشگاه کاشان کاشان سرود دانشگاه معرفى دانشگاه كاشان هويت بصرى دائشكاه تاشان مفرا لوکوی اپلیكیشن دانشگاه کاشان",
+            "column_min": 775,
+            "row_min": 2938,
+            "column_max": 1001,
+            "row_max": 3033,
+            "width": 226,
+            "height": 95
+        },
+        {
+            "id": 138,
+            "content": "٦٢ ٤٧٥٨٩٥",
+            "column_min": 246,
+            "row_min": 2967,
+            "column_max": 317,
+            "row_max": 2981,
+            "width": 71,
+            "height": 14
+        },
+        {
+            "id": 139,
+            "content": "I٨IO@KaSha٨UaCIالكترونيكى: ٢ یست",
+            "column_min": 452,
+            "row_min": 2961,
+            "column_max": 679,
+            "row_max": 2981,
+            "width": 227,
+            "height": 20
+        },
+        {
+            "id": 140,
+            "content": "تلفن: ٥٣٦٥٥٩١٩",
+            "column_min": 588,
+            "row_min": 2982,
+            "column_max": 681,
+            "row_max": 2999,
+            "width": 93,
+            "height": 17
+        },
+        {
+            "id": 141,
+            "content": "٠٣١٥٥٩١٤٦٩٩ ٠٣١٥٥٥١١١٢١ دورنکار :",
+            "column_min": 486,
+            "row_min": 2998,
+            "column_max": 682,
+            "row_max": 3023,
+            "width": 196,
+            "height": 25
+        },
+        {
+            "id": 142,
+            "content": "١٥",
+            "column_min": 684,
+            "row_min": 2997,
+            "column_max": 706,
+            "row_max": 3018,
+            "width": 22,
+            "height": 21
+        },
+        {
+            "id": 143,
+            "content": "كديستى: ٨٧٣١٧٥٣١٥٣",
+            "column_min": 548,
+            "row_min": 3021,
+            "column_max": 680,
+            "row_max": 3039,
+            "width": 132,
+            "height": 18
+        },
+        {
+            "id": 144,
+            "content": "سادت",
+            "column_min": 924,
+            "row_min": 3036,
+            "column_max": 959,
+            "row_max": 3048,
+            "width": 35,
+            "height": 12
+        },
+        {
+            "id": 145,
+            "content": "نقشهی",
+            "column_min": 959,
+            "row_min": 3036,
+            "column_max": 1001,
+            "row_max": 3053,
+            "width": 42,
+            "height": 17
+        },
+        {
+            "id": 146,
+            "content": "ه کاثان",
+            "column_min": 1080,
+            "row_min": 3009,
+            "column_max": 1152,
+            "row_max": 3059,
+            "width": 72,
+            "height": 50
+        },
+        {
+            "id": 147,
+            "content": "انتخاب وب سايت",
+            "column_min": 301,
+            "row_min": 3046,
+            "column_max": 404,
+            "row_max": 3066,
+            "width": 103,
+            "height": 20
+        },
+        {
+            "id": 148,
+            "content": "RSS",
+            "column_min": 969,
+            "row_min": 3051,
+            "column_max": 1001,
+            "row_max": 3068,
+            "width": 32,
+            "height": 17
+        },
+        {
+            "id": 149,
+            "content": "IF:FI  IFaF ٥ مرداد^ :",
+            "column_min": 162,
+            "row_min": 3120,
+            "column_max": 275,
+            "row_max": 3135,
+            "width": 113,
+            "height": 15
+        },
+        {
+            "id": 150,
+            "content": "به روزرممانی / آخرین",
+            "column_min": 276,
+            "row_min": 3118,
+            "column_max": 380,
+            "row_max": 3140,
+            "width": 104,
+            "height": 22
+        },
+        {
+            "id": 151,
+            "content": "دانش كان  کاسان  مباشد",
+            "column_min": 399,
+            "row_min": 3115,
+            "column_max": 520,
+            "row_max": 3142,
+            "width": 121,
+            "height": 27
+        },
+        {
+            "id": 152,
+            "content": "مقصق",
+            "column_min": 533,
+            "row_min": 3123,
+            "column_max": 567,
+            "row_max": 3140,
+            "width": 34,
+            "height": 17
+        },
+        {
+            "id": 153,
+            "content": "٥١ ٢ ر ن",
+            "column_min": 600,
+            "row_min": 3120,
+            "column_max": 637,
+            "row_max": 3132,
+            "width": 37,
+            "height": 12
+        },
+        {
+            "id": 154,
+            "content": "معصاران عصرلرتباط وسعه : طرات ا-",
+            "column_min": 650,
+            "row_min": 3153,
+            "column_max": 795,
+            "row_max": 3165,
+            "width": 145,
+            "height": 12
+        },
+        {
+            "id": 155,
+            "content": "علمرا",
+            "column_min": 403,
+            "row_min": 113,
+            "column_max": 436,
+            "row_max": 130,
+            "width": 33,
+            "height": 17
+        },
+        {
+            "id": 156,
+            "content": "علم",
+            "column_min": 172,
+            "row_min": 580,
+            "column_max": 206,
+            "row_max": 599,
+            "width": 34,
+            "height": 19
+        },
+        {
+            "id": 157,
+            "content": "3٧0",
+            "column_min": 636,
+            "row_min": 1030,
+            "column_max": 667,
+            "row_max": 1045,
+            "width": 31,
+            "height": 15
+        },
+        {
+            "id": 158,
+            "content": "پژوهشگر",
+            "column_min": 365,
+            "row_min": 1357,
+            "column_max": 421,
+            "row_max": 1383,
+            "width": 56,
+            "height": 26
+        },
+        {
+            "id": 159,
+            "content": "سالافذ نشرا",
+            "column_min": 230,
+            "row_min": 1583,
+            "column_max": 420,
+            "row_max": 1710,
+            "width": 190,
+            "height": 127
+        },
+        {
+            "id": 160,
+            "content": "هههها",
+            "column_min": 151,
+            "row_min": 1687,
+            "column_max": 220,
+            "row_max": 1729,
+            "width": 69,
+            "height": 42
+        },
+        {
+            "id": 161,
+            "content": "حقوق",
+            "column_min": 565,
+            "row_min": 3117,
+            "column_max": 602,
+            "row_max": 3141,
+            "width": 37,
+            "height": 24
+        }
+    ]
+}

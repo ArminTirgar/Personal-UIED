@@ -1,0 +1,639 @@
+{
+    "img_shape": [
+        1260,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "The NetBSD Project",
+            "column_min": 273,
+            "row_min": 25,
+            "column_max": 637,
+            "row_max": 69,
+            "width": 364,
+            "height": 44
+        },
+        {
+            "id": 1,
+            "content": "NetBSD",
+            "column_min": 40,
+            "row_min": 60,
+            "column_max": 202,
+            "row_max": 108,
+            "width": 162,
+            "height": 48
+        },
+        {
+            "id": 2,
+            "content": "NetBSD is a free, fast secure, and highly portable Unix like Open Source operating system range of platforms, from large-scale servers and powerful desktop systems to handheld and embedded devices It is available for a wide",
+            "column_min": 272,
+            "row_min": 80,
+            "column_max": 1201,
+            "row_max": 126,
+            "width": 929,
+            "height": 46
+        },
+        {
+            "id": 3,
+            "content": "Learn more",
+            "column_min": 289,
+            "row_min": 147,
+            "column_max": 397,
+            "row_max": 167,
+            "width": 108,
+            "height": 20
+        },
+        {
+            "id": 4,
+            "content": "$2,417 aised %{ $50,000 992/",
+            "column_min": 15,
+            "row_min": 166,
+            "column_max": 237,
+            "row_max": 183,
+            "width": 222,
+            "height": 17
+        },
+        {
+            "id": 5,
+            "content": "Get NetBSD",
+            "column_min": 314,
+            "row_min": 196,
+            "column_max": 504,
+            "row_max": 228,
+            "width": 190,
+            "height": 32
+        },
+        {
+            "id": 6,
+            "content": "Home",
+            "column_min": 7,
+            "row_min": 215,
+            "column_max": 65,
+            "row_max": 235,
+            "width": 58,
+            "height": 20
+        },
+        {
+            "id": 7,
+            "content": "Recent changes",
+            "column_min": 29,
+            "row_min": 245,
+            "column_max": 173,
+            "row_max": 265,
+            "width": 144,
+            "height": 20
+        },
+        {
+            "id": 8,
+            "content": "NetBSD 9.2, released on May 12 2021. Release Notes",
+            "column_min": 272,
+            "row_min": 254,
+            "column_max": 741,
+            "row_max": 278,
+            "width": 469,
+            "height": 24
+        },
+        {
+            "id": 9,
+            "content": "NetBSD blog",
+            "column_min": 28,
+            "row_min": 270,
+            "column_max": 146,
+            "row_max": 294,
+            "width": 118,
+            "height": 24
+        },
+        {
+            "id": 10,
+            "content": "Presentations",
+            "column_min": 29,
+            "row_min": 301,
+            "column_max": 159,
+            "row_max": 321,
+            "width": 130,
+            "height": 20
+        },
+        {
+            "id": 11,
+            "content": "CPU",
+            "column_min": 283,
+            "row_min": 307,
+            "column_max": 323,
+            "row_max": 327,
+            "width": 40,
+            "height": 20
+        },
+        {
+            "id": 12,
+            "content": "Machines",
+            "column_min": 357,
+            "row_min": 307,
+            "column_max": 443,
+            "row_max": 327,
+            "width": 86,
+            "height": 20
+        },
+        {
+            "id": 13,
+            "content": "Install media",
+            "column_min": 1021,
+            "row_min": 309,
+            "column_max": 1141,
+            "row_max": 327,
+            "width": 120,
+            "height": 18
+        },
+        {
+            "id": 14,
+            "content": "About",
+            "column_min": 7,
+            "row_min": 329,
+            "column_max": 65,
+            "row_max": 349,
+            "width": 58,
+            "height": 20
+        },
+        {
+            "id": 15,
+            "content": "4md64 64-bit x86 family machines with AMD or Intel CPUs",
+            "column_min": 279,
+            "row_min": 339,
+            "column_max": 761,
+            "row_max": 359,
+            "width": 482,
+            "height": 20
+        },
+        {
+            "id": 16,
+            "content": "USB image, CD",
+            "column_min": 1018,
+            "row_min": 338,
+            "column_max": 1144,
+            "row_max": 362,
+            "width": 126,
+            "height": 24
+        },
+        {
+            "id": 17,
+            "content": "Developers",
+            "column_min": 31,
+            "row_min": 361,
+            "column_max": 133,
+            "row_max": 379,
+            "width": 102,
+            "height": 18
+        },
+        {
+            "id": 18,
+            "content": "ar7",
+            "column_min": 281,
+            "row_min": 371,
+            "column_max": 315,
+            "row_max": 387,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 19,
+            "content": "ARM systems like Raspberry Pi, PINE64, ODROID, \"ServerReady\" machines more aarch64, ARMv7, ARMv6",
+            "column_min": 352,
+            "row_min": 364,
+            "column_max": 1219,
+            "row_max": 390,
+            "width": 867,
+            "height": 26
+        },
+        {
+            "id": 20,
+            "content": "Gallery",
+            "column_min": 25,
+            "row_min": 384,
+            "column_max": 96,
+            "row_max": 410,
+            "width": 71,
+            "height": 26
+        },
+        {
+            "id": 21,
+            "content": "1386",
+            "column_min": 279,
+            "row_min": 395,
+            "column_max": 317,
+            "row_max": 415,
+            "width": 38,
+            "height": 20
+        },
+        {
+            "id": 22,
+            "content": "32-bit x86 family generic machines",
+            "column_min": 352,
+            "row_min": 393,
+            "column_max": 640,
+            "row_max": 418,
+            "width": 288,
+            "height": 25
+        },
+        {
+            "id": 23,
+            "content": "USB image, CD",
+            "column_min": 1018,
+            "row_min": 394,
+            "column_max": 1144,
+            "row_max": 418,
+            "width": 126,
+            "height": 24
+        },
+        {
+            "id": 24,
+            "content": "Ports",
+            "column_min": 29,
+            "row_min": 415,
+            "column_max": 81,
+            "row_max": 435,
+            "width": 52,
+            "height": 20
+        },
+        {
+            "id": 25,
+            "content": "mips",
+            "column_min": 279,
+            "row_min": 423,
+            "column_max": 321,
+            "row_max": 443,
+            "width": 42,
+            "height": 20
+        },
+        {
+            "id": 26,
+            "content": "MIPS systems like EdgeRouter, Loongson, Malta",
+            "column_min": 352,
+            "row_min": 420,
+            "column_max": 736,
+            "row_max": 447,
+            "width": 384,
+            "height": 27
+        },
+        {
+            "id": 27,
+            "content": "mips64, mips32",
+            "column_min": 1017,
+            "row_min": 423,
+            "column_max": 1147,
+            "row_max": 443,
+            "width": 130,
+            "height": 20
+        },
+        {
+            "id": 28,
+            "content": "Packages",
+            "column_min": 29,
+            "row_min": 445,
+            "column_max": 117,
+            "row_max": 465,
+            "width": 88,
+            "height": 20
+        },
+        {
+            "id": 29,
+            "content": "sparc64 Sun UltraSPARC",
+            "column_min": 279,
+            "row_min": 451,
+            "column_max": 481,
+            "row_max": 471,
+            "width": 202,
+            "height": 20
+        },
+        {
+            "id": 30,
+            "content": "CD",
+            "column_min": 1019,
+            "row_min": 451,
+            "column_max": 1045,
+            "row_max": 471,
+            "width": 26,
+            "height": 20
+        },
+        {
+            "id": 31,
+            "content": "Documentation",
+            "column_min": 11,
+            "row_min": 475,
+            "column_max": 149,
+            "row_max": 491,
+            "width": 138,
+            "height": 16
+        },
+        {
+            "id": 32,
+            "content": "others Amiga, Alpha, Apple PowerPC6BK Dreamcast SPARC32, VAX, more architectures various",
+            "column_min": 279,
+            "row_min": 478,
+            "column_max": 1081,
+            "row_max": 502,
+            "width": 802,
+            "height": 24
+        },
+        {
+            "id": 33,
+            "content": "FAQ & HOWTOs",
+            "column_min": 29,
+            "row_min": 501,
+            "column_max": 173,
+            "row_max": 521,
+            "width": 144,
+            "height": 20
+        },
+        {
+            "id": 34,
+            "content": "list of signed hashes for the NetBsD 92 distribution.",
+            "column_min": 290,
+            "row_min": 518,
+            "column_max": 778,
+            "row_max": 542,
+            "width": 488,
+            "height": 24
+        },
+        {
+            "id": 35,
+            "content": "The Guide",
+            "column_min": 29,
+            "row_min": 533,
+            "column_max": 123,
+            "row_max": 549,
+            "width": 94,
+            "height": 16
+        },
+        {
+            "id": 36,
+            "content": "Manual pages",
+            "column_min": 28,
+            "row_min": 558,
+            "column_max": 158,
+            "row_max": 582,
+            "width": 130,
+            "height": 24
+        },
+        {
+            "id": 37,
+            "content": "Donate",
+            "column_min": 314,
+            "row_min": 568,
+            "column_max": 432,
+            "row_max": 598,
+            "width": 118,
+            "height": 30
+        },
+        {
+            "id": 38,
+            "content": "Wiki",
+            "column_min": 29,
+            "row_min": 587,
+            "column_max": 73,
+            "row_max": 607,
+            "width": 44,
+            "height": 20
+        },
+        {
+            "id": 39,
+            "content": "Support",
+            "column_min": 5,
+            "row_min": 613,
+            "column_max": 86,
+            "row_max": 639,
+            "width": 81,
+            "height": 26
+        },
+        {
+            "id": 40,
+            "content": "Donations to The NetBSD Foundation allow the project to purchase build hardware and fund development Some recently funded projects are:",
+            "column_min": 272,
+            "row_min": 624,
+            "column_max": 1124,
+            "row_max": 670,
+            "width": 852,
+            "height": 46
+        },
+        {
+            "id": 41,
+            "content": "Community",
+            "column_min": 29,
+            "row_min": 647,
+            "column_max": 135,
+            "row_max": 665,
+            "width": 106,
+            "height": 18
+        },
+        {
+            "id": 42,
+            "content": "Mailing lists",
+            "column_min": 28,
+            "row_min": 672,
+            "column_max": 140,
+            "row_max": 696,
+            "width": 112,
+            "height": 24
+        },
+        {
+            "id": 43,
+            "content": "arm64 package build server",
+            "column_min": 315,
+            "row_min": 693,
+            "column_max": 543,
+            "row_max": 713,
+            "width": 228,
+            "height": 20
+        },
+        {
+            "id": 44,
+            "content": "reports",
+            "column_min": 67,
+            "row_min": 703,
+            "column_max": 139,
+            "row_max": 723,
+            "width": 72,
+            "height": 20
+        },
+        {
+            "id": 45,
+            "content": "Wi-Fi renewal LLDB and upstream LLVM support ptrace and GDB improvements",
+            "column_min": 312,
+            "row_min": 711,
+            "column_max": 590,
+            "row_max": 772,
+            "width": 278,
+            "height": 61
+        },
+        {
+            "id": 46,
+            "content": "Security",
+            "column_min": 29,
+            "row_min": 733,
+            "column_max": 107,
+            "row_max": 751,
+            "width": 78,
+            "height": 18
+        },
+        {
+            "id": 47,
+            "content": "Developers",
+            "column_min": 7,
+            "row_min": 757,
+            "column_max": 114,
+            "row_max": 781,
+            "width": 107,
+            "height": 24
+        },
+        {
+            "id": 48,
+            "content": "CVSWeb",
+            "column_min": 27,
+            "row_min": 787,
+            "column_max": 107,
+            "row_max": 807,
+            "width": 80,
+            "height": 20
+        },
+        {
+            "id": 49,
+            "content": "Please consider donating if you would like to see more of this work",
+            "column_min": 274,
+            "row_min": 782,
+            "column_max": 815,
+            "row_max": 806,
+            "width": 541,
+            "height": 24
+        },
+        {
+            "id": 50,
+            "content": "Mercurial",
+            "column_min": 29,
+            "row_min": 815,
+            "column_max": 116,
+            "row_max": 835,
+            "width": 87,
+            "height": 20
+        },
+        {
+            "id": 51,
+            "content": "Donate using Stripe Donate or Subscribe with PayPal Sponsor NetBSD on GitHub",
+            "column_min": 318,
+            "row_min": 818,
+            "column_max": 582,
+            "row_max": 877,
+            "width": 264,
+            "height": 59
+        },
+        {
+            "id": 52,
+            "content": "Cross-reference",
+            "column_min": 29,
+            "row_min": 845,
+            "column_max": 177,
+            "row_max": 863,
+            "width": 148,
+            "height": 18
+        },
+        {
+            "id": 53,
+            "content": "Release engineering",
+            "column_min": 30,
+            "row_min": 872,
+            "column_max": 216,
+            "row_max": 896,
+            "width": 186,
+            "height": 24
+        },
+        {
+            "id": 54,
+            "content": "Projects list",
+            "column_min": 26,
+            "row_min": 900,
+            "column_max": 142,
+            "row_max": 924,
+            "width": 116,
+            "height": 24
+        },
+        {
+            "id": 55,
+            "content": "Latest News RSS",
+            "column_min": 313,
+            "row_min": 904,
+            "column_max": 598,
+            "row_max": 934,
+            "width": 285,
+            "height": 30
+        },
+        {
+            "id": 56,
+            "content": "New Security Advisory: NetBSD-SA2022-001 10 May 2022",
+            "column_min": 289,
+            "row_min": 960,
+            "column_max": 646,
+            "row_max": 1004,
+            "width": 357,
+            "height": 44
+        },
+        {
+            "id": 57,
+            "content": "New Developer in February 2022 01 Mar 2022",
+            "column_min": 289,
+            "row_min": 1015,
+            "column_max": 556,
+            "row_max": 1055,
+            "width": 267,
+            "height": 40
+        },
+        {
+            "id": 58,
+            "content": "pkgsrc-2021Q4 released 12 Jan 2022",
+            "column_min": 288,
+            "row_min": 1070,
+            "column_max": 492,
+            "row_max": 1112,
+            "width": 204,
+            "height": 42
+        },
+        {
+            "id": 59,
+            "content": "pkgsrc-2021Q3 released 29 Sep 2021",
+            "column_min": 289,
+            "row_min": 1124,
+            "column_max": 492,
+            "row_max": 1165,
+            "width": 203,
+            "height": 41
+        },
+        {
+            "id": 60,
+            "content": "WESTERN",
+            "column_min": 598,
+            "row_min": 1228,
+            "column_max": 686,
+            "row_max": 1254,
+            "width": 88,
+            "height": 26
+        },
+        {
+            "id": 61,
+            "content": "COLUMBIA fastly UNIVERSITY",
+            "column_min": 700,
+            "row_min": 1208,
+            "column_max": 920,
+            "row_max": 1260,
+            "width": 220,
+            "height": 52
+        },
+        {
+            "id": 62,
+            "content": "Bug",
+            "column_min": 26,
+            "row_min": 698,
+            "column_max": 68,
+            "row_max": 724,
+            "width": 42,
+            "height": 26
+        }
+    ]
+}

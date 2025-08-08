@@ -1,0 +1,79 @@
+{
+    "img_shape": [
+        1080,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Jonathan Mann THE SONG A DAY GUY",
+            "column_min": 34,
+            "row_min": 45,
+            "column_max": 527,
+            "row_max": 142,
+            "width": 493,
+            "height": 97
+        },
+        {
+            "id": 1,
+            "content": "ABOUT COMMISSION ME KEYNOTE SPEAKING",
+            "column_min": 1349,
+            "row_min": 88,
+            "column_max": 1753,
+            "row_max": 105,
+            "width": 404,
+            "height": 17
+        },
+        {
+            "id": 2,
+            "content": "CO NTACT",
+            "column_min": 1795,
+            "row_min": 91,
+            "column_max": 1857,
+            "row_max": 105,
+            "width": 62,
+            "height": 14
+        },
+        {
+            "id": 3,
+            "content": "We couldn't find the page you were looking for  This is either because:",
+            "column_min": 43,
+            "row_min": 183,
+            "column_max": 763,
+            "row_max": 219,
+            "width": 720,
+            "height": 36
+        },
+        {
+            "id": 4,
+            "content": "There is an error in the URL entered into your web browser Please check the URL and try again The page you are looking for has been moved or deleted",
+            "column_min": 82,
+            "row_min": 237,
+            "column_max": 1063,
+            "row_max": 296,
+            "width": 981,
+            "height": 59
+        },
+        {
+            "id": 5,
+            "content": "can return to our homepage by clicking here, or you can try searching for the content you are seeking by clicking here.",
+            "column_min": 81,
+            "row_min": 313,
+            "column_max": 1305,
+            "row_max": 351,
+            "width": 1224,
+            "height": 38
+        },
+        {
+            "id": 6,
+            "content": "You",
+            "column_min": 39,
+            "row_min": 315,
+            "column_max": 83,
+            "row_max": 345,
+            "width": 44,
+            "height": 30
+        }
+    ]
+}

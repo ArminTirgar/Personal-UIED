@@ -1,0 +1,1457 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 15,
+            "width": 11,
+            "position": {
+                "column_min": 14,
+                "row_min": 25,
+                "column_max": 25,
+                "row_max": 40
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 15,
+            "width": 11,
+            "position": {
+                "column_min": 29,
+                "row_min": 25,
+                "column_max": 40,
+                "row_max": 40
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 15,
+            "width": 12,
+            "position": {
+                "column_min": 43,
+                "row_min": 25,
+                "column_max": 55,
+                "row_max": 40
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 15,
+            "width": 12,
+            "position": {
+                "column_min": 58,
+                "row_min": 25,
+                "column_max": 70,
+                "row_max": 40
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 15,
+            "width": 12,
+            "position": {
+                "column_min": 73,
+                "row_min": 25,
+                "column_max": 85,
+                "row_max": 40
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 19,
+            "width": 12,
+            "position": {
+                "column_min": 88,
+                "row_min": 25,
+                "column_max": 100,
+                "row_max": 44
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 16,
+            "width": 12,
+            "position": {
+                "column_min": 103,
+                "row_min": 25,
+                "column_max": 115,
+                "row_max": 41
+            }
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 16,
+            "width": 11,
+            "position": {
+                "column_min": 118,
+                "row_min": 25,
+                "column_max": 129,
+                "row_max": 41
+            }
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 16,
+            "width": 11,
+            "position": {
+                "column_min": 133,
+                "row_min": 25,
+                "column_max": 144,
+                "row_max": 41
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 19,
+            "width": 12,
+            "position": {
+                "column_min": 147,
+                "row_min": 25,
+                "column_max": 159,
+                "row_max": 44
+            }
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 19,
+            "width": 12,
+            "position": {
+                "column_min": 162,
+                "row_min": 25,
+                "column_max": 174,
+                "row_max": 44
+            }
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "height": 15,
+            "width": 12,
+            "position": {
+                "column_min": 177,
+                "row_min": 25,
+                "column_max": 189,
+                "row_max": 40
+            }
+        },
+        {
+            "id": 12,
+            "class": "Compo",
+            "height": 43,
+            "width": 149,
+            "position": {
+                "column_min": 0,
+                "row_min": 52,
+                "column_max": 149,
+                "row_max": 95
+            }
+        },
+        {
+            "id": 13,
+            "class": "Compo",
+            "height": 14,
+            "width": 7,
+            "position": {
+                "column_min": 30,
+                "row_min": 105,
+                "column_max": 37,
+                "row_max": 119
+            }
+        },
+        {
+            "id": 14,
+            "class": "Compo",
+            "height": 14,
+            "width": 8,
+            "position": {
+                "column_min": 48,
+                "row_min": 105,
+                "column_max": 56,
+                "row_max": 119
+            }
+        },
+        {
+            "id": 15,
+            "class": "Compo",
+            "height": 14,
+            "width": 7,
+            "position": {
+                "column_min": 67,
+                "row_min": 105,
+                "column_max": 74,
+                "row_max": 119
+            }
+        },
+        {
+            "id": 16,
+            "class": "Compo",
+            "height": 13,
+            "width": 7,
+            "position": {
+                "column_min": 85,
+                "row_min": 105,
+                "column_max": 92,
+                "row_max": 118
+            }
+        },
+        {
+            "id": 17,
+            "class": "Compo",
+            "height": 17,
+            "width": 7,
+            "position": {
+                "column_min": 104,
+                "row_min": 105,
+                "column_max": 111,
+                "row_max": 122
+            }
+        },
+        {
+            "id": 18,
+            "class": "Compo",
+            "height": 10,
+            "width": 7,
+            "position": {
+                "column_min": 122,
+                "row_min": 105,
+                "column_max": 129,
+                "row_max": 115
+            }
+        },
+        {
+            "id": 19,
+            "class": "Compo",
+            "height": 14,
+            "width": 8,
+            "position": {
+                "column_min": 140,
+                "row_min": 105,
+                "column_max": 148,
+                "row_max": 119
+            }
+        },
+        {
+            "id": 20,
+            "class": "Compo",
+            "height": 10,
+            "width": 7,
+            "position": {
+                "column_min": 159,
+                "row_min": 105,
+                "column_max": 166,
+                "row_max": 115
+            }
+        },
+        {
+            "id": 21,
+            "class": "Compo",
+            "height": 14,
+            "width": 8,
+            "position": {
+                "column_min": 177,
+                "row_min": 105,
+                "column_max": 185,
+                "row_max": 119
+            }
+        },
+        {
+            "id": 22,
+            "class": "Compo",
+            "height": 40,
+            "width": 184,
+            "position": {
+                "column_min": 6,
+                "row_min": 126,
+                "column_max": 190,
+                "row_max": 166
+            }
+        },
+        {
+            "id": 23,
+            "class": "Compo",
+            "height": 15,
+            "width": 184,
+            "position": {
+                "column_min": 6,
+                "row_min": 204,
+                "column_max": 190,
+                "row_max": 219
+            }
+        },
+        {
+            "id": 24,
+            "class": "Compo",
+            "height": 55,
+            "width": 184,
+            "position": {
+                "column_min": 6,
+                "row_min": 401,
+                "column_max": 190,
+                "row_max": 456
+            }
+        },
+        {
+            "id": 25,
+            "class": "Compo",
+            "height": 6,
+            "width": 19,
+            "position": {
+                "column_min": 18,
+                "row_min": 475,
+                "column_max": 37,
+                "row_max": 481
+            }
+        },
+        {
+            "id": 26,
+            "class": "Compo",
+            "height": 54,
+            "width": 45,
+            "position": {
+                "column_min": 6,
+                "row_min": 520,
+                "column_max": 51,
+                "row_max": 574
+            }
+        },
+        {
+            "id": 27,
+            "class": "Compo",
+            "height": 39,
+            "width": 47,
+            "position": {
+                "column_min": 50,
+                "row_min": 618,
+                "column_max": 97,
+                "row_max": 657
+            }
+        },
+        {
+            "id": 28,
+            "class": "Compo",
+            "height": 38,
+            "width": 45,
+            "position": {
+                "column_min": 99,
+                "row_min": 618,
+                "column_max": 144,
+                "row_max": 656
+            }
+        },
+        {
+            "id": 29,
+            "class": "Compo",
+            "height": 6,
+            "width": 36,
+            "position": {
+                "column_min": 13,
+                "row_min": 648,
+                "column_max": 49,
+                "row_max": 654
+            }
+        },
+        {
+            "id": 30,
+            "class": "Compo",
+            "height": 4,
+            "width": 17,
+            "position": {
+                "column_min": 3,
+                "row_min": 670,
+                "column_max": 20,
+                "row_max": 674
+            }
+        },
+        {
+            "id": 31,
+            "class": "Compo",
+            "height": 7,
+            "width": 35,
+            "position": {
+                "column_min": 11,
+                "row_min": 724,
+                "column_max": 46,
+                "row_max": 731
+            }
+        },
+        {
+            "id": 32,
+            "class": "Compo",
+            "height": 14,
+            "width": 91,
+            "position": {
+                "column_min": 103,
+                "row_min": 764,
+                "column_max": 194,
+                "row_max": 778
+            }
+        },
+        {
+            "id": 33,
+            "class": "Compo",
+            "height": 8,
+            "width": 18,
+            "position": {
+                "column_min": 1,
+                "row_min": 788,
+                "column_max": 19,
+                "row_max": 796
+            }
+        },
+        {
+            "id": 34,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 12,
+                "row_min": 11,
+                "column_max": 18,
+                "row_max": 13
+            },
+            "text_content": "تبت نام ,"
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 3,
+            "width": 17,
+            "position": {
+                "column_min": 3,
+                "row_min": 18,
+                "column_max": 20,
+                "row_max": 21
+            },
+            "text_content": "شهر خود را انتخاب كنيد"
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 84,
+                "row_min": 19,
+                "column_max": 93,
+                "row_max": 21
+            },
+            "text_content": "سوالى داريد؟"
+        },
+        {
+            "id": 37,
+            "class": "Text",
+            "height": 2,
+            "width": 13,
+            "position": {
+                "column_min": 115,
+                "row_min": 19,
+                "column_max": 128,
+                "row_max": 21
+            },
+            "text_content": "إم   يرفروش ترینها"
+        },
+        {
+            "id": 38,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 131,
+                "row_min": 19,
+                "column_max": 141,
+                "row_max": 21
+            },
+            "text_content": "طلاى ديجيتال"
+        },
+        {
+            "id": 39,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 147,
+                "row_min": 19,
+                "column_max": 155,
+                "row_max": 21
+            },
+            "text_content": "سویرمارکت"
+        },
+        {
+            "id": 40,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 161,
+                "row_min": 19,
+                "column_max": 171,
+                "row_max": 21
+            },
+            "text_content": "شکفت انکیزها"
+        },
+        {
+            "id": 41,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 47,
+                "row_min": 41,
+                "column_max": 53,
+                "row_max": 43
+            },
+            "text_content": "مسافرتی"
+        },
+        {
+            "id": 42,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 83,
+                "row_min": 227,
+                "column_max": 92,
+                "row_max": 230
+            },
+            "text_content": "تدبندی"
+        },
+        {
+            "id": 43,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 107,
+                "row_min": 227,
+                "column_max": 114,
+                "row_max": 230
+            },
+            "text_content": "خرید"
+        },
+        {
+            "id": 44,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 6,
+                "row_min": 252,
+                "column_max": 14,
+                "row_max": 254
+            },
+            "text_content": "اذار آلات 1"
+        },
+        {
+            "id": 45,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 24,
+                "row_min": 252,
+                "column_max": 39,
+                "row_max": 255
+            },
+            "text_content": "خودرو و موتورسيكلت"
+        },
+        {
+            "id": 46,
+            "class": "Text",
+            "height": 3,
+            "width": 11,
+            "position": {
+                "column_min": 50,
+                "row_min": 252,
+                "column_max": 61,
+                "row_max": 255
+            },
+            "text_content": "آرایشی بهداشتی"
+        },
+        {
+            "id": 47,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 77,
+                "row_min": 252,
+                "column_max": 86,
+                "row_max": 255
+            },
+            "text_content": "لوازم خانكى "
+        },
+        {
+            "id": 48,
+            "class": "Text",
+            "height": 3,
+            "width": 11,
+            "position": {
+                "column_min": 99,
+                "row_min": 252,
+                "column_max": 110,
+                "row_max": 255
+            },
+            "text_content": "خانه و آشپزخانه"
+        },
+        {
+            "id": 49,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 124,
+                "row_min": 252,
+                "column_max": 134,
+                "row_max": 255
+            },
+            "text_content": "كالاى ديجيتال"
+        },
+        {
+            "id": 50,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 6,
+                "row_min": 275,
+                "column_max": 15,
+                "row_max": 277
+            },
+            "text_content": "محصدلات ٧"
+        },
+        {
+            "id": 51,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 25,
+                "row_min": 275,
+                "column_max": 40,
+                "row_max": 278
+            },
+            "text_content": "اسباب بازىء كودك 9"
+        },
+        {
+            "id": 52,
+            "class": "Text",
+            "height": 4,
+            "width": 13,
+            "position": {
+                "column_min": 49,
+                "row_min": 274,
+                "column_max": 62,
+                "row_max": 278
+            },
+            "text_content": "سوپر مارکت آئلاین"
+        },
+        {
+            "id": 53,
+            "class": "Text",
+            "height": 2,
+            "width": 18,
+            "position": {
+                "column_min": 71,
+                "row_min": 275,
+                "column_max": 89,
+                "row_max": 277
+            },
+            "text_content": "كارت هدىه ٩ گىفت كارت"
+        },
+        {
+            "id": 54,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 100,
+                "row_min": 275,
+                "column_max": 109,
+                "row_max": 278
+            },
+            "text_content": "ورزش 9 سفر"
+        },
+        {
+            "id": 55,
+            "class": "Text",
+            "height": 3,
+            "width": 18,
+            "position": {
+                "column_min": 120,
+                "row_min": 275,
+                "column_max": 138,
+                "row_max": 278
+            },
+            "text_content": "كتابء لوازم تحرير 9 هنر"
+        },
+        {
+            "id": 56,
+            "class": "Text",
+            "height": 3,
+            "width": 19,
+            "position": {
+                "column_min": 144,
+                "row_min": 275,
+                "column_max": 163,
+                "row_max": 278
+            },
+            "text_content": "تجهیزات پزشکی 9 سلامت"
+        },
+        {
+            "id": 57,
+            "class": "Text",
+            "height": 3,
+            "width": 23,
+            "position": {
+                "column_min": 85,
+                "row_min": 333,
+                "column_max": 108,
+                "row_max": 336
+            },
+            "text_content": "برندها محبوب تربن"
+        },
+        {
+            "id": 58,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 12,
+                "row_min": 462,
+                "column_max": 20,
+                "row_max": 464
+            },
+            "text_content": "مشامده "
+        },
+        {
+            "id": 59,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 84,
+                "row_min": 462,
+                "column_max": 91,
+                "row_max": 465
+            },
+            "text_content": "كا٧ ها"
+        },
+        {
+            "id": 60,
+            "class": "Text",
+            "height": 5,
+            "width": 17,
+            "position": {
+                "column_min": 92,
+                "row_min": 462,
+                "column_max": 109,
+                "row_max": 467
+            },
+            "text_content": "پرفروش ترین"
+        },
+        {
+            "id": 61,
+            "class": "Text",
+            "height": 2,
+            "width": 4,
+            "position": {
+                "column_min": 11,
+                "row_min": 474,
+                "column_max": 15,
+                "row_max": 476
+            },
+            "text_content": "کیاهی"
+        },
+        {
+            "id": 62,
+            "class": "Text",
+            "height": 2,
+            "width": 11,
+            "position": {
+                "column_min": 54,
+                "row_min": 474,
+                "column_max": 65,
+                "row_max": 476
+            },
+            "text_content": "سرى ييور لايف"
+        },
+        {
+            "id": 63,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 70,
+                "row_min": 474,
+                "column_max": 80,
+                "row_max": 476
+            },
+            "text_content": "آب آشامیدنی"
+        },
+        {
+            "id": 64,
+            "class": "Text",
+            "height": 3,
+            "width": 25,
+            "position": {
+                "column_min": 101,
+                "row_min": 475,
+                "column_max": 126,
+                "row_max": 478
+            },
+            "text_content": "اسياكتى قطر 12 مائا مقدار 700 كرم"
+        },
+        {
+            "id": 65,
+            "class": "Text",
+            "height": 2,
+            "width": 11,
+            "position": {
+                "column_min": 162,
+                "row_min": 476,
+                "column_max": 173,
+                "row_max": 478
+            },
+            "text_content": "رپ کوجه فرنکی /"
+        },
+        {
+            "id": 66,
+            "class": "Text",
+            "height": 3,
+            "width": 18,
+            "position": {
+                "column_min": 62,
+                "row_min": 477,
+                "column_max": 80,
+                "row_max": 480
+            },
+            "text_content": " 15 ليتربسته 6 عددى"
+        },
+        {
+            "id": 67,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 14,
+                "row_min": 490,
+                "column_max": 20,
+                "row_max": 493
+            },
+            "text_content": "400 کره"
+        },
+        {
+            "id": 68,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 102,
+                "row_min": 490,
+                "column_max": 109,
+                "row_max": 493
+            },
+            "text_content": "1 کیلوكرم"
+        },
+        {
+            "id": 69,
+            "class": "Text",
+            "height": 4,
+            "width": 22,
+            "position": {
+                "column_min": 149,
+                "row_min": 488,
+                "column_max": 171,
+                "row_max": 492
+            },
+            "text_content": "كسرو ماهى تون درروغن آفتاب ."
+        },
+        {
+            "id": 70,
+            "class": "Text",
+            "height": 3,
+            "width": 16,
+            "position": {
+                "column_min": 156,
+                "row_min": 492,
+                "column_max": 172,
+                "row_max": 495
+            },
+            "text_content": "80 1 كرم كردان شيلانه ."
+        },
+        {
+            "id": 71,
+            "class": "Text",
+            "height": 2,
+            "width": 12,
+            "position": {
+                "column_min": 21,
+                "row_min": 505,
+                "column_max": 33,
+                "row_max": 507
+            },
+            "text_content": "شک سفرد کلشک"
+        },
+        {
+            "id": 72,
+            "class": "Text",
+            "height": 3,
+            "width": 18,
+            "position": {
+                "column_min": 62,
+                "row_min": 505,
+                "column_max": 80,
+                "row_max": 508
+            },
+            "text_content": "200 ميلى ليتر خامه هراز -"
+        },
+        {
+            "id": 73,
+            "class": "Text",
+            "height": 3,
+            "width": 24,
+            "position": {
+                "column_min": 102,
+                "row_min": 507,
+                "column_max": 126,
+                "row_max": 510
+            },
+            "text_content": "ظرفیت 20000 ميلی آمپرساعت به ."
+        },
+        {
+            "id": 74,
+            "class": "Text",
+            "height": 4,
+            "width": 13,
+            "position": {
+                "column_min": 11,
+                "row_min": 611,
+                "column_max": 24,
+                "row_max": 615
+            },
+            "text_content": " در دیجی کالا مگ"
+        },
+        {
+            "id": 75,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 178,
+                "row_min": 612,
+                "column_max": 188,
+                "row_max": 615
+            },
+            "text_content": "خواندنى ها"
+        },
+        {
+            "id": 76,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 153,
+                "row_min": 647,
+                "column_max": 159,
+                "row_max": 650
+            },
+            "text_content": "مکتل ها"
+        },
+        {
+            "id": 77,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 164,
+                "row_min": 647,
+                "column_max": 170,
+                "row_max": 650
+            },
+            "text_content": "شدن موه"
+        },
+        {
+            "id": 78,
+            "class": "Text",
+            "height": 3,
+            "width": 12,
+            "position": {
+                "column_min": 176,
+                "row_min": 647,
+                "column_max": 188,
+                "row_max": 650
+            },
+            "text_content": "بهترين قرص براى"
+        },
+        {
+            "id": 79,
+            "class": "Text",
+            "height": 5,
+            "width": 17,
+            "position": {
+                "column_min": 167,
+                "row_min": 668,
+                "column_max": 184,
+                "row_max": 673
+            },
+            "text_content": "دیجیکالا"
+        },
+        {
+            "id": 80,
+            "class": "Text",
+            "height": 3,
+            "width": 26,
+            "position": {
+                "column_min": 128,
+                "row_min": 675,
+                "column_max": 154,
+                "row_max": 678
+            },
+            "text_content": "٧ روز هفته ٢٤ ساعته پاسحکوی شما"
+        },
+        {
+            "id": 81,
+            "class": "Text",
+            "height": 4,
+            "width": 12,
+            "position": {
+                "column_min": 184,
+                "row_min": 674,
+                "column_max": 196,
+                "row_max": 678
+            },
+            "text_content": "تلفن پشتیبائی"
+        },
+        {
+            "id": 82,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 51,
+                "row_min": 692,
+                "column_max": 59,
+                "row_max": 695
+            },
+            "text_content": "بازکشت کالا"
+        },
+        {
+            "id": 83,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 64,
+                "row_min": 692,
+                "column_max": 70,
+                "row_max": 695
+            },
+            "text_content": "سنت روز"
+        },
+        {
+            "id": 84,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 32,
+                "row_min": 702,
+                "column_max": 39,
+                "row_max": 705
+            },
+            "text_content": "باشىدا"
+        },
+        {
+            "id": 85,
+            "class": "Text",
+            "height": 3,
+            "width": 5,
+            "position": {
+                "column_min": 41,
+                "row_min": 702,
+                "column_max": 46,
+                "row_max": 705
+            },
+            "text_content": "ممراد "
+        },
+        {
+            "id": 86,
+            "class": "Text",
+            "height": 5,
+            "width": 12,
+            "position": {
+                "column_min": 73,
+                "row_min": 701,
+                "column_max": 85,
+                "row_max": 706
+            },
+            "text_content": "از دیجی کالا"
+        },
+        {
+            "id": 87,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 90,
+                "row_min": 702,
+                "column_max": 98,
+                "row_max": 705
+            },
+            "text_content": "راهنمای"
+        },
+        {
+            "id": 88,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 131,
+                "row_min": 702,
+                "column_max": 138,
+                "row_max": 705
+            },
+            "text_content": "شتريان ."
+        },
+        {
+            "id": 89,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 141,
+                "row_min": 702,
+                "column_max": 147,
+                "row_max": 705
+            },
+            "text_content": "خدمات"
+        },
+        {
+            "id": 90,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 184,
+                "row_min": 702,
+                "column_max": 193,
+                "row_max": 705
+            },
+            "text_content": "دیجی کالا"
+        },
+        {
+            "id": 91,
+            "class": "Text",
+            "height": 3,
+            "width": 16,
+            "position": {
+                "column_min": 82,
+                "row_min": 707,
+                "column_max": 98,
+                "row_max": 710
+            },
+            "text_content": "نحوه ثبت سفارش"
+        },
+        {
+            "id": 92,
+            "class": "Text",
+            "height": 2,
+            "width": 23,
+            "position": {
+                "column_min": 124,
+                "row_min": 708,
+                "column_max": 147,
+                "row_max": 710
+            },
+            "text_content": "ياسخ به يرسشهاى متداول"
+        },
+        {
+            "id": 93,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 180,
+                "row_min": 707,
+                "column_max": 195,
+                "row_max": 710
+            },
+            "text_content": "اتاق خبر ديجىكاا"
+        },
+        {
+            "id": 94,
+            "class": "Text",
+            "height": 4,
+            "width": 5,
+            "position": {
+                "column_min": 22,
+                "row_min": 709,
+                "column_max": 27,
+                "row_max": 713
+            },
+            "text_content": "ماا"
+        },
+        {
+            "id": 95,
+            "class": "Text",
+            "height": 2,
+            "width": 11,
+            "position": {
+                "column_min": 82,
+                "row_min": 713,
+                "column_max": 93,
+                "row_max": 715
+            },
+            "text_content": "ارسال سفارش"
+        },
+        {
+            "id": 96,
+            "class": "Text",
+            "height": 3,
+            "width": 16,
+            "position": {
+                "column_min": 131,
+                "row_min": 713,
+                "column_max": 147,
+                "row_max": 716
+            },
+            "text_content": "رويههاى بازگرداندن"
+        },
+        {
+            "id": 97,
+            "class": "Text",
+            "height": 3,
+            "width": 16,
+            "position": {
+                "column_min": 179,
+                "row_min": 713,
+                "column_max": 195,
+                "row_max": 716
+            },
+            "text_content": "فروش در ديجىكالا"
+        },
+        {
+            "id": 98,
+            "class": "Text",
+            "height": 3,
+            "width": 45,
+            "position": {
+                "column_min": 2,
+                "row_min": 718,
+                "column_max": 47,
+                "row_max": 721
+            },
+            "text_content": "با ثبت ابميلء از جديدترين تخفيفها باخبر شويد"
+        },
+        {
+            "id": 99,
+            "class": "Text",
+            "height": 2,
+            "width": 12,
+            "position": {
+                "column_min": 135,
+                "row_min": 718,
+                "column_max": 147,
+                "row_max": 720
+            },
+            "text_content": "شابط استفاد6"
+        },
+        {
+            "id": 100,
+            "class": "Text",
+            "height": 3,
+            "width": 14,
+            "position": {
+                "column_min": 181,
+                "row_min": 718,
+                "column_max": 195,
+                "row_max": 721
+            },
+            "text_content": "فرمتهاى شغلى"
+        },
+        {
+            "id": 101,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 135,
+                "row_min": 724,
+                "column_max": 142,
+                "row_max": 726
+            },
+            "text_content": "خصوضی ."
+        },
+        {
+            "id": 102,
+            "class": "Text",
+            "height": 4,
+            "width": 22,
+            "position": {
+                "column_min": 174,
+                "row_min": 723,
+                "column_max": 196,
+                "row_max": 727
+            },
+            "text_content": "تخلف در ديجىكاا گزارش"
+        },
+        {
+            "id": 103,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 139,
+                "row_min": 729,
+                "column_max": 147,
+                "row_max": 732
+            },
+            "text_content": "گزارش باگ"
+        },
+        {
+            "id": 104,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 180,
+                "row_min": 729,
+                "column_max": 195,
+                "row_max": 732
+            },
+            "text_content": "تماس با دیجی كالا"
+        },
+        {
+            "id": 105,
+            "class": "Text",
+            "height": 4,
+            "width": 13,
+            "position": {
+                "column_min": 182,
+                "row_min": 733,
+                "column_max": 195,
+                "row_max": 737
+            },
+            "text_content": "درباره دیجیکالا"
+        },
+        {
+            "id": 106,
+            "class": "Text",
+            "height": 4,
+            "width": 33,
+            "position": {
+                "column_min": 151,
+                "row_min": 746,
+                "column_max": 184,
+                "row_max": 750
+            },
+            "text_content": "دانلود اپلیكیشن دیجی کالا"
+        },
+        {
+            "id": 107,
+            "class": "Text",
+            "height": 7,
+            "width": 7,
+            "position": {
+                "column_min": 8,
+                "row_min": 764,
+                "column_max": 15,
+                "row_max": 771
+            },
+            "text_content": "@."
+        },
+        {
+            "id": 108,
+            "class": "Text",
+            "height": 2,
+            "width": 14,
+            "position": {
+                "column_min": 54,
+                "row_min": 793,
+                "column_max": 68,
+                "row_max": 795
+            },
+            "text_content": "آوازه إفروشكاه آئلاين"
+        },
+        {
+            "id": 109,
+            "class": "Text",
+            "height": 1,
+            "width": 11,
+            "position": {
+                "column_min": 140,
+                "row_min": 793,
+                "column_max": 151,
+                "row_max": 794
+            },
+            "text_content": "ا آذ٠٦١ان ٠ااا"
+        },
+        {
+            "id": 110,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 96,
+                "row_min": 227,
+                "column_max": 104,
+                "row_max": 230
+            },
+            "text_content": "اساس"
+        },
+        {
+            "id": 111,
+            "class": "Text",
+            "height": 4,
+            "width": 8,
+            "position": {
+                "column_min": 146,
+                "row_min": 475,
+                "column_max": 154,
+                "row_max": 479
+            },
+            "text_content": "800 كرمم -"
+        },
+        {
+            "id": 112,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 12,
+                "row_min": 505,
+                "column_max": 18,
+                "row_max": 508
+            },
+            "text_content": "گیلوكرم"
+        },
+        {
+            "id": 113,
+            "class": "Text",
+            "height": 4,
+            "width": 15,
+            "position": {
+                "column_min": 82,
+                "row_min": 717,
+                "column_max": 97,
+                "row_max": 721
+            },
+            "text_content": "رداخت  شیودسای"
+        }
+    ],
+    "img_shape": [
+        800,
+        198,
+        3
+    ]
+}

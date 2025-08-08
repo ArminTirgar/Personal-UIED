@@ -1,0 +1,129 @@
+{
+    "img_shape": [
+        1080,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "٤٦ ؟٦١ ؟٤٧",
+            "column_min": 819,
+            "row_min": 3,
+            "column_max": 1103,
+            "row_max": 65,
+            "width": 284,
+            "height": 62
+        },
+        {
+            "id": 1,
+            "content": "٠٠؟٥ ٢٠٦ ١٠٢١ ١٠٣[",
+            "column_min": 666,
+            "row_min": 102,
+            "column_max": 746,
+            "row_max": 110,
+            "width": 80,
+            "height": 8
+        },
+        {
+            "id": 2,
+            "content": "4,5002>3,600&",
+            "column_min": 663,
+            "row_min": 111,
+            "column_max": 765,
+            "row_max": 129,
+            "width": 102,
+            "height": 18
+        },
+        {
+            "id": 3,
+            "content": "_٤|4|> 0|0||=|7}& 7|=٤|40||41 3,600...",
+            "column_min": 803,
+            "row_min": 98,
+            "column_max": 1214,
+            "row_max": 130,
+            "width": 411,
+            "height": 32
+        },
+        {
+            "id": 4,
+            "content": "~ اأا5 ا!App0U 7 شل٤# الا",
+            "column_min": 665,
+            "row_min": 133,
+            "column_max": 765,
+            "row_max": 147,
+            "width": 100,
+            "height": 14
+        },
+        {
+            "id": 5,
+            "content": "5اء= | 7",
+            "column_min": 803,
+            "row_min": 129,
+            "column_max": 863,
+            "row_max": 147,
+            "width": 60,
+            "height": 18
+        },
+        {
+            "id": 6,
+            "content": "4٤ 4||9 6|7|?",
+            "column_min": 840,
+            "row_min": 378,
+            "column_max": 1082,
+            "row_max": 426,
+            "width": 242,
+            "height": 48
+        },
+        {
+            "id": 7,
+            "content": "٤٦",
+            "column_min": 929,
+            "row_min": 463,
+            "column_max": 991,
+            "row_max": 503,
+            "width": 62,
+            "height": 40
+        },
+        {
+            "id": 8,
+            "content": "٤٥١ 0١z٨١٤ ٤٤٤ ٦ 81#?",
+            "column_min": 826,
+            "row_min": 528,
+            "column_max": 1096,
+            "row_max": 560,
+            "width": 270,
+            "height": 32
+        },
+        {
+            "id": 9,
+            "content": "!|27 ؟؟#٤٤ ٦٤١٤",
+            "column_min": 823,
+            "row_min": 563,
+            "column_max": 1099,
+            "row_max": 601,
+            "width": 276,
+            "height": 38
+        },
+        {
+            "id": 10,
+            "content": "!٤٤٧١٤ ١٥٤ ٤٤٤٤ آ٥٤",
+            "column_min": 714,
+            "row_min": 912,
+            "column_max": 1016,
+            "row_max": 942,
+            "width": 302,
+            "height": 30
+        },
+        {
+            "id": 11,
+            "content": "=١د٤١٤٤",
+            "column_min": 713,
+            "row_min": 941,
+            "column_max": 787,
+            "row_max": 961,
+            "width": 74,
+            "height": 20
+        }
+    ]
+}

@@ -1,0 +1,399 @@
+{
+    "img_shape": [
+        1755,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Privacy Policy",
+            "column_min": 475,
+            "row_min": 15,
+            "column_max": 662,
+            "row_max": 56,
+            "width": 187,
+            "height": 41
+        },
+        {
+            "id": 1,
+            "content": "This document was last upclated on May 29 2014",
+            "column_min": 459,
+            "row_min": 81,
+            "column_max": 745,
+            "row_max": 95,
+            "width": 286,
+            "height": 14
+        },
+        {
+            "id": 2,
+            "content": "Acknowledgement and Acceptance of Terms",
+            "column_min": 480,
+            "row_min": 121,
+            "column_max": 882,
+            "row_max": 147,
+            "width": 402,
+            "height": 26
+        },
+        {
+            "id": 3,
+            "content": "We are committed to protecting your privacy This Privacy Statement sets forth our current privacy practices with regard to the information we collect when you or your computer interact with our website By accessing this website you acknowledge and fully understand our Privacy Statement and freely consent to the information collection and use practices described in this Website Privacy Policy",
+            "column_min": 458,
+            "row_min": 152,
+            "column_max": 1463,
+            "row_max": 203,
+            "width": 1005,
+            "height": 51
+        },
+        {
+            "id": 4,
+            "content": "Participating Merchant Policies",
+            "column_min": 480,
+            "row_min": 226,
+            "column_max": 766,
+            "row_max": 250,
+            "width": 286,
+            "height": 24
+        },
+        {
+            "id": 5,
+            "content": "Related services and offerings with links from this website, including vendor sites, have their own privacy statements that can be viewed by clicking on the corresponding links within each res ctive website Online merchants anc others who participate in our ervices are ٨C٥٧٢3 ec to participate in industry privacy initiatives and to take responsible attitude towards consumer privacy However  since we do not have direct control over the policies practices of participating merchants and other third parties  ٨٥٢ ٥٢٤ ٧٧٤ responsibl for the privacy practices O٢ cOnIIenIIs of those sites We recommenc and encourage that you always review the privacy policies of merchants and other third parties before you provide any personal information or complete any transaction with such parties",
+            "column_min": 458,
+            "row_min": 252,
+            "column_max": 1461,
+            "row_max": 349,
+            "width": 1003,
+            "height": 97
+        },
+        {
+            "id": 6,
+            "content": "3, Information We Collect and How We Use It",
+            "column_min": 457,
+            "row_min": 375,
+            "column_max": 871,
+            "row_max": 395,
+            "width": 414,
+            "height": 20
+        },
+        {
+            "id": 7,
+            "content": "Anyone under the age of 18 express permission from us- website collects certain information from and may only use this site and its services in conjunction with and uncer the supervision of their parents not submit any personal information through our site. This bout its users three ways: cirectly from our Web Server logs, information provided by user and with guarcians  anic with For this reason we ask that anyone under the age of 18 should",
+            "column_min": 458,
+            "row_min": 405,
+            "column_max": 1453,
+            "row_max": 453,
+            "width": 995,
+            "height": 48
+        },
+        {
+            "id": 8,
+            "content": "Cookies",
+            "column_min": 461,
+            "row_min": 451,
+            "column_max": 515,
+            "row_max": 467,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 9,
+            "content": "Web Server Logs",
+            "column_min": 499,
+            "row_min": 495,
+            "column_max": 645,
+            "row_max": 516,
+            "width": 146,
+            "height": 21
+        },
+        {
+            "id": 10,
+            "content": "When you visit our Website we may track information to acminister the site and analyze its usage Examples of information we may track include:",
+            "column_min": 479,
+            "row_min": 523,
+            "column_max": 1445,
+            "row_max": 541,
+            "width": 966,
+            "height": 18
+        },
+        {
+            "id": 11,
+            "content": "lour Internet protocol address",
+            "column_min": 519,
+            "row_min": 554,
+            "column_max": 717,
+            "row_max": 573,
+            "width": 198,
+            "height": 19
+        },
+        {
+            "id": 12,
+            "content": "The kine of browser or computer you use",
+            "column_min": 519,
+            "row_min": 575,
+            "column_max": 789,
+            "row_max": 593,
+            "width": 270,
+            "height": 18
+        },
+        {
+            "id": 13,
+            "content": "Number of links you click within the site",
+            "column_min": 519,
+            "row_min": 595,
+            "column_max": 785,
+            "row_max": 611,
+            "width": 266,
+            "height": 16
+        },
+        {
+            "id": 14,
+            "content": "The geographical location from which you accessed the site",
+            "column_min": 519,
+            "row_min": 615,
+            "column_max": 913,
+            "row_max": 634,
+            "width": 394,
+            "height": 19
+        },
+        {
+            "id": 15,
+            "content": "Date and time of your visit",
+            "column_min": 519,
+            "row_min": 635,
+            "column_max": 699,
+            "row_max": 651,
+            "width": 180,
+            "height": 16
+        },
+        {
+            "id": 16,
+            "content": "Name of your Internet service provider",
+            "column_min": 519,
+            "row_min": 655,
+            "column_max": 779,
+            "row_max": 671,
+            "width": 260,
+            "height": 16
+        },
+        {
+            "id": 17,
+            "content": "Pages you viewed on the site",
+            "column_min": 519,
+            "row_min": 675,
+            "column_max": 713,
+            "row_max": 693,
+            "width": 194,
+            "height": 18
+        },
+        {
+            "id": 18,
+            "content": "Use of Cookies",
+            "column_min": 501,
+            "row_min": 721,
+            "column_max": 627,
+            "row_max": 737,
+            "width": 126,
+            "height": 16
+        },
+        {
+            "id": 19,
+            "content": "This site cookies to personalize or enhance your user experience erver Cookies cannot be used to run programs deliver viruses to your computer Cookies are uniquely assigned to you web Server in the domain that issued the cookie to you One of the primary cookies is to provide ٥٥٨٧٤٨١٤٨٥٤ For exampl if you personalize web page or navigate within site cookie perels the coite tos rectl prourdpecinn infrnaeioeatnrettoseaueneuisits Herce this simplifies the process delivering relevant content and eases site navigation by providing and saving your preferences and ogin information as well as providing personalized functionality  We reserve the right to share aggregated site statistics with partner companies For more information about how our third party service providers may use cookies, please see Section below `ou have the ability to accept or decline but you can usually modify your browser setting to decline cookies If you reject cookies by changing your browser settings then be aware that this may disable some of the functionality on our Website feature 53٧٤ cookie is small text file that is placed on your hard disk by Web page and can only be read by you time cookies Most web browsers automatically accept cookies ٤٤ ؟٧",
+            "column_min": 479,
+            "row_min": 747,
+            "column_max": 1457,
+            "row_max": 885,
+            "width": 978,
+            "height": 138
+        },
+        {
+            "id": 20,
+            "content": "Use of Personal Information",
+            "column_min": 499,
+            "row_min": 911,
+            "column_max": 737,
+            "row_max": 931,
+            "width": 238,
+            "height": 20
+        },
+        {
+            "id": 21,
+            "content": "Visitors to our website can register to purchase services email  telephone number or facsimil number account number and other relevant information If you are purchasing financial information  Any financial information we collect is used only to bill you for the services you requested andor purchased and any applicable fees that are compliant with our Terms of Use If you purchase by crecit the information may be forwarded to your credit card provider For other types of registrations  we will ask for the relevant information lou may also be asked to disclose persona information to us so that we can provide such data may be warranted in order to provide online technica SUDI and troubleshooting Uner financial information  including without limitation, your billing adcress bank account information  and tracking information from checks or money orders  we will not disclose personally identifiable information we collect from you to third parties without your permission except to the extent necessary including: c3٢0 Dort When you register  will request some personal information such as name we will request address service assistance anc inrormation to you. For exampl some circumstances we may require some accitional",
+            "column_min": 479,
+            "row_min": 939,
+            "column_max": 1461,
+            "row_max": 1079,
+            "width": 982,
+            "height": 140
+        },
+        {
+            "id": 22,
+            "content": "To fulfill your service requests for services ",
+            "column_min": 519,
+            "row_min": 1091,
+            "column_max": 797,
+            "row_max": 1109,
+            "width": 278,
+            "height": 18
+        },
+        {
+            "id": 23,
+            "content": "To protect ourselves from liability ,",
+            "column_min": 519,
+            "row_min": 1109,
+            "column_max": 745,
+            "row_max": 1129,
+            "width": 226,
+            "height": 20
+        },
+        {
+            "id": 24,
+            "content": "To respond to ١٤ga process or comply with law",
+            "column_min": 519,
+            "row_min": 1132,
+            "column_max": 827,
+            "row_max": 1150,
+            "width": 308,
+            "height": 18
+        },
+        {
+            "id": 25,
+            "content": "In connection with",
+            "column_min": 519,
+            "row_min": 1153,
+            "column_max": 641,
+            "row_max": 1167,
+            "width": 122,
+            "height": 14
+        },
+        {
+            "id": 26,
+            "content": "merger  acquisition  or liquidation of the company",
+            "column_min": 655,
+            "row_min": 1151,
+            "column_max": 985,
+            "row_max": 1169,
+            "width": 330,
+            "height": 18
+        },
+        {
+            "id": 27,
+            "content": "Please note that we will us vour information and other information we obtain troubleshoot problems collect fees owed pay amounts cue you or veriTy your account cata data from unauthorized access by users inside and outside the company , however please be aware that \"perfect does not exist on the Internet or with any digital or physicaF c3ta fr0m your current and past activities on the site to resolve cisputes  We employ many cirerent security techniques to protect any persona ecurity\" a٨٧",
+            "column_min": 479,
+            "row_min": 1181,
+            "column_max": 1459,
+            "row_max": 1245,
+            "width": 980,
+            "height": 64
+        },
+        {
+            "id": 28,
+            "content": "4. Third Party Advertisers, Use of Web Beacons",
+            "column_min": 460,
+            "row_min": 1269,
+            "column_max": 892,
+            "row_max": 1294,
+            "width": 432,
+            "height": 25
+        },
+        {
+            "id": 29,
+            "content": "0/",
+            "column_min": 895,
+            "row_min": 1277,
+            "column_max": 917,
+            "row_max": 1291,
+            "width": 22,
+            "height": 14
+        },
+        {
+            "id": 30,
+            "content": "Image Files",
+            "column_min": 919,
+            "row_min": 1273,
+            "column_max": 1027,
+            "row_max": 1293,
+            "width": 108,
+            "height": 20
+        },
+        {
+            "id": 31,
+            "content": "Ie use thirdparty advertising companies to serve ads information bout your visits to this and other websites in order to provide acvertis mobile apps - bout oods and ervices that may be of interest to and to understand how users respond to advertising on our website and other websites. Thes companies may collect this information using technolonet such as cookies and pixels We may also share persona information such as ٧٥٧٢ email address in hashed nonhuman reacable form with these acvertising companies  If you would like more information about this practice and to bout not having this information used by these companies check out http  netwckadvertising cgimanaging cpt out asp a٨٥ 3/10 collect information when users visit our site. These companies may collect other websites and other forms of medi ٧٤٤ ments on Our site such as know your choices",
+            "column_min": 459,
+            "row_min": 1299,
+            "column_max": 1459,
+            "row_max": 1395,
+            "width": 1000,
+            "height": 96
+        },
+        {
+            "id": 32,
+            "content": "This Website may contain electronic images known as Web branded services We may include Web beacons in promotiona openec and acted upon. Some of these web beacons may be advertising campa emall communications. These computer This allows the service provider to your computer each time you visit in relation to those pag views, which in turn eeagesze es us and our service providers to earn which advertisements and emails bring you to our website This information in addition to the web searches you make while visiting this website and your web surfing behavior on this bea a٨0 Web 9٨5 00/15, that allow us to count users who have visited those pages to deliver co- email messages or newsletters in order to determine whether messages have been providers to heE determine the effectiveness of our cec by thirc party ervic cons may be use by thes service providers place persistent cookie on your ertain pages or emails and compil anonymous information anc how you use the site",
+            "column_min": 458,
+            "row_min": 1399,
+            "column_max": 1451,
+            "row_max": 1509,
+            "width": 993,
+            "height": 110
+        },
+        {
+            "id": 33,
+            "content": "site and other websites you may visit is used to show you acvertisements tailored to your interests on other websites and other forms of media would like to know more bout these practices and your choices bout not having this information used to target ads to you please click here ٧٤ prohibit Web beacons from being used to collect or access your persona information. |{ yo٧",
+            "column_min": 458,
+            "row_min": 1507,
+            "column_max": 1447,
+            "row_max": 1555,
+            "width": 989,
+            "height": 48
+        },
+        {
+            "id": 34,
+            "content": "5. Accessing Web Account Information",
+            "column_min": 458,
+            "row_min": 1579,
+            "column_max": 808,
+            "row_max": 1604,
+            "width": 350,
+            "height": 25
+        },
+        {
+            "id": 35,
+            "content": "We will provide you with the means to ensure that personally identifiable information in your web information by contacting us by sending an email to our support attendant via our contact form.",
+            "column_min": 459,
+            "row_min": 1611,
+            "column_max": 1099,
+            "row_max": 1644,
+            "width": 640,
+            "height": 33
+        },
+        {
+            "id": 36,
+            "content": "ccount file is correct and current `ou may review this",
+            "column_min": 1109,
+            "row_min": 1611,
+            "column_max": 1459,
+            "row_max": 1629,
+            "width": 350,
+            "height": 18
+        },
+        {
+            "id": 37,
+            "content": "Changes to this Statement",
+            "column_min": 479,
+            "row_min": 1667,
+            "column_max": 732,
+            "row_max": 1693,
+            "width": 253,
+            "height": 26
+        },
+        {
+            "id": 38,
+            "content": "We nave tne discretion to occasionally upoate this privacy statement Ie encourage you to periodically review this privacy statement to stay informed collect. lour continued use of the service constitutes your agreement to this privacy statement and any upoates  ١٨٤٨ we ٥o we will also revise tne upuatec\" cate at the helping to protect the persona ٤0٥ bout now we are information we of this Privacy page",
+            "column_min": 459,
+            "row_min": 1698,
+            "column_max": 1457,
+            "row_max": 1747,
+            "width": 998,
+            "height": 49
+        }
+    ]
+}

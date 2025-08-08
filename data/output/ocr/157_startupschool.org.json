@@ -1,0 +1,169 @@
+{
+    "img_shape": [
+        1184,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Startup School",
+            "column_min": 69,
+            "row_min": 19,
+            "column_max": 161,
+            "row_max": 33,
+            "width": 92,
+            "height": 14
+        },
+        {
+            "id": 1,
+            "content": "Create YC Account",
+            "column_min": 69,
+            "row_min": 67,
+            "column_max": 187,
+            "row_max": 83,
+            "width": 118,
+            "height": 16
+        },
+        {
+            "id": 2,
+            "content": "Create YC Account",
+            "column_min": 478,
+            "row_min": 51,
+            "column_max": 791,
+            "row_max": 90,
+            "width": 313,
+            "height": 39
+        },
+        {
+            "id": 3,
+            "content": "Startup School and co founder matching",
+            "column_min": 709,
+            "row_min": 194,
+            "column_max": 1010,
+            "row_max": 218,
+            "width": 301,
+            "height": 24
+        },
+        {
+            "id": 4,
+            "content": "built by the team at Y Combinator To get started",
+            "column_min": 1036,
+            "row_min": 194,
+            "column_max": 1400,
+            "row_max": 218,
+            "width": 364,
+            "height": 24
+        },
+        {
+            "id": 5,
+            "content": "create Or sign into your YC Account",
+            "column_min": 711,
+            "row_min": 216,
+            "column_max": 976,
+            "row_max": 240,
+            "width": 265,
+            "height": 24
+        },
+        {
+            "id": 6,
+            "content": "Create YC Account",
+            "column_min": 729,
+            "row_min": 265,
+            "column_max": 895,
+            "row_max": 283,
+            "width": 166,
+            "height": 18
+        },
+        {
+            "id": 7,
+            "content": "Sign into YC Account",
+            "column_min": 927,
+            "row_min": 265,
+            "column_max": 1099,
+            "row_max": 285,
+            "width": 172,
+            "height": 20
+        },
+        {
+            "id": 8,
+            "content": "Startup School",
+            "column_min": 274,
+            "row_min": 1124,
+            "column_max": 381,
+            "row_max": 1144,
+            "width": 107,
+            "height": 20
+        },
+        {
+            "id": 9,
+            "content": "About",
+            "column_min": 443,
+            "row_min": 1125,
+            "column_max": 487,
+            "row_max": 1141,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 10,
+            "content": "Privacy",
+            "column_min": 542,
+            "row_min": 1124,
+            "column_max": 589,
+            "row_max": 1143,
+            "width": 47,
+            "height": 19
+        },
+        {
+            "id": 11,
+            "content": "FAQ",
+            "column_min": 647,
+            "row_min": 1125,
+            "column_max": 679,
+            "row_max": 1141,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 12,
+            "content": "Help",
+            "column_min": 735,
+            "row_min": 1125,
+            "column_max": 769,
+            "row_max": 1141,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 13,
+            "content": "Make something people want",
+            "column_min": 1551,
+            "row_min": 1123,
+            "column_max": 1743,
+            "row_max": 1143,
+            "width": 192,
+            "height": 20
+        },
+        {
+            "id": 14,
+            "content": "Apply to Yc",
+            "column_min": 1786,
+            "row_min": 1120,
+            "column_max": 1874,
+            "row_max": 1144,
+            "width": 88,
+            "height": 24
+        },
+        {
+            "id": 15,
+            "content": "٩٢٤",
+            "column_min": 1009,
+            "row_min": 198,
+            "column_max": 1037,
+            "row_max": 214,
+            "width": 28,
+            "height": 16
+        }
+    ]
+}

@@ -1,0 +1,139 @@
+{
+    "img_shape": [
+        1080,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "JOURNALISM DIVERSITY PROJECT",
+            "column_min": 540,
+            "row_min": 6,
+            "column_max": 1383,
+            "row_max": 172,
+            "width": 843,
+            "height": 166
+        },
+        {
+            "id": 1,
+            "content": "|01٤",
+            "column_min": 499,
+            "row_min": 191,
+            "column_max": 543,
+            "row_max": 205,
+            "width": 44,
+            "height": 14
+        },
+        {
+            "id": 2,
+            "content": "IEMEER 5",
+            "column_min": 579,
+            "row_min": 191,
+            "column_max": 649,
+            "row_max": 205,
+            "width": 70,
+            "height": 14
+        },
+        {
+            "id": 3,
+            "content": "ADVANCED SEARCH",
+            "column_min": 685,
+            "row_min": 191,
+            "column_max": 821,
+            "row_max": 207,
+            "width": 136,
+            "height": 16
+        },
+        {
+            "id": 4,
+            "content": "YOUR PROFILE",
+            "column_min": 857,
+            "row_min": 191,
+            "column_max": 963,
+            "row_max": 207,
+            "width": 106,
+            "height": 16
+        },
+        {
+            "id": 5,
+            "content": "AEOUT THIS PROJECT",
+            "column_min": 999,
+            "row_min": 191,
+            "column_max": 1149,
+            "row_max": 207,
+            "width": 150,
+            "height": 16
+        },
+        {
+            "id": 6,
+            "content": "YOUR PROFILE",
+            "column_min": 488,
+            "row_min": 270,
+            "column_max": 702,
+            "row_max": 302,
+            "width": 214,
+            "height": 32
+        },
+        {
+            "id": 7,
+            "content": "You are required to login to view tnis page",
+            "column_min": 489,
+            "row_min": 335,
+            "column_max": 767,
+            "row_max": 353,
+            "width": 278,
+            "height": 18
+        },
+        {
+            "id": 8,
+            "content": "Username",
+            "column_min": 691,
+            "row_min": 385,
+            "column_max": 761,
+            "row_max": 401,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 9,
+            "content": "PasSWOrd",
+            "column_min": 691,
+            "row_min": 419,
+            "column_max": 755,
+            "row_max": 433,
+            "width": 64,
+            "height": 14
+        },
+        {
+            "id": 10,
+            "content": "L06",
+            "column_min": 509,
+            "row_min": 451,
+            "column_max": 545,
+            "row_max": 467,
+            "width": 36,
+            "height": 16
+        },
+        {
+            "id": 11,
+            "content": "Remember me",
+            "column_min": 609,
+            "row_min": 451,
+            "column_max": 709,
+            "row_max": 467,
+            "width": 100,
+            "height": 16
+        },
+        {
+            "id": 12,
+            "content": "Lost your password?",
+            "column_min": 489,
+            "row_min": 502,
+            "column_max": 625,
+            "row_max": 519,
+            "width": 136,
+            "height": 17
+        }
+    ]
+}

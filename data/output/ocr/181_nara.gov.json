@@ -1,0 +1,909 @@
+{
+    "img_shape": [
+        1644,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Blog5 Bookmark Share Contact Us",
+            "column_min": 1389,
+            "row_min": 23,
+            "column_max": 1641,
+            "row_max": 41,
+            "width": 252,
+            "height": 18
+        },
+        {
+            "id": 1,
+            "content": "Search Archives gov",
+            "column_min": 1230,
+            "row_min": 54,
+            "column_max": 1386,
+            "row_max": 80,
+            "width": 156,
+            "height": 26
+        },
+        {
+            "id": 2,
+            "content": "Search",
+            "column_min": 1583,
+            "row_min": 59,
+            "column_max": 1629,
+            "row_max": 75,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 3,
+            "content": "NATIONAL ARCHIVES",
+            "column_min": 405,
+            "row_min": 63,
+            "column_max": 819,
+            "row_max": 101,
+            "width": 414,
+            "height": 38
+        },
+        {
+            "id": 4,
+            "content": "Coronavirus Information",
+            "column_min": 328,
+            "row_min": 143,
+            "column_max": 580,
+            "row_max": 168,
+            "width": 252,
+            "height": 25
+        },
+        {
+            "id": 5,
+            "content": "All research rooms are open byappointment and without limits on days ٥n٥ hours of operation Check the specific facility page for hours and how to make an appointment",
+            "column_min": 331,
+            "row_min": 177,
+            "column_max": 1506,
+            "row_max": 203,
+            "width": 1175,
+            "height": 26
+        },
+        {
+            "id": 6,
+            "content": "The National Archives Museum in Was E ٠hing ton, DC, and Presidential Library museums are open Find out hours of operation on each museum s website Checkour coronavirus information page",
+            "column_min": 331,
+            "row_min": 207,
+            "column_max": 1637,
+            "row_max": 230,
+            "width": 1306,
+            "height": 23
+        },
+        {
+            "id": 7,
+            "content": "for updates",
+            "column_min": 331,
+            "row_min": 231,
+            "column_max": 413,
+            "row_max": 249,
+            "width": 82,
+            "height": 18
+        },
+        {
+            "id": 8,
+            "content": "AMERICA'S",
+            "column_min": 1402,
+            "row_min": 276,
+            "column_max": 1502,
+            "row_max": 300,
+            "width": 100,
+            "height": 24
+        },
+        {
+            "id": 9,
+            "content": "RESEARCH OUR",
+            "column_min": 284,
+            "row_min": 288,
+            "column_max": 428,
+            "row_max": 312,
+            "width": 144,
+            "height": 24
+        },
+        {
+            "id": 10,
+            "content": "VETERANS' SERVICE",
+            "column_min": 561,
+            "row_min": 287,
+            "column_max": 748,
+            "row_max": 312,
+            "width": 187,
+            "height": 25
+        },
+        {
+            "id": 11,
+            "content": "EDUCATOR",
+            "column_min": 842,
+            "row_min": 287,
+            "column_max": 948,
+            "row_max": 311,
+            "width": 106,
+            "height": 24
+        },
+        {
+            "id": 12,
+            "content": "RECORDS",
+            "column_min": 284,
+            "row_min": 312,
+            "column_max": 372,
+            "row_max": 332,
+            "width": 88,
+            "height": 20
+        },
+        {
+            "id": 13,
+            "content": "RECORDS",
+            "column_min": 565,
+            "row_min": 313,
+            "column_max": 653,
+            "row_max": 333,
+            "width": 88,
+            "height": 20
+        },
+        {
+            "id": 14,
+            "content": "RESOURCES",
+            "column_min": 842,
+            "row_min": 309,
+            "column_max": 958,
+            "row_max": 333,
+            "width": 116,
+            "height": 24
+        },
+        {
+            "id": 15,
+            "content": "VISIT US",
+            "column_min": 1122,
+            "row_min": 300,
+            "column_max": 1206,
+            "row_max": 324,
+            "width": 84,
+            "height": 24
+        },
+        {
+            "id": 16,
+            "content": "FOUNDING",
+            "column_min": 1401,
+            "row_min": 301,
+            "column_max": 1503,
+            "row_max": 321,
+            "width": 102,
+            "height": 20
+        },
+        {
+            "id": 17,
+            "content": "DOCUMENTS",
+            "column_min": 1400,
+            "row_min": 322,
+            "column_max": 1524,
+            "row_max": 346,
+            "width": 124,
+            "height": 24
+        },
+        {
+            "id": 18,
+            "content": "Explore our nations history",
+            "column_min": 285,
+            "row_min": 361,
+            "column_max": 481,
+            "row_max": 381,
+            "width": 196,
+            "height": 20
+        },
+        {
+            "id": 19,
+            "content": "Request military records and",
+            "column_min": 565,
+            "row_min": 361,
+            "column_max": 771,
+            "row_max": 381,
+            "width": 206,
+            "height": 20
+        },
+        {
+            "id": 20,
+            "content": "Find primarysources , tools for teaching with documents , and",
+            "column_min": 841,
+            "row_min": 361,
+            "column_max": 1063,
+            "row_max": 402,
+            "width": 222,
+            "height": 41
+        },
+        {
+            "id": 21,
+            "content": "Plana trip to the Museum  to",
+            "column_min": 1123,
+            "row_min": 359,
+            "column_max": 1333,
+            "row_max": 379,
+            "width": 210,
+            "height": 20
+        },
+        {
+            "id": 22,
+            "content": "The Declaration of",
+            "column_min": 1403,
+            "row_min": 359,
+            "column_max": 1537,
+            "row_max": 380,
+            "width": 134,
+            "height": 21
+        },
+        {
+            "id": 23,
+            "content": "throughour documents",
+            "column_min": 285,
+            "row_min": 381,
+            "column_max": 455,
+            "row_max": 401,
+            "width": 170,
+            "height": 20
+        },
+        {
+            "id": 24,
+            "content": "learn about other services for",
+            "column_min": 565,
+            "row_min": 381,
+            "column_max": 775,
+            "row_max": 399,
+            "width": 210,
+            "height": 18
+        },
+        {
+            "id": 25,
+            "content": "one of the Presidential Libraries ,",
+            "column_min": 1123,
+            "row_min": 380,
+            "column_max": 1355,
+            "row_max": 399,
+            "width": 232,
+            "height": 19
+        },
+        {
+            "id": 26,
+            "content": "Independence , the Constitution, and the Bill of Rights _(0»!(",
+            "column_min": 1402,
+            "row_min": 379,
+            "column_max": 1657,
+            "row_max": 479,
+            "width": 255,
+            "height": 100
+        },
+        {
+            "id": 27,
+            "content": "photos  and records",
+            "column_min": 285,
+            "row_min": 401,
+            "column_max": 429,
+            "row_max": 419,
+            "width": 144,
+            "height": 18
+        },
+        {
+            "id": 28,
+            "content": "yourself ora family member",
+            "column_min": 564,
+            "row_min": 400,
+            "column_max": 769,
+            "row_max": 419,
+            "width": 205,
+            "height": 19
+        },
+        {
+            "id": 29,
+            "content": "student and educator programs",
+            "column_min": 843,
+            "row_min": 401,
+            "column_max": 1073,
+            "row_max": 419,
+            "width": 230,
+            "height": 18
+        },
+        {
+            "id": 30,
+            "content": "or to conduct research",
+            "column_min": 1123,
+            "row_min": 401,
+            "column_max": 1285,
+            "row_max": 417,
+            "width": 162,
+            "height": 16
+        },
+        {
+            "id": 31,
+            "content": "Archives News",
+            "column_min": 1115,
+            "row_min": 643,
+            "column_max": 1282,
+            "row_max": 670,
+            "width": 167,
+            "height": 27
+        },
+        {
+            "id": 32,
+            "content": "Caribbean American Heritage Month",
+            "column_min": 1116,
+            "row_min": 714,
+            "column_max": 1394,
+            "row_max": 740,
+            "width": 278,
+            "height": 26
+        },
+        {
+            "id": 33,
+            "content": "LGBTQ+ Pride Month",
+            "column_min": 1116,
+            "row_min": 742,
+            "column_max": 1286,
+            "row_max": 766,
+            "width": 170,
+            "height": 24
+        },
+        {
+            "id": 34,
+            "content": "Archivist of the United States David S Ferriero Reflects on His Tenure Upon Retirement",
+            "column_min": 1116,
+            "row_min": 770,
+            "column_max": 1590,
+            "row_max": 814,
+            "width": 474,
+            "height": 44
+        },
+        {
+            "id": 35,
+            "content": "٧٤٧ ١٤٤١١٥٢٤5",
+            "column_min": 1117,
+            "row_min": 831,
+            "column_max": 1217,
+            "row_max": 847,
+            "width": 100,
+            "height": 16
+        },
+        {
+            "id": 36,
+            "content": "Upcoming Events",
+            "column_min": 1262,
+            "row_min": 826,
+            "column_max": 1388,
+            "row_max": 850,
+            "width": 126,
+            "height": 24
+        },
+        {
+            "id": 37,
+            "content": "Caribbean American Heritage Month: Student Nurses from the Virgin Islands, ca. 1919",
+            "column_min": 340,
+            "row_min": 865,
+            "column_max": 1086,
+            "row_max": 940,
+            "width": 746,
+            "height": 75
+        },
+        {
+            "id": 38,
+            "content": "Information For٠ ",
+            "column_min": 291,
+            "row_min": 1003,
+            "column_max": 439,
+            "row_max": 1023,
+            "width": 148,
+            "height": 20
+        },
+        {
+            "id": 39,
+            "content": "Publications",
+            "column_min": 519,
+            "row_min": 1003,
+            "column_max": 623,
+            "row_max": 1023,
+            "width": 104,
+            "height": 20
+        },
+        {
+            "id": 40,
+            "content": "Orgs. & Offices",
+            "column_min": 748,
+            "row_min": 1002,
+            "column_max": 870,
+            "row_max": 1028,
+            "width": 122,
+            "height": 26
+        },
+        {
+            "id": 41,
+            "content": "About Us",
+            "column_min": 977,
+            "row_min": 1005,
+            "column_max": 1053,
+            "row_max": 1023,
+            "width": 76,
+            "height": 18
+        },
+        {
+            "id": 42,
+            "content": "Want To.",
+            "column_min": 1213,
+            "row_min": 1005,
+            "column_max": 1299,
+            "row_max": 1023,
+            "width": 86,
+            "height": 18
+        },
+        {
+            "id": 43,
+            "content": "Participate",
+            "column_min": 1430,
+            "row_min": 1002,
+            "column_max": 1524,
+            "row_max": 1026,
+            "width": 94,
+            "height": 24
+        },
+        {
+            "id": 44,
+            "content": "Citize٨ Archivists",
+            "column_min": 293,
+            "row_min": 1039,
+            "column_max": 399,
+            "row_max": 1053,
+            "width": 106,
+            "height": 14
+        },
+        {
+            "id": 45,
+            "content": "Today s Federal Register",
+            "column_min": 521,
+            "row_min": 1039,
+            "column_max": 673,
+            "row_max": 1055,
+            "width": 152,
+            "height": 16
+        },
+        {
+            "id": 46,
+            "content": "Center for Legislative Archives",
+            "column_min": 749,
+            "row_min": 1039,
+            "column_max": 939,
+            "row_max": 1057,
+            "width": 190,
+            "height": 18
+        },
+        {
+            "id": 47,
+            "content": "Whatis the National Archivgs?",
+            "column_min": 977,
+            "row_min": 1039,
+            "column_max": 1159,
+            "row_max": 1053,
+            "width": 182,
+            "height": 14
+        },
+        {
+            "id": 48,
+            "content": "Get Mly Military Record",
+            "column_min": 1205,
+            "row_min": 1037,
+            "column_max": 1343,
+            "row_max": 1055,
+            "width": 138,
+            "height": 18
+        },
+        {
+            "id": 49,
+            "content": "Attend all Event",
+            "column_min": 1433,
+            "row_min": 1039,
+            "column_max": 1533,
+            "row_max": 1053,
+            "width": 100,
+            "height": 14
+        },
+        {
+            "id": 50,
+            "content": "Federal Employees",
+            "column_min": 293,
+            "row_min": 1061,
+            "column_max": 413,
+            "row_max": 1079,
+            "width": 120,
+            "height": 18
+        },
+        {
+            "id": 51,
+            "content": "Prologue Magazine",
+            "column_min": 520,
+            "row_min": 1059,
+            "column_max": 639,
+            "row_max": 1080,
+            "width": 119,
+            "height": 21
+        },
+        {
+            "id": 52,
+            "content": "Federal Records Center",
+            "column_min": 749,
+            "row_min": 1061,
+            "column_max": 897,
+            "row_max": 1077,
+            "width": 148,
+            "height": 16
+        },
+        {
+            "id": 53,
+            "content": "Doing Business with Us",
+            "column_min": 977,
+            "row_min": 1061,
+            "column_max": 1119,
+            "row_max": 1079,
+            "width": 142,
+            "height": 18
+        },
+        {
+            "id": 54,
+            "content": "Plan Research Visit",
+            "column_min": 1205,
+            "row_min": 1061,
+            "column_max": 1333,
+            "row_max": 1077,
+            "width": 128,
+            "height": 16
+        },
+        {
+            "id": 55,
+            "content": "Donate to the Archives",
+            "column_min": 1433,
+            "row_min": 1061,
+            "column_max": 1575,
+            "row_max": 1077,
+            "width": 142,
+            "height": 16
+        },
+        {
+            "id": 56,
+            "content": "Genealogists",
+            "column_min": 292,
+            "row_min": 1083,
+            "column_max": 377,
+            "row_max": 1104,
+            "width": 85,
+            "height": 21
+        },
+        {
+            "id": 57,
+            "content": "Subscribe to Email Newsletters",
+            "column_min": 521,
+            "row_min": 1085,
+            "column_max": 713,
+            "row_max": 1101,
+            "width": 192,
+            "height": 16
+        },
+        {
+            "id": 58,
+            "content": "Office of the ederal Register",
+            "column_min": 749,
+            "row_min": 1085,
+            "column_max": 933,
+            "row_max": 1103,
+            "width": 184,
+            "height": 18
+        },
+        {
+            "id": 59,
+            "content": "Plans and Reports",
+            "column_min": 977,
+            "row_min": 1085,
+            "column_max": 1089,
+            "row_max": 1103,
+            "width": 112,
+            "height": 18
+        },
+        {
+            "id": 60,
+            "content": "Visit the Museumn",
+            "column_min": 1205,
+            "row_min": 1085,
+            "column_max": 1309,
+            "row_max": 1101,
+            "width": 104,
+            "height": 16
+        },
+        {
+            "id": 61,
+            "content": "Work at the Archives",
+            "column_min": 1433,
+            "row_min": 1085,
+            "column_max": 1561,
+            "row_max": 1101,
+            "width": 128,
+            "height": 16
+        },
+        {
+            "id": 62,
+            "content": "Members of Congress",
+            "column_min": 293,
+            "row_min": 1108,
+            "column_max": 431,
+            "row_max": 1128,
+            "width": 138,
+            "height": 20
+        },
+        {
+            "id": 63,
+            "content": "All Publications",
+            "column_min": 521,
+            "row_min": 1109,
+            "column_max": 615,
+            "row_max": 1125,
+            "width": 94,
+            "height": 16
+        },
+        {
+            "id": 64,
+            "content": "Office of the Inspector General",
+            "column_min": 749,
+            "row_min": 1109,
+            "column_max": 941,
+            "row_max": 1125,
+            "width": 192,
+            "height": 16
+        },
+        {
+            "id": 65,
+            "content": "Oper Government",
+            "column_min": 977,
+            "row_min": 1111,
+            "column_max": 1093,
+            "row_max": 1125,
+            "width": 116,
+            "height": 14
+        },
+        {
+            "id": 66,
+            "content": "View Online Exhibits",
+            "column_min": 1205,
+            "row_min": 1109,
+            "column_max": 1327,
+            "row_max": 1125,
+            "width": 122,
+            "height": 16
+        },
+        {
+            "id": 67,
+            "content": "Volunteer at the Archives",
+            "column_min": 1433,
+            "row_min": 1109,
+            "column_max": 1587,
+            "row_max": 1125,
+            "width": 154,
+            "height": 16
+        },
+        {
+            "id": 68,
+            "content": "Preservation",
+            "column_min": 293,
+            "row_min": 1133,
+            "column_max": 375,
+            "row_max": 1149,
+            "width": 82,
+            "height": 16
+        },
+        {
+            "id": 69,
+            "content": "Presidential Libraries",
+            "column_min": 749,
+            "row_min": 1133,
+            "column_max": 881,
+            "row_max": 1149,
+            "width": 132,
+            "height": 16
+        },
+        {
+            "id": 70,
+            "content": "Our Plain Language Activities",
+            "column_min": 977,
+            "row_min": 1133,
+            "column_max": 1155,
+            "row_max": 1151,
+            "width": 178,
+            "height": 18
+        },
+        {
+            "id": 71,
+            "content": "Apply for Grant",
+            "column_min": 1205,
+            "row_min": 1133,
+            "column_max": 1311,
+            "row_max": 1151,
+            "width": 106,
+            "height": 18
+        },
+        {
+            "id": 72,
+            "content": "Records Managers",
+            "column_min": 293,
+            "row_min": 1157,
+            "column_max": 409,
+            "row_max": 1175,
+            "width": 116,
+            "height": 18
+        },
+        {
+            "id": 73,
+            "content": "Staff Directory",
+            "column_min": 749,
+            "row_min": 1156,
+            "column_max": 841,
+            "row_max": 1175,
+            "width": 92,
+            "height": 19
+        },
+        {
+            "id": 74,
+            "content": "The Press",
+            "column_min": 293,
+            "row_min": 1181,
+            "column_max": 357,
+            "row_max": 1197,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 75,
+            "content": "ResoUIces",
+            "column_min": 293,
+            "row_min": 1221,
+            "column_max": 377,
+            "row_max": 1237,
+            "width": 84,
+            "height": 16
+        },
+        {
+            "id": 76,
+            "content": "Shop Online",
+            "column_min": 518,
+            "row_min": 1216,
+            "column_max": 624,
+            "row_max": 1240,
+            "width": 106,
+            "height": 24
+        },
+        {
+            "id": 77,
+            "content": "٨-I ١٨d٤x",
+            "column_min": 293,
+            "row_min": 1253,
+            "column_max": 353,
+            "row_max": 1267,
+            "width": 60,
+            "height": 14
+        },
+        {
+            "id": 78,
+            "content": "Visit the National Archives Store",
+            "column_min": 521,
+            "row_min": 1253,
+            "column_max": 717,
+            "row_max": 1267,
+            "width": 196,
+            "height": 14
+        },
+        {
+            "id": 79,
+            "content": "Am٤r١ca' Founding Docs",
+            "column_min": 293,
+            "row_min": 1275,
+            "column_max": 447,
+            "row_max": 1293,
+            "width": 154,
+            "height": 18
+        },
+        {
+            "id": 80,
+            "content": "Reproductions and BU٧",
+            "column_min": 519,
+            "row_min": 1276,
+            "column_max": 663,
+            "row_max": 1293,
+            "width": 144,
+            "height": 17
+        },
+        {
+            "id": 81,
+            "content": "Microfilm",
+            "column_min": 521,
+            "row_min": 1291,
+            "column_max": 579,
+            "row_max": 1307,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 82,
+            "content": "Contact Us",
+            "column_min": 293,
+            "row_min": 1299,
+            "column_max": 363,
+            "row_max": 1315,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 83,
+            "content": "En Espaniol",
+            "column_min": 293,
+            "row_min": 1323,
+            "column_max": 363,
+            "row_max": 1339,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 84,
+            "content": "FAQs",
+            "column_min": 293,
+            "row_min": 1347,
+            "column_max": 327,
+            "row_max": 1363,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 85,
+            "content": "Forn5",
+            "column_min": 293,
+            "row_min": 1373,
+            "column_max": 335,
+            "row_max": 1387,
+            "width": 42,
+            "height": 14
+        },
+        {
+            "id": 86,
+            "content": "CONNECT WITH US",
+            "column_min": 890,
+            "row_min": 1468,
+            "column_max": 1030,
+            "row_max": 1492,
+            "width": 140,
+            "height": 24
+        },
+        {
+            "id": 87,
+            "content": "Contact Us Accessibility ' Privacy Policy ' Freedom of Information Act No FEAR Act  USAgOv",
+            "column_min": 681,
+            "row_min": 1557,
+            "column_max": 1243,
+            "row_max": 1575,
+            "width": 562,
+            "height": 18
+        },
+        {
+            "id": 88,
+            "content": "The U S, National Archives and Records Administration",
+            "column_min": 779,
+            "row_min": 1587,
+            "column_max": 1143,
+            "row_max": 1603,
+            "width": 364,
+            "height": 16
+        },
+        {
+            "id": 89,
+            "content": "1-86-|/R4-|/4R4 0r 1-866-272-6272",
+            "column_min": 857,
+            "row_min": 1607,
+            "column_max": 1067,
+            "row_max": 1623,
+            "width": 210,
+            "height": 16
+        }
+    ]
+}

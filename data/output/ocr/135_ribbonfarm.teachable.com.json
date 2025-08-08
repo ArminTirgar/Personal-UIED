@@ -1,0 +1,789 @@
+{
+    "img_shape": [
+        2022,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Sign Up",
+            "column_min": 1475,
+            "row_min": 21,
+            "column_max": 1529,
+            "row_max": 39,
+            "width": 54,
+            "height": 18
+        },
+        {
+            "id": 1,
+            "content": "Privacy Policy",
+            "column_min": 580,
+            "row_min": 125,
+            "column_max": 751,
+            "row_max": 161,
+            "width": 171,
+            "height": 36
+        },
+        {
+            "id": 2,
+            "content": "This Privacy Policy",
+            "column_min": 585,
+            "row_min": 167,
+            "column_max": 702,
+            "row_max": 189,
+            "width": 117,
+            "height": 22
+        },
+        {
+            "id": 3,
+            "content": "governs the manner in which the website collects ٧5٤5 maintains and discloses information collected",
+            "column_min": 702,
+            "row_min": 171,
+            "column_max": 1339,
+            "row_max": 189,
+            "width": 637,
+            "height": 18
+        },
+        {
+            "id": 4,
+            "content": "from users feach",
+            "column_min": 583,
+            "row_min": 191,
+            "column_max": 691,
+            "row_max": 207,
+            "width": 108,
+            "height": 16
+        },
+        {
+            "id": 5,
+            "content": "User ) of the website سSite ) This privacy policy applies to the Site and all products and services",
+            "column_min": 709,
+            "row_min": 189,
+            "column_max": 1301,
+            "row_max": 209,
+            "width": 592,
+            "height": 20
+        },
+        {
+            "id": 6,
+            "content": "offered by company",
+            "column_min": 585,
+            "row_min": 211,
+            "column_max": 713,
+            "row_max": 229,
+            "width": 128,
+            "height": 18
+        },
+        {
+            "id": 7,
+            "content": "Persona identification information",
+            "column_min": 585,
+            "row_min": 251,
+            "column_max": 813,
+            "row_max": 267,
+            "width": 228,
+            "height": 16
+        },
+        {
+            "id": 8,
+            "content": "We may collect personal identification information from Users in variety of ways, including but not limited to when",
+            "column_min": 585,
+            "row_min": 291,
+            "column_max": 1303,
+            "row_max": 309,
+            "width": 718,
+            "height": 18
+        },
+        {
+            "id": 9,
+            "content": "Users visit our site, register on the site, subscribe to the newsletter and in connection with other activities",
+            "column_min": 585,
+            "row_min": 312,
+            "column_max": 1245,
+            "row_max": 329,
+            "width": 660,
+            "height": 17
+        },
+        {
+            "id": 10,
+            "content": "5٤٢٧١٥٤5،",
+            "column_min": 1249,
+            "row_min": 315,
+            "column_max": 1305,
+            "row_max": 327,
+            "width": 56,
+            "height": 12
+        },
+        {
+            "id": 11,
+            "content": "Ieatures Or resources we make available on Our Site ",
+            "column_min": 583,
+            "row_min": 333,
+            "column_max": 911,
+            "row_max": 347,
+            "width": 328,
+            "height": 14
+        },
+        {
+            "id": 12,
+            "content": "Users may be asked for as appropriate  email address Users may",
+            "column_min": 915,
+            "row_min": 331,
+            "column_max": 1329,
+            "row_max": 350,
+            "width": 414,
+            "height": 19
+        },
+        {
+            "id": 13,
+            "content": "however  visit our Site anonymously We will collect personal identitication information from Users only they voluntarily",
+            "column_min": 582,
+            "row_min": 351,
+            "column_max": 1327,
+            "row_max": 369,
+            "width": 745,
+            "height": 18
+        },
+        {
+            "id": 14,
+            "content": "submit such information to us.",
+            "column_min": 583,
+            "row_min": 373,
+            "column_max": 771,
+            "row_max": 387,
+            "width": 188,
+            "height": 14
+        },
+        {
+            "id": 15,
+            "content": "Users can always refuse to supply personally identification information except that",
+            "column_min": 775,
+            "row_min": 372,
+            "column_max": 1289,
+            "row_max": 390,
+            "width": 514,
+            "height": 18
+        },
+        {
+            "id": 16,
+            "content": "I٥y",
+            "column_min": 1299,
+            "row_min": 375,
+            "column_max": 1329,
+            "row_max": 389,
+            "width": 30,
+            "height": 14
+        },
+        {
+            "id": 17,
+            "content": "prevent them from engaging in certain Site relatec activities",
+            "column_min": 585,
+            "row_min": 391,
+            "column_max": 957,
+            "row_max": 412,
+            "width": 372,
+            "height": 21
+        },
+        {
+            "id": 18,
+            "content": "Non personal identification information",
+            "column_min": 585,
+            "row_min": 433,
+            "column_max": 843,
+            "row_max": 451,
+            "width": 258,
+            "height": 18
+        },
+        {
+            "id": 19,
+            "content": "We may collect non personal identification information about Users whenever they interact with our Site  Non personal",
+            "column_min": 585,
+            "row_min": 471,
+            "column_max": 1321,
+            "row_max": 492,
+            "width": 736,
+            "height": 21
+        },
+        {
+            "id": 20,
+            "content": "identification information may include the browser name the type of computer and technical information about Users",
+            "column_min": 583,
+            "row_min": 493,
+            "column_max": 1309,
+            "row_max": 511,
+            "width": 726,
+            "height": 18
+        },
+        {
+            "id": 21,
+            "content": "means of connection to our Site such as the operating system and the Internet ٤٢vic٤ providers utilized and other",
+            "column_min": 583,
+            "row_min": 511,
+            "column_max": 1303,
+            "row_max": 531,
+            "width": 720,
+            "height": 20
+        },
+        {
+            "id": 22,
+            "content": "similar information ",
+            "column_min": 583,
+            "row_min": 533,
+            "column_max": 701,
+            "row_max": 549,
+            "width": 118,
+            "height": 16
+        },
+        {
+            "id": 23,
+            "content": "Web browser cookies",
+            "column_min": 585,
+            "row_min": 575,
+            "column_max": 725,
+            "row_max": 589,
+            "width": 140,
+            "height": 14
+        },
+        {
+            "id": 24,
+            "content": "Our Site may use cookies ",
+            "column_min": 585,
+            "row_min": 615,
+            "column_max": 749,
+            "row_max": 631,
+            "width": 164,
+            "height": 16
+        },
+        {
+            "id": 25,
+            "content": "enhance User experience  User's web browser places cookies on their hard drive for",
+            "column_min": 768,
+            "row_min": 613,
+            "column_max": 1303,
+            "row_max": 632,
+            "width": 535,
+            "height": 19
+        },
+        {
+            "id": 26,
+            "content": "recordkeeping purposes and sometimes to track information about them User may choose to set their web browser to",
+            "column_min": 583,
+            "row_min": 635,
+            "column_max": 1327,
+            "row_max": 651,
+            "width": 744,
+            "height": 16
+        },
+        {
+            "id": 27,
+            "content": "refuse cookies ٥٢ [0 alert you when cookies are being sent If they do so note that some parts of the Site may not",
+            "column_min": 583,
+            "row_min": 655,
+            "column_max": 1297,
+            "row_max": 671,
+            "width": 714,
+            "height": 16
+        },
+        {
+            "id": 28,
+            "content": "function properly",
+            "column_min": 583,
+            "row_min": 675,
+            "column_max": 697,
+            "row_max": 691,
+            "width": 114,
+            "height": 16
+        },
+        {
+            "id": 29,
+            "content": "How we use collected information",
+            "column_min": 585,
+            "row_min": 715,
+            "column_max": 809,
+            "row_max": 731,
+            "width": 224,
+            "height": 16
+        },
+        {
+            "id": 30,
+            "content": "Company may collect and use Users personal information for the following purposes-",
+            "column_min": 584,
+            "row_min": 754,
+            "column_max": 1111,
+            "row_max": 773,
+            "width": 527,
+            "height": 19
+        },
+        {
+            "id": 31,
+            "content": "To improve customer service",
+            "column_min": 623,
+            "row_min": 775,
+            "column_max": 843,
+            "row_max": 795,
+            "width": 220,
+            "height": 20
+        },
+        {
+            "id": 32,
+            "content": "Information you provide helps us respond to your customer service requests and support",
+            "column_min": 622,
+            "row_min": 800,
+            "column_max": 1292,
+            "row_max": 825,
+            "width": 670,
+            "height": 25
+        },
+        {
+            "id": 33,
+            "content": "needs more efficiently",
+            "column_min": 622,
+            "row_min": 825,
+            "column_max": 798,
+            "row_max": 850,
+            "width": 176,
+            "height": 25
+        },
+        {
+            "id": 34,
+            "content": "To personolize user experience",
+            "column_min": 625,
+            "row_min": 870,
+            "column_max": 863,
+            "row_max": 889,
+            "width": 238,
+            "height": 19
+        },
+        {
+            "id": 35,
+            "content": "We may use information in the aggregate to understand how our Users as group use the",
+            "column_min": 622,
+            "row_min": 894,
+            "column_max": 1295,
+            "row_max": 918,
+            "width": 673,
+            "height": 24
+        },
+        {
+            "id": 36,
+            "content": "services and resources provided on our Site _",
+            "column_min": 623,
+            "row_min": 922,
+            "column_max": 957,
+            "row_max": 941,
+            "width": 334,
+            "height": 19
+        },
+        {
+            "id": 37,
+            "content": "To send periodic emoils",
+            "column_min": 622,
+            "row_min": 960,
+            "column_max": 808,
+            "row_max": 984,
+            "width": 186,
+            "height": 24
+        },
+        {
+            "id": 38,
+            "content": "We may use the email address to send User information and updates pertaining to their order",
+            "column_min": 623,
+            "row_min": 986,
+            "column_max": 1326,
+            "row_max": 1010,
+            "width": 703,
+            "height": 24
+        },
+        {
+            "id": 39,
+            "content": "It may also be used to respond to their inquiries, questions and or other requests  If User",
+            "column_min": 621,
+            "row_min": 1012,
+            "column_max": 1291,
+            "row_max": 1036,
+            "width": 670,
+            "height": 24
+        },
+        {
+            "id": 40,
+            "content": "decides to optin to our mailing list, they will receive emails that may include company news",
+            "column_min": 625,
+            "row_min": 1041,
+            "column_max": 1305,
+            "row_max": 1061,
+            "width": 680,
+            "height": 20
+        },
+        {
+            "id": 41,
+            "content": "updates, related product or service information, etc If at any time the User would like to",
+            "column_min": 624,
+            "row_min": 1064,
+            "column_max": 1280,
+            "row_max": 1088,
+            "width": 656,
+            "height": 24
+        },
+        {
+            "id": 42,
+            "content": "unsubscribe from receiving future emails",
+            "column_min": 625,
+            "row_min": 1093,
+            "column_max": 931,
+            "row_max": 1113,
+            "width": 306,
+            "height": 20
+        },
+        {
+            "id": 43,
+            "content": "We",
+            "column_min": 937,
+            "row_min": 1097,
+            "column_max": 961,
+            "row_max": 1111,
+            "width": 24,
+            "height": 14
+        },
+        {
+            "id": 44,
+            "content": "include detailed unsubscribe instructions at the",
+            "column_min": 961,
+            "row_min": 1091,
+            "column_max": 1315,
+            "row_max": 1111,
+            "width": 354,
+            "height": 20
+        },
+        {
+            "id": 45,
+            "content": "bottom of each email or User may contact us via our Site ",
+            "column_min": 624,
+            "row_min": 1116,
+            "column_max": 1048,
+            "row_max": 1140,
+            "width": 424,
+            "height": 24
+        },
+        {
+            "id": 46,
+            "content": "How we protect your information",
+            "column_min": 585,
+            "row_min": 1159,
+            "column_max": 801,
+            "row_max": 1177,
+            "width": 216,
+            "height": 18
+        },
+        {
+            "id": 47,
+            "content": "We adopt appropriate data collection  storage and processing practices and ecurity Ieasures",
+            "column_min": 585,
+            "row_min": 1199,
+            "column_max": 1171,
+            "row_max": 1217,
+            "width": 586,
+            "height": 18
+        },
+        {
+            "id": 48,
+            "content": "protect against",
+            "column_min": 1189,
+            "row_min": 1201,
+            "column_max": 1285,
+            "row_max": 1217,
+            "width": 96,
+            "height": 16
+        },
+        {
+            "id": 49,
+            "content": "unauthorized access alteration  disclosure or destruction of your personal information ٧5٤٢٨٥١٨٤ |٥55w0|0 transaction",
+            "column_min": 583,
+            "row_min": 1219,
+            "column_max": 1333,
+            "row_max": 1235,
+            "width": 750,
+            "height": 16
+        },
+        {
+            "id": 50,
+            "content": "information and data stored on our Site ",
+            "column_min": 583,
+            "row_min": 1239,
+            "column_max": 829,
+            "row_max": 1255,
+            "width": 246,
+            "height": 16
+        },
+        {
+            "id": 51,
+            "content": "Sharing your persona information",
+            "column_min": 585,
+            "row_min": 1281,
+            "column_max": 807,
+            "row_max": 1297,
+            "width": 222,
+            "height": 16
+        },
+        {
+            "id": 52,
+            "content": "W٤ do not se١١, trad٤ Or rent Users personal identification information to others We may share generic aggregated",
+            "column_min": 585,
+            "row_min": 1320,
+            "column_max": 1297,
+            "row_max": 1338,
+            "width": 712,
+            "height": 18
+        },
+        {
+            "id": 53,
+            "content": "demographic information not linked to any personal identification information regarding visitors and users with our",
+            "column_min": 585,
+            "row_min": 1341,
+            "column_max": 1293,
+            "row_max": 1357,
+            "width": 708,
+            "height": 16
+        },
+        {
+            "id": 54,
+            "content": "business partners trusted arfiliates and advertisers for the purposes outlined above ",
+            "column_min": 585,
+            "row_min": 1361,
+            "column_max": 1109,
+            "row_max": 1377,
+            "width": 524,
+            "height": 16
+        },
+        {
+            "id": 55,
+            "content": "Third party websites",
+            "column_min": 585,
+            "row_min": 1401,
+            "column_max": 719,
+            "row_max": 1419,
+            "width": 134,
+            "height": 18
+        },
+        {
+            "id": 56,
+            "content": "Users may find advertising or other content on our Site that link to the sites and services of our partners, suppliers ",
+            "column_min": 585,
+            "row_min": 1441,
+            "column_max": 1299,
+            "row_max": 1459,
+            "width": 714,
+            "height": 18
+        },
+        {
+            "id": 57,
+            "content": "advertisers, sponsors  licensors and other third parties We do not control the content or links that appear on these sites",
+            "column_min": 583,
+            "row_min": 1461,
+            "column_max": 1333,
+            "row_max": 1479,
+            "width": 750,
+            "height": 18
+        },
+        {
+            "id": 58,
+            "content": "an٥ ٥r٤ not",
+            "column_min": 585,
+            "row_min": 1483,
+            "column_max": 659,
+            "row_max": 1497,
+            "width": 74,
+            "height": 14
+        },
+        {
+            "id": 59,
+            "content": "responsible for the practices employed by websites linked to or from our Site In addition  these sites or",
+            "column_min": 658,
+            "row_min": 1480,
+            "column_max": 1305,
+            "row_max": 1500,
+            "width": 647,
+            "height": 20
+        },
+        {
+            "id": 60,
+            "content": "services",
+            "column_min": 583,
+            "row_min": 1503,
+            "column_max": 639,
+            "row_max": 1517,
+            "width": 56,
+            "height": 14
+        },
+        {
+            "id": 61,
+            "content": "including their content and links may be constantly changing These sites and ervices may have their own",
+            "column_min": 642,
+            "row_min": 1499,
+            "column_max": 1311,
+            "row_max": 1519,
+            "width": 669,
+            "height": 20
+        },
+        {
+            "id": 62,
+            "content": "privacy policies and customer service policies  Browsing and interaction on any other website , including websites which",
+            "column_min": 585,
+            "row_min": 1519,
+            "column_max": 1329,
+            "row_max": 1539,
+            "width": 744,
+            "height": 20
+        },
+        {
+            "id": 63,
+            "content": "have link to our Site, is subject to that website' own terms and policies ",
+            "column_min": 583,
+            "row_min": 1541,
+            "column_max": 1039,
+            "row_max": 1557,
+            "width": 456,
+            "height": 16
+        },
+        {
+            "id": 64,
+            "content": "Changes to this privacy policy",
+            "column_min": 584,
+            "row_min": 1580,
+            "column_max": 783,
+            "row_max": 1600,
+            "width": 199,
+            "height": 20
+        },
+        {
+            "id": 65,
+            "content": "Company has the discretion to update this privacy policy at any time When we do we will revise the updated date at the",
+            "column_min": 584,
+            "row_min": 1622,
+            "column_max": 1333,
+            "row_max": 1640,
+            "width": 749,
+            "height": 18
+        },
+        {
+            "id": 66,
+            "content": "bottom of this page We encourage Users to frequently check this page for any changes",
+            "column_min": 585,
+            "row_min": 1642,
+            "column_max": 1133,
+            "row_max": 1660,
+            "width": 548,
+            "height": 18
+        },
+        {
+            "id": 67,
+            "content": "stay informed about how wve",
+            "column_min": 1151,
+            "row_min": 1643,
+            "column_max": 1329,
+            "row_max": 1659,
+            "width": 178,
+            "height": 16
+        },
+        {
+            "id": 68,
+            "content": "are helping to protect the personal information we collect You acknowledge and agree that it is your responsibility to",
+            "column_min": 583,
+            "row_min": 1661,
+            "column_max": 1309,
+            "row_max": 1681,
+            "width": 726,
+            "height": 20
+        },
+        {
+            "id": 69,
+            "content": "review this privacy policy periodically ٥٨٥ become aware of modifications",
+            "column_min": 583,
+            "row_min": 1682,
+            "column_max": 1039,
+            "row_max": 1699,
+            "width": 456,
+            "height": 17
+        },
+        {
+            "id": 70,
+            "content": "Your cceptance of these terms",
+            "column_min": 585,
+            "row_min": 1723,
+            "column_max": 791,
+            "row_max": 1739,
+            "width": 206,
+            "height": 16
+        },
+        {
+            "id": 71,
+            "content": "By using this Site, you signify your acc ptance of this policy If you do not agree to this policy please do not use our Site",
+            "column_min": 583,
+            "row_min": 1761,
+            "column_max": 1333,
+            "row_max": 1781,
+            "width": 750,
+            "height": 20
+        },
+        {
+            "id": 72,
+            "content": "Your continued use of the Site following the posting of changes to this policy will be deemed your acceptance of those",
+            "column_min": 583,
+            "row_min": 1782,
+            "column_max": 1323,
+            "row_max": 1801,
+            "width": 740,
+            "height": 19
+        },
+        {
+            "id": 73,
+            "content": "changes ",
+            "column_min": 585,
+            "row_min": 1805,
+            "column_max": 641,
+            "row_max": 1821,
+            "width": 56,
+            "height": 16
+        },
+        {
+            "id": 74,
+            "content": "The Ribbonfarm School 2022",
+            "column_min": 462,
+            "row_min": 1931,
+            "column_max": 698,
+            "row_max": 1958,
+            "width": 236,
+            "height": 27
+        },
+        {
+            "id": 75,
+            "content": "Terms of Use",
+            "column_min": 917,
+            "row_min": 1931,
+            "column_max": 1003,
+            "row_max": 1947,
+            "width": 86,
+            "height": 16
+        },
+        {
+            "id": 76,
+            "content": "Teach Online with teachable",
+            "column_min": 1244,
+            "row_min": 1928,
+            "column_max": 1460,
+            "row_max": 1952,
+            "width": 216,
+            "height": 24
+        },
+        {
+            "id": 77,
+            "content": "Frivacy Policy",
+            "column_min": 916,
+            "row_min": 1949,
+            "column_max": 1005,
+            "row_max": 1970,
+            "width": 89,
+            "height": 21
+        }
+    ]
+}

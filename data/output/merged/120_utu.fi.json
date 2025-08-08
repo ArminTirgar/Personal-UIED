@@ -1,0 +1,22 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Text",
+            "height": 8,
+            "width": 19,
+            "position": {
+                "column_min": 391,
+                "row_min": 32,
+                "column_max": 410,
+                "row_max": 40
+            },
+            "text_content": "nginx"
+        }
+    ],
+    "img_shape": [
+        450,
+        800,
+        3
+    ]
+}

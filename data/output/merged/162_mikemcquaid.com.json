@@ -1,0 +1,110 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 30,
+            "width": 60,
+            "position": {
+                "column_min": 54,
+                "row_min": 133,
+                "column_max": 114,
+                "row_max": 163
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 6,
+            "width": 43,
+            "position": {
+                "column_min": 63,
+                "row_min": 771,
+                "column_max": 106,
+                "row_max": 777
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 13,
+            "width": 14,
+            "position": {
+                "column_min": 60,
+                "row_min": 785,
+                "column_max": 74,
+                "row_max": 798
+            }
+        },
+        {
+            "id": 3,
+            "class": "Text",
+            "height": 7,
+            "width": 49,
+            "position": {
+                "column_min": 55,
+                "row_min": 11,
+                "column_max": 104,
+                "row_max": 18
+            },
+            "text_content": "Digital Rights Management Cperating Systes"
+        },
+        {
+            "id": 4,
+            "class": "Text",
+            "height": 2,
+            "width": 7,
+            "position": {
+                "column_min": 104,
+                "row_min": 12,
+                "column_max": 111,
+                "row_max": 14
+            },
+            "text_content": "٨0"
+        },
+        {
+            "id": 5,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 62,
+                "row_min": 761,
+                "column_max": 75,
+                "row_max": 764
+            },
+            "text_content": "Subscribe"
+        },
+        {
+            "id": 6,
+            "class": "Text",
+            "height": 3,
+            "width": 26,
+            "position": {
+                "column_min": 83,
+                "row_min": 761,
+                "column_max": 109,
+                "row_max": 764
+            },
+            "text_content": "notiffied about new"
+        },
+        {
+            "id": 7,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 89,
+                "row_min": 789,
+                "column_max": 95,
+                "row_max": 792
+            },
+            "text_content": "` Tuitter"
+        }
+    ],
+    "img_shape": [
+        800,
+        171,
+        3
+    ]
+}

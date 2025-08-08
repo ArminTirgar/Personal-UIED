@@ -1,0 +1,589 @@
+{
+    "img_shape": [
+        10111,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "دررافت",
+            "column_min": 69,
+            "row_min": 13,
+            "column_max": 175,
+            "row_max": 41,
+            "width": 106,
+            "height": 28
+        },
+        {
+            "id": 1,
+            "content": "500 هزار تومان تخفیف",
+            "column_min": 516,
+            "row_min": 2,
+            "column_max": 929,
+            "row_max": 68,
+            "width": 413,
+            "height": 66
+        },
+        {
+            "id": 2,
+            "content": "M500 : کا",
+            "column_min": 1253,
+            "row_min": 13,
+            "column_max": 1368,
+            "row_max": 41,
+            "width": 115,
+            "height": 28
+        },
+        {
+            "id": 3,
+            "content": "Bunimodg",
+            "column_min": 122,
+            "row_min": 90,
+            "column_max": 304,
+            "row_max": 146,
+            "width": 182,
+            "height": 56
+        },
+        {
+            "id": 4,
+            "content": "سته بندى كالاها -",
+            "column_min": 1230,
+            "row_min": 155,
+            "column_max": 1329,
+            "row_max": 183,
+            "width": 99,
+            "height": 28
+        },
+        {
+            "id": 5,
+            "content": ";50%",
+            "column_min": 161,
+            "row_min": 327,
+            "column_max": 280,
+            "row_max": 375,
+            "width": 119,
+            "height": 48
+        },
+        {
+            "id": 6,
+            "content": "70% عحصولات چرم طبيعى",
+            "column_min": 701,
+            "row_min": 275,
+            "column_max": 925,
+            "row_max": 412,
+            "width": 224,
+            "height": 137
+        },
+        {
+            "id": 7,
+            "content": "انتخاب ~",
+            "column_min": 700,
+            "row_min": 518,
+            "column_max": 769,
+            "row_max": 563,
+            "width": 69,
+            "height": 45
+        },
+        {
+            "id": 8,
+            "content": ";50%",
+            "column_min": 253,
+            "row_min": 703,
+            "column_max": 488,
+            "row_max": 796,
+            "width": 235,
+            "height": 93
+        },
+        {
+            "id": 9,
+            "content": ":70%",
+            "column_min": 1030,
+            "row_min": 738,
+            "column_max": 1157,
+            "row_max": 786,
+            "width": 127,
+            "height": 48
+        },
+        {
+            "id": 10,
+            "content": "pierre cardin",
+            "column_min": 257,
+            "row_min": 794,
+            "column_max": 484,
+            "row_max": 832,
+            "width": 227,
+            "height": 38
+        },
+        {
+            "id": 11,
+            "content": "نن;گنرت  انگیزها ر9ز",
+            "column_min": 1043,
+            "row_min": 1310,
+            "column_max": 1298,
+            "row_max": 1384,
+            "width": 255,
+            "height": 74
+        },
+        {
+            "id": 12,
+            "content": "oo0,0|1,0 توما",
+            "column_min": 234,
+            "row_min": 1767,
+            "column_max": 333,
+            "row_max": 1795,
+            "width": 99,
+            "height": 28
+        },
+        {
+            "id": 13,
+            "content": "٨٥٨،٥ تومان",
+            "column_min": 803,
+            "row_min": 1767,
+            "column_max": 894,
+            "row_max": 1795,
+            "width": 91,
+            "height": 28
+        },
+        {
+            "id": 14,
+            "content": "١،٩٢o تومان",
+            "column_min": 1095,
+            "row_min": 1767,
+            "column_max": 1171,
+            "row_max": 1795,
+            "width": 76,
+            "height": 28
+        },
+        {
+            "id": 15,
+            "content": "برترين برندها",
+            "column_min": 693,
+            "row_min": 2043,
+            "column_max": 878,
+            "row_max": 2071,
+            "width": 185,
+            "height": 28
+        },
+        {
+            "id": 16,
+            "content": "ظا تو زحم -",
+            "column_min": 219,
+            "row_min": 2107,
+            "column_max": 333,
+            "row_max": 2134,
+            "width": 114,
+            "height": 27
+        },
+        {
+            "id": 17,
+            "content": "LCWaIKIK",
+            "column_min": 369,
+            "row_min": 2114,
+            "column_max": 475,
+            "row_max": 2142,
+            "width": 106,
+            "height": 28
+        },
+        {
+            "id": 18,
+            "content": "فروش",
+            "column_min": 668,
+            "row_min": 2366,
+            "column_max": 745,
+            "row_max": 2404,
+            "width": 77,
+            "height": 38
+        },
+        {
+            "id": 19,
+            "content": "عبولات",
+            "column_min": 764,
+            "row_min": 2367,
+            "column_max": 839,
+            "row_max": 2395,
+            "width": 75,
+            "height": 28
+        },
+        {
+            "id": 20,
+            "content": "سلوار راحتى مردانه ج",
+            "column_min": 77,
+            "row_min": 3435,
+            "column_max": 198,
+            "row_max": 3452,
+            "width": 121,
+            "height": 17
+        },
+        {
+            "id": 21,
+            "content": "ولات نثد",
+            "column_min": 677,
+            "row_min": 4287,
+            "column_max": 760,
+            "row_max": 4314,
+            "width": 83,
+            "height": 27
+        },
+        {
+            "id": 22,
+            "content": "Superdry",
+            "column_min": 116,
+            "row_min": 4666,
+            "column_max": 199,
+            "row_max": 4694,
+            "width": 83,
+            "height": 28
+        },
+        {
+            "id": 23,
+            "content": "يرفرو",
+            "column_min": 835,
+            "row_min": 4927,
+            "column_max": 894,
+            "row_max": 4954,
+            "width": 59,
+            "height": 27
+        },
+        {
+            "id": 24,
+            "content": "اشیرخانه",
+            "column_min": 527,
+            "row_min": 5566,
+            "column_max": 633,
+            "row_max": 5594,
+            "width": 106,
+            "height": 28
+        },
+        {
+            "id": 25,
+            "content": "ل9ازم",
+            "column_min": 701,
+            "row_min": 5566,
+            "column_max": 760,
+            "row_max": 5594,
+            "width": 59,
+            "height": 28
+        },
+        {
+            "id": 26,
+            "content": "کاربردی",
+            "column_min": 818,
+            "row_min": 5558,
+            "column_max": 911,
+            "row_max": 5595,
+            "width": 93,
+            "height": 37
+        },
+        {
+            "id": 27,
+            "content": "تا %80 تخفیف محصولات تکسایز",
+            "column_min": 554,
+            "row_min": 6250,
+            "column_max": 1167,
+            "row_max": 6325,
+            "width": 613,
+            "height": 75
+        },
+        {
+            "id": 28,
+            "content": "ترين هاى 9رزش )",
+            "column_min": 629,
+            "row_min": 6459,
+            "column_max": 815,
+            "row_max": 6487,
+            "width": 186,
+            "height": 28
+        },
+        {
+            "id": 29,
+            "content": "ف هنگ",
+            "column_min": 598,
+            "row_min": 7091,
+            "column_max": 681,
+            "row_max": 7119,
+            "width": 83,
+            "height": 28
+        },
+        {
+            "id": 30,
+            "content": "Fandoghc",
+            "column_min": 969,
+            "row_min": 7478,
+            "column_max": 1052,
+            "row_max": 7506,
+            "width": 83,
+            "height": 28
+        },
+        {
+            "id": 31,
+            "content": "محصه لات",
+            "column_min": 590,
+            "row_min": 7731,
+            "column_max": 697,
+            "row_max": 7759,
+            "width": 107,
+            "height": 28
+        },
+        {
+            "id": 32,
+            "content": "يرفروس ;",
+            "column_min": 748,
+            "row_min": 7739,
+            "column_max": 847,
+            "row_max": 7766,
+            "width": 99,
+            "height": 27
+        },
+        {
+            "id": 33,
+            "content": "ضمانت بازگشت كا٧",
+            "column_min": 803,
+            "row_min": 8497,
+            "column_max": 965,
+            "row_max": 8525,
+            "width": 162,
+            "height": 28
+        },
+        {
+            "id": 34,
+            "content": "خدمات پس از ذ",
+            "column_min": 1167,
+            "row_min": 8497,
+            "column_max": 1289,
+            "row_max": 8525,
+            "width": 122,
+            "height": 28
+        },
+        {
+            "id": 35,
+            "content": "تا ٧ روز براى احترام به ارتاخناب مشت ً",
+            "column_min": 818,
+            "row_min": 8536,
+            "column_max": 1006,
+            "row_max": 8573,
+            "width": 188,
+            "height": 37
+        },
+        {
+            "id": 36,
+            "content": "جدیدترین '",
+            "column_min": 708,
+            "row_min": 8734,
+            "column_max": 823,
+            "row_max": 8762,
+            "width": 115,
+            "height": 28
+        },
+        {
+            "id": 37,
+            "content": "نازگنشت",
+            "column_min": 1118,
+            "row_min": 8820,
+            "column_max": 1203,
+            "row_max": 8858,
+            "width": 85,
+            "height": 38
+        },
+        {
+            "id": 38,
+            "content": "به ملدا4 -",
+            "column_min": 1110,
+            "row_min": 8859,
+            "column_max": 1211,
+            "row_max": 8897,
+            "width": 101,
+            "height": 38
+        },
+        {
+            "id": 39,
+            "content": "انواع كفش !",
+            "column_min": 408,
+            "row_min": 8995,
+            "column_max": 491,
+            "row_max": 9022,
+            "width": 83,
+            "height": 27
+        },
+        {
+            "id": 40,
+            "content": "رفی پرکاربردتریر",
+            "column_min": 661,
+            "row_min": 8995,
+            "column_max": 760,
+            "row_max": 9022,
+            "width": 99,
+            "height": 27
+        },
+        {
+            "id": 41,
+            "content": "عروسك ٧بوبو شخصيتى خيار",
+            "column_min": 890,
+            "row_min": 8995,
+            "column_max": 1068,
+            "row_max": 9022,
+            "width": 178,
+            "height": 27
+        },
+        {
+            "id": 42,
+            "content": "مشاهده همة -",
+            "column_min": 661,
+            "row_min": 9074,
+            "column_max": 776,
+            "row_max": 9101,
+            "width": 115,
+            "height": 27
+        },
+        {
+            "id": 43,
+            "content": "تت نا",
+            "column_min": 773,
+            "row_min": 9272,
+            "column_max": 862,
+            "row_max": 9290,
+            "width": 89,
+            "height": 18
+        },
+        {
+            "id": 44,
+            "content": "٥٥٨٨٨٥٥",
+            "column_min": 123,
+            "row_min": 9547,
+            "column_max": 287,
+            "row_max": 9584,
+            "width": 164,
+            "height": 37
+        },
+        {
+            "id": 45,
+            "content": "قوانين 9 مقررات .",
+            "column_min": 819,
+            "row_min": 9635,
+            "column_max": 926,
+            "row_max": 9662,
+            "width": 107,
+            "height": 27
+        },
+        {
+            "id": 46,
+            "content": "ثنرايط بازگشت  ",
+            "column_min": 1048,
+            "row_min": 9635,
+            "column_max": 1139,
+            "row_max": 9662,
+            "width": 91,
+            "height": 27
+        },
+        {
+            "id": 47,
+            "content": "خريد لباس زنانه برند",
+            "column_min": 1238,
+            "row_min": 9635,
+            "column_max": 1360,
+            "row_max": 9662,
+            "width": 122,
+            "height": 27
+        },
+        {
+            "id": 48,
+            "content": "اهنماى خريد  ",
+            "column_min": 1056,
+            "row_min": 9666,
+            "column_max": 1139,
+            "row_max": 9694,
+            "width": 83,
+            "height": 28
+        },
+        {
+            "id": 49,
+            "content": "خريدكيف وكفش برند",
+            "column_min": 1230,
+            "row_min": 9666,
+            "column_max": 1360,
+            "row_max": 9694,
+            "width": 130,
+            "height": 28
+        },
+        {
+            "id": 50,
+            "content": "همکاری تجاری ~",
+            "column_min": 827,
+            "row_min": 9745,
+            "column_max": 926,
+            "row_max": 9773,
+            "width": 99,
+            "height": 28
+        },
+        {
+            "id": 51,
+            "content": "خريد طلا وساعت اورجينار",
+            "column_min": 1214,
+            "row_min": 9745,
+            "column_max": 1360,
+            "row_max": 9773,
+            "width": 146,
+            "height": 28
+        },
+        {
+            "id": 52,
+            "content": "٢ دانلود ایلیکیر",
+            "column_min": 148,
+            "row_min": 9761,
+            "column_max": 254,
+            "row_max": 9789,
+            "width": 106,
+            "height": 28
+        },
+        {
+            "id": 53,
+            "content": "B٥٨i",
+            "column_min": 548,
+            "row_min": 9751,
+            "column_max": 628,
+            "row_max": 9806,
+            "width": 80,
+            "height": 55
+        },
+        {
+            "id": 54,
+            "content": "خريد لوازم خانه با كيفيت",
+            "column_min": 1214,
+            "row_min": 9777,
+            "column_max": 1360,
+            "row_max": 9804,
+            "width": 146,
+            "height": 27
+        },
+        {
+            "id": 55,
+            "content": "مرکز خرید آنلاين",
+            "column_min": 1081,
+            "row_min": 9959,
+            "column_max": 1370,
+            "row_max": 10035,
+            "width": 289,
+            "height": 76
+        },
+        {
+            "id": 56,
+            "content": " ٢،٧٥٦ F٠٠",
+            "column_min": 793,
+            "row_min": 5342,
+            "column_max": 880,
+            "row_max": 5383,
+            "width": 87,
+            "height": 41
+        },
+        {
+            "id": 57,
+            "content": "يانی",
+            "column_min": 1003,
+            "row_min": 9970,
+            "column_max": 1081,
+            "row_max": 10022,
+            "width": 78,
+            "height": 52
+        }
+    ]
+}

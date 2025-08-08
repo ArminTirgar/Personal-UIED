@@ -1,0 +1,1759 @@
+{
+    "img_shape": [
+        2511,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "NPS",
+            "column_min": 412,
+            "row_min": 30,
+            "column_max": 474,
+            "row_max": 56,
+            "width": 62,
+            "height": 26
+        },
+        {
+            "id": 1,
+            "content": "NAVAL POSTGRADUATE SCHOOL",
+            "column_min": 529,
+            "row_min": 14,
+            "column_max": 1047,
+            "row_max": 51,
+            "width": 518,
+            "height": 37
+        },
+        {
+            "id": 2,
+            "content": "Search",
+            "column_min": 1313,
+            "row_min": 25,
+            "column_max": 1373,
+            "row_max": 43,
+            "width": 60,
+            "height": 18
+        },
+        {
+            "id": 3,
+            "content": "ب4 بآلاماد و1",
+            "column_min": 440,
+            "row_min": 60,
+            "column_max": 492,
+            "row_max": 68,
+            "width": 52,
+            "height": 8
+        },
+        {
+            "id": 4,
+            "content": "About",
+            "column_min": 531,
+            "row_min": 87,
+            "column_max": 589,
+            "row_max": 107,
+            "width": 58,
+            "height": 20
+        },
+        {
+            "id": 5,
+            "content": "Academics",
+            "column_min": 633,
+            "row_min": 87,
+            "column_max": 735,
+            "row_max": 107,
+            "width": 102,
+            "height": 20
+        },
+        {
+            "id": 6,
+            "content": "Services",
+            "column_min": 779,
+            "row_min": 87,
+            "column_max": 859,
+            "row_max": 107,
+            "width": 80,
+            "height": 20
+        },
+        {
+            "id": 7,
+            "content": "Technology",
+            "column_min": 902,
+            "row_min": 86,
+            "column_max": 1010,
+            "row_max": 112,
+            "width": 108,
+            "height": 26
+        },
+        {
+            "id": 8,
+            "content": "Library",
+            "column_min": 1052,
+            "row_min": 84,
+            "column_max": 1122,
+            "row_max": 112,
+            "width": 70,
+            "height": 28
+        },
+        {
+            "id": 9,
+            "content": "Research",
+            "column_min": 1146,
+            "row_min": 86,
+            "column_max": 1232,
+            "row_max": 106,
+            "width": 86,
+            "height": 20
+        },
+        {
+            "id": 10,
+            "content": "STUDENTS FACULTY STAFF LMNI myNPS",
+            "column_min": 523,
+            "row_min": 127,
+            "column_max": 835,
+            "row_max": 143,
+            "width": 312,
+            "height": 16
+        },
+        {
+            "id": 11,
+            "content": "Brand and Style Guides",
+            "column_min": 383,
+            "row_min": 185,
+            "column_max": 597,
+            "row_max": 205,
+            "width": 214,
+            "height": 20
+        },
+        {
+            "id": 12,
+            "content": "Accessibility and Copyright",
+            "column_min": 771,
+            "row_min": 177,
+            "column_max": 1109,
+            "row_max": 213,
+            "width": 338,
+            "height": 36
+        },
+        {
+            "id": 13,
+            "content": "Introduction",
+            "column_min": 381,
+            "row_min": 217,
+            "column_max": 485,
+            "row_max": 235,
+            "width": 104,
+            "height": 18
+        },
+        {
+            "id": 14,
+            "content": "The NPS Brand",
+            "column_min": 383,
+            "row_min": 247,
+            "column_max": 507,
+            "row_max": 267,
+            "width": 124,
+            "height": 20
+        },
+        {
+            "id": 15,
+            "content": "This is an official Department of the Navy (DON) Web site (Government Information Locator",
+            "column_min": 770,
+            "row_min": 238,
+            "column_max": 1512,
+            "row_max": 264,
+            "width": 742,
+            "height": 26
+        },
+        {
+            "id": 16,
+            "content": "Service Number: DODTBD-OO1923) This information service is provided by the Naval",
+            "column_min": 772,
+            "row_min": 263,
+            "column_max": 1464,
+            "row_max": 288,
+            "width": 692,
+            "height": 25
+        },
+        {
+            "id": 17,
+            "content": "Postgraduate School (NPS) for the public viewing and retrieving of information Unless otherwise",
+            "column_min": 774,
+            "row_min": 286,
+            "column_max": 1548,
+            "row_max": 312,
+            "width": 774,
+            "height": 26
+        },
+        {
+            "id": 18,
+            "content": "The NPS Shield",
+            "column_min": 385,
+            "row_min": 309,
+            "column_max": 525,
+            "row_max": 329,
+            "width": 140,
+            "height": 20
+        },
+        {
+            "id": 19,
+            "content": "indicated information on this service represents official unclassified NPS, DON or Department",
+            "column_min": 772,
+            "row_min": 312,
+            "column_max": 1540,
+            "row_max": 336,
+            "width": 768,
+            "height": 24
+        },
+        {
+            "id": 20,
+            "content": "of Defense (DOD) policies or positions",
+            "column_min": 774,
+            "row_min": 334,
+            "column_max": 1080,
+            "row_max": 360,
+            "width": 306,
+            "height": 26
+        },
+        {
+            "id": 21,
+            "content": "Print Applications",
+            "column_min": 382,
+            "row_min": 370,
+            "column_max": 546,
+            "row_max": 394,
+            "width": 164,
+            "height": 24
+        },
+        {
+            "id": 22,
+            "content": "Consent to Monitor",
+            "column_min": 772,
+            "row_min": 375,
+            "column_max": 1010,
+            "row_max": 402,
+            "width": 238,
+            "height": 27
+        },
+        {
+            "id": 23,
+            "content": "Typefaces",
+            "column_min": 383,
+            "row_min": 403,
+            "column_max": 467,
+            "row_max": 423,
+            "width": 84,
+            "height": 20
+        },
+        {
+            "id": 24,
+            "content": "This information service operates on a U to verify the functioning of applicable security features, Government computer system  This system is Ionitored to ensure proper operation",
+            "column_min": 770,
+            "row_min": 412,
+            "column_max": 1532,
+            "row_max": 462,
+            "width": 762,
+            "height": 50
+        },
+        {
+            "id": 25,
+            "content": "Colors",
+            "column_min": 383,
+            "row_min": 433,
+            "column_max": 439,
+            "row_max": 453,
+            "width": 56,
+            "height": 20
+        },
+        {
+            "id": 26,
+            "content": "Writing & Style Guides",
+            "column_min": 383,
+            "row_min": 465,
+            "column_max": 563,
+            "row_max": 485,
+            "width": 180,
+            "height": 20
+        },
+        {
+            "id": 27,
+            "content": "and for other like purposes  Use of this service constitutes consent to such monitoring",
+            "column_min": 775,
+            "row_min": 463,
+            "column_max": 1465,
+            "row_max": 483,
+            "width": 690,
+            "height": 20
+        },
+        {
+            "id": 28,
+            "content": "Control Quality",
+            "column_min": 382,
+            "row_min": 494,
+            "column_max": 507,
+            "row_max": 518,
+            "width": 125,
+            "height": 24
+        },
+        {
+            "id": 29,
+            "content": "Unauthorized attempts to upload or change information; to defeat or circumvent security features; or to utilize this system for other than its intended purposes are prohibited and may",
+            "column_min": 769,
+            "row_min": 482,
+            "column_max": 1526,
+            "row_max": 532,
+            "width": 757,
+            "height": 50
+        },
+        {
+            "id": 30,
+            "content": "result in prosecution under the Computer Fraud and Abuse Act of 1986 or other applicable regulations statutes and",
+            "column_min": 774,
+            "row_min": 532,
+            "column_max": 1502,
+            "row_max": 583,
+            "width": 728,
+            "height": 51
+        },
+        {
+            "id": 31,
+            "content": "Web Applications",
+            "column_min": 382,
+            "row_min": 556,
+            "column_max": 542,
+            "row_max": 580,
+            "width": 160,
+            "height": 24
+        },
+        {
+            "id": 32,
+            "content": "Getting Started",
+            "column_min": 383,
+            "row_min": 589,
+            "column_max": 509,
+            "row_max": 609,
+            "width": 126,
+            "height": 20
+        },
+        {
+            "id": 33,
+            "content": "Copyright",
+            "column_min": 771,
+            "row_min": 595,
+            "column_max": 899,
+            "row_max": 631,
+            "width": 128,
+            "height": 36
+        },
+        {
+            "id": 34,
+            "content": "Policies and Requirements",
+            "column_min": 382,
+            "row_min": 618,
+            "column_max": 598,
+            "row_max": 643,
+            "width": 216,
+            "height": 25
+        },
+        {
+            "id": 35,
+            "content": "Information from this service may be distributed or copied subject only to any indicated",
+            "column_min": 773,
+            "row_min": 634,
+            "column_max": 1483,
+            "row_max": 655,
+            "width": 710,
+            "height": 21
+        },
+        {
+            "id": 36,
+            "content": "Accessibility and Copyright",
+            "column_min": 383,
+            "row_min": 651,
+            "column_max": 603,
+            "row_max": 671,
+            "width": 220,
+            "height": 20
+        },
+        {
+            "id": 37,
+            "content": "copyright restrictions and normally accepted procedures for properly crediting sources",
+            "column_min": 771,
+            "row_min": 656,
+            "column_max": 1476,
+            "row_max": 683,
+            "width": 705,
+            "height": 27
+        },
+        {
+            "id": 38,
+            "content": "Section 508 and Copyright",
+            "column_min": 382,
+            "row_min": 680,
+            "column_max": 600,
+            "row_max": 704,
+            "width": 218,
+            "height": 24
+        },
+        {
+            "id": 39,
+            "content": "Writing for the Web",
+            "column_min": 382,
+            "row_min": 710,
+            "column_max": 544,
+            "row_max": 734,
+            "width": 162,
+            "height": 24
+        },
+        {
+            "id": 40,
+            "content": "Accessibility Section 508 Statement",
+            "column_min": 772,
+            "row_min": 695,
+            "column_max": 1212,
+            "row_max": 727,
+            "width": 440,
+            "height": 32
+        },
+        {
+            "id": 41,
+            "content": "Liferay Tutorials",
+            "column_min": 381,
+            "row_min": 741,
+            "column_max": 516,
+            "row_max": 766,
+            "width": 135,
+            "height": 25
+        },
+        {
+            "id": 42,
+            "content": "The U S Department of Defense is committed to making its electronic and information",
+            "column_min": 770,
+            "row_min": 734,
+            "column_max": 1474,
+            "row_max": 758,
+            "width": 704,
+            "height": 24
+        },
+        {
+            "id": 43,
+            "content": "technologies accessible to individuals with disabilities in accordance with Section 508 of the",
+            "column_min": 770,
+            "row_min": 757,
+            "column_max": 1508,
+            "row_max": 782,
+            "width": 738,
+            "height": 25
+        },
+        {
+            "id": 44,
+            "content": "Typography",
+            "column_min": 383,
+            "row_min": 775,
+            "column_max": 481,
+            "row_max": 795,
+            "width": 98,
+            "height": 20
+        },
+        {
+            "id": 45,
+            "content": "Rehabilitation Act (29 U S C 5 794d) as amended in 1999 Send feedback or concerns related",
+            "column_min": 772,
+            "row_min": 782,
+            "column_max": 1530,
+            "row_max": 806,
+            "width": 758,
+            "height": 24
+        },
+        {
+            "id": 46,
+            "content": "Colors & Logos",
+            "column_min": 382,
+            "row_min": 803,
+            "column_max": 508,
+            "row_max": 829,
+            "width": 126,
+            "height": 26
+        },
+        {
+            "id": 47,
+            "content": "to the accessibility of this website to: DoDSection5o8@osd mil For more information about",
+            "column_min": 772,
+            "row_min": 804,
+            "column_max": 1505,
+            "row_max": 830,
+            "width": 733,
+            "height": 26
+        },
+        {
+            "id": 48,
+            "content": "Imagery",
+            "column_min": 383,
+            "row_min": 837,
+            "column_max": 455,
+            "row_max": 857,
+            "width": 72,
+            "height": 20
+        },
+        {
+            "id": 49,
+            "content": "Section 508, please visit the DoD Section 508 website ",
+            "column_min": 773,
+            "row_min": 831,
+            "column_max": 1205,
+            "row_max": 851,
+            "width": 432,
+            "height": 20
+        },
+        {
+            "id": 50,
+            "content": "Social Media",
+            "column_min": 383,
+            "row_min": 867,
+            "column_max": 487,
+            "row_max": 887,
+            "width": 104,
+            "height": 20
+        },
+        {
+            "id": 51,
+            "content": "Disclaimer of Liability",
+            "column_min": 774,
+            "row_min": 870,
+            "column_max": 1040,
+            "row_max": 902,
+            "width": 266,
+            "height": 32
+        },
+        {
+            "id": 52,
+            "content": "Video Conferencing Backgrounds",
+            "column_min": 382,
+            "row_min": 894,
+            "column_max": 654,
+            "row_max": 922,
+            "width": 272,
+            "height": 28
+        },
+        {
+            "id": 53,
+            "content": "With respect to documents available from this server, neither the United States Government",
+            "column_min": 772,
+            "row_min": 906,
+            "column_max": 1520,
+            "row_max": 930,
+            "width": 748,
+            "height": 24
+        },
+        {
+            "id": 54,
+            "content": "nor any of its employees makes any warranty, express or implied including the warranties of",
+            "column_min": 775,
+            "row_min": 933,
+            "column_max": 1529,
+            "row_max": 953,
+            "width": 754,
+            "height": 20
+        },
+        {
+            "id": 55,
+            "content": "Other Applications",
+            "column_min": 382,
+            "row_min": 958,
+            "column_max": 554,
+            "row_max": 982,
+            "width": 172,
+            "height": 24
+        },
+        {
+            "id": 56,
+            "content": "merchantability and fitness for a particular purpose; nor assumes any legal liability or",
+            "column_min": 771,
+            "row_min": 954,
+            "column_max": 1462,
+            "row_max": 978,
+            "width": 691,
+            "height": 24
+        },
+        {
+            "id": 57,
+            "content": "responsibility for the accuracy, completeness, or usefulness of ' information, apparatus infringe privately owned ٥٨٧ or process disclosed; nor represents that its use would not product",
+            "column_min": 773,
+            "row_min": 977,
+            "column_max": 1514,
+            "row_max": 1027,
+            "width": 741,
+            "height": 50
+        },
+        {
+            "id": 58,
+            "content": "PowerPoint",
+            "column_min": 383,
+            "row_min": 991,
+            "column_max": 477,
+            "row_max": 1011,
+            "width": 94,
+            "height": 20
+        },
+        {
+            "id": 59,
+            "content": "Embroidery & More",
+            "column_min": 381,
+            "row_min": 1019,
+            "column_max": 544,
+            "row_max": 1044,
+            "width": 163,
+            "height": 25
+        },
+        {
+            "id": 60,
+            "content": "rights ",
+            "column_min": 773,
+            "row_min": 1029,
+            "column_max": 823,
+            "row_max": 1049,
+            "width": 50,
+            "height": 20
+        },
+        {
+            "id": 61,
+            "content": "Disclaimer for External Links",
+            "column_min": 774,
+            "row_min": 1066,
+            "column_max": 1124,
+            "row_max": 1096,
+            "width": 350,
+            "height": 30
+        },
+        {
+            "id": 62,
+            "content": "Downloads (Internal Onlyi",
+            "column_min": 385,
+            "row_min": 1085,
+            "column_max": 595,
+            "row_max": 1105,
+            "width": 210,
+            "height": 20
+        },
+        {
+            "id": 63,
+            "content": "The appearance of external hyperlinks does not constitute endorsement by the United States",
+            "column_min": 772,
+            "row_min": 1102,
+            "column_max": 1524,
+            "row_max": 1128,
+            "width": 752,
+            "height": 26
+        },
+        {
+            "id": 64,
+            "content": "Department of Defense, United States Department of the Navy, or the Naval Postgraduate",
+            "column_min": 771,
+            "row_min": 1127,
+            "column_max": 1502,
+            "row_max": 1153,
+            "width": 731,
+            "height": 26
+        },
+        {
+            "id": 65,
+            "content": "School of the linked web sites or the information, products or services contained therein For",
+            "column_min": 773,
+            "row_min": 1152,
+            "column_max": 1523,
+            "row_max": 1173,
+            "width": 750,
+            "height": 21
+        },
+        {
+            "id": 66,
+            "content": "other than authorized activities such as military exchanges and Morale, Welfare and Recreation",
+            "column_min": 774,
+            "row_min": 1174,
+            "column_max": 1542,
+            "row_max": 1200,
+            "width": 768,
+            "height": 26
+        },
+        {
+            "id": 67,
+            "content": "(MWR) sites",
+            "column_min": 773,
+            "row_min": 1201,
+            "column_max": 871,
+            "row_max": 1221,
+            "width": 98,
+            "height": 20
+        },
+        {
+            "id": 68,
+            "content": "the United States Department of Defense",
+            "column_min": 876,
+            "row_min": 1199,
+            "column_max": 1214,
+            "row_max": 1225,
+            "width": 338,
+            "height": 26
+        },
+        {
+            "id": 69,
+            "content": "the United States Department of the",
+            "column_min": 1219,
+            "row_min": 1201,
+            "column_max": 1515,
+            "row_max": 1221,
+            "width": 296,
+            "height": 20
+        },
+        {
+            "id": 70,
+            "content": "Navy, and the Naval Postgraduate School do not exercise any editorial control over the",
+            "column_min": 770,
+            "row_min": 1223,
+            "column_max": 1474,
+            "row_max": 1249,
+            "width": 704,
+            "height": 26
+        },
+        {
+            "id": 71,
+            "content": "information you may find at these locations ",
+            "column_min": 772,
+            "row_min": 1248,
+            "column_max": 1128,
+            "row_max": 1272,
+            "width": 356,
+            "height": 24
+        },
+        {
+            "id": 72,
+            "content": "Disclaimer of Endorsement",
+            "column_min": 774,
+            "row_min": 1288,
+            "column_max": 1106,
+            "row_max": 1316,
+            "width": 332,
+            "height": 28
+        },
+        {
+            "id": 73,
+            "content": "Reference herein to any specific commercial products,",
+            "column_min": 772,
+            "row_min": 1322,
+            "column_max": 1212,
+            "row_max": 1349,
+            "width": 440,
+            "height": 27
+        },
+        {
+            "id": 74,
+            "content": "DrOcesS",
+            "column_min": 1217,
+            "row_min": 1331,
+            "column_max": 1283,
+            "row_max": 1347,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 75,
+            "content": "or service by trade name",
+            "column_min": 1289,
+            "row_min": 1327,
+            "column_max": 1495,
+            "row_max": 1347,
+            "width": 206,
+            "height": 20
+        },
+        {
+            "id": 76,
+            "content": "trademark, manufacturer, or otherwise does not necessarily constitute or imply its",
+            "column_min": 771,
+            "row_min": 1351,
+            "column_max": 1443,
+            "row_max": 1371,
+            "width": 672,
+            "height": 20
+        },
+        {
+            "id": 77,
+            "content": "endorsement recommendation or favoring by the United States Government The views and",
+            "column_min": 774,
+            "row_min": 1372,
+            "column_max": 1528,
+            "row_max": 1398,
+            "width": 754,
+            "height": 26
+        },
+        {
+            "id": 78,
+            "content": "opinions of authors expressed herein do not necessarily state or reflect those of the United",
+            "column_min": 772,
+            "row_min": 1396,
+            "column_max": 1506,
+            "row_max": 1421,
+            "width": 734,
+            "height": 25
+        },
+        {
+            "id": 79,
+            "content": "States Government and shall not be used for advertising or product endorsement purposes",
+            "column_min": 772,
+            "row_min": 1420,
+            "column_max": 1514,
+            "row_max": 1446,
+            "width": 742,
+            "height": 26
+        },
+        {
+            "id": 80,
+            "content": "If you have any questions or comments about the information presented here, please forward",
+            "column_min": 772,
+            "row_min": 1460,
+            "column_max": 1532,
+            "row_max": 1484,
+            "width": 760,
+            "height": 24
+        },
+        {
+            "id": 81,
+            "content": "them to webmasteronps edu",
+            "column_min": 773,
+            "row_min": 1487,
+            "column_max": 1019,
+            "row_max": 1507,
+            "width": 246,
+            "height": 20
+        },
+        {
+            "id": 82,
+            "content": "Mission",
+            "column_min": 680,
+            "row_min": 1590,
+            "column_max": 752,
+            "row_max": 1614,
+            "width": 72,
+            "height": 24
+        },
+        {
+            "id": 83,
+            "content": "Naval Postgraduate School",
+            "column_min": 972,
+            "row_min": 1589,
+            "column_max": 1218,
+            "row_max": 1617,
+            "width": 246,
+            "height": 28
+        },
+        {
+            "id": 84,
+            "content": "NPS",
+            "column_min": 426,
+            "row_min": 1606,
+            "column_max": 488,
+            "row_max": 1632,
+            "width": 62,
+            "height": 26
+        },
+        {
+            "id": 85,
+            "content": "Provide defense focused graduate",
+            "column_min": 683,
+            "row_min": 1619,
+            "column_max": 929,
+            "row_max": 1637,
+            "width": 246,
+            "height": 18
+        },
+        {
+            "id": 86,
+            "content": "University Circle , Monterey, CA 93943",
+            "column_min": 987,
+            "row_min": 1617,
+            "column_max": 1257,
+            "row_max": 1637,
+            "width": 270,
+            "height": 20
+        },
+        {
+            "id": 87,
+            "content": "FMSIANTIAHIR SCIINIIAM",
+            "column_min": 405,
+            "row_min": 1633,
+            "column_max": 509,
+            "row_max": 1647,
+            "width": 104,
+            "height": 14
+        },
+        {
+            "id": 88,
+            "content": "education  including classified",
+            "column_min": 683,
+            "row_min": 1641,
+            "column_max": 899,
+            "row_max": 1661,
+            "width": 216,
+            "height": 20
+        },
+        {
+            "id": 89,
+            "content": "Driving Directions Campus Map",
+            "column_min": 974,
+            "row_min": 1642,
+            "column_max": 1209,
+            "row_max": 1662,
+            "width": 235,
+            "height": 20
+        },
+        {
+            "id": 90,
+            "content": "studies and interdisciplinary",
+            "column_min": 681,
+            "row_min": 1667,
+            "column_max": 885,
+            "row_max": 1685,
+            "width": 204,
+            "height": 18
+        },
+        {
+            "id": 91,
+            "content": "This is an official U٠S. Navy Website",
+            "column_min": 973,
+            "row_min": 1683,
+            "column_max": 1211,
+            "row_max": 1701,
+            "width": 238,
+            "height": 18
+        },
+        {
+            "id": 92,
+            "content": "read our Privacy Policy Notice Pl٤a5٤ ",
+            "column_min": 1224,
+            "row_min": 1680,
+            "column_max": 1471,
+            "row_max": 1703,
+            "width": 247,
+            "height": 23
+        },
+        {
+            "id": 93,
+            "content": "FOIA",
+            "column_min": 1485,
+            "row_min": 1685,
+            "column_max": 1519,
+            "row_max": 1701,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 94,
+            "content": "research to advance the",
+            "column_min": 681,
+            "row_min": 1691,
+            "column_max": 863,
+            "row_max": 1707,
+            "width": 182,
+            "height": 16
+        },
+        {
+            "id": 95,
+            "content": "operational effectiveness,",
+            "column_min": 682,
+            "row_min": 1713,
+            "column_max": 869,
+            "row_max": 1733,
+            "width": 187,
+            "height": 20
+        },
+        {
+            "id": 96,
+            "content": "Section 508 No FEAR Act Whistleblower Protection Copyright and",
+            "column_min": 975,
+            "row_min": 1707,
+            "column_max": 1433,
+            "row_max": 1727,
+            "width": 458,
+            "height": 20
+        },
+        {
+            "id": 97,
+            "content": "technological leadership a٨d",
+            "column_min": 681,
+            "row_min": 1737,
+            "column_max": 892,
+            "row_max": 1757,
+            "width": 211,
+            "height": 20
+        },
+        {
+            "id": 98,
+            "content": "Accessibility Contact Webmaster",
+            "column_min": 975,
+            "row_min": 1733,
+            "column_max": 1201,
+            "row_max": 1751,
+            "width": 226,
+            "height": 18
+        },
+        {
+            "id": 99,
+            "content": "warfighting advantage of the Naval",
+            "column_min": 681,
+            "row_min": 1761,
+            "column_max": 935,
+            "row_max": 1781,
+            "width": 254,
+            "height": 20
+        },
+        {
+            "id": 100,
+            "content": "Sign In",
+            "column_min": 1472,
+            "row_min": 1770,
+            "column_max": 1534,
+            "row_max": 1794,
+            "width": 62,
+            "height": 24
+        },
+        {
+            "id": 101,
+            "content": " ٤٢IC٤؟",
+            "column_min": 681,
+            "row_min": 1789,
+            "column_max": 741,
+            "row_max": 1803,
+            "width": 60,
+            "height": 14
+        },
+        {
+            "id": 102,
+            "content": "Connect with Us",
+            "column_min": 386,
+            "row_min": 1892,
+            "column_max": 548,
+            "row_max": 1916,
+            "width": 162,
+            "height": 24
+        },
+        {
+            "id": 103,
+            "content": "About",
+            "column_min": 778,
+            "row_min": 1892,
+            "column_max": 840,
+            "row_max": 1916,
+            "width": 62,
+            "height": 24
+        },
+        {
+            "id": 104,
+            "content": "Services",
+            "column_min": 972,
+            "row_min": 1892,
+            "column_max": 1058,
+            "row_max": 1916,
+            "width": 86,
+            "height": 24
+        },
+        {
+            "id": 105,
+            "content": "Research",
+            "column_min": 1168,
+            "row_min": 1892,
+            "column_max": 1260,
+            "row_max": 1916,
+            "width": 92,
+            "height": 24
+        },
+        {
+            "id": 106,
+            "content": "Links",
+            "column_min": 1362,
+            "row_min": 1892,
+            "column_max": 1418,
+            "row_max": 1916,
+            "width": 56,
+            "height": 24
+        },
+        {
+            "id": 107,
+            "content": "٥ا",
+            "column_min": 505,
+            "row_min": 1929,
+            "column_max": 527,
+            "row_max": 1945,
+            "width": 22,
+            "height": 16
+        },
+        {
+            "id": 108,
+            "content": "Mission",
+            "column_min": 779,
+            "row_min": 1925,
+            "column_max": 837,
+            "row_max": 1941,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 109,
+            "content": "Naval Support",
+            "column_min": 975,
+            "row_min": 1931,
+            "column_max": 1087,
+            "row_max": 1947,
+            "width": 112,
+            "height": 16
+        },
+        {
+            "id": 110,
+            "content": "WWWnavy mil",
+            "column_min": 1363,
+            "row_min": 1923,
+            "column_max": 1472,
+            "row_max": 1947,
+            "width": 109,
+            "height": 24
+        },
+        {
+            "id": 111,
+            "content": "٦٥٥E",
+            "column_min": 501,
+            "row_min": 1947,
+            "column_max": 531,
+            "row_max": 1963,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 112,
+            "content": "٥٨",
+            "column_min": 548,
+            "row_min": 1934,
+            "column_max": 588,
+            "row_max": 1966,
+            "width": 40,
+            "height": 32
+        },
+        {
+            "id": 113,
+            "content": "Leadership",
+            "column_min": 779,
+            "row_min": 1949,
+            "column_max": 865,
+            "row_max": 1967,
+            "width": 86,
+            "height": 18
+        },
+        {
+            "id": 114,
+            "content": "Activity Monterey",
+            "column_min": 974,
+            "row_min": 1947,
+            "column_max": 1109,
+            "row_max": 1967,
+            "width": 135,
+            "height": 20
+        },
+        {
+            "id": 115,
+            "content": "Library",
+            "column_min": 1167,
+            "row_min": 1932,
+            "column_max": 1240,
+            "row_max": 1960,
+            "width": 73,
+            "height": 28
+        },
+        {
+            "id": 116,
+            "content": "WWWnavy  com",
+            "column_min": 1365,
+            "row_min": 1951,
+            "column_max": 1479,
+            "row_max": 1967,
+            "width": 114,
+            "height": 16
+        },
+        {
+            "id": 117,
+            "content": "Naval Postgraduate School",
+            "column_min": 391,
+            "row_min": 1969,
+            "column_max": 621,
+            "row_max": 1987,
+            "width": 230,
+            "height": 18
+        },
+        {
+            "id": 118,
+            "content": "Nw5",
+            "column_min": 779,
+            "row_min": 1973,
+            "column_max": 823,
+            "row_max": 1989,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 119,
+            "content": "(NSAM)",
+            "column_min": 973,
+            "row_min": 1965,
+            "column_max": 1033,
+            "row_max": 1985,
+            "width": 60,
+            "height": 20
+        },
+        {
+            "id": 120,
+            "content": "آ ٧٧٧٧٠ foia navymil",
+            "column_min": 1365,
+            "row_min": 1973,
+            "column_max": 1503,
+            "row_max": 1991,
+            "width": 138,
+            "height": 18
+        },
+        {
+            "id": 121,
+            "content": "1 University Circle, Monterey CA4 93943",
+            "column_min": 389,
+            "row_min": 1991,
+            "column_max": 695,
+            "row_max": 2011,
+            "width": 306,
+            "height": 20
+        },
+        {
+            "id": 122,
+            "content": "Facts and History",
+            "column_min": 779,
+            "row_min": 1995,
+            "column_max": 913,
+            "row_max": 2015,
+            "width": 134,
+            "height": 20
+        },
+        {
+            "id": 123,
+            "content": "Campus Services",
+            "column_min": 974,
+            "row_min": 1996,
+            "column_max": 1107,
+            "row_max": 2016,
+            "width": 133,
+            "height": 20
+        },
+        {
+            "id": 124,
+            "content": "WWWUsa gov",
+            "column_min": 1365,
+            "row_min": 1999,
+            "column_max": 1467,
+            "row_max": 2015,
+            "width": 102,
+            "height": 16
+        },
+        {
+            "id": 125,
+            "content": "Driving Dirgctions Campus Map",
+            "column_min": 390,
+            "row_min": 2014,
+            "column_max": 644,
+            "row_max": 2037,
+            "width": 254,
+            "height": 23
+        },
+        {
+            "id": 126,
+            "content": "Visit",
+            "column_min": 777,
+            "row_min": 2019,
+            "column_max": 815,
+            "row_max": 2037,
+            "width": 38,
+            "height": 18
+        },
+        {
+            "id": 127,
+            "content": "Technology (ITACS)",
+            "column_min": 971,
+            "row_min": 2014,
+            "column_max": 1120,
+            "row_max": 2043,
+            "width": 149,
+            "height": 29
+        },
+        {
+            "id": 128,
+            "content": "Navy' FAQ",
+            "column_min": 1360,
+            "row_min": 2016,
+            "column_max": 1453,
+            "row_max": 2041,
+            "width": 93,
+            "height": 25
+        },
+        {
+            "id": 129,
+            "content": "NPS Instructions and",
+            "column_min": 973,
+            "row_min": 2047,
+            "column_max": 1135,
+            "row_max": 2067,
+            "width": 162,
+            "height": 20
+        },
+        {
+            "id": 130,
+            "content": "Notices",
+            "column_min": 975,
+            "row_min": 2069,
+            "column_max": 1033,
+            "row_max": 2085,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 131,
+            "content": "NSAM Chaplain",
+            "column_min": 975,
+            "row_min": 2103,
+            "column_max": 1093,
+            "row_max": 2121,
+            "width": 118,
+            "height": 18
+        },
+        {
+            "id": 132,
+            "content": "Academics",
+            "column_min": 778,
+            "row_min": 2133,
+            "column_max": 886,
+            "row_max": 2157,
+            "width": 108,
+            "height": 24
+        },
+        {
+            "id": 133,
+            "content": "Counseling Support",
+            "column_min": 975,
+            "row_min": 2136,
+            "column_max": 1129,
+            "row_max": 2156,
+            "width": 154,
+            "height": 20
+        },
+        {
+            "id": 134,
+            "content": "Resources",
+            "column_min": 1167,
+            "row_min": 2133,
+            "column_max": 1271,
+            "row_max": 2157,
+            "width": 104,
+            "height": 24
+        },
+        {
+            "id": 135,
+            "content": "Departments",
+            "column_min": 780,
+            "row_min": 2166,
+            "column_max": 883,
+            "row_max": 2186,
+            "width": 103,
+            "height": 20
+        },
+        {
+            "id": 136,
+            "content": "Work Lifg and",
+            "column_min": 975,
+            "row_min": 2171,
+            "column_max": 1079,
+            "row_max": 2187,
+            "width": 104,
+            "height": 16
+        },
+        {
+            "id": 137,
+            "content": "A-Z Dirgctory",
+            "column_min": 1169,
+            "row_min": 2165,
+            "column_max": 1271,
+            "row_max": 2185,
+            "width": 102,
+            "height": 20
+        },
+        {
+            "id": 138,
+            "content": "Degrgg Programs",
+            "column_min": 780,
+            "row_min": 2190,
+            "column_max": 915,
+            "row_max": 2210,
+            "width": 135,
+            "height": 20
+        },
+        {
+            "id": 139,
+            "content": "١٤١١٨٤55",
+            "column_min": 975,
+            "row_min": 2191,
+            "column_max": 1043,
+            "row_max": 2207,
+            "width": 68,
+            "height": 16
+        },
+        {
+            "id": 140,
+            "content": "myNPS",
+            "column_min": 1168,
+            "row_min": 2189,
+            "column_max": 1225,
+            "row_max": 2210,
+            "width": 57,
+            "height": 21
+        },
+        {
+            "id": 141,
+            "content": "٥٢٥٨٤ ١٨t",
+            "column_min": 1229,
+            "row_min": 2193,
+            "column_max": 1293,
+            "row_max": 2207,
+            "width": 64,
+            "height": 14
+        },
+        {
+            "id": 142,
+            "content": "Distance Learning",
+            "column_min": 779,
+            "row_min": 2215,
+            "column_max": 919,
+            "row_max": 2233,
+            "width": 140,
+            "height": 18
+        },
+        {
+            "id": 143,
+            "content": "4cc455",
+            "column_min": 1171,
+            "row_min": 2211,
+            "column_max": 1223,
+            "row_max": 2227,
+            "width": 52,
+            "height": 16
+        },
+        {
+            "id": 144,
+            "content": "Lifeisworth livingl",
+            "column_min": 394,
+            "row_min": 2232,
+            "column_max": 528,
+            "row_max": 2258,
+            "width": 134,
+            "height": 26
+        },
+        {
+            "id": 145,
+            "content": "Administration",
+            "column_min": 779,
+            "row_min": 2238,
+            "column_max": 893,
+            "row_max": 2254,
+            "width": 114,
+            "height": 16
+        },
+        {
+            "id": 146,
+            "content": "NPS Directory",
+            "column_min": 1167,
+            "row_min": 2233,
+            "column_max": 1277,
+            "row_max": 2253,
+            "width": 110,
+            "height": 20
+        },
+        {
+            "id": 147,
+            "content": "ClicH hura Ior",
+            "column_min": 455,
+            "row_min": 2259,
+            "column_max": 523,
+            "row_max": 2271,
+            "width": 68,
+            "height": 12
+        },
+        {
+            "id": 148,
+            "content": "Safe Helpline",
+            "column_min": 540,
+            "row_min": 2238,
+            "column_max": 653,
+            "row_max": 2294,
+            "width": 113,
+            "height": 56
+        },
+        {
+            "id": 149,
+            "content": "Technology",
+            "column_min": 971,
+            "row_min": 2241,
+            "column_max": 1086,
+            "row_max": 2270,
+            "width": 115,
+            "height": 29
+        },
+        {
+            "id": 150,
+            "content": "Employment",
+            "column_min": 1170,
+            "row_min": 2258,
+            "column_max": 1268,
+            "row_max": 2276,
+            "width": 98,
+            "height": 18
+        },
+        {
+            "id": 151,
+            "content": "٧٥٧7 ٧٧٧R",
+            "column_min": 457,
+            "row_min": 2271,
+            "column_max": 519,
+            "row_max": 2283,
+            "width": 62,
+            "height": 12
+        },
+        {
+            "id": 152,
+            "content": "Exgcutivg Education",
+            "column_min": 779,
+            "row_min": 2263,
+            "column_max": 935,
+            "row_max": 2279,
+            "width": 156,
+            "height": 16
+        },
+        {
+            "id": 153,
+            "content": "٦٦٦٦،٦٠١٢ ٢؟1٠",
+            "column_min": 458,
+            "row_min": 2286,
+            "column_max": 516,
+            "row_max": 2294,
+            "width": 58,
+            "height": 8
+        },
+        {
+            "id": 154,
+            "content": "Help and Support",
+            "column_min": 973,
+            "row_min": 2275,
+            "column_max": 1113,
+            "row_max": 2296,
+            "width": 140,
+            "height": 21
+        },
+        {
+            "id": 155,
+            "content": "Opportunities",
+            "column_min": 1168,
+            "row_min": 2276,
+            "column_max": 1275,
+            "row_max": 2295,
+            "width": 107,
+            "height": 19
+        },
+        {
+            "id": 156,
+            "content": "م،٠  ٢٣ ٥٠",
+            "column_min": 396,
+            "row_min": 2300,
+            "column_max": 448,
+            "row_max": 2308,
+            "width": 52,
+            "height": 8
+        },
+        {
+            "id": 157,
+            "content": "11 اذناذ 0 ٥755|",
+            "column_min": 459,
+            "row_min": 2297,
+            "column_max": 517,
+            "row_max": 2309,
+            "width": 58,
+            "height": 12
+        },
+        {
+            "id": 158,
+            "content": " ٤ ٥٤٦؟٦ ٤٢٥٦",
+            "column_min": 604,
+            "row_min": 2304,
+            "column_max": 646,
+            "row_max": 2310,
+            "width": 42,
+            "height": 6
+        },
+        {
+            "id": 159,
+            "content": "Professional",
+            "column_min": 779,
+            "row_min": 2291,
+            "column_max": 873,
+            "row_max": 2309,
+            "width": 94,
+            "height": 18
+        },
+        {
+            "id": 160,
+            "content": "٥٥٥ ٨٥  ٥  ٥ ٨ ٥ ٥ر",
+            "column_min": 544,
+            "row_min": 2304,
+            "column_max": 596,
+            "row_max": 2312,
+            "width": 52,
+            "height": 8
+        },
+        {
+            "id": 161,
+            "content": "Password Rgsgt",
+            "column_min": 975,
+            "row_min": 2301,
+            "column_max": 1095,
+            "row_max": 2317,
+            "width": 120,
+            "height": 16
+        },
+        {
+            "id": 162,
+            "content": "STEM",
+            "column_min": 1167,
+            "row_min": 2303,
+            "column_max": 1213,
+            "row_max": 2323,
+            "width": 46,
+            "height": 20
+        },
+        {
+            "id": 163,
+            "content": "Development",
+            "column_min": 778,
+            "row_min": 2310,
+            "column_max": 885,
+            "row_max": 2330,
+            "width": 107,
+            "height": 20
+        },
+        {
+            "id": 164,
+            "content": "Remote Access",
+            "column_min": 975,
+            "row_min": 2325,
+            "column_max": 1091,
+            "row_max": 2341,
+            "width": 116,
+            "height": 16
+        },
+        {
+            "id": 165,
+            "content": "Programs Internships",
+            "column_min": 1169,
+            "row_min": 2325,
+            "column_max": 1335,
+            "row_max": 2343,
+            "width": 166,
+            "height": 18
+        },
+        {
+            "id": 166,
+            "content": "Nكا؟",
+            "column_min": 430,
+            "row_min": 2332,
+            "column_max": 488,
+            "row_max": 2356,
+            "width": 58,
+            "height": 24
+        },
+        {
+            "id": 167,
+            "content": "Software Downloads",
+            "column_min": 975,
+            "row_min": 2348,
+            "column_max": 1130,
+            "row_max": 2365,
+            "width": 155,
+            "height": 17
+        },
+        {
+            "id": 168,
+            "content": "Gatg Access",
+            "column_min": 1169,
+            "row_min": 2355,
+            "column_max": 1265,
+            "row_max": 2371,
+            "width": 96,
+            "height": 16
+        },
+        {
+            "id": 169,
+            "content": "٦١٢S Aeunan tMMauHI٤ و LT",
+            "column_min": 406,
+            "row_min": 2354,
+            "column_max": 516,
+            "row_max": 2389,
+            "width": 110,
+            "height": 35
+        },
+        {
+            "id": 170,
+            "content": "Webmail",
+            "column_min": 973,
+            "row_min": 2371,
+            "column_max": 1043,
+            "row_max": 2389,
+            "width": 70,
+            "height": 18
+        },
+        {
+            "id": 171,
+            "content": "Maps & Dirgctions",
+            "column_min": 1169,
+            "row_min": 2379,
+            "column_max": 1311,
+            "row_max": 2395,
+            "width": 142,
+            "height": 16
+        },
+        {
+            "id": 172,
+            "content": "Sakai CLE",
+            "column_min": 973,
+            "row_min": 2395,
+            "column_max": 1051,
+            "row_max": 2413,
+            "width": 78,
+            "height": 18
+        },
+        {
+            "id": 173,
+            "content": "Python",
+            "column_min": 974,
+            "row_min": 2419,
+            "column_max": 1029,
+            "row_max": 2440,
+            "width": 55,
+            "height": 21
+        },
+        {
+            "id": 174,
+            "content": "٧٧ ٧ ٥٧٧",
+            "column_min": 389,
+            "row_min": 55,
+            "column_max": 438,
+            "row_max": 71,
+            "width": 49,
+            "height": 16
+        }
+    ]
+}

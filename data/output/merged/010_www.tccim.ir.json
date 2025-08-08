@@ -1,0 +1,778 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 87,
+            "width": 203,
+            "position": {
+                "column_min": 0,
+                "row_min": 63,
+                "column_max": 203,
+                "row_max": 150
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 35,
+            "width": 60,
+            "position": {
+                "column_min": 38,
+                "row_min": 157,
+                "column_max": 98,
+                "row_max": 192
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 35,
+            "width": 60,
+            "position": {
+                "column_min": 104,
+                "row_min": 157,
+                "column_max": 164,
+                "row_max": 192
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 44,
+            "width": 59,
+            "position": {
+                "column_min": 10,
+                "row_min": 379,
+                "column_max": 69,
+                "row_max": 423
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 18,
+            "width": 17,
+            "position": {
+                "column_min": 2,
+                "row_min": 541,
+                "column_max": 19,
+                "row_max": 559
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 7,
+            "width": 14,
+            "position": {
+                "column_min": 130,
+                "row_min": 642,
+                "column_max": 144,
+                "row_max": 649
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 39,
+            "width": 30,
+            "position": {
+                "column_min": 32,
+                "row_min": 652,
+                "column_max": 62,
+                "row_max": 691
+            }
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 39,
+            "width": 30,
+            "position": {
+                "column_min": 68,
+                "row_min": 652,
+                "column_max": 98,
+                "row_max": 691
+            }
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 43,
+            "width": 30,
+            "position": {
+                "column_min": 104,
+                "row_min": 652,
+                "column_max": 134,
+                "row_max": 695
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 43,
+            "width": 30,
+            "position": {
+                "column_min": 140,
+                "row_min": 652,
+                "column_max": 170,
+                "row_max": 695
+            }
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 11,
+            "width": 36,
+            "position": {
+                "column_min": 154,
+                "row_min": 736,
+                "column_max": 190,
+                "row_max": 747
+            }
+        },
+        {
+            "id": 11,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 35,
+                "row_min": 24,
+                "column_max": 44,
+                "row_max": 27
+            },
+            "text_content": "چند رسانه"
+        },
+        {
+            "id": 12,
+            "class": "Text",
+            "height": 4,
+            "width": 20,
+            "position": {
+                "column_min": 61,
+                "row_min": 23,
+                "column_max": 81,
+                "row_max": 27
+            },
+            "text_content": "٤ وب سايت خبری"
+        },
+        {
+            "id": 13,
+            "class": "Text",
+            "height": 3,
+            "width": 14,
+            "position": {
+                "column_min": 92,
+                "row_min": 24,
+                "column_max": 106,
+                "row_max": 27
+            },
+            "text_content": "خدمات مشاوره "
+        },
+        {
+            "id": 14,
+            "class": "Text",
+            "height": 3,
+            "width": 14,
+            "position": {
+                "column_min": 123,
+                "row_min": 24,
+                "column_max": 137,
+                "row_max": 27
+            },
+            "text_content": "خدمات عضویت"
+        },
+        {
+            "id": 15,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 156,
+                "row_min": 24,
+                "column_max": 166,
+                "row_max": 26
+            },
+            "text_content": "میز خدمات"
+        },
+        {
+            "id": 16,
+            "class": "Text",
+            "height": 3,
+            "width": 32,
+            "position": {
+                "column_min": 44,
+                "row_min": 45,
+                "column_max": 76,
+                "row_max": 48
+            },
+            "text_content": "يژوهش ها وكزارش هاى اقتصادى"
+        },
+        {
+            "id": 17,
+            "class": "Text",
+            "height": 3,
+            "width": 17,
+            "position": {
+                "column_min": 86,
+                "row_min": 45,
+                "column_max": 103,
+                "row_max": 48
+            },
+            "text_content": "خدادهاى اقتصادى"
+        },
+        {
+            "id": 18,
+            "class": "Text",
+            "height": 3,
+            "width": 14,
+            "position": {
+                "column_min": 114,
+                "row_min": 45,
+                "column_max": 128,
+                "row_max": 48
+            },
+            "text_content": "خدمات آموزشى  "
+        },
+        {
+            "id": 19,
+            "class": "Text",
+            "height": 3,
+            "width": 19,
+            "position": {
+                "column_min": 139,
+                "row_min": 45,
+                "column_max": 158,
+                "row_max": 48
+            },
+            "text_content": "صادرات آمار واردات"
+        },
+        {
+            "id": 20,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 96,
+                "row_min": 200,
+                "column_max": 106,
+                "row_max": 203
+            },
+            "text_content": "آرشيو اخبار"
+        },
+        {
+            "id": 21,
+            "class": "Text",
+            "height": 4,
+            "width": 29,
+            "position": {
+                "column_min": 87,
+                "row_min": 224,
+                "column_max": 116,
+                "row_max": 228
+            },
+            "text_content": "خدمات اتاق بازرگانى تهران"
+        },
+        {
+            "id": 22,
+            "class": "Text",
+            "height": 3,
+            "width": 12,
+            "position": {
+                "column_min": 96,
+                "row_min": 282,
+                "column_max": 108,
+                "row_max": 285
+            },
+            "text_content": "مشاه١ه هم4"
+        },
+        {
+            "id": 23,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 102,
+                "row_min": 307,
+                "column_max": 108,
+                "row_max": 310
+            },
+            "text_content": "اتاق"
+        },
+        {
+            "id": 24,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 97,
+                "row_min": 369,
+                "column_max": 106,
+                "row_max": 371
+            },
+            "text_content": "اعلانات"
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 4,
+            "width": 22,
+            "position": {
+                "column_min": 90,
+                "row_min": 493,
+                "column_max": 112,
+                "row_max": 497
+            },
+            "text_content": "استوديو اتاق تهران"
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 99,
+                "row_min": 607,
+                "column_max": 108,
+                "row_max": 610
+            },
+            "text_content": "مشاهده :"
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 4,
+            "width": 11,
+            "position": {
+                "column_min": 87,
+                "row_min": 632,
+                "column_max": 98,
+                "row_max": 636
+            },
+            "text_content": "اتاق های"
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 3,
+            "width": 18,
+            "position": {
+                "column_min": 98,
+                "row_min": 632,
+                "column_max": 116,
+                "row_max": 635
+            },
+            "text_content": "کتاب نشریات"
+        },
+        {
+            "id": 29,
+            "class": "Text",
+            "height": 2,
+            "width": 14,
+            "position": {
+                "column_min": 77,
+                "row_min": 643,
+                "column_max": 91,
+                "row_max": 645
+            },
+            "text_content": "مطالعات اقتصااع ["
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 3,
+            "width": 22,
+            "position": {
+                "column_min": 36,
+                "row_min": 692,
+                "column_max": 58,
+                "row_max": 695
+            },
+            "text_content": "بهترين داستان برئده مىشود"
+        },
+        {
+            "id": 31,
+            "class": "Text",
+            "height": 3,
+            "width": 23,
+            "position": {
+                "column_min": 67,
+                "row_min": 692,
+                "column_max": 90,
+                "row_max": 695
+            },
+            "text_content": "معناى خود كسب وكاراست"
+        },
+        {
+            "id": 32,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 92,
+                "row_min": 692,
+                "column_max": 100,
+                "row_max": 695
+            },
+            "text_content": "برئد سازی"
+        },
+        {
+            "id": 33,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 101,
+                "row_min": 716,
+                "column_max": 109,
+                "row_max": 718
+            },
+            "text_content": "مشاهده"
+        },
+        {
+            "id": 34,
+            "class": "Text",
+            "height": 4,
+            "width": 12,
+            "position": {
+                "column_min": 33,
+                "row_min": 735,
+                "column_max": 45,
+                "row_max": 739
+            },
+            "text_content": "خدمات  منتاوره "
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 2,
+            "width": 15,
+            "position": {
+                "column_min": 76,
+                "row_min": 736,
+                "column_max": 91,
+                "row_max": 738
+            },
+            "text_content": "رخدادهاى اقتصادى"
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 2,
+            "width": 14,
+            "position": {
+                "column_min": 124,
+                "row_min": 736,
+                "column_max": 138,
+                "row_max": 738
+            },
+            "text_content": "هينت ئمايندگان"
+        },
+        {
+            "id": 37,
+            "class": "Text",
+            "height": 3,
+            "width": 33,
+            "position": {
+                "column_min": 13,
+                "row_min": 740,
+                "column_max": 46,
+                "row_max": 743
+            },
+            "text_content": "يايكاه اطلاع رسائى مزايده ها 9, مداقصات "
+        },
+        {
+            "id": 38,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 78,
+                "row_min": 741,
+                "column_max": 88,
+                "row_max": 743
+            },
+            "text_content": "سایت خبری `"
+        },
+        {
+            "id": 39,
+            "class": "Text",
+            "height": 2,
+            "width": 9,
+            "position": {
+                "column_min": 129,
+                "row_min": 741,
+                "column_max": 138,
+                "row_max": 743
+            },
+            "text_content": "نماس با ما"
+        },
+        {
+            "id": 40,
+            "class": "Text",
+            "height": 4,
+            "width": 16,
+            "position": {
+                "column_min": 30,
+                "row_min": 745,
+                "column_max": 46,
+                "row_max": 749
+            },
+            "text_content": "فرصت های تجاری"
+        },
+        {
+            "id": 41,
+            "class": "Text",
+            "height": 2,
+            "width": 16,
+            "position": {
+                "column_min": 67,
+                "row_min": 746,
+                "column_max": 83,
+                "row_max": 748
+            },
+            "text_content": "و كزارشات اقتصادع ,"
+        },
+        {
+            "id": 42,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 85,
+                "row_min": 746,
+                "column_max": 91,
+                "row_max": 749
+            },
+            "text_content": "پژوهش"
+        },
+        {
+            "id": 43,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 132,
+                "row_min": 746,
+                "column_max": 138,
+                "row_max": 748
+            },
+            "text_content": "درا و٥ ,"
+        },
+        {
+            "id": 44,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 32,
+                "row_min": 751,
+                "column_max": 45,
+                "row_max": 754
+            },
+            "text_content": "خدمات عضويت"
+        },
+        {
+            "id": 45,
+            "class": "Text",
+            "height": 3,
+            "width": 18,
+            "position": {
+                "column_min": 120,
+                "row_min": 751,
+                "column_max": 138,
+                "row_max": 754
+            },
+            "text_content": "صادرات آمار واردات"
+        },
+        {
+            "id": 46,
+            "class": "Text",
+            "height": 2,
+            "width": 8,
+            "position": {
+                "column_min": 37,
+                "row_min": 757,
+                "column_max": 45,
+                "row_max": 759
+            },
+            "text_content": "امور نشکا,"
+        },
+        {
+            "id": 47,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 59,
+                "row_min": 756,
+                "column_max": 68,
+                "row_max": 759
+            },
+            "text_content": "ICC الملل"
+        },
+        {
+            "id": 48,
+            "class": "Text",
+            "height": 2,
+            "width": 6,
+            "position": {
+                "column_min": 72,
+                "row_min": 757,
+                "column_max": 78,
+                "row_max": 759
+            },
+            "text_content": "بازرگاف ["
+        },
+        {
+            "id": 49,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 82,
+                "row_min": 756,
+                "column_max": 91,
+                "row_max": 759
+            },
+            "text_content": "کمیته ادرائ"
+        },
+        {
+            "id": 50,
+            "class": "Text",
+            "height": 3,
+            "width": 13,
+            "position": {
+                "column_min": 125,
+                "row_min": 756,
+                "column_max": 138,
+                "row_max": 759
+            },
+            "text_content": "خدمات آمورُش "
+        },
+        {
+            "id": 51,
+            "class": "Text",
+            "height": 3,
+            "width": 20,
+            "position": {
+                "column_min": 12,
+                "row_min": 762,
+                "column_max": 32,
+                "row_max": 765
+            },
+            "text_content": "استفاده ازهوش مصنوعى"
+        },
+        {
+            "id": 52,
+            "class": "Text",
+            "height": 3,
+            "width": 29,
+            "position": {
+                "column_min": 62,
+                "row_min": 762,
+                "column_max": 91,
+                "row_max": 765
+            },
+            "text_content": "شورای كفتگو دولت و بخش خصوصى"
+        },
+        {
+            "id": 53,
+            "class": "Text",
+            "height": 3,
+            "width": 26,
+            "position": {
+                "column_min": 112,
+                "row_min": 762,
+                "column_max": 138,
+                "row_max": 765
+            },
+            "text_content": "كتاب هاى منتشرشده ونشريات"
+        },
+        {
+            "id": 54,
+            "class": "Text",
+            "height": 2,
+            "width": 18,
+            "position": {
+                "column_min": 29,
+                "row_min": 765,
+                "column_max": 47,
+                "row_max": 767
+            },
+            "text_content": "EMC International"
+        },
+        {
+            "id": 55,
+            "class": "Text",
+            "height": 3,
+            "width": 36,
+            "position": {
+                "column_min": 41,
+                "row_min": 791,
+                "column_max": 77,
+                "row_max": 794
+            },
+            "text_content": ")وزرا (٠ روبروى كوچه ٢١ ام يلاك ٨٢، اتاق بازركانى"
+        },
+        {
+            "id": 56,
+            "class": "Text",
+            "height": 4,
+            "width": 25,
+            "position": {
+                "column_min": 107,
+                "row_min": 790,
+                "column_max": 132,
+                "row_max": 794
+            },
+            "text_content": "info I@l tccim J ir ٤"
+        },
+        {
+            "id": 57,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 141,
+                "row_min": 792,
+                "column_max": 151,
+                "row_max": 794
+            },
+            "text_content": "٨٨٧٢٥٤٦١"
+        },
+        {
+            "id": 58,
+            "class": "Text",
+            "height": 2,
+            "width": 5,
+            "position": {
+                "column_min": 183,
+                "row_min": 791,
+                "column_max": 188,
+                "row_max": 793
+            },
+            "text_content": "٤٤ ١٨"
+        },
+        {
+            "id": 59,
+            "class": "Text",
+            "height": 4,
+            "width": 7,
+            "position": {
+                "column_min": 95,
+                "row_min": 307,
+                "column_max": 102,
+                "row_max": 311
+            },
+            "text_content": "تهران"
+        }
+    ],
+    "img_shape": [
+        800,
+        204,
+        3
+    ]
+}

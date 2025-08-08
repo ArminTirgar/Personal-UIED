@@ -1,0 +1,4359 @@
+{
+    "img_shape": [
+        3413,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "مشاهده _ دورهها",
+            "column_min": 466,
+            "row_min": 10,
+            "column_max": 577,
+            "row_max": 35,
+            "width": 111,
+            "height": 25
+        },
+        {
+            "id": 1,
+            "content": "تا 65% تخفيف براى همه آموزشها",
+            "column_min": 603,
+            "row_min": 8,
+            "column_max": 836,
+            "row_max": 33,
+            "width": 233,
+            "height": 25
+        },
+        {
+            "id": 2,
+            "content": "جشنواره خريد سرماه",
+            "column_min": 841,
+            "row_min": 12,
+            "column_max": 974,
+            "row_max": 32,
+            "width": 133,
+            "height": 20
+        },
+        {
+            "id": 3,
+            "content": "در ليموناد",
+            "column_min": 1113,
+            "row_min": 46,
+            "column_max": 1182,
+            "row_max": 64,
+            "width": 69,
+            "height": 18
+        },
+        {
+            "id": 4,
+            "content": "ثبت نام",
+            "column_min": 1265,
+            "row_min": 46,
+            "column_max": 1315,
+            "row_max": 64,
+            "width": 50,
+            "height": 18
+        },
+        {
+            "id": 5,
+            "content": "9ر9د",
+            "column_min": 1340,
+            "row_min": 49,
+            "column_max": 1376,
+            "row_max": 67,
+            "width": 36,
+            "height": 18
+        },
+        {
+            "id": 6,
+            "content": "Limoonad",
+            "column_min": 206,
+            "row_min": 65,
+            "column_max": 294,
+            "row_max": 83,
+            "width": 88,
+            "height": 18
+        },
+        {
+            "id": 7,
+            "content": "- آموزشى ليموناد رسانه با آنلاین آموزش",
+            "column_min": 470,
+            "row_min": 133,
+            "column_max": 970,
+            "row_max": 192,
+            "width": 500,
+            "height": 59
+        },
+        {
+            "id": 8,
+            "content": "دوره مورد نظر خود را جستجوكنيد",
+            "column_min": 708,
+            "row_min": 209,
+            "column_max": 910,
+            "row_max": 230,
+            "width": 202,
+            "height": 21
+        },
+        {
+            "id": 9,
+            "content": "مدرسه ودانشگاه کودک ونوجوان هنر ورزش وسلامت توسعه فردى خارجی",
+            "column_min": 85,
+            "row_min": 273,
+            "column_max": 565,
+            "row_max": 301,
+            "width": 480,
+            "height": 28
+        },
+        {
+            "id": 10,
+            "content": "زبان موشن گرافیک فيلم وانيميشن طراحی نرم افزار مهندسی نرم افزار",
+            "column_min": 564,
+            "row_min": 276,
+            "column_max": 1027,
+            "row_max": 296,
+            "width": 463,
+            "height": 20
+        },
+        {
+            "id": 11,
+            "content": "امنیت وشبکه ",
+            "column_min": 1034,
+            "row_min": 274,
+            "column_max": 1119,
+            "row_max": 300,
+            "width": 85,
+            "height": 26
+        },
+        {
+            "id": 12,
+            "content": "بوكار ر وب مستر برنامه نويسى",
+            "column_min": 1126,
+            "row_min": 276,
+            "column_max": 1355,
+            "row_max": 296,
+            "width": 229,
+            "height": 20
+        },
+        {
+            "id": 13,
+            "content": "٥ ٥١٥",
+            "column_min": 201,
+            "row_min": 409,
+            "column_max": 235,
+            "row_max": 424,
+            "width": 34,
+            "height": 15
+        },
+        {
+            "id": 14,
+            "content": "٣١٥٥",
+            "column_min": 308,
+            "row_min": 409,
+            "column_max": 347,
+            "row_max": 427,
+            "width": 39,
+            "height": 18
+        },
+        {
+            "id": 15,
+            "content": "٥ ٥ ١١",
+            "column_min": 398,
+            "row_min": 409,
+            "column_max": 432,
+            "row_max": 424,
+            "width": 34,
+            "height": 15
+        },
+        {
+            "id": 16,
+            "content": "مرتب سازى",
+            "column_min": 860,
+            "row_min": 406,
+            "column_max": 934,
+            "row_max": 424,
+            "width": 74,
+            "height": 18
+        },
+        {
+            "id": 17,
+            "content": "تعداد ويديو",
+            "column_min": 961,
+            "row_min": 406,
+            "column_max": 1040,
+            "row_max": 427,
+            "width": 79,
+            "height": 21
+        },
+        {
+            "id": 18,
+            "content": "بهترین",
+            "column_min": 1188,
+            "row_min": 409,
+            "column_max": 1238,
+            "row_max": 427,
+            "width": 50,
+            "height": 18
+        },
+        {
+            "id": 19,
+            "content": "٥٣ %",
+            "column_min": 230,
+            "row_min": 468,
+            "column_max": 280,
+            "row_max": 486,
+            "width": 50,
+            "height": 18
+        },
+        {
+            "id": 20,
+            "content": "٥٣",
+            "column_min": 748,
+            "row_min": 468,
+            "column_max": 776,
+            "row_max": 486,
+            "width": 28,
+            "height": 18
+        },
+        {
+            "id": 21,
+            "content": "امزرض لناب",
+            "column_min": 374,
+            "row_min": 486,
+            "column_max": 419,
+            "row_max": 499,
+            "width": 45,
+            "height": 13
+        },
+        {
+            "id": 22,
+            "content": "امروض تزلل محوا",
+            "column_min": 628,
+            "row_min": 500,
+            "column_max": 699,
+            "row_max": 512,
+            "width": 71,
+            "height": 12
+        },
+        {
+            "id": 23,
+            "content": "اموزس كامیبوتربه کو",
+            "column_min": 876,
+            "row_min": 497,
+            "column_max": 960,
+            "row_max": 510,
+            "width": 84,
+            "height": 13
+        },
+        {
+            "id": 24,
+            "content": "mbridge Official",
+            "column_min": 361,
+            "row_min": 502,
+            "column_max": 451,
+            "row_max": 518,
+            "width": 90,
+            "height": 16
+        },
+        {
+            "id": 25,
+            "content": "جر مه ج پره م",
+            "column_min": 623,
+            "row_min": 522,
+            "column_max": 698,
+            "row_max": 530,
+            "width": 75,
+            "height": 8
+        },
+        {
+            "id": 26,
+            "content": "uide To IELTS",
+            "column_min": 361,
+            "row_min": 521,
+            "column_max": 451,
+            "row_max": 539,
+            "width": 90,
+            "height": 18
+        },
+        {
+            "id": 27,
+            "content": "دو0 ٤٠ ل90",
+            "column_min": 1019,
+            "row_min": 527,
+            "column_max": 1068,
+            "row_max": 546,
+            "width": 49,
+            "height": 19
+        },
+        {
+            "id": 28,
+            "content": "رائآماا آتلنم",
+            "column_min": 374,
+            "row_min": 542,
+            "column_max": 427,
+            "row_max": 555,
+            "width": 53,
+            "height": 13
+        },
+        {
+            "id": 29,
+            "content": "٣٤؛٣٤؛٢٠",
+            "column_min": 398,
+            "row_min": 574,
+            "column_max": 459,
+            "row_max": 590,
+            "width": 61,
+            "height": 16
+        },
+        {
+            "id": 30,
+            "content": "٧٠٣١٤٠،٠٢ ٥",
+            "column_min": 654,
+            "row_min": 574,
+            "column_max": 712,
+            "row_max": 587,
+            "width": 58,
+            "height": 13
+        },
+        {
+            "id": 31,
+            "content": "٠٣٠٥٥٦٨٨",
+            "column_min": 921,
+            "row_min": 574,
+            "column_max": 971,
+            "row_max": 587,
+            "width": 50,
+            "height": 13
+        },
+        {
+            "id": 32,
+            "content": "سج امداش رنا درخانه",
+            "column_min": 1068,
+            "row_min": 574,
+            "column_max": 1163,
+            "row_max": 587,
+            "width": 95,
+            "height": 13
+        },
+        {
+            "id": 33,
+            "content": "١١٠٣٥٠٢١",
+            "column_min": 1177,
+            "row_min": 574,
+            "column_max": 1230,
+            "row_max": 587,
+            "width": 53,
+            "height": 13
+        },
+        {
+            "id": 34,
+            "content": "Cambridge Official Guide آمورش كتاب",
+            "column_min": 225,
+            "row_min": 609,
+            "column_max": 467,
+            "row_max": 627,
+            "width": 242,
+            "height": 18
+        },
+        {
+            "id": 35,
+            "content": "مقاله",
+            "column_min": 481,
+            "row_min": 609,
+            "column_max": 512,
+            "row_max": 622,
+            "width": 31,
+            "height": 13
+        },
+        {
+            "id": 36,
+            "content": "ذورن",
+            "column_min": 521,
+            "row_min": 612,
+            "column_max": 544,
+            "row_max": 624,
+            "width": 23,
+            "height": 12
+        },
+        {
+            "id": 37,
+            "content": "متنیا محتوا",
+            "column_min": 566,
+            "row_min": 612,
+            "column_max": 635,
+            "row_max": 624,
+            "width": 69,
+            "height": 12
+        },
+        {
+            "id": 38,
+            "content": "تولید آموزش",
+            "column_min": 644,
+            "row_min": 609,
+            "column_max": 723,
+            "row_max": 627,
+            "width": 79,
+            "height": 18
+        },
+        {
+            "id": 39,
+            "content": "موشر |",
+            "column_min": 740,
+            "row_min": 612,
+            "column_max": 771,
+            "row_max": 624,
+            "width": 31,
+            "height": 12
+        },
+        {
+            "id": 40,
+            "content": "کودکان",
+            "column_min": 804,
+            "row_min": 609,
+            "column_max": 848,
+            "row_max": 627,
+            "width": 44,
+            "height": 18
+        },
+        {
+            "id": 41,
+            "content": "کامپیوتر",
+            "column_min": 881,
+            "row_min": 609,
+            "column_max": 931,
+            "row_max": 627,
+            "width": 50,
+            "height": 18
+        },
+        {
+            "id": 42,
+            "content": "موزش",
+            "column_min": 937,
+            "row_min": 612,
+            "column_max": 976,
+            "row_max": 627,
+            "width": 39,
+            "height": 15
+        },
+        {
+            "id": 43,
+            "content": "خُائه",
+            "column_min": 1009,
+            "row_min": 609,
+            "column_max": 1032,
+            "row_max": 622,
+            "width": 23,
+            "height": 13
+        },
+        {
+            "id": 44,
+            "content": "مدرتیشرن",
+            "column_min": 1060,
+            "row_min": 612,
+            "column_max": 1112,
+            "row_max": 624,
+            "width": 52,
+            "height": 12
+        },
+        {
+            "id": 45,
+            "content": "پکیج آموزش  يوگا وارسىا دوبله",
+            "column_min": 1133,
+            "row_min": 605,
+            "column_max": 1239,
+            "row_max": 647,
+            "width": 106,
+            "height": 42
+        },
+        {
+            "id": 46,
+            "content": "To IELTS براى  آزمون  آیلتس",
+            "column_min": 303,
+            "row_min": 625,
+            "column_max": 467,
+            "row_max": 651,
+            "width": 164,
+            "height": 26
+        },
+        {
+            "id": 47,
+            "content": "برای 00 نويسی",
+            "column_min": 638,
+            "row_min": 628,
+            "column_max": 720,
+            "row_max": 648,
+            "width": 82,
+            "height": 20
+        },
+        {
+            "id": 48,
+            "content": "مصنوعی",
+            "column_min": 928,
+            "row_min": 629,
+            "column_max": 980,
+            "row_max": 647,
+            "width": 52,
+            "height": 18
+        },
+        {
+            "id": 49,
+            "content": "مدرس : امین چعفری",
+            "column_min": 364,
+            "row_min": 660,
+            "column_max": 462,
+            "row_max": 675,
+            "width": 98,
+            "height": 15
+        },
+        {
+            "id": 50,
+            "content": "جعفری مدرس : ناتاشا",
+            "column_min": 617,
+            "row_min": 660,
+            "column_max": 720,
+            "row_max": 672,
+            "width": 103,
+            "height": 12
+        },
+        {
+            "id": 51,
+            "content": "جم تمذی[",
+            "column_min": 865,
+            "row_min": 660,
+            "column_max": 910,
+            "row_max": 672,
+            "width": 45,
+            "height": 12
+        },
+        {
+            "id": 52,
+            "content": "درلا ا٠",
+            "column_min": 941,
+            "row_min": 663,
+            "column_max": 975,
+            "row_max": 671,
+            "width": 34,
+            "height": 8
+        },
+        {
+            "id": 53,
+            "content": "مدرس : كروه آموزشی عرفان",
+            "column_min": 1102,
+            "row_min": 660,
+            "column_max": 1235,
+            "row_max": 678,
+            "width": 133,
+            "height": 18
+        },
+        {
+            "id": 54,
+            "content": "٣٢٨٥٦٠",
+            "column_min": 342,
+            "row_min": 678,
+            "column_max": 395,
+            "row_max": 694,
+            "width": 53,
+            "height": 16
+        },
+        {
+            "id": 55,
+            "content": "٥ ٤٩٨٥٥",
+            "column_min": 412,
+            "row_min": 678,
+            "column_max": 459,
+            "row_max": 691,
+            "width": 47,
+            "height": 13
+        },
+        {
+            "id": 56,
+            "content": "٢١١٥٥٥",
+            "column_min": 606,
+            "row_min": 678,
+            "column_max": 654,
+            "row_max": 694,
+            "width": 48,
+            "height": 16
+        },
+        {
+            "id": 57,
+            "content": "٤٥٠ ",
+            "column_min": 670,
+            "row_min": 678,
+            "column_max": 699,
+            "row_max": 694,
+            "width": 29,
+            "height": 16
+        },
+        {
+            "id": 58,
+            "content": "٢٨٢٥٥٥",
+            "column_min": 860,
+            "row_min": 678,
+            "column_max": 907,
+            "row_max": 691,
+            "width": 47,
+            "height": 13
+        },
+        {
+            "id": 59,
+            "content": "٥ ٥ ٤٥٥",
+            "column_min": 929,
+            "row_min": 678,
+            "column_max": 968,
+            "row_max": 691,
+            "width": 39,
+            "height": 13
+        },
+        {
+            "id": 60,
+            "content": "775757575?",
+            "column_min": 1001,
+            "row_min": 676,
+            "column_max": 1062,
+            "row_max": 694,
+            "width": 61,
+            "height": 18
+        },
+        {
+            "id": 61,
+            "content": "٢٧٥٥٥٥",
+            "column_min": 1118,
+            "row_min": 678,
+            "column_max": 1166,
+            "row_max": 691,
+            "width": 48,
+            "height": 13
+        },
+        {
+            "id": 62,
+            "content": "٠ ٠ ٣ ",
+            "column_min": 1186,
+            "row_min": 679,
+            "column_max": 1215,
+            "row_max": 687,
+            "width": 29,
+            "height": 8
+        },
+        {
+            "id": 63,
+            "content": "تومان",
+            "column_min": 358,
+            "row_min": 700,
+            "column_max": 395,
+            "row_max": 715,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 64,
+            "content": "تدمان",
+            "column_min": 425,
+            "row_min": 700,
+            "column_max": 459,
+            "row_max": 712,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 65,
+            "content": "تومان",
+            "column_min": 617,
+            "row_min": 700,
+            "column_max": 654,
+            "row_max": 715,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 66,
+            "content": "تومان",
+            "column_min": 873,
+            "row_min": 700,
+            "column_max": 910,
+            "row_max": 715,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 67,
+            "content": "تومان",
+            "column_min": 1132,
+            "row_min": 700,
+            "column_max": 1168,
+            "row_max": 715,
+            "width": 36,
+            "height": 15
+        },
+        {
+            "id": 68,
+            "content": "توما رن",
+            "column_min": 1198,
+            "row_min": 700,
+            "column_max": 1232,
+            "row_max": 712,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 69,
+            "content": "عسوزضی نلک های طراحی در",
+            "column_min": 252,
+            "row_min": 798,
+            "column_max": 350,
+            "row_max": 811,
+            "width": 98,
+            "height": 13
+        },
+        {
+            "id": 70,
+            "content": "^ %",
+            "column_min": 1004,
+            "row_min": 788,
+            "column_max": 1054,
+            "row_max": 808,
+            "width": 50,
+            "height": 20
+        },
+        {
+            "id": 71,
+            "content": "آءوزت _لخت",
+            "column_min": 916,
+            "row_min": 817,
+            "column_max": 968,
+            "row_max": 830,
+            "width": 52,
+            "height": 13
+        },
+        {
+            "id": 72,
+            "content": "L الباء داءی",
+            "column_min": 921,
+            "row_min": 830,
+            "column_max": 963,
+            "row_max": 843,
+            "width": 42,
+            "height": 13
+        },
+        {
+            "id": 73,
+            "content": "للش معون تعن 7",
+            "column_min": 1129,
+            "row_min": 822,
+            "column_max": 1219,
+            "row_max": 838,
+            "width": 90,
+            "height": 16
+        },
+        {
+            "id": 74,
+            "content": "بكىح جاسع آسورس تری دی مکس",
+            "column_min": 502,
+            "row_min": 838,
+            "column_max": 584,
+            "row_max": 872,
+            "width": 82,
+            "height": 34
+        },
+        {
+            "id": 75,
+            "content": "٨٧  ٨٦",
+            "column_min": 1149,
+            "row_min": 842,
+            "column_max": 1199,
+            "row_max": 850,
+            "width": 50,
+            "height": 8
+        },
+        {
+            "id": 76,
+            "content": ")دوره مسکس سلاس (",
+            "column_min": 502,
+            "row_min": 870,
+            "column_max": 582,
+            "row_max": 883,
+            "width": 80,
+            "height": 13
+        },
+        {
+            "id": 77,
+            "content": "٨ ٥١٠٠٥٠٥",
+            "column_min": 406,
+            "row_min": 894,
+            "column_max": 456,
+            "row_max": 907,
+            "width": 50,
+            "height": 13
+        },
+        {
+            "id": 78,
+            "content": "٠٥؛٢٧٢٨",
+            "column_min": 657,
+            "row_min": 894,
+            "column_max": 718,
+            "row_max": 910,
+            "width": 61,
+            "height": 16
+        },
+        {
+            "id": 79,
+            "content": "٠٢٠٣١٠٢٠",
+            "column_min": 921,
+            "row_min": 894,
+            "column_max": 971,
+            "row_max": 907,
+            "width": 50,
+            "height": 13
+        },
+        {
+            "id": 80,
+            "content": "١٠٠٣٤ ٧٥٦٨",
+            "column_min": 1172,
+            "row_min": 894,
+            "column_max": 1230,
+            "row_max": 907,
+            "width": 58,
+            "height": 13
+        },
+        {
+            "id": 81,
+            "content": "3ds max",
+            "column_min": 246,
+            "row_min": 929,
+            "column_max": 302,
+            "row_max": 944,
+            "width": 56,
+            "height": 15
+        },
+        {
+            "id": 82,
+            "content": "آمورش تکنیک های طراحی )دوره مکس",
+            "column_min": 318,
+            "row_min": 927,
+            "column_max": 550,
+            "row_max": 947,
+            "width": 232,
+            "height": 20
+        },
+        {
+            "id": 83,
+            "content": "تری",
+            "column_min": 582,
+            "row_min": 932,
+            "column_max": 606,
+            "row_max": 947,
+            "width": 24,
+            "height": 15
+        },
+        {
+            "id": 84,
+            "content": "جامع   آموزش مکس پکیج پلاس (",
+            "column_min": 612,
+            "row_min": 929,
+            "column_max": 723,
+            "row_max": 968,
+            "width": 111,
+            "height": 39
+        },
+        {
+            "id": 85,
+            "content": "اکسل آموزش ساخت برنامه انبارداری",
+            "column_min": 750,
+            "row_min": 929,
+            "column_max": 982,
+            "row_max": 947,
+            "width": 232,
+            "height": 18
+        },
+        {
+            "id": 86,
+            "content": "Qt يكيج جامع آموزش فريم ورك كيوت",
+            "column_min": 1012,
+            "row_min": 929,
+            "column_max": 1238,
+            "row_max": 950,
+            "width": 226,
+            "height": 21
+        },
+        {
+            "id": 87,
+            "content": "مذدس : امبد",
+            "column_min": 404,
+            "row_min": 958,
+            "column_max": 462,
+            "row_max": 971,
+            "width": 58,
+            "height": 13
+        },
+        {
+            "id": 88,
+            "content": "پروژه محور",
+            "column_min": 916,
+            "row_min": 950,
+            "column_max": 979,
+            "row_max": 966,
+            "width": 63,
+            "height": 16
+        },
+        {
+            "id": 89,
+            "content": "زبان ++C | پشتيبانى ويژه",
+            "column_min": 1100,
+            "row_min": 948,
+            "column_max": 1240,
+            "row_max": 968,
+            "width": 140,
+            "height": 20
+        },
+        {
+            "id": 90,
+            "content": "زیارتی",
+            "column_min": 372,
+            "row_min": 958,
+            "column_max": 406,
+            "row_max": 976,
+            "width": 34,
+            "height": 18
+        },
+        {
+            "id": 91,
+            "content": "مدرس :ْ امید زیارتی",
+            "column_min": 628,
+            "row_min": 980,
+            "column_max": 720,
+            "row_max": 998,
+            "width": 92,
+            "height": 18
+        },
+        {
+            "id": 92,
+            "content": "عدرس   وحيد",
+            "column_min": 916,
+            "row_min": 982,
+            "column_max": 976,
+            "row_max": 995,
+            "width": 60,
+            "height": 13
+        },
+        {
+            "id": 93,
+            "content": "مدرس ءُ فرشید",
+            "column_min": 1166,
+            "row_min": 979,
+            "column_max": 1236,
+            "row_max": 997,
+            "width": 70,
+            "height": 18
+        },
+        {
+            "id": 94,
+            "content": "رايگان",
+            "column_min": 425,
+            "row_min": 996,
+            "column_max": 462,
+            "row_max": 1016,
+            "width": 37,
+            "height": 20
+        },
+        {
+            "id": 95,
+            "content": "٠ ٥ ٨٩٧٥",
+            "column_min": 601,
+            "row_min": 998,
+            "column_max": 648,
+            "row_max": 1011,
+            "width": 47,
+            "height": 13
+        },
+        {
+            "id": 96,
+            "content": "٥ ١٣٥٥٥",
+            "column_min": 662,
+            "row_min": 998,
+            "column_max": 710,
+            "row_max": 1011,
+            "width": 48,
+            "height": 13
+        },
+        {
+            "id": 97,
+            "content": "T7TI؟٢7٢",
+            "column_min": 756,
+            "row_min": 998,
+            "column_max": 803,
+            "row_max": 1011,
+            "width": 47,
+            "height": 13
+        },
+        {
+            "id": 98,
+            "content": "٤٦٥٣٥",
+            "column_min": 865,
+            "row_min": 998,
+            "column_max": 910,
+            "row_max": 1014,
+            "width": 45,
+            "height": 16
+        },
+        {
+            "id": 99,
+            "content": "٠ ٥ ٩٩",
+            "column_min": 934,
+            "row_min": 998,
+            "column_max": 968,
+            "row_max": 1011,
+            "width": 34,
+            "height": 13
+        },
+        {
+            "id": 100,
+            "content": "5757575757",
+            "column_min": 998,
+            "row_min": 998,
+            "column_max": 1064,
+            "row_max": 1014,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 101,
+            "content": "|٥ ٥ ٢٥ 9 9 | ٥ ٥",
+            "column_min": 1113,
+            "row_min": 998,
+            "column_max": 1195,
+            "row_max": 1011,
+            "width": 82,
+            "height": 13
+        },
+        {
+            "id": 102,
+            "content": "تومان",
+            "column_min": 617,
+            "row_min": 1020,
+            "column_max": 654,
+            "row_max": 1035,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 103,
+            "content": "توم رن",
+            "column_min": 684,
+            "row_min": 1020,
+            "column_max": 718,
+            "row_max": 1032,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 104,
+            "content": "تومان",
+            "column_min": 873,
+            "row_min": 1020,
+            "column_max": 910,
+            "row_max": 1035,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 105,
+            "content": "تو ما رت",
+            "column_min": 942,
+            "row_min": 1020,
+            "column_max": 974,
+            "row_max": 1032,
+            "width": 32,
+            "height": 12
+        },
+        {
+            "id": 106,
+            "content": "تومان",
+            "column_min": 1132,
+            "row_min": 1020,
+            "column_max": 1168,
+            "row_max": 1035,
+            "width": 36,
+            "height": 15
+        },
+        {
+            "id": 107,
+            "content": "توما رن",
+            "column_min": 1198,
+            "row_min": 1020,
+            "column_max": 1232,
+            "row_max": 1032,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 108,
+            "content": "٥٣",
+            "column_min": 233,
+            "row_min": 1108,
+            "column_max": 262,
+            "row_max": 1126,
+            "width": 29,
+            "height": 18
+        },
+        {
+            "id": 109,
+            "content": "١% ٥٥",
+            "column_min": 748,
+            "row_min": 1108,
+            "column_max": 798,
+            "row_max": 1128,
+            "width": 50,
+            "height": 20
+        },
+        {
+            "id": 110,
+            "content": "آموزس ساحت",
+            "column_min": 380,
+            "row_min": 1142,
+            "column_max": 448,
+            "row_max": 1160,
+            "width": 68,
+            "height": 18
+        },
+        {
+            "id": 111,
+            "content": "مورس تطراحى مولس ذرا",
+            "column_min": 617,
+            "row_min": 1140,
+            "column_max": 704,
+            "row_max": 1152,
+            "width": 87,
+            "height": 12
+        },
+        {
+            "id": 112,
+            "content": "امزابس سطح زبان",
+            "column_min": 1150,
+            "row_min": 1140,
+            "column_max": 1222,
+            "row_max": 1155,
+            "width": 72,
+            "height": 15
+        },
+        {
+            "id": 113,
+            "content": "رسراحکم .",
+            "column_min": 633,
+            "row_min": 1156,
+            "column_max": 678,
+            "row_max": 1168,
+            "width": 45,
+            "height": 12
+        },
+        {
+            "id": 114,
+            "content": "تورت تمی پايانی  امتحان",
+            "column_min": 761,
+            "row_min": 1136,
+            "column_max": 839,
+            "row_max": 1179,
+            "width": 78,
+            "height": 43
+        },
+        {
+            "id": 115,
+            "content": "Phaasl Vurua L",
+            "column_min": 1153,
+            "row_min": 1156,
+            "column_max": 1222,
+            "row_max": 1168,
+            "width": 69,
+            "height": 12
+        },
+        {
+            "id": 116,
+            "content": "تل کاما ",
+            "column_min": 828,
+            "row_min": 1182,
+            "column_max": 859,
+            "row_max": 1195,
+            "width": 31,
+            "height": 13
+        },
+        {
+            "id": 117,
+            "content": "رژآن,",
+            "column_min": 777,
+            "row_min": 1188,
+            "column_max": 806,
+            "row_max": 1200,
+            "width": 29,
+            "height": 12
+        },
+        {
+            "id": 118,
+            "content": "٥٣؛١٤؛٢١",
+            "column_min": 404,
+            "row_min": 1214,
+            "column_max": 459,
+            "row_max": 1230,
+            "width": 55,
+            "height": 16
+        },
+        {
+            "id": 119,
+            "content": "٥٧٠٥٧٠٢٨",
+            "column_min": 657,
+            "row_min": 1212,
+            "column_max": 715,
+            "row_max": 1227,
+            "width": 58,
+            "height": 15
+        },
+        {
+            "id": 120,
+            "content": "٥ ٣٠٣١٠١",
+            "column_min": 924,
+            "row_min": 1214,
+            "column_max": 971,
+            "row_max": 1227,
+            "width": 47,
+            "height": 13
+        },
+        {
+            "id": 121,
+            "content": " ت7د٥ رو",
+            "column_min": 1178,
+            "row_min": 1218,
+            "column_max": 1218,
+            "row_max": 1226,
+            "width": 40,
+            "height": 8
+        },
+        {
+            "id": 122,
+            "content": "دستمزد",
+            "column_min": 238,
+            "row_min": 1252,
+            "column_max": 283,
+            "row_max": 1264,
+            "width": 45,
+            "height": 12
+        },
+        {
+            "id": 123,
+            "content": "آموزش ساحت نرم افزار حقوق در افتر افکت | آموزش طراحی موشن گرافیک",
+            "column_min": 297,
+            "row_min": 1245,
+            "column_max": 724,
+            "row_max": 1270,
+            "width": 427,
+            "height": 25
+        },
+        {
+            "id": 124,
+            "content": "هتتم",
+            "column_min": 740,
+            "row_min": 1249,
+            "column_max": 774,
+            "row_max": 1262,
+            "width": 34,
+            "height": 13
+        },
+        {
+            "id": 125,
+            "content": "امتحان  ریاضی قممی",
+            "column_min": 780,
+            "row_min": 1247,
+            "column_max": 897,
+            "row_max": 1267,
+            "width": 117,
+            "height": 20
+        },
+        {
+            "id": 126,
+            "content": "سوالات",
+            "column_min": 902,
+            "row_min": 1249,
+            "column_max": 944,
+            "row_max": 1264,
+            "width": 42,
+            "height": 15
+        },
+        {
+            "id": 127,
+            "content": "٢مو٥",
+            "column_min": 949,
+            "row_min": 1253,
+            "column_max": 978,
+            "row_max": 1261,
+            "width": 29,
+            "height": 8
+        },
+        {
+            "id": 128,
+            "content": "Phrasal",
+            "column_min": 996,
+            "row_min": 1249,
+            "column_max": 1043,
+            "row_max": 1264,
+            "width": 47,
+            "height": 15
+        },
+        {
+            "id": 129,
+            "content": "سطح  زبان افزایش",
+            "column_min": 1124,
+            "row_min": 1249,
+            "column_max": 1235,
+            "row_max": 1270,
+            "width": 111,
+            "height": 21
+        },
+        {
+            "id": 130,
+            "content": "اکسا ت",
+            "column_min": 430,
+            "row_min": 1270,
+            "column_max": 464,
+            "row_max": 1283,
+            "width": 34,
+            "height": 13
+        },
+        {
+            "id": 131,
+            "content": "دوره كليد ساخت موشن گرافیک",
+            "column_min": 550,
+            "row_min": 1268,
+            "column_max": 720,
+            "row_max": 1288,
+            "width": 170,
+            "height": 20
+        },
+        {
+            "id": 132,
+            "content": "جواب ١٤٥٤ | شب امتحانى نوبت دوم",
+            "column_min": 766,
+            "row_min": 1268,
+            "column_max": 979,
+            "row_max": 1288,
+            "width": 213,
+            "height": 20
+        },
+        {
+            "id": 133,
+            "content": "Idioms",
+            "column_min": 1142,
+            "row_min": 1268,
+            "column_max": 1190,
+            "row_max": 1286,
+            "width": 48,
+            "height": 18
+        },
+        {
+            "id": 134,
+            "content": "Verbs",
+            "column_min": 1198,
+            "row_min": 1268,
+            "column_max": 1235,
+            "row_max": 1283,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 135,
+            "content": "بهرادمرد",
+            "column_min": 358,
+            "row_min": 1300,
+            "column_max": 400,
+            "row_max": 1315,
+            "width": 42,
+            "height": 15
+        },
+        {
+            "id": 136,
+            "content": "مدرلا او",
+            "column_min": 426,
+            "row_min": 1303,
+            "column_max": 461,
+            "row_max": 1311,
+            "width": 35,
+            "height": 8
+        },
+        {
+            "id": 137,
+            "content": "movle motion :مدرس",
+            "column_min": 606,
+            "row_min": 1300,
+            "column_max": 720,
+            "row_max": 1312,
+            "width": 114,
+            "height": 12
+        },
+        {
+            "id": 138,
+            "content": "ناعدی",
+            "column_min": 876,
+            "row_min": 1300,
+            "column_max": 910,
+            "row_max": 1312,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 139,
+            "content": "معراج مدالما ا٠",
+            "column_min": 910,
+            "row_min": 1300,
+            "column_max": 978,
+            "row_max": 1318,
+            "width": 68,
+            "height": 18
+        },
+        {
+            "id": 140,
+            "content": "مدرس : عفت بهبود",
+            "column_min": 1145,
+            "row_min": 1300,
+            "column_max": 1235,
+            "row_max": 1315,
+            "width": 90,
+            "height": 15
+        },
+        {
+            "id": 141,
+            "content": "٤٦٤٨٣٠",
+            "column_min": 340,
+            "row_min": 1318,
+            "column_max": 395,
+            "row_max": 1334,
+            "width": 55,
+            "height": 16
+        },
+        {
+            "id": 142,
+            "content": "٥ ٥ ٩٨٩٥",
+            "column_min": 412,
+            "row_min": 1318,
+            "column_max": 459,
+            "row_max": 1331,
+            "width": 47,
+            "height": 13
+        },
+        {
+            "id": 143,
+            "content": "٥ ٥ ٥",
+            "column_min": 670,
+            "row_min": 1318,
+            "column_max": 696,
+            "row_max": 1331,
+            "width": 26,
+            "height": 13
+        },
+        {
+            "id": 144,
+            "content": "5757575757",
+            "column_min": 742,
+            "row_min": 1318,
+            "column_max": 808,
+            "row_max": 1334,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 145,
+            "content": "٩٧٥٥٥",
+            "column_min": 868,
+            "row_min": 1318,
+            "column_max": 907,
+            "row_max": 1331,
+            "width": 39,
+            "height": 13
+        },
+        {
+            "id": 146,
+            "content": "٥ ١٩٤٥",
+            "column_min": 929,
+            "row_min": 1318,
+            "column_max": 968,
+            "row_max": 1331,
+            "width": 39,
+            "height": 13
+        },
+        {
+            "id": 147,
+            "content": "٥FF٥ ٠",
+            "column_min": 1124,
+            "row_min": 1318,
+            "column_max": 1166,
+            "row_max": 1331,
+            "width": 42,
+            "height": 13
+        },
+        {
+            "id": 148,
+            "content": "١٢٥٥",
+            "column_min": 1188,
+            "row_min": 1318,
+            "column_max": 1219,
+            "row_max": 1331,
+            "width": 31,
+            "height": 13
+        },
+        {
+            "id": 149,
+            "content": "تومان",
+            "column_min": 358,
+            "row_min": 1340,
+            "column_max": 395,
+            "row_max": 1355,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 150,
+            "content": "تدمان",
+            "column_min": 425,
+            "row_min": 1340,
+            "column_max": 459,
+            "row_max": 1352,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 151,
+            "content": "رایگان",
+            "column_min": 614,
+            "row_min": 1337,
+            "column_max": 654,
+            "row_max": 1355,
+            "width": 40,
+            "height": 18
+        },
+        {
+            "id": 152,
+            "content": "توم رن",
+            "column_min": 684,
+            "row_min": 1340,
+            "column_max": 718,
+            "row_max": 1352,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 153,
+            "content": "تومان",
+            "column_min": 873,
+            "row_min": 1340,
+            "column_max": 910,
+            "row_max": 1355,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 154,
+            "content": "تو ما رت",
+            "column_min": 942,
+            "row_min": 1340,
+            "column_max": 974,
+            "row_max": 1352,
+            "width": 32,
+            "height": 12
+        },
+        {
+            "id": 155,
+            "content": "تومان",
+            "column_min": 1132,
+            "row_min": 1340,
+            "column_max": 1168,
+            "row_max": 1355,
+            "width": 36,
+            "height": 15
+        },
+        {
+            "id": 156,
+            "content": "توما رن",
+            "column_min": 1198,
+            "row_min": 1340,
+            "column_max": 1232,
+            "row_max": 1352,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 157,
+            "content": "٥٣ %",
+            "column_min": 233,
+            "row_min": 1428,
+            "column_max": 278,
+            "row_max": 1446,
+            "width": 45,
+            "height": 18
+        },
+        {
+            "id": 158,
+            "content": "آلموزش",
+            "column_min": 412,
+            "row_min": 1433,
+            "column_max": 456,
+            "row_max": 1451,
+            "width": 44,
+            "height": 18
+        },
+        {
+            "id": 159,
+            "content": "٥٣ % کمل 3ین ک09",
+            "column_min": 489,
+            "row_min": 1428,
+            "column_max": 610,
+            "row_max": 1471,
+            "width": 121,
+            "height": 43
+        },
+        {
+            "id": 160,
+            "content": "جمبه سیاء آدسل",
+            "column_min": 865,
+            "row_min": 1446,
+            "column_max": 963,
+            "row_max": 1464,
+            "width": 98,
+            "height": 18
+        },
+        {
+            "id": 161,
+            "content": "«5 Ecel",
+            "column_min": 261,
+            "row_min": 1461,
+            "column_max": 319,
+            "row_max": 1489,
+            "width": 58,
+            "height": 28
+        },
+        {
+            "id": 162,
+            "content": "اکس",
+            "column_min": 360,
+            "row_min": 1459,
+            "column_max": 407,
+            "row_max": 1484,
+            "width": 47,
+            "height": 25
+        },
+        {
+            "id": 163,
+            "content": "السلام کربتفشء",
+            "column_min": 494,
+            "row_min": 1492,
+            "column_max": 595,
+            "row_max": 1510,
+            "width": 101,
+            "height": 18
+        },
+        {
+            "id": 164,
+            "content": "عمی لطی } 50 پرمء جاعع الحل",
+            "column_min": 364,
+            "row_min": 1500,
+            "column_max": 454,
+            "row_max": 1512,
+            "width": 90,
+            "height": 12
+        },
+        {
+            "id": 165,
+            "content": "وكارما لبذل حایاكصل جلنی",
+            "column_min": 363,
+            "row_min": 1512,
+            "column_max": 456,
+            "row_max": 1527,
+            "width": 93,
+            "height": 15
+        },
+        {
+            "id": 166,
+            "content": "درک و آموزش برنامه نویی",
+            "column_min": 1104,
+            "row_min": 1518,
+            "column_max": 1232,
+            "row_max": 1534,
+            "width": 128,
+            "height": 16
+        },
+        {
+            "id": 167,
+            "content": "٥٥ ٢١٠٥٥",
+            "column_min": 404,
+            "row_min": 1534,
+            "column_max": 456,
+            "row_max": 1547,
+            "width": 52,
+            "height": 13
+        },
+        {
+            "id": 168,
+            "content": "٤٠١٦٥ ٢٨٠١",
+            "column_min": 660,
+            "row_min": 1534,
+            "column_max": 715,
+            "row_max": 1547,
+            "width": 55,
+            "height": 13
+        },
+        {
+            "id": 169,
+            "content": "٢٧؛٥٧؛٤٣",
+            "column_min": 913,
+            "row_min": 1534,
+            "column_max": 974,
+            "row_max": 1550,
+            "width": 61,
+            "height": 16
+        },
+        {
+            "id": 170,
+            "content": "٨١٤٤٢٢؟٠١5",
+            "column_min": 1180,
+            "row_min": 1534,
+            "column_max": 1230,
+            "row_max": 1547,
+            "width": 50,
+            "height": 13
+        },
+        {
+            "id": 171,
+            "content": "اکسل جامع بهترین پکیج آموزش",
+            "column_min": 286,
+            "row_min": 1567,
+            "column_max": 464,
+            "row_max": 1591,
+            "width": 178,
+            "height": 24
+        },
+        {
+            "id": 172,
+            "content": "جامع فتوشا",
+            "column_min": 569,
+            "row_min": 1569,
+            "column_max": 635,
+            "row_max": 1590,
+            "width": 66,
+            "height": 21
+        },
+        {
+            "id": 173,
+            "content": "دوره تخصصی",
+            "column_min": 645,
+            "row_min": 1568,
+            "column_max": 720,
+            "row_max": 1586,
+            "width": 75,
+            "height": 18
+        },
+        {
+            "id": 174,
+            "content": "سياه اكسل أكامل ترين دوره اكسل",
+            "column_min": 753,
+            "row_min": 1569,
+            "column_max": 944,
+            "row_max": 1587,
+            "width": 191,
+            "height": 18
+        },
+        {
+            "id": 175,
+            "content": "جادی",
+            "column_min": 996,
+            "row_min": 1569,
+            "column_max": 1027,
+            "row_max": 1584,
+            "width": 31,
+            "height": 15
+        },
+        {
+            "id": 176,
+            "content": "توسه نتوی",
+            "column_min": 1033,
+            "row_min": 1572,
+            "column_max": 1110,
+            "row_max": 1584,
+            "width": 77,
+            "height": 12
+        },
+        {
+            "id": 177,
+            "content": "برنامه",
+            "column_min": 1116,
+            "row_min": 1569,
+            "column_max": 1147,
+            "row_max": 1584,
+            "width": 31,
+            "height": 15
+        },
+        {
+            "id": 178,
+            "content": "آموزش",
+            "column_min": 1153,
+            "row_min": 1569,
+            "column_max": 1195,
+            "row_max": 1587,
+            "width": 42,
+            "height": 18
+        },
+        {
+            "id": 179,
+            "content": "بهرادمرد",
+            "column_min": 358,
+            "row_min": 1596,
+            "column_max": 399,
+            "row_max": 1614,
+            "width": 41,
+            "height": 18
+        },
+        {
+            "id": 180,
+            "content": "وذرسء وخيد",
+            "column_min": 398,
+            "row_min": 1601,
+            "column_max": 462,
+            "row_max": 1614,
+            "width": 64,
+            "height": 13
+        },
+        {
+            "id": 181,
+            "content": "مذرس : سهیل",
+            "column_min": 652,
+            "row_min": 1601,
+            "column_max": 720,
+            "row_max": 1614,
+            "width": 68,
+            "height": 13
+        },
+        {
+            "id": 182,
+            "content": "پشتیبانی  ویژه ایران (",
+            "column_min": 857,
+            "row_min": 1588,
+            "column_max": 982,
+            "row_max": 1608,
+            "width": 125,
+            "height": 20
+        },
+        {
+            "id": 183,
+            "content": "میرمیرانی",
+            "column_min": 1185,
+            "row_min": 1590,
+            "column_max": 1235,
+            "row_max": 1606,
+            "width": 50,
+            "height": 16
+        },
+        {
+            "id": 184,
+            "content": "٥٩٦٤٣٠",
+            "column_min": 340,
+            "row_min": 1617,
+            "column_max": 395,
+            "row_max": 1635,
+            "width": 55,
+            "height": 18
+        },
+        {
+            "id": 185,
+            "content": "١٢٤٩٥",
+            "column_min": 406,
+            "row_min": 1617,
+            "column_max": 446,
+            "row_max": 1632,
+            "width": 40,
+            "height": 15
+        },
+        {
+            "id": 186,
+            "content": "٧٥٥٥٥",
+            "column_min": 601,
+            "row_min": 1617,
+            "column_max": 646,
+            "row_max": 1635,
+            "width": 45,
+            "height": 18
+        },
+        {
+            "id": 187,
+            "content": "٠ ١٥",
+            "column_min": 665,
+            "row_min": 1617,
+            "column_max": 688,
+            "row_max": 1630,
+            "width": 23,
+            "height": 13
+        },
+        {
+            "id": 188,
+            "content": "كدرس .",
+            "column_min": 940,
+            "row_min": 1622,
+            "column_max": 976,
+            "row_max": 1635,
+            "width": 36,
+            "height": 13
+        },
+        {
+            "id": 189,
+            "content": "ميدممراف مذرس : جادع",
+            "column_min": 1124,
+            "row_min": 1620,
+            "column_max": 1235,
+            "row_max": 1632,
+            "width": 111,
+            "height": 12
+        },
+        {
+            "id": 190,
+            "content": "تومان",
+            "column_min": 358,
+            "row_min": 1638,
+            "column_max": 395,
+            "row_max": 1656,
+            "width": 37,
+            "height": 18
+        },
+        {
+            "id": 191,
+            "content": "تومان",
+            "column_min": 425,
+            "row_min": 1638,
+            "column_max": 462,
+            "row_max": 1656,
+            "width": 37,
+            "height": 18
+        },
+        {
+            "id": 192,
+            "content": "تومان",
+            "column_min": 617,
+            "row_min": 1638,
+            "column_max": 654,
+            "row_max": 1656,
+            "width": 37,
+            "height": 18
+        },
+        {
+            "id": 193,
+            "content": "تومن",
+            "column_min": 684,
+            "row_min": 1641,
+            "column_max": 718,
+            "row_max": 1654,
+            "width": 34,
+            "height": 13
+        },
+        {
+            "id": 194,
+            "content": "5757575757",
+            "column_min": 742,
+            "row_min": 1638,
+            "column_max": 808,
+            "row_max": 1654,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 195,
+            "content": "٦٩٢١٥٣٠",
+            "column_min": 852,
+            "row_min": 1638,
+            "column_max": 910,
+            "row_max": 1654,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 196,
+            "content": "٠ ٨٩٨٩٥",
+            "column_min": 918,
+            "row_min": 1638,
+            "column_max": 968,
+            "row_max": 1651,
+            "width": 50,
+            "height": 13
+        },
+        {
+            "id": 197,
+            "content": "تومان ,",
+            "column_min": 873,
+            "row_min": 1660,
+            "column_max": 907,
+            "row_max": 1672,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 198,
+            "content": "رايگان",
+            "column_min": 1196,
+            "row_min": 1657,
+            "column_max": 1235,
+            "row_max": 1675,
+            "width": 39,
+            "height": 18
+        },
+        {
+            "id": 199,
+            "content": "435 2,م",
+            "column_min": 407,
+            "row_min": 1736,
+            "column_max": 460,
+            "row_max": 1767,
+            "width": 53,
+            "height": 31
+        },
+        {
+            "id": 200,
+            "content": "٥٣ %",
+            "column_min": 230,
+            "row_min": 1748,
+            "column_max": 280,
+            "row_max": 1768,
+            "width": 50,
+            "height": 20
+        },
+        {
+            "id": 201,
+            "content": "Motion Beast",
+            "column_min": 286,
+            "row_min": 1753,
+            "column_max": 403,
+            "row_max": 1774,
+            "width": 117,
+            "height": 21
+        },
+        {
+            "id": 202,
+            "content": "٥٣",
+            "column_min": 1004,
+            "row_min": 1748,
+            "column_max": 1035,
+            "row_max": 1768,
+            "width": 31,
+            "height": 20
+        },
+        {
+            "id": 203,
+            "content": "ق٦ت؟",
+            "column_min": 484,
+            "row_min": 1793,
+            "column_max": 526,
+            "row_max": 1811,
+            "width": 42,
+            "height": 18
+        },
+        {
+            "id": 204,
+            "content": "آمورس علم دلاه ",
+            "column_min": 873,
+            "row_min": 1809,
+            "column_max": 947,
+            "row_max": 1822,
+            "width": 74,
+            "height": 13
+        },
+        {
+            "id": 205,
+            "content": "٨ ٥٧٠٥د١ ١",
+            "column_min": 404,
+            "row_min": 1854,
+            "column_max": 456,
+            "row_max": 1867,
+            "width": 52,
+            "height": 13
+        },
+        {
+            "id": 206,
+            "content": "،١٠١ ١5٦ ٨ ٢٠",
+            "column_min": 657,
+            "row_min": 1854,
+            "column_max": 712,
+            "row_max": 1867,
+            "width": 55,
+            "height": 13
+        },
+        {
+            "id": 207,
+            "content": "آموزش موشن گرافيک در افتر افكت پکیج",
+            "column_min": 244,
+            "row_min": 1889,
+            "column_max": 464,
+            "row_max": 1910,
+            "width": 220,
+            "height": 21
+        },
+        {
+            "id": 208,
+            "content": "افتر افكت )توسط آموزش نرم افزار",
+            "column_min": 518,
+            "row_min": 1889,
+            "column_max": 723,
+            "row_max": 1910,
+            "width": 205,
+            "height": 21
+        },
+        {
+            "id": 209,
+            "content": "داده",
+            "column_min": 742,
+            "row_min": 1889,
+            "column_max": 766,
+            "row_max": 1902,
+            "width": 24,
+            "height": 13
+        },
+        {
+            "id": 210,
+            "content": "9رود . امو",
+            "column_min": 806,
+            "row_min": 1892,
+            "column_max": 880,
+            "row_max": 1904,
+            "width": 74,
+            "height": 12
+        },
+        {
+            "id": 211,
+            "content": "آموزش علم داده",
+            "column_min": 886,
+            "row_min": 1889,
+            "column_max": 982,
+            "row_max": 1907,
+            "width": 96,
+            "height": 18
+        },
+        {
+            "id": 212,
+            "content": "جامع",
+            "column_min": 1009,
+            "row_min": 1892,
+            "column_max": 1038,
+            "row_max": 1910,
+            "width": 29,
+            "height": 18
+        },
+        {
+            "id": 213,
+            "content": "عبورت",
+            "column_min": 1041,
+            "row_min": 1892,
+            "column_max": 1075,
+            "row_max": 1904,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 214,
+            "content": "؟؟٢",
+            "column_min": 1098,
+            "row_min": 1893,
+            "column_max": 1119,
+            "row_max": 1901,
+            "width": 21,
+            "height": 8
+        },
+        {
+            "id": 215,
+            "content": "html آموزش",
+            "column_min": 1134,
+            "row_min": 1889,
+            "column_max": 1206,
+            "row_max": 1907,
+            "width": 72,
+            "height": 18
+        },
+        {
+            "id": 216,
+            "content": "دوره",
+            "column_min": 1212,
+            "row_min": 1892,
+            "column_max": 1238,
+            "row_max": 1907,
+            "width": 26,
+            "height": 15
+        },
+        {
+            "id": 217,
+            "content": "طوفانی (",
+            "column_min": 676,
+            "row_min": 1908,
+            "column_max": 723,
+            "row_max": 1926,
+            "width": 47,
+            "height": 18
+        },
+        {
+            "id": 218,
+            "content": "درحد ر",
+            "column_min": 1175,
+            "row_min": 1914,
+            "column_max": 1205,
+            "row_max": 1922,
+            "width": 30,
+            "height": 8
+        },
+        {
+            "id": 219,
+            "content": "پروژه",
+            "column_min": 1206,
+            "row_min": 1910,
+            "column_max": 1238,
+            "row_max": 1928,
+            "width": 32,
+            "height": 18
+        },
+        {
+            "id": 220,
+            "content": "مدرس ءُ موشن",
+            "column_min": 393,
+            "row_min": 1918,
+            "column_max": 462,
+            "row_max": 1936,
+            "width": 69,
+            "height": 18
+        },
+        {
+            "id": 221,
+            "content": "عدرس . ويدةآل",
+            "column_min": 905,
+            "row_min": 1918,
+            "column_max": 976,
+            "row_max": 1934,
+            "width": 71,
+            "height": 16
+        },
+        {
+            "id": 222,
+            "content": "F١٢٦٦٠ ٨٧٨٥",
+            "column_min": 348,
+            "row_min": 1937,
+            "column_max": 446,
+            "row_max": 1955,
+            "width": 98,
+            "height": 18
+        },
+        {
+            "id": 223,
+            "content": "طوفانی اصل",
+            "column_min": 590,
+            "row_min": 1940,
+            "column_max": 656,
+            "row_max": 1955,
+            "width": 66,
+            "height": 15
+        },
+        {
+            "id": 224,
+            "content": "مذرس :",
+            "column_min": 684,
+            "row_min": 1940,
+            "column_max": 720,
+            "row_max": 1952,
+            "width": 36,
+            "height": 12
+        },
+        {
+            "id": 225,
+            "content": "|٥٨١5٥",
+            "column_min": 865,
+            "row_min": 1937,
+            "column_max": 910,
+            "row_max": 1955,
+            "width": 45,
+            "height": 18
+        },
+        {
+            "id": 226,
+            "content": "٢٣٠",
+            "column_min": 926,
+            "row_min": 1937,
+            "column_max": 955,
+            "row_max": 1952,
+            "width": 29,
+            "height": 15
+        },
+        {
+            "id": 227,
+            "content": "مدرس :ُ علٰی صیفی",
+            "column_min": 1145,
+            "row_min": 1940,
+            "column_max": 1235,
+            "row_max": 1958,
+            "width": 90,
+            "height": 18
+        },
+        {
+            "id": 228,
+            "content": "تومان",
+            "column_min": 358,
+            "row_min": 1958,
+            "column_max": 395,
+            "row_max": 1976,
+            "width": 37,
+            "height": 18
+        },
+        {
+            "id": 229,
+            "content": "تومان",
+            "column_min": 425,
+            "row_min": 1958,
+            "column_max": 462,
+            "row_max": 1976,
+            "width": 37,
+            "height": 18
+        },
+        {
+            "id": 230,
+            "content": "تومان",
+            "column_min": 873,
+            "row_min": 1958,
+            "column_max": 910,
+            "row_max": 1976,
+            "width": 37,
+            "height": 18
+        },
+        {
+            "id": 231,
+            "content": "تومان",
+            "column_min": 940,
+            "row_min": 1961,
+            "column_max": 974,
+            "row_max": 1974,
+            "width": 34,
+            "height": 13
+        },
+        {
+            "id": 232,
+            "content": "|F|٥66",
+            "column_min": 1124,
+            "row_min": 1958,
+            "column_max": 1168,
+            "row_max": 1974,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 233,
+            "content": "رایگان",
+            "column_min": 681,
+            "row_min": 1977,
+            "column_max": 720,
+            "row_max": 1995,
+            "width": 39,
+            "height": 18
+        },
+        {
+            "id": 234,
+            "content": "تومان",
+            "column_min": 1132,
+            "row_min": 1980,
+            "column_max": 1168,
+            "row_max": 1995,
+            "width": 36,
+            "height": 15
+        },
+        {
+            "id": 235,
+            "content": "توما رن",
+            "column_min": 1198,
+            "row_min": 1980,
+            "column_max": 1232,
+            "row_max": 1992,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 236,
+            "content": "ترم اپل",
+            "column_min": 398,
+            "row_min": 2060,
+            "column_max": 430,
+            "row_max": 2075,
+            "width": 32,
+            "height": 15
+        },
+        {
+            "id": 237,
+            "content": "١٤٧ %",
+            "column_min": 230,
+            "row_min": 2068,
+            "column_max": 278,
+            "row_max": 2086,
+            "width": 48,
+            "height": 18
+        },
+        {
+            "id": 238,
+            "content": "جرش گرامر حرفءاین",
+            "column_min": 867,
+            "row_min": 2061,
+            "column_max": 975,
+            "row_max": 2087,
+            "width": 108,
+            "height": 26
+        },
+        {
+            "id": 239,
+            "content": "مورش تناب تاج استون",
+            "column_min": 604,
+            "row_min": 2076,
+            "column_max": 699,
+            "row_max": 2094,
+            "width": 95,
+            "height": 18
+        },
+        {
+            "id": 240,
+            "content": "ده مم ~١٥",
+            "column_min": 655,
+            "row_min": 2098,
+            "column_max": 701,
+            "row_max": 2106,
+            "width": 46,
+            "height": 8
+        },
+        {
+            "id": 241,
+            "content": "زبان اشلبسی",
+            "column_min": 913,
+            "row_min": 2086,
+            "column_max": 974,
+            "row_max": 2104,
+            "width": 61,
+            "height": 18
+        },
+        {
+            "id": 242,
+            "content": "رفله اموالل",
+            "column_min": 1112,
+            "row_min": 2091,
+            "column_max": 1168,
+            "row_max": 2108,
+            "width": 56,
+            "height": 17
+        },
+        {
+            "id": 243,
+            "content": "ER5NSH5L٤",
+            "column_min": 382,
+            "row_min": 2102,
+            "column_max": 440,
+            "row_max": 2118,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 244,
+            "content": "N٤T",
+            "column_min": 1035,
+            "row_min": 2099,
+            "column_max": 1095,
+            "row_max": 2129,
+            "width": 60,
+            "height": 30
+        },
+        {
+            "id": 245,
+            "content": "PNET Core",
+            "column_min": 1132,
+            "row_min": 2110,
+            "column_max": 1211,
+            "row_max": 2131,
+            "width": 79,
+            "height": 21
+        },
+        {
+            "id": 246,
+            "content": "اشّکان حامدیان",
+            "column_min": 899,
+            "row_min": 2120,
+            "column_max": 958,
+            "row_max": 2140,
+            "width": 59,
+            "height": 20
+        },
+        {
+            "id": 247,
+            "content": "٤٥٣٤",
+            "column_min": 1046,
+            "row_min": 2129,
+            "column_max": 1080,
+            "row_max": 2142,
+            "width": 34,
+            "height": 13
+        },
+        {
+            "id": 248,
+            "content": "پروء ساخن سابن امّد",
+            "column_min": 1131,
+            "row_min": 2129,
+            "column_max": 1206,
+            "row_max": 2147,
+            "width": 75,
+            "height": 18
+        },
+        {
+            "id": 249,
+            "content": "ویژه  آرمون  ابلس",
+            "column_min": 881,
+            "row_min": 2156,
+            "column_max": 974,
+            "row_max": 2174,
+            "width": 93,
+            "height": 18
+        },
+        {
+            "id": 250,
+            "content": "ورس امربسن اشلئس ذايل اسارلر ١١٥٧٠١٥",
+            "column_min": 281,
+            "row_min": 2174,
+            "column_max": 456,
+            "row_max": 2187,
+            "width": 175,
+            "height": 13
+        },
+        {
+            "id": 251,
+            "content": "٢٠١٦٥٠٢٥ ٥",
+            "column_min": 916,
+            "row_min": 2174,
+            "column_max": 971,
+            "row_max": 2187,
+            "width": 55,
+            "height": 13
+        },
+        {
+            "id": 252,
+            "content": "١٦٨٠٥٤٠٥٨",
+            "column_min": 1174,
+            "row_min": 2174,
+            "column_max": 1230,
+            "row_max": 2187,
+            "width": 56,
+            "height": 13
+        },
+        {
+            "id": 253,
+            "content": "آمورش زبان انگلیسی کتاب امریکن انگلیش",
+            "column_min": 222,
+            "row_min": 2209,
+            "column_max": 467,
+            "row_max": 2227,
+            "width": 245,
+            "height": 18
+        },
+        {
+            "id": 254,
+            "content": "( TouchStone)",
+            "column_min": 492,
+            "row_min": 2209,
+            "column_max": 579,
+            "row_max": 2224,
+            "width": 87,
+            "height": 15
+        },
+        {
+            "id": 255,
+            "content": "آموزش کتاب تاچ استون",
+            "column_min": 590,
+            "row_min": 2209,
+            "column_max": 723,
+            "row_max": 2230,
+            "width": 133,
+            "height": 21
+        },
+        {
+            "id": 256,
+            "content": "پایه",
+            "column_min": 806,
+            "row_min": 2209,
+            "column_max": 830,
+            "row_max": 2227,
+            "width": 24,
+            "height": 18
+        },
+        {
+            "id": 257,
+            "content": "انگلیسی",
+            "column_min": 849,
+            "row_min": 2209,
+            "column_max": 899,
+            "row_max": 2227,
+            "width": 50,
+            "height": 18
+        },
+        {
+            "id": 258,
+            "content": "موزش",
+            "column_min": 937,
+            "row_min": 2212,
+            "column_max": 976,
+            "row_max": 2227,
+            "width": 39,
+            "height": 15
+        },
+        {
+            "id": 259,
+            "content": "پروژه",
+            "column_min": 996,
+            "row_min": 2212,
+            "column_max": 1030,
+            "row_max": 2230,
+            "width": 34,
+            "height": 18
+        },
+        {
+            "id": 260,
+            "content": "ASPNET  Core   آمورش پیشر قته",
+            "column_min": 1043,
+            "row_min": 2207,
+            "column_max": 1238,
+            "row_max": 2227,
+            "width": 195,
+            "height": 20
+        },
+        {
+            "id": 261,
+            "content": "ترم",
+            "column_min": 366,
+            "row_min": 2230,
+            "column_max": 390,
+            "row_max": 2248,
+            "width": 24,
+            "height": 18
+        },
+        {
+            "id": 262,
+            "content": "استارتر فايل",
+            "column_min": 396,
+            "row_min": 2225,
+            "column_max": 469,
+            "row_max": 2250,
+            "width": 73,
+            "height": 25
+        },
+        {
+            "id": 263,
+            "content": "دوره جهش ترم پشتیبانی  ویژه",
+            "column_min": 553,
+            "row_min": 2230,
+            "column_max": 723,
+            "row_max": 2248,
+            "width": 170,
+            "height": 18
+        },
+        {
+            "id": 264,
+            "content": "رایکان",
+            "column_min": 942,
+            "row_min": 2230,
+            "column_max": 982,
+            "row_max": 2246,
+            "width": 40,
+            "height": 16
+        },
+        {
+            "id": 265,
+            "content": "محور ساخت سایت آموزشی",
+            "column_min": 1084,
+            "row_min": 2226,
+            "column_max": 1236,
+            "row_max": 2250,
+            "width": 152,
+            "height": 24
+        },
+        {
+            "id": 266,
+            "content": "مدرس : عفت بعبود",
+            "column_min": 372,
+            "row_min": 2260,
+            "column_max": 462,
+            "row_max": 2275,
+            "width": 90,
+            "height": 15
+        },
+        {
+            "id": 267,
+            "content": "Farzaneh Tafteh :مدرس",
+            "column_min": 593,
+            "row_min": 2260,
+            "column_max": 720,
+            "row_max": 2275,
+            "width": 127,
+            "height": 15
+        },
+        {
+            "id": 268,
+            "content": "مدرس ; اشكان حامدیان",
+            "column_min": 865,
+            "row_min": 2260,
+            "column_max": 979,
+            "row_max": 2275,
+            "width": 114,
+            "height": 15
+        },
+        {
+            "id": 269,
+            "content": "دادز ا دن ",
+            "column_min": 1129,
+            "row_min": 2260,
+            "column_max": 1171,
+            "row_max": 2272,
+            "width": 42,
+            "height": 12
+        },
+        {
+            "id": 270,
+            "content": "مدرس ء",
+            "column_min": 1198,
+            "row_min": 2260,
+            "column_max": 1235,
+            "row_max": 2275,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 271,
+            "content": "IFAFo 6",
+            "column_min": 345,
+            "row_min": 2278,
+            "column_max": 395,
+            "row_max": 2294,
+            "width": 50,
+            "height": 16
+        },
+        {
+            "id": 272,
+            "content": "٥ ٥ ٢٨٥٥",
+            "column_min": 412,
+            "row_min": 2278,
+            "column_max": 459,
+            "row_max": 2291,
+            "width": 47,
+            "height": 13
+        },
+        {
+            "id": 273,
+            "content": "٥ ٩٩٥ 9 ٠",
+            "column_min": 604,
+            "row_min": 2278,
+            "column_max": 648,
+            "row_max": 2291,
+            "width": 44,
+            "height": 13
+        },
+        {
+            "id": 274,
+            "content": "٠0 ٠ - -",
+            "column_min": 679,
+            "row_min": 2279,
+            "column_max": 714,
+            "row_max": 2287,
+            "width": 35,
+            "height": 8
+        },
+        {
+            "id": 275,
+            "content": "٥٥٢٥٥٥",
+            "column_min": 1116,
+            "row_min": 2278,
+            "column_max": 1166,
+            "row_max": 2291,
+            "width": 50,
+            "height": 13
+        },
+        {
+            "id": 276,
+            "content": "٩٢٥٥",
+            "column_min": 1185,
+            "row_min": 2278,
+            "column_max": 1219,
+            "row_max": 2291,
+            "width": 34,
+            "height": 13
+        },
+        {
+            "id": 277,
+            "content": "تومان",
+            "column_min": 358,
+            "row_min": 2300,
+            "column_max": 395,
+            "row_max": 2315,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 278,
+            "content": "تدمان",
+            "column_min": 425,
+            "row_min": 2300,
+            "column_max": 459,
+            "row_max": 2312,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 279,
+            "content": "تومان",
+            "column_min": 617,
+            "row_min": 2300,
+            "column_max": 654,
+            "row_max": 2315,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 280,
+            "content": "رايگان",
+            "column_min": 940,
+            "row_min": 2297,
+            "column_max": 976,
+            "row_max": 2315,
+            "width": 36,
+            "height": 18
+        },
+        {
+            "id": 281,
+            "content": "تومان",
+            "column_min": 1132,
+            "row_min": 2300,
+            "column_max": 1168,
+            "row_max": 2315,
+            "width": 36,
+            "height": 15
+        },
+        {
+            "id": 282,
+            "content": "توما رن",
+            "column_min": 1198,
+            "row_min": 2300,
+            "column_max": 1232,
+            "row_max": 2312,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 283,
+            "content": "مراح",
+            "column_min": 201,
+            "row_min": 2444,
+            "column_max": 238,
+            "row_max": 2456,
+            "width": 37,
+            "height": 12
+        },
+        {
+            "id": 284,
+            "content": "فيلم 9 انيميشن",
+            "column_min": 390,
+            "row_min": 2441,
+            "column_max": 480,
+            "row_max": 2462,
+            "width": 90,
+            "height": 21
+        },
+        {
+            "id": 285,
+            "content": "شبکه",
+            "column_min": 638,
+            "row_min": 2441,
+            "column_max": 672,
+            "row_max": 2459,
+            "width": 34,
+            "height": 18
+        },
+        {
+            "id": 286,
+            "content": "امنیت",
+            "column_min": 681,
+            "row_min": 2444,
+            "column_max": 718,
+            "row_max": 2459,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 287,
+            "content": "توسعه موبايل",
+            "column_min": 876,
+            "row_min": 2444,
+            "column_max": 952,
+            "row_max": 2462,
+            "width": 76,
+            "height": 18
+        },
+        {
+            "id": 288,
+            "content": "توسعه",
+            "column_min": 1153,
+            "row_min": 2444,
+            "column_max": 1192,
+            "row_max": 2456,
+            "width": 39,
+            "height": 12
+        },
+        {
+            "id": 289,
+            "content": "برنامه توی",
+            "column_min": 1355,
+            "row_min": 2443,
+            "column_max": 1430,
+            "row_max": 2459,
+            "width": 75,
+            "height": 16
+        },
+        {
+            "id": 290,
+            "content": "آدوزش روتوش",
+            "column_min": 161,
+            "row_min": 2478,
+            "column_max": 240,
+            "row_max": 2491,
+            "width": 79,
+            "height": 13
+        },
+        {
+            "id": 291,
+            "content": "آموزش موشن كرافيك",
+            "column_min": 364,
+            "row_min": 2476,
+            "column_max": 475,
+            "row_max": 2494,
+            "width": 111,
+            "height": 18
+        },
+        {
+            "id": 292,
+            "content": "ترركه",
+            "column_min": 646,
+            "row_min": 2476,
+            "column_max": 675,
+            "row_max": 2488,
+            "width": 29,
+            "height": 12
+        },
+        {
+            "id": 293,
+            "content": "آموزش",
+            "column_min": 676,
+            "row_min": 2476,
+            "column_max": 718,
+            "row_max": 2494,
+            "width": 42,
+            "height": 18
+        },
+        {
+            "id": 294,
+            "content": "٨ز٢٥ ٥٨٥",
+            "column_min": 822,
+            "row_min": 2476,
+            "column_max": 870,
+            "row_max": 2488,
+            "width": 48,
+            "height": 12
+        },
+        {
+            "id": 295,
+            "content": "آموزش اندروید",
+            "column_min": 876,
+            "row_min": 2476,
+            "column_max": 958,
+            "row_max": 2494,
+            "width": 82,
+            "height": 18
+        },
+        {
+            "id": 296,
+            "content": "مرم آموزش پی اچ پی لاراول آموزش Laravel",
+            "column_min": 1068,
+            "row_min": 2474,
+            "column_max": 1198,
+            "row_max": 2520,
+            "width": 130,
+            "height": 46
+        },
+        {
+            "id": 297,
+            "content": "Python آموزش پایتون",
+            "column_min": 1308,
+            "row_min": 2476,
+            "column_max": 1435,
+            "row_max": 2494,
+            "width": 127,
+            "height": 18
+        },
+        {
+            "id": 298,
+            "content": "آموزش طراحى لوگو",
+            "column_min": 137,
+            "row_min": 2497,
+            "column_max": 240,
+            "row_max": 2518,
+            "width": 103,
+            "height": 21
+        },
+        {
+            "id": 299,
+            "content": "تبليغاتی  کلیپ سداخت آموزش",
+            "column_min": 326,
+            "row_min": 2494,
+            "column_max": 482,
+            "row_max": 2520,
+            "width": 156,
+            "height": 26
+        },
+        {
+            "id": 300,
+            "content": "لينوكس آمورش ",
+            "column_min": 633,
+            "row_min": 2496,
+            "column_max": 719,
+            "row_max": 2518,
+            "width": 86,
+            "height": 22
+        },
+        {
+            "id": 301,
+            "content": "Kotlin",
+            "column_min": 836,
+            "row_min": 2497,
+            "column_max": 875,
+            "row_max": 2515,
+            "width": 39,
+            "height": 18
+        },
+        {
+            "id": 302,
+            "content": "آموزش  كاتلین *",
+            "column_min": 875,
+            "row_min": 2494,
+            "column_max": 958,
+            "row_max": 2520,
+            "width": 83,
+            "height": 26
+        },
+        {
+            "id": 303,
+            "content": "٧٥٧٥",
+            "column_min": 1329,
+            "row_min": 2500,
+            "column_max": 1360,
+            "row_max": 2512,
+            "width": 31,
+            "height": 12
+        },
+        {
+            "id": 304,
+            "content": "جاوا آمورش ,",
+            "column_min": 1366,
+            "row_min": 2496,
+            "column_max": 1434,
+            "row_max": 2518,
+            "width": 68,
+            "height": 22
+        },
+        {
+            "id": 305,
+            "content": "٧١٠٧X ~ كابری واسط طراحی آموزش",
+            "column_min": 57,
+            "row_min": 2520,
+            "column_max": 240,
+            "row_max": 2539,
+            "width": 183,
+            "height": 19
+        },
+        {
+            "id": 306,
+            "content": "After Eftects - موزش, افتر افكت",
+            "column_min": 302,
+            "row_min": 2521,
+            "column_max": 472,
+            "row_max": 2536,
+            "width": 170,
+            "height": 15
+        },
+        {
+            "id": 307,
+            "content": "٧٢٨٧٧٤٢٤",
+            "column_min": 629,
+            "row_min": 2525,
+            "column_max": 674,
+            "row_max": 2533,
+            "width": 45,
+            "height": 8
+        },
+        {
+            "id": 308,
+            "content": "آموزش",
+            "column_min": 676,
+            "row_min": 2521,
+            "column_max": 718,
+            "row_max": 2539,
+            "width": 42,
+            "height": 18
+        },
+        {
+            "id": 309,
+            "content": "R٤act",
+            "column_min": 878,
+            "row_min": 2521,
+            "column_max": 915,
+            "row_max": 2534,
+            "width": 37,
+            "height": 13
+        },
+        {
+            "id": 310,
+            "content": "ASP موزش",
+            "column_min": 1126,
+            "row_min": 2521,
+            "column_max": 1187,
+            "row_max": 2536,
+            "width": 61,
+            "height": 15
+        },
+        {
+            "id": 311,
+            "content": "#C",
+            "column_min": 1310,
+            "row_min": 2521,
+            "column_max": 1331,
+            "row_max": 2536,
+            "width": 21,
+            "height": 15
+        },
+        {
+            "id": 312,
+            "content": "شارپ",
+            "column_min": 1337,
+            "row_min": 2521,
+            "column_max": 1371,
+            "row_max": 2539,
+            "width": 34,
+            "height": 18
+        },
+        {
+            "id": 313,
+            "content": "Photoshop آموزش فتوشاب",
+            "column_min": 83,
+            "row_min": 2540,
+            "column_max": 240,
+            "row_max": 2558,
+            "width": 157,
+            "height": 18
+        },
+        {
+            "id": 314,
+            "content": "Adobe Premiere",
+            "column_min": 301,
+            "row_min": 2540,
+            "column_max": 396,
+            "row_max": 2560,
+            "width": 95,
+            "height": 20
+        },
+        {
+            "id": 315,
+            "content": "تست نفوذ",
+            "column_min": 620,
+            "row_min": 2545,
+            "column_max": 675,
+            "row_max": 2560,
+            "width": 55,
+            "height": 15
+        },
+        {
+            "id": 316,
+            "content": "آموزش",
+            "column_min": 676,
+            "row_min": 2542,
+            "column_max": 718,
+            "row_max": 2560,
+            "width": 42,
+            "height": 18
+        },
+        {
+            "id": 317,
+            "content": "PWA آموزش",
+            "column_min": 884,
+            "row_min": 2542,
+            "column_max": 958,
+            "row_max": 2560,
+            "width": 74,
+            "height": 18
+        },
+        {
+            "id": 318,
+            "content": "JavaScript",
+            "column_min": 1009,
+            "row_min": 2542,
+            "column_max": 1072,
+            "row_max": 2558,
+            "width": 63,
+            "height": 16
+        },
+        {
+            "id": 319,
+            "content": "جاوا اسدکریپت آموزس",
+            "column_min": 1081,
+            "row_min": 2541,
+            "column_max": 1197,
+            "row_max": 2563,
+            "width": 116,
+            "height": 22
+        },
+        {
+            "id": 320,
+            "content": "٤ ؟٩ ج٦ج٥",
+            "column_min": 1270,
+            "row_min": 2542,
+            "column_max": 1328,
+            "row_max": 2555,
+            "width": 58,
+            "height": 13
+        },
+        {
+            "id": 321,
+            "content": "،٦ ٦ ٤",
+            "column_min": 1335,
+            "row_min": 2546,
+            "column_max": 1359,
+            "row_max": 2554,
+            "width": 24,
+            "height": 8
+        },
+        {
+            "id": 322,
+            "content": "يايگاد  آمورش ",
+            "column_min": 1358,
+            "row_min": 2541,
+            "column_max": 1434,
+            "row_max": 2563,
+            "width": 76,
+            "height": 22
+        },
+        {
+            "id": 323,
+            "content": "illustrator - آموزش ايلوستريتور",
+            "column_min": 76,
+            "row_min": 2566,
+            "column_max": 243,
+            "row_max": 2584,
+            "width": 167,
+            "height": 18
+        },
+        {
+            "id": 324,
+            "content": "Cinema 4D فوردی",
+            "column_min": 300,
+            "row_min": 2566,
+            "column_max": 406,
+            "row_max": 2584,
+            "width": 106,
+            "height": 18
+        },
+        {
+            "id": 325,
+            "content": "آموزش",
+            "column_min": 438,
+            "row_min": 2566,
+            "column_max": 480,
+            "row_max": 2584,
+            "width": 42,
+            "height": 18
+        },
+        {
+            "id": 326,
+            "content": "آموزش مدیریت",
+            "column_min": 633,
+            "row_min": 2566,
+            "column_max": 718,
+            "row_max": 2584,
+            "width": 85,
+            "height": 18
+        },
+        {
+            "id": 327,
+            "content": "Xamarin آموزش زامارین",
+            "column_min": 817,
+            "row_min": 2566,
+            "column_max": 958,
+            "row_max": 2584,
+            "width": 141,
+            "height": 18
+        },
+        {
+            "id": 328,
+            "content": "Wordpress آموزش  وردپرس",
+            "column_min": 1038,
+            "row_min": 2566,
+            "column_max": 1195,
+            "row_max": 2584,
+            "width": 157,
+            "height": 18
+        },
+        {
+            "id": 329,
+            "content": "SQL Server آموزش",
+            "column_min": 1326,
+            "row_min": 2566,
+            "column_max": 1432,
+            "row_max": 2584,
+            "width": 106,
+            "height": 18
+        },
+        {
+            "id": 330,
+            "content": "305 Max مکس",
+            "column_min": 65,
+            "row_min": 2588,
+            "column_max": 158,
+            "row_max": 2603,
+            "width": 93,
+            "height": 15
+        },
+        {
+            "id": 331,
+            "content": "آموزش ترء",
+            "column_min": 177,
+            "row_min": 2588,
+            "column_max": 240,
+            "row_max": 2603,
+            "width": 63,
+            "height": 15
+        },
+        {
+            "id": 332,
+            "content": "آموزش كمتازيا",
+            "column_min": 401,
+            "row_min": 2588,
+            "column_max": 475,
+            "row_max": 2606,
+            "width": 74,
+            "height": 18
+        },
+        {
+            "id": 333,
+            "content": "آموزش نرم افزاهاى مجازى ساز",
+            "column_min": 556,
+            "row_min": 2588,
+            "column_max": 718,
+            "row_max": 2606,
+            "width": 162,
+            "height": 18
+        },
+        {
+            "id": 334,
+            "content": "MySQL آموزش",
+            "column_min": 870,
+            "row_min": 2587,
+            "column_max": 955,
+            "row_max": 2606,
+            "width": 85,
+            "height": 19
+        },
+        {
+            "id": 335,
+            "content": "SEO - آموزش سئو",
+            "column_min": 1097,
+            "row_min": 2588,
+            "column_max": 1190,
+            "row_max": 2606,
+            "width": 93,
+            "height": 18
+        },
+        {
+            "id": 336,
+            "content": "٦ ٦ي",
+            "column_min": 1255,
+            "row_min": 2591,
+            "column_max": 1277,
+            "row_max": 2599,
+            "width": 22,
+            "height": 8
+        },
+        {
+            "id": 337,
+            "content": "آموزش هوش مصئوعى",
+            "column_min": 1310,
+            "row_min": 2588,
+            "column_max": 1432,
+            "row_max": 2606,
+            "width": 122,
+            "height": 18
+        },
+        {
+            "id": 338,
+            "content": "زبان خارجی",
+            "column_min": 172,
+            "row_min": 2638,
+            "column_max": 243,
+            "row_max": 2663,
+            "width": 71,
+            "height": 25
+        },
+        {
+            "id": 339,
+            "content": "توسعه 9رردی.",
+            "column_min": 406,
+            "row_min": 2644,
+            "column_max": 478,
+            "row_max": 2656,
+            "width": 72,
+            "height": 12
+        },
+        {
+            "id": 340,
+            "content": "و کار كسب",
+            "column_min": 612,
+            "row_min": 2641,
+            "column_max": 675,
+            "row_max": 2658,
+            "width": 63,
+            "height": 17
+        },
+        {
+            "id": 341,
+            "content": "توسعه",
+            "column_min": 678,
+            "row_min": 2644,
+            "column_max": 715,
+            "row_max": 2656,
+            "width": 37,
+            "height": 12
+        },
+        {
+            "id": 342,
+            "content": "ورزش",
+            "column_min": 918,
+            "row_min": 2644,
+            "column_max": 955,
+            "row_max": 2662,
+            "width": 37,
+            "height": 18
+        },
+        {
+            "id": 343,
+            "content": "ممندی",
+            "column_min": 1073,
+            "row_min": 2644,
+            "column_max": 1123,
+            "row_max": 2656,
+            "width": 50,
+            "height": 12
+        },
+        {
+            "id": 344,
+            "content": " افزارهای تدم",
+            "column_min": 1122,
+            "row_min": 2639,
+            "column_max": 1194,
+            "row_max": 2663,
+            "width": 72,
+            "height": 24
+        },
+        {
+            "id": 345,
+            "content": "كار بردی",
+            "column_min": 1316,
+            "row_min": 2641,
+            "column_max": 1360,
+            "row_max": 2656,
+            "width": 44,
+            "height": 15
+        },
+        {
+            "id": 346,
+            "content": "نرم افزارهاى '",
+            "column_min": 1359,
+            "row_min": 2639,
+            "column_max": 1433,
+            "row_max": 2664,
+            "width": 74,
+            "height": 25
+        },
+        {
+            "id": 347,
+            "content": "آموزش زبان",
+            "column_min": 174,
+            "row_min": 2678,
+            "column_max": 240,
+            "row_max": 2694,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 348,
+            "content": "نفر[ ",
+            "column_min": 318,
+            "row_min": 2678,
+            "column_max": 350,
+            "row_max": 2691,
+            "width": 32,
+            "height": 13
+        },
+        {
+            "id": 349,
+            "content": "آموزش افزايش",
+            "column_min": 398,
+            "row_min": 2676,
+            "column_max": 475,
+            "row_max": 2694,
+            "width": 77,
+            "height": 18
+        },
+        {
+            "id": 350,
+            "content": "استارتاپ انداری آموزش",
+            "column_min": 577,
+            "row_min": 2674,
+            "column_max": 718,
+            "row_max": 2694,
+            "width": 141,
+            "height": 20
+        },
+        {
+            "id": 351,
+            "content": "نانه",
+            "column_min": 841,
+            "row_min": 2676,
+            "column_max": 864,
+            "row_max": 2688,
+            "width": 23,
+            "height": 12
+        },
+        {
+            "id": 352,
+            "content": "آموزش ورزش",
+            "column_min": 881,
+            "row_min": 2676,
+            "column_max": 958,
+            "row_max": 2694,
+            "width": 77,
+            "height": 18
+        },
+        {
+            "id": 353,
+            "content": "عمران",
+            "column_min": 998,
+            "row_min": 2678,
+            "column_max": 1032,
+            "row_max": 2694,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 354,
+            "content": "هاء معماری",
+            "column_min": 1041,
+            "row_min": 2678,
+            "column_max": 1107,
+            "row_max": 2691,
+            "width": 66,
+            "height": 13
+        },
+        {
+            "id": 355,
+            "content": "آموزش نرم",
+            "column_min": 1134,
+            "row_min": 2678,
+            "column_max": 1190,
+            "row_max": 2696,
+            "width": 56,
+            "height": 18
+        },
+        {
+            "id": 356,
+            "content": "٤x٢٤١",
+            "column_min": 1318,
+            "row_min": 2676,
+            "column_max": 1352,
+            "row_max": 2688,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 357,
+            "content": "آموزش اکسل",
+            "column_min": 1358,
+            "row_min": 2676,
+            "column_max": 1435,
+            "row_max": 2694,
+            "width": 77,
+            "height": 18
+        },
+        {
+            "id": 358,
+            "content": "زبان آلمانی آموزش .",
+            "column_min": 137,
+            "row_min": 2695,
+            "column_max": 238,
+            "row_max": 2719,
+            "width": 101,
+            "height": 24
+        },
+        {
+            "id": 359,
+            "content": "روابط آموزش",
+            "column_min": 409,
+            "row_min": 2696,
+            "column_max": 482,
+            "row_max": 2718,
+            "width": 73,
+            "height": 22
+        },
+        {
+            "id": 360,
+            "content": "حسابداری آمورش ,",
+            "column_min": 622,
+            "row_min": 2696,
+            "column_max": 719,
+            "row_max": 2718,
+            "width": 97,
+            "height": 22
+        },
+        {
+            "id": 361,
+            "content": "آموزش شطرنج",
+            "column_min": 876,
+            "row_min": 2697,
+            "column_max": 958,
+            "row_max": 2715,
+            "width": 82,
+            "height": 18
+        },
+        {
+            "id": 362,
+            "content": "مکاتیک",
+            "column_min": 1022,
+            "row_min": 2700,
+            "column_max": 1059,
+            "row_max": 2712,
+            "width": 37,
+            "height": 12
+        },
+        {
+            "id": 363,
+            "content": "نرم افزار مهفدسی آموزش",
+            "column_min": 1061,
+            "row_min": 2696,
+            "column_max": 1193,
+            "row_max": 2718,
+            "width": 132,
+            "height": 22
+        },
+        {
+            "id": 364,
+            "content": "Word",
+            "column_min": 1332,
+            "row_min": 2697,
+            "column_max": 1368,
+            "row_max": 2715,
+            "width": 36,
+            "height": 18
+        },
+        {
+            "id": 365,
+            "content": "زبان آموزس .",
+            "column_min": 174,
+            "row_min": 2720,
+            "column_max": 240,
+            "row_max": 2739,
+            "width": 66,
+            "height": 19
+        },
+        {
+            "id": 366,
+            "content": "سلامت روان",
+            "column_min": 366,
+            "row_min": 2721,
+            "column_max": 438,
+            "row_max": 2736,
+            "width": 72,
+            "height": 15
+        },
+        {
+            "id": 367,
+            "content": "آموزش",
+            "column_min": 438,
+            "row_min": 2721,
+            "column_max": 480,
+            "row_max": 2739,
+            "width": 42,
+            "height": 18
+        },
+        {
+            "id": 368,
+            "content": "فروش آموزش بازایابی",
+            "column_min": 593,
+            "row_min": 2721,
+            "column_max": 718,
+            "row_max": 2739,
+            "width": 125,
+            "height": 18
+        },
+        {
+            "id": 369,
+            "content": "آموزش رقاشی",
+            "column_min": 877,
+            "row_min": 2719,
+            "column_max": 958,
+            "row_max": 2739,
+            "width": 81,
+            "height": 20
+        },
+        {
+            "id": 370,
+            "content": "AUtOCAD اتوکد` آموزش",
+            "column_min": 1062,
+            "row_min": 2719,
+            "column_max": 1195,
+            "row_max": 2739,
+            "width": 133,
+            "height": 20
+        },
+        {
+            "id": 371,
+            "content": "PowerPoint",
+            "column_min": 1262,
+            "row_min": 2721,
+            "column_max": 1336,
+            "row_max": 2736,
+            "width": 74,
+            "height": 15
+        },
+        {
+            "id": 372,
+            "content": "بوريوينت",
+            "column_min": 1340,
+            "row_min": 2724,
+            "column_max": 1392,
+            "row_max": 2736,
+            "width": 52,
+            "height": 12
+        },
+        {
+            "id": 373,
+            "content": "آموزش",
+            "column_min": 1390,
+            "row_min": 2721,
+            "column_max": 1432,
+            "row_max": 2739,
+            "width": 42,
+            "height": 18
+        },
+        {
+            "id": 374,
+            "content": "آموزش زبان فرانسه",
+            "column_min": 137,
+            "row_min": 2742,
+            "column_max": 240,
+            "row_max": 2760,
+            "width": 103,
+            "height": 18
+        },
+        {
+            "id": 375,
+            "content": "تربيت فرزندان",
+            "column_min": 364,
+            "row_min": 2745,
+            "column_max": 438,
+            "row_max": 2760,
+            "width": 74,
+            "height": 15
+        },
+        {
+            "id": 376,
+            "content": "آموزش مذاکره",
+            "column_min": 641,
+            "row_min": 2742,
+            "column_max": 718,
+            "row_max": 2760,
+            "width": 77,
+            "height": 18
+        },
+        {
+            "id": 377,
+            "content": "و فيلم بردارى عکاسی",
+            "column_min": 803,
+            "row_min": 2739,
+            "column_max": 917,
+            "row_max": 2765,
+            "width": 114,
+            "height": 26
+        },
+        {
+            "id": 378,
+            "content": "آموزش",
+            "column_min": 916,
+            "row_min": 2742,
+            "column_max": 958,
+            "row_max": 2760,
+            "width": 42,
+            "height": 18
+        },
+        {
+            "id": 379,
+            "content": "سداليدورك",
+            "column_min": 1100,
+            "row_min": 2745,
+            "column_max": 1152,
+            "row_max": 2758,
+            "width": 52,
+            "height": 13
+        },
+        {
+            "id": 380,
+            "content": "ACCEsS آموزش اکسس",
+            "column_min": 1299,
+            "row_min": 2741,
+            "column_max": 1432,
+            "row_max": 2760,
+            "width": 133,
+            "height": 19
+        },
+        {
+            "id": 381,
+            "content": "زبان کودکان آموزس",
+            "column_min": 134,
+            "row_min": 2766,
+            "column_max": 240,
+            "row_max": 2784,
+            "width": 106,
+            "height": 18
+        },
+        {
+            "id": 382,
+            "content": "مذیریت آسترس",
+            "column_min": 393,
+            "row_min": 2769,
+            "column_max": 478,
+            "row_max": 2782,
+            "width": 85,
+            "height": 13
+        },
+        {
+            "id": 383,
+            "content": "ور",
+            "column_min": 645,
+            "row_min": 2773,
+            "column_max": 674,
+            "row_max": 2781,
+            "width": 29,
+            "height": 8
+        },
+        {
+            "id": 384,
+            "content": "آموزش",
+            "column_min": 676,
+            "row_min": 2766,
+            "column_max": 718,
+            "row_max": 2784,
+            "width": 42,
+            "height": 18
+        },
+        {
+            "id": 385,
+            "content": "طراحی لماس آموزش خیاطی",
+            "column_min": 799,
+            "row_min": 2765,
+            "column_max": 958,
+            "row_max": 2784,
+            "width": 159,
+            "height": 19
+        },
+        {
+            "id": 386,
+            "content": "Rhino آموزش رایلو",
+            "column_min": 1086,
+            "row_min": 2766,
+            "column_max": 1195,
+            "row_max": 2784,
+            "width": 109,
+            "height": 18
+        },
+        {
+            "id": 387,
+            "content": "ويلدوز",
+            "column_min": 1356,
+            "row_min": 2769,
+            "column_max": 1390,
+            "row_max": 2782,
+            "width": 34,
+            "height": 13
+        },
+        {
+            "id": 388,
+            "content": "آموزش",
+            "column_min": 1390,
+            "row_min": 2764,
+            "column_max": 1432,
+            "row_max": 2784,
+            "width": 42,
+            "height": 20
+        },
+        {
+            "id": 389,
+            "content": "آیلتس[ آموزس",
+            "column_min": 164,
+            "row_min": 2787,
+            "column_max": 241,
+            "row_max": 2805,
+            "width": 77,
+            "height": 18
+        },
+        {
+            "id": 390,
+            "content": "شيكه اجتماعيا .",
+            "column_min": 598,
+            "row_min": 2790,
+            "column_max": 675,
+            "row_max": 2803,
+            "width": 77,
+            "height": 13
+        },
+        {
+            "id": 391,
+            "content": "آموزش",
+            "column_min": 676,
+            "row_min": 2788,
+            "column_max": 718,
+            "row_max": 2806,
+            "width": 42,
+            "height": 18
+        },
+        {
+            "id": 392,
+            "content": "adobe xd آموزش",
+            "column_min": 1337,
+            "row_min": 2788,
+            "column_max": 1432,
+            "row_max": 2806,
+            "width": 95,
+            "height": 18
+        },
+        {
+            "id": 393,
+            "content": "لیموناد تدریس",
+            "column_min": 212,
+            "row_min": 2857,
+            "column_max": 324,
+            "row_max": 2876,
+            "width": 112,
+            "height": 19
+        },
+        {
+            "id": 394,
+            "content": "بلاک",
+            "column_min": 489,
+            "row_min": 2857,
+            "column_max": 520,
+            "row_max": 2875,
+            "width": 31,
+            "height": 18
+        },
+        {
+            "id": 395,
+            "content": "با رسانه آموزشى ليموناد آنلاین آئلاین فارسى آموزش زبانان است كه افتخار همكارى ويديويىء برى ليموناد جامع ترين يلتفرم آموزش",
+            "column_min": 740,
+            "row_min": 2856,
+            "column_max": 1304,
+            "row_max": 2922,
+            "width": 564,
+            "height": 66
+        },
+        {
+            "id": 396,
+            "content": "لیموناد",
+            "column_min": 196,
+            "row_min": 2884,
+            "column_max": 243,
+            "row_max": 2904,
+            "width": 47,
+            "height": 20
+        },
+        {
+            "id": 397,
+            "content": "نویسندگی",
+            "column_min": 260,
+            "row_min": 2884,
+            "column_max": 326,
+            "row_max": 2904,
+            "width": 66,
+            "height": 20
+        },
+        {
+            "id": 398,
+            "content": "درباره",
+            "column_min": 481,
+            "row_min": 2886,
+            "column_max": 520,
+            "row_max": 2904,
+            "width": 39,
+            "height": 18
+        },
+        {
+            "id": 399,
+            "content": "٦ ٥ ٨٨٥ ٤ ٠٢٧",
+            "column_min": 645,
+            "row_min": 2911,
+            "column_max": 690,
+            "row_max": 2919,
+            "width": 45,
+            "height": 8
+        },
+        {
+            "id": 400,
+            "content": "دارد .",
+            "column_min": 884,
+            "row_min": 2924,
+            "column_max": 915,
+            "row_max": 2942,
+            "width": 31,
+            "height": 18
+        },
+        {
+            "id": 401,
+            "content": "_ تمام موضوع هاى آموزشى متخصص",
+            "column_min": 928,
+            "row_min": 2921,
+            "column_max": 1169,
+            "row_max": 2946,
+            "width": 241,
+            "height": 25
+        },
+        {
+            "id": 402,
+            "content": "بیش از 200 مدرس .",
+            "column_min": 1176,
+            "row_min": 2924,
+            "column_max": 1302,
+            "row_max": 2942,
+            "width": 126,
+            "height": 18
+        },
+        {
+            "id": 403,
+            "content": "پرسش های متداول",
+            "column_min": 206,
+            "row_min": 2937,
+            "column_max": 326,
+            "row_max": 2958,
+            "width": 120,
+            "height": 21
+        },
+        {
+            "id": 404,
+            "content": "ليموناد",
+            "column_min": 1081,
+            "row_min": 2958,
+            "column_max": 1128,
+            "row_max": 2976,
+            "width": 47,
+            "height": 18
+        },
+        {
+            "id": 405,
+            "content": "لیموناد",
+            "column_min": 878,
+            "row_min": 3017,
+            "column_max": 931,
+            "row_max": 3035,
+            "width": 53,
+            "height": 18
+        },
+        {
+            "id": 406,
+            "content": "رسانه آموزشی",
+            "column_min": 929,
+            "row_min": 3010,
+            "column_max": 1032,
+            "row_max": 3039,
+            "width": 103,
+            "height": 29
+        },
+        {
+            "id": 407,
+            "content": "شرایط استفاد  قوانین",
+            "column_min": 1044,
+            "row_min": 3017,
+            "column_max": 1190,
+            "row_max": 3035,
+            "width": 146,
+            "height": 18
+        },
+        {
+            "id": 408,
+            "content": "حريم خصوصى",
+            "column_min": 1212,
+            "row_min": 3015,
+            "column_max": 1308,
+            "row_max": 3039,
+            "width": 96,
+            "height": 24
+        },
+        {
+            "id": 409,
+            "content": "فىة",
+            "column_min": 25,
+            "row_min": 3374,
+            "column_max": 62,
+            "row_max": 3395,
+            "width": 37,
+            "height": 21
+        },
+        {
+            "id": 410,
+            "content": "تدریس",
+            "column_min": 1182,
+            "row_min": 45,
+            "column_max": 1240,
+            "row_max": 71,
+            "width": 58,
+            "height": 26
+        },
+        {
+            "id": 411,
+            "content": "IELTS",
+            "column_min": 253,
+            "row_min": 499,
+            "column_max": 300,
+            "row_max": 529,
+            "width": 47,
+            "height": 30
+        },
+        {
+            "id": 412,
+            "content": "بهرا دمرد",
+            "column_min": 872,
+            "row_min": 977,
+            "column_max": 915,
+            "row_max": 995,
+            "width": 43,
+            "height": 18
+        },
+        {
+            "id": 413,
+            "content": "پوسنده",
+            "column_min": 1128,
+            "row_min": 975,
+            "column_max": 1167,
+            "row_max": 996,
+            "width": 39,
+            "height": 21
+        },
+        {
+            "id": 414,
+            "content": "امتجانی",
+            "column_min": 826,
+            "row_min": 1115,
+            "column_max": 862,
+            "row_max": 1131,
+            "width": 36,
+            "height": 16
+        },
+        {
+            "id": 415,
+            "content": "حلذن و",
+            "column_min": 411,
+            "row_min": 1165,
+            "column_max": 446,
+            "row_max": 1183,
+            "width": 35,
+            "height": 18
+        },
+        {
+            "id": 416,
+            "content": "انکلیسی",
+            "column_min": 1065,
+            "row_min": 1244,
+            "column_max": 1119,
+            "row_max": 1268,
+            "width": 54,
+            "height": 24
+        },
+        {
+            "id": 417,
+            "content": "جامع",
+            "column_min": 377,
+            "row_min": 1431,
+            "column_max": 413,
+            "row_max": 1455,
+            "width": 36,
+            "height": 24
+        },
+        {
+            "id": 418,
+            "content": "بترا دمرد",
+            "column_min": 872,
+            "row_min": 1617,
+            "column_max": 912,
+            "row_max": 1635,
+            "width": 40,
+            "height": 18
+        },
+        {
+            "id": 419,
+            "content": "٥ ٠ ٣9",
+            "column_min": 1184,
+            "row_min": 1957,
+            "column_max": 1216,
+            "row_max": 1971,
+            "width": 32,
+            "height": 14
+        },
+        {
+            "id": 420,
+            "content": "گرامر",
+            "column_min": 899,
+            "row_min": 2203,
+            "column_max": 939,
+            "row_max": 2230,
+            "width": 40,
+            "height": 27
+        },
+        {
+            "id": 421,
+            "content": "بیشرفته",
+            "column_min": 738,
+            "row_min": 2206,
+            "column_max": 786,
+            "row_max": 2228,
+            "width": 48,
+            "height": 22
+        },
+        {
+            "id": 422,
+            "content": "تومن",
+            "column_min": 683,
+            "row_min": 2299,
+            "column_max": 718,
+            "row_max": 2314,
+            "width": 35,
+            "height": 15
+        },
+        {
+            "id": 423,
+            "content": "عکس",
+            "column_min": 125,
+            "row_min": 2474,
+            "column_max": 160,
+            "row_max": 2493,
+            "width": 35,
+            "height": 19
+        },
+        {
+            "id": 424,
+            "content": "٥٨٧»",
+            "column_min": 589,
+            "row_min": 2496,
+            "column_max": 627,
+            "row_max": 2514,
+            "width": 38,
+            "height": 18
+        },
+        {
+            "id": 425,
+            "content": "آموزس",
+            "column_min": 915,
+            "row_min": 2520,
+            "column_max": 955,
+            "row_max": 2537,
+            "width": 40,
+            "height": 17
+        },
+        {
+            "id": 426,
+            "content": "آموزس",
+            "column_min": 1390,
+            "row_min": 2520,
+            "column_max": 1430,
+            "row_max": 2538,
+            "width": 40,
+            "height": 18
+        },
+        {
+            "id": 427,
+            "content": "آموزس",
+            "column_min": 437,
+            "row_min": 2542,
+            "column_max": 478,
+            "row_max": 2560,
+            "width": 41,
+            "height": 18
+        },
+        {
+            "id": 428,
+            "content": "انكلمسا",
+            "column_min": 128,
+            "row_min": 2674,
+            "column_max": 174,
+            "row_max": 2692,
+            "width": 46,
+            "height": 18
+        },
+        {
+            "id": 429,
+            "content": "آمورش |",
+            "column_min": 1388,
+            "row_min": 2696,
+            "column_max": 1434,
+            "row_max": 2718,
+            "width": 46,
+            "height": 22
+        },
+        {
+            "id": 430,
+            "content": "آموزش",
+            "column_min": 436,
+            "row_min": 2741,
+            "column_max": 482,
+            "row_max": 2763,
+            "width": 46,
+            "height": 22
+        },
+        {
+            "id": 431,
+            "content": "آموزس",
+            "column_min": 1151,
+            "row_min": 2741,
+            "column_max": 1197,
+            "row_max": 2763,
+            "width": 46,
+            "height": 22
+        },
+        {
+            "id": 432,
+            "content": "_ فروش همکاری",
+            "column_min": 209,
+            "row_min": 2906,
+            "column_max": 324,
+            "row_max": 2933,
+            "width": 115,
+            "height": 27
+        },
+        {
+            "id": 433,
+            "content": "تماس ",
+            "column_min": 475,
+            "row_min": 2905,
+            "column_max": 523,
+            "row_max": 2933,
+            "width": 48,
+            "height": 28
+        },
+        {
+            "id": 434,
+            "content": "آنلاين آموزش خوش طعم",
+            "column_min": 1137,
+            "row_min": 2953,
+            "column_max": 1298,
+            "row_max": 2982,
+            "width": 161,
+            "height": 29
+        }
+    ]
+}

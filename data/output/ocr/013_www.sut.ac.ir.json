@@ -1,0 +1,549 @@
+{
+    "img_shape": [
+        8377,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "آزمایشگاه مرکزی ",
+            "column_min": 322,
+            "row_min": 51,
+            "column_max": 429,
+            "row_max": 90,
+            "width": 107,
+            "height": 39
+        },
+        {
+            "id": 1,
+            "content": "دانشکده ها -",
+            "column_min": 737,
+            "row_min": 56,
+            "column_max": 813,
+            "row_max": 80,
+            "width": 76,
+            "height": 24
+        },
+        {
+            "id": 2,
+            "content": "انتصاب اعضای حقیقی هيات امنا دانشگاه صنعتی تبویز",
+            "column_min": 325,
+            "row_min": 119,
+            "column_max": 1263,
+            "row_max": 203,
+            "width": 938,
+            "height": 84
+        },
+        {
+            "id": 3,
+            "content": "امالاع",
+            "column_min": 4,
+            "row_min": 292,
+            "column_max": 87,
+            "row_max": 322,
+            "width": 83,
+            "height": 30
+        },
+        {
+            "id": 4,
+            "content": "دکتر مصطفی دضایی",
+            "column_min": 318,
+            "row_min": 416,
+            "column_max": 447,
+            "row_max": 447,
+            "width": 129,
+            "height": 31
+        },
+        {
+            "id": 5,
+            "content": "مهندس معسن محمدپور",
+            "column_min": 475,
+            "row_min": 416,
+            "column_max": 604,
+            "row_max": 447,
+            "width": 129,
+            "height": 31
+        },
+        {
+            "id": 6,
+            "content": "دکتر محمدمهدی نژاد نوری ",
+            "column_min": 645,
+            "row_min": 423,
+            "column_max": 767,
+            "row_max": 447,
+            "width": 122,
+            "height": 24
+        },
+        {
+            "id": 7,
+            "content": "دکتر بهدام سرمست",
+            "column_min": 1130,
+            "row_min": 416,
+            "column_max": 1245,
+            "row_max": 447,
+            "width": 115,
+            "height": 31
+        },
+        {
+            "id": 8,
+            "content": "عنوان اعمناع وفناورى به علوم , تحقيقات م جنابامنای دکتشگایمُایی 9ُنعتی قبویزُچوقینات سُفما 3 نا حکم حنال آقای تبریز منصوب شدند حقیقی",
+            "column_min": 405,
+            "row_min": 469,
+            "column_max": 1180,
+            "row_max": 548,
+            "width": 775,
+            "height": 79
+        },
+        {
+            "id": 9,
+            "content": "دستاوردهای دانشگاه",
+            "column_min": 1076,
+            "row_min": 2320,
+            "column_max": 1285,
+            "row_max": 2359,
+            "width": 209,
+            "height": 39
+        },
+        {
+            "id": 10,
+            "content": " دانشگاه براى اولين باردر رتبهبندى آسيايى $0 با رتبه ٣٥١ تا",
+            "column_min": 873,
+            "row_min": 2481,
+            "column_max": 1273,
+            "row_max": 2522,
+            "width": 400,
+            "height": 41
+        },
+        {
+            "id": 11,
+            "content": "اولین  بار در",
+            "column_min": 587,
+            "row_min": 2517,
+            "column_max": 669,
+            "row_max": 2541,
+            "width": 82,
+            "height": 24
+        },
+        {
+            "id": 12,
+            "content": "دانشگاه",
+            "column_min": 698,
+            "row_min": 2517,
+            "column_max": 754,
+            "row_max": 2541,
+            "width": 56,
+            "height": 24
+        },
+        {
+            "id": 13,
+            "content": "بَنْاَی آفْتینایا",
+            "column_min": 754,
+            "row_min": 2514,
+            "column_max": 836,
+            "row_max": 2577,
+            "width": 82,
+            "height": 63
+        },
+        {
+            "id": 14,
+            "content": "WORI",
+            "column_min": 1039,
+            "row_min": 2538,
+            "column_max": 1100,
+            "row_max": 2559,
+            "width": 61,
+            "height": 21
+        },
+        {
+            "id": 15,
+            "content": "@$",
+            "column_min": 964,
+            "row_min": 2554,
+            "column_max": 1031,
+            "row_max": 2602,
+            "width": 67,
+            "height": 48
+        },
+        {
+            "id": 16,
+            "content": "UNIVERSIT",
+            "column_min": 1038,
+            "row_min": 2563,
+            "column_max": 1147,
+            "row_max": 2587,
+            "width": 109,
+            "height": 24
+        },
+        {
+            "id": 17,
+            "content": "RANKINGS",
+            "column_min": 1038,
+            "row_min": 2589,
+            "column_max": 1147,
+            "row_max": 2613,
+            "width": 109,
+            "height": 24
+        },
+        {
+            "id": 18,
+            "content": "علم   دانشکده",
+            "column_min": 411,
+            "row_min": 2656,
+            "column_max": 498,
+            "row_max": 2677,
+            "width": 87,
+            "height": 21
+        },
+        {
+            "id": 19,
+            "content": "عنوان طرح برگزیده",
+            "column_min": 365,
+            "row_min": 2682,
+            "column_max": 485,
+            "row_max": 2703,
+            "width": 120,
+            "height": 21
+        },
+        {
+            "id": 20,
+            "content": "بين المللى دانشجویان",
+            "column_min": 513,
+            "row_min": 4809,
+            "column_max": 795,
+            "row_max": 4860,
+            "width": 282,
+            "height": 51
+        },
+        {
+            "id": 21,
+            "content": "پدیرش",
+            "column_min": 795,
+            "row_min": 4820,
+            "column_max": 899,
+            "row_max": 4859,
+            "width": 104,
+            "height": 39
+        },
+        {
+            "id": 22,
+            "content": "Ity 0f 1",
+            "column_min": 640,
+            "row_min": 4894,
+            "column_max": 688,
+            "row_max": 4915,
+            "width": 48,
+            "height": 21
+        },
+        {
+            "id": 23,
+            "content": "aend inemts",
+            "column_min": 454,
+            "row_min": 4891,
+            "column_max": 547,
+            "row_max": 4945,
+            "width": 93,
+            "height": 54
+        },
+        {
+            "id": 24,
+            "content": "\"ّd",
+            "column_min": 720,
+            "row_min": 4889,
+            "column_max": 810,
+            "row_max": 4966,
+            "width": 90,
+            "height": 77
+        },
+        {
+            "id": 25,
+            "content": "APPLY NOW",
+            "column_min": 652,
+            "row_min": 4978,
+            "column_max": 754,
+            "row_max": 5002,
+            "width": 102,
+            "height": 24
+        },
+        {
+            "id": 26,
+            "content": "لیست کامل  دوره ها",
+            "column_min": 658,
+            "row_min": 5776,
+            "column_max": 780,
+            "row_max": 5800,
+            "width": 122,
+            "height": 24
+        },
+        {
+            "id": 27,
+            "content": "جلات تخصصی",
+            "column_min": 148,
+            "row_min": 5966,
+            "column_max": 303,
+            "row_max": 5996,
+            "width": 155,
+            "height": 30
+        },
+        {
+            "id": 28,
+            "content": "انتشارات",
+            "column_min": 1110,
+            "row_min": 5979,
+            "column_max": 1199,
+            "row_max": 6009,
+            "width": 89,
+            "height": 30
+        },
+        {
+            "id": 29,
+            "content": "ADVANCD MATRIALS and",
+            "column_min": 213,
+            "row_min": 6149,
+            "column_max": 368,
+            "row_max": 6193,
+            "width": 155,
+            "height": 44
+        },
+        {
+            "id": 30,
+            "content": "STRUCTURIS",
+            "column_min": 213,
+            "row_min": 6195,
+            "column_max": 342,
+            "row_max": 6219,
+            "width": 129,
+            "height": 24
+        },
+        {
+            "id": 31,
+            "content": "Advanced Materials an٥",
+            "column_min": 241,
+            "row_min": 6406,
+            "column_max": 400,
+            "row_max": 6421,
+            "width": 159,
+            "height": 15
+        },
+        {
+            "id": 32,
+            "content": "سترسى سريع",
+            "column_min": 1149,
+            "row_min": 7720,
+            "column_max": 1265,
+            "row_max": 7750,
+            "width": 116,
+            "height": 30
+        },
+        {
+            "id": 33,
+            "content": "٤٤ و صفتی تبریز",
+            "column_min": 230,
+            "row_min": 7728,
+            "column_max": 340,
+            "row_max": 7878,
+            "width": 110,
+            "height": 150
+        },
+        {
+            "id": 34,
+            "content": "طلاع رسانى دفتر مقام معظم رهبرى",
+            "column_min": 483,
+            "row_min": 7767,
+            "column_max": 668,
+            "row_max": 7788,
+            "width": 185,
+            "height": 21
+        },
+        {
+            "id": 35,
+            "content": "و تحول ادارى .",
+            "column_min": 817,
+            "row_min": 7767,
+            "column_max": 891,
+            "row_max": 7782,
+            "width": 74,
+            "height": 15
+        },
+        {
+            "id": 36,
+            "content": "كتابخانه مركزى .",
+            "column_min": 1189,
+            "row_min": 7759,
+            "column_max": 1278,
+            "row_max": 7789,
+            "width": 89,
+            "height": 30
+        },
+        {
+            "id": 37,
+            "content": "طلاع رسانى دولت `",
+            "column_min": 568,
+            "row_min": 7800,
+            "column_max": 668,
+            "row_max": 7821,
+            "width": 100,
+            "height": 21
+        },
+        {
+            "id": 38,
+            "content": "اداره آموزش  ",
+            "column_min": 934,
+            "row_min": 7813,
+            "column_max": 1008,
+            "row_max": 7834,
+            "width": 74,
+            "height": 21
+        },
+        {
+            "id": 39,
+            "content": "داره تربيت بدنى",
+            "column_min": 1183,
+            "row_min": 7813,
+            "column_max": 1270,
+            "row_max": 7834,
+            "width": 87,
+            "height": 21
+        },
+        {
+            "id": 40,
+            "content": "رسانى رياست جمهوری",
+            "column_min": 521,
+            "row_min": 7831,
+            "column_max": 643,
+            "row_max": 7855,
+            "width": 122,
+            "height": 24
+        },
+        {
+            "id": 41,
+            "content": "رکز مشاوره د",
+            "column_min": 934,
+            "row_min": 7839,
+            "column_max": 1002,
+            "row_max": 7860,
+            "width": 68,
+            "height": 21
+        },
+        {
+            "id": 42,
+            "content": "فترامور بورسیه ها",
+            "column_min": 1177,
+            "row_min": 7839,
+            "column_max": 1270,
+            "row_max": 7860,
+            "width": 93,
+            "height": 21
+        },
+        {
+            "id": 43,
+            "content": "وزارت علومء تحقيقات وفناورى .",
+            "column_min": 539,
+            "row_min": 7855,
+            "column_max": 710,
+            "row_max": 7895,
+            "width": 171,
+            "height": 40
+        },
+        {
+            "id": 44,
+            "content": "ر آفرينى  ",
+            "column_min": 920,
+            "row_min": 7864,
+            "column_max": 970,
+            "row_max": 7888,
+            "width": 50,
+            "height": 24
+        },
+        {
+            "id": 45,
+            "content": "آموزشهای آزاد",
+            "column_min": 1176,
+            "row_min": 7890,
+            "column_max": 1252,
+            "row_max": 7914,
+            "width": 76,
+            "height": 24
+        },
+        {
+            "id": 46,
+            "content": "آمار بازدید",
+            "column_min": 593,
+            "row_min": 7962,
+            "column_max": 695,
+            "row_max": 7992,
+            "width": 102,
+            "height": 30
+        },
+        {
+            "id": 47,
+            "content": "كاربران آئلاين :",
+            "column_min": 614,
+            "row_min": 8042,
+            "column_max": 694,
+            "row_max": 8063,
+            "width": 80,
+            "height": 21
+        },
+        {
+            "id": 48,
+            "content": "بازديد امروز : ١٢١٣",
+            "column_min": 593,
+            "row_min": 8093,
+            "column_max": 695,
+            "row_max": 8117,
+            "width": 102,
+            "height": 24
+        },
+        {
+            "id": 49,
+            "content": "بازدید دیروز",
+            "column_min": 626,
+            "row_min": 8119,
+            "column_max": 695,
+            "row_max": 8143,
+            "width": 69,
+            "height": 24
+        },
+        {
+            "id": 50,
+            "content": "ميانكين بازديد ٣٥ روزكذشته :",
+            "column_min": 528,
+            "row_min": 8145,
+            "column_max": 695,
+            "row_max": 8176,
+            "width": 167,
+            "height": 31
+        },
+        {
+            "id": 51,
+            "content": "04133443801/9",
+            "column_min": 816,
+            "row_min": 8237,
+            "column_max": 924,
+            "row_max": 8261,
+            "width": 108,
+            "height": 24
+        },
+        {
+            "id": 52,
+            "content": "صئعت , تبريز - تبريزء شهر جديد سهندء دانشكاه ,",
+            "column_min": 980,
+            "row_min": 8237,
+            "column_max": 1232,
+            "row_max": 8267,
+            "width": 252,
+            "height": 30
+        },
+        {
+            "id": 53,
+            "content": "٤ر دورنگار: D  04133224950 کدیستی : 5331817634",
+            "column_min": 967,
+            "row_min": 8271,
+            "column_max": 1290,
+            "row_max": 8292,
+            "width": 323,
+            "height": 21
+        }
+    ]
+}

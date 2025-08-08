@@ -1,0 +1,5109 @@
+{
+    "img_shape": [
+        3751,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "تالار كفتمان",
+            "column_min": 256,
+            "row_min": 1,
+            "column_max": 323,
+            "row_max": 18,
+            "width": 67,
+            "height": 17
+        },
+        {
+            "id": 1,
+            "content": "نکارخانه",
+            "column_min": 333,
+            "row_min": 0,
+            "column_max": 376,
+            "row_max": 15,
+            "width": 43,
+            "height": 15
+        },
+        {
+            "id": 2,
+            "content": "مائب",
+            "column_min": 389,
+            "row_min": 2,
+            "column_max": 410,
+            "row_max": 11,
+            "width": 21,
+            "height": 9
+        },
+        {
+            "id": 3,
+            "content": "كتاب",
+            "column_min": 415,
+            "row_min": 1,
+            "column_max": 443,
+            "row_max": 15,
+            "width": 28,
+            "height": 14
+        },
+        {
+            "id": 4,
+            "content": "ایران امروز گرارش",
+            "column_min": 456,
+            "row_min": 1,
+            "column_max": 566,
+            "row_max": 21,
+            "width": 110,
+            "height": 20
+        },
+        {
+            "id": 5,
+            "content": "نبشته",
+            "column_min": 576,
+            "row_min": 1,
+            "column_max": 607,
+            "row_max": 15,
+            "width": 31,
+            "height": 14
+        },
+        {
+            "id": 6,
+            "content": "سخ بزركان",
+            "column_min": 652,
+            "row_min": 1,
+            "column_max": 716,
+            "row_max": 15,
+            "width": 64,
+            "height": 14
+        },
+        {
+            "id": 7,
+            "content": "١ ،١٤٠، ٠",
+            "column_min": 732,
+            "row_min": 2,
+            "column_max": 776,
+            "row_max": 11,
+            "width": 44,
+            "height": 9
+        },
+        {
+            "id": 8,
+            "content": "چکامه داستان .",
+            "column_min": 845,
+            "row_min": 1,
+            "column_max": 932,
+            "row_max": 15,
+            "width": 87,
+            "height": 14
+        },
+        {
+            "id": 9,
+            "content": "و ادب",
+            "column_min": 948,
+            "row_min": 1,
+            "column_max": 979,
+            "row_max": 15,
+            "width": 31,
+            "height": 14
+        },
+        {
+            "id": 10,
+            "content": "ايران سناسی",
+            "column_min": 1015,
+            "row_min": 1,
+            "column_max": 1082,
+            "row_max": 15,
+            "width": 67,
+            "height": 14
+        },
+        {
+            "id": 11,
+            "content": "مهرمیهن",
+            "column_min": 1135,
+            "row_min": 15,
+            "column_max": 1262,
+            "row_max": 40,
+            "width": 127,
+            "height": 25
+        },
+        {
+            "id": 12,
+            "content": "تازه هاى تالار كفتمان",
+            "column_min": 272,
+            "row_min": 89,
+            "column_max": 403,
+            "row_max": 114,
+            "width": 131,
+            "height": 25
+        },
+        {
+            "id": 13,
+            "content": "تازه ها",
+            "column_min": 652,
+            "row_min": 92,
+            "column_max": 695,
+            "row_max": 112,
+            "width": 43,
+            "height": 20
+        },
+        {
+            "id": 14,
+            "content": "وضعيت جامعه ى ايران در زمان ساسانيان",
+            "column_min": 918,
+            "row_min": 80,
+            "column_max": 1294,
+            "row_max": 110,
+            "width": 376,
+            "height": 30
+        },
+        {
+            "id": 15,
+            "content": "بازدید:",
+            "column_min": 1138,
+            "row_min": 127,
+            "column_max": 1173,
+            "row_max": 144,
+            "width": 35,
+            "height": 17
+        },
+        {
+            "id": 16,
+            "content": "١F٥٩ مرداد ٠٣",
+            "column_min": 1203,
+            "row_min": 127,
+            "column_max": 1269,
+            "row_max": 141,
+            "width": 66,
+            "height": 14
+        },
+        {
+            "id": 17,
+            "content": "ابزارهاى جذاب كشاورزى درايران باستان",
+            "column_min": 166,
+            "row_min": 133,
+            "column_max": 387,
+            "row_max": 153,
+            "width": 221,
+            "height": 20
+        },
+        {
+            "id": 18,
+            "content": "داستان ارباب",
+            "column_min": 605,
+            "row_min": 133,
+            "column_max": 680,
+            "row_max": 150,
+            "width": 75,
+            "height": 17
+        },
+        {
+            "id": 19,
+            "content": "زلزلهء قرنها يبش از معندسى",
+            "column_min": 163,
+            "row_min": 157,
+            "column_max": 326,
+            "row_max": 173,
+            "width": 163,
+            "height": 16
+        },
+        {
+            "id": 20,
+            "content": "کرمان . ما درباره ی رود0",
+            "column_min": 523,
+            "row_min": 160,
+            "column_max": 677,
+            "row_max": 173,
+            "width": 154,
+            "height": 13
+        },
+        {
+            "id": 21,
+            "content": "٥ ٢ر",
+            "column_min": 357,
+            "row_min": 187,
+            "column_max": 380,
+            "row_max": 196,
+            "width": 23,
+            "height": 9
+        },
+        {
+            "id": 22,
+            "content": "نكاه حافظ شيرازى",
+            "column_min": 538,
+            "row_min": 183,
+            "column_max": 639,
+            "row_max": 200,
+            "width": 101,
+            "height": 17
+        },
+        {
+            "id": 23,
+            "content": "هذر`",
+            "column_min": 655,
+            "row_min": 183,
+            "column_max": 677,
+            "row_max": 197,
+            "width": 22,
+            "height": 14
+        },
+        {
+            "id": 24,
+            "content": "بعلاوه",
+            "column_min": 737,
+            "row_min": 177,
+            "column_max": 774,
+            "row_max": 194,
+            "width": 37,
+            "height": 17
+        },
+        {
+            "id": 25,
+            "content": "قائم .",
+            "column_min": 804,
+            "row_min": 177,
+            "column_max": 830,
+            "row_max": 191,
+            "width": 26,
+            "height": 14
+        },
+        {
+            "id": 26,
+            "content": "للد",
+            "column_min": 838,
+            "row_min": 181,
+            "column_max": 864,
+            "row_max": 190,
+            "width": 26,
+            "height": 9
+        },
+        {
+            "id": 27,
+            "content": "مالکیت",
+            "column_min": 884,
+            "row_min": 177,
+            "column_max": 927,
+            "row_max": 191,
+            "width": 43,
+            "height": 14
+        },
+        {
+            "id": 28,
+            "content": "رکن",
+            "column_min": 930,
+            "row_min": 177,
+            "column_max": 956,
+            "row_max": 197,
+            "width": 26,
+            "height": 20
+        },
+        {
+            "id": 29,
+            "content": "زمان ساسانيان",
+            "column_min": 986,
+            "row_min": 177,
+            "column_max": 1076,
+            "row_max": 197,
+            "width": 90,
+            "height": 20
+        },
+        {
+            "id": 30,
+            "content": "جامعه   ايرانى",
+            "column_min": 1094,
+            "row_min": 177,
+            "column_max": 1167,
+            "row_max": 197,
+            "width": 73,
+            "height": 20
+        },
+        {
+            "id": 31,
+            "content": "نابود بشود .",
+            "column_min": 192,
+            "row_min": 209,
+            "column_max": 253,
+            "row_max": 223,
+            "width": 61,
+            "height": 14
+        },
+        {
+            "id": 32,
+            "content": "اگر زبان ترکی آذربایجان",
+            "column_min": 252,
+            "row_min": 205,
+            "column_max": 388,
+            "row_max": 232,
+            "width": 136,
+            "height": 27
+        },
+        {
+            "id": 33,
+            "content": "برادر",
+            "column_min": 549,
+            "row_min": 209,
+            "column_max": 581,
+            "row_max": 229,
+            "width": 32,
+            "height": 20
+        },
+        {
+            "id": 34,
+            "content": "دراث داستان",
+            "column_min": 599,
+            "row_min": 209,
+            "column_max": 677,
+            "row_max": 223,
+            "width": 78,
+            "height": 14
+        },
+        {
+            "id": 35,
+            "content": "جامعه",
+            "column_min": 787,
+            "row_min": 204,
+            "column_max": 821,
+            "row_max": 217,
+            "width": 34,
+            "height": 13
+        },
+        {
+            "id": 36,
+            "content": "کس",
+            "column_min": 851,
+            "row_min": 201,
+            "column_max": 880,
+            "row_max": 217,
+            "width": 29,
+            "height": 16
+        },
+        {
+            "id": 37,
+            "content": "داشتنا",
+            "column_min": 916,
+            "row_min": 201,
+            "column_max": 956,
+            "row_max": 214,
+            "width": 40,
+            "height": 13
+        },
+        {
+            "id": 38,
+            "content": "حيث مراتب اجتماعى درجاتى",
+            "column_min": 959,
+            "row_min": 197,
+            "column_max": 1118,
+            "row_max": 221,
+            "width": 159,
+            "height": 24
+        },
+        {
+            "id": 39,
+            "content": "طبقات",
+            "column_min": 1130,
+            "row_min": 201,
+            "column_max": 1173,
+            "row_max": 217,
+            "width": 43,
+            "height": 16
+        },
+        {
+            "id": 40,
+            "content": "كرفتء٠٠ جان",
+            "column_min": 256,
+            "row_min": 233,
+            "column_max": 329,
+            "row_max": 253,
+            "width": 73,
+            "height": 20
+        },
+        {
+            "id": 41,
+            "content": "ملطی",
+            "column_min": 558,
+            "row_min": 236,
+            "column_max": 587,
+            "row_max": 250,
+            "width": 29,
+            "height": 14
+        },
+        {
+            "id": 42,
+            "content": "داستان يادشاه",
+            "column_min": 596,
+            "row_min": 233,
+            "column_max": 677,
+            "row_max": 250,
+            "width": 81,
+            "height": 17
+        },
+        {
+            "id": 43,
+            "content": "بالل",
+            "column_min": 737,
+            "row_min": 227,
+            "column_max": 762,
+            "row_max": 241,
+            "width": 25,
+            "height": 14
+        },
+        {
+            "id": 44,
+            "content": "هیچکس",
+            "column_min": 766,
+            "row_min": 227,
+            "column_max": 818,
+            "row_max": 247,
+            "width": 52,
+            "height": 20
+        },
+        {
+            "id": 45,
+            "content": "چوده .",
+            "column_min": 834,
+            "row_min": 230,
+            "column_max": 859,
+            "row_max": 244,
+            "width": 25,
+            "height": 14
+        },
+        {
+            "id": 46,
+            "content": "ثابت بود يكى از قواعد محكم سياست ساسانيان يكى آين",
+            "column_min": 863,
+            "row_min": 227,
+            "column_max": 1173,
+            "row_max": 247,
+            "width": 310,
+            "height": 20
+        },
+        {
+            "id": 47,
+            "content": "کوزهای",
+            "column_min": 344,
+            "row_min": 236,
+            "column_max": 387,
+            "row_max": 253,
+            "width": 43,
+            "height": 17
+        },
+        {
+            "id": 48,
+            "content": "دارد ؟",
+            "column_min": 157,
+            "row_min": 259,
+            "column_max": 194,
+            "row_max": 276,
+            "width": 37,
+            "height": 17
+        },
+        {
+            "id": 49,
+            "content": "محرم چه فایده",
+            "column_min": 207,
+            "row_min": 259,
+            "column_max": 291,
+            "row_max": 276,
+            "width": 84,
+            "height": 17
+        },
+        {
+            "id": 50,
+            "content": "عزاداری کردن",
+            "column_min": 306,
+            "row_min": 257,
+            "column_max": 387,
+            "row_max": 280,
+            "width": 81,
+            "height": 23
+        },
+        {
+            "id": 51,
+            "content": "نمايى از بازار تبريز در زمان پهلوى",
+            "column_min": 500,
+            "row_min": 259,
+            "column_max": 680,
+            "row_max": 279,
+            "width": 180,
+            "height": 20
+        },
+        {
+            "id": 52,
+            "content": "قوانین",
+            "column_min": 737,
+            "row_min": 251,
+            "column_max": 777,
+            "row_max": 270,
+            "width": 40,
+            "height": 19
+        },
+        {
+            "id": 53,
+            "content": "اشد",
+            "column_min": 781,
+            "row_min": 253,
+            "column_max": 806,
+            "row_max": 267,
+            "width": 25,
+            "height": 14
+        },
+        {
+            "id": 54,
+            "content": "خواهان   درجه تعلق  ميگیرد",
+            "column_min": 813,
+            "row_min": 251,
+            "column_max": 970,
+            "row_max": 270,
+            "width": 157,
+            "height": 19
+        },
+        {
+            "id": 55,
+            "content": "نسب مقتضای",
+            "column_min": 1007,
+            "row_min": 253,
+            "column_max": 1091,
+            "row_max": 267,
+            "width": 84,
+            "height": 14
+        },
+        {
+            "id": 56,
+            "content": "فوق  آنچه",
+            "column_min": 1115,
+            "row_min": 251,
+            "column_max": 1173,
+            "row_max": 270,
+            "width": 58,
+            "height": 19
+        },
+        {
+            "id": 57,
+            "content": "ساکت کرد",
+            "column_min": 224,
+            "row_min": 283,
+            "column_max": 282,
+            "row_max": 299,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 58,
+            "content": "که تاریخ الماسى",
+            "column_min": 293,
+            "row_min": 282,
+            "column_max": 385,
+            "row_max": 306,
+            "width": 92,
+            "height": 24
+        },
+        {
+            "id": 59,
+            "content": "سعدء آست",
+            "column_min": 470,
+            "row_min": 286,
+            "column_max": 540,
+            "row_max": 299,
+            "width": 70,
+            "height": 13
+        },
+        {
+            "id": 60,
+            "content": "کنار کسانی",
+            "column_min": 538,
+            "row_min": 283,
+            "column_max": 622,
+            "row_max": 302,
+            "width": 84,
+            "height": 19
+        },
+        {
+            "id": 61,
+            "content": "آرامگان",
+            "column_min": 640,
+            "row_min": 283,
+            "column_max": 680,
+            "row_max": 302,
+            "width": 40,
+            "height": 19
+        },
+        {
+            "id": 62,
+            "content": "لوذ .",
+            "column_min": 943,
+            "row_min": 281,
+            "column_max": 964,
+            "row_max": 290,
+            "width": 21,
+            "height": 9
+        },
+        {
+            "id": 63,
+            "content": "خاندانها",
+            "column_min": 966,
+            "row_min": 277,
+            "column_max": 1017,
+            "row_max": 296,
+            "width": 51,
+            "height": 19
+        },
+        {
+            "id": 64,
+            "content": "مملكت حافظ منافع",
+            "column_min": 1062,
+            "row_min": 277,
+            "column_max": 1170,
+            "row_max": 296,
+            "width": 108,
+            "height": 19
+        },
+        {
+            "id": 65,
+            "content": "طئاب شان  عباس",
+            "column_min": 272,
+            "row_min": 307,
+            "column_max": 367,
+            "row_max": 326,
+            "width": 95,
+            "height": 19
+        },
+        {
+            "id": 66,
+            "content": "سالی",
+            "column_min": 494,
+            "row_min": 309,
+            "column_max": 525,
+            "row_max": 326,
+            "width": 31,
+            "height": 17
+        },
+        {
+            "id": 67,
+            "content": "سن",
+            "column_min": 535,
+            "row_min": 312,
+            "column_max": 560,
+            "row_max": 326,
+            "width": 25,
+            "height": 14
+        },
+        {
+            "id": 68,
+            "content": "مولانا",
+            "column_min": 596,
+            "row_min": 309,
+            "column_max": 628,
+            "row_max": 323,
+            "width": 32,
+            "height": 14
+        },
+        {
+            "id": 69,
+            "content": "باستارنا",
+            "column_min": 151,
+            "row_min": 336,
+            "column_max": 191,
+            "row_max": 349,
+            "width": 40,
+            "height": 13
+        },
+        {
+            "id": 70,
+            "content": "ایران",
+            "column_min": 192,
+            "row_min": 336,
+            "column_max": 223,
+            "row_max": 355,
+            "width": 31,
+            "height": 19
+        },
+        {
+            "id": 71,
+            "content": "فنجان زمان : راز ساعت آبی",
+            "column_min": 236,
+            "row_min": 336,
+            "column_max": 387,
+            "row_max": 355,
+            "width": 151,
+            "height": 19
+        },
+        {
+            "id": 72,
+            "content": "سيدتد؟",
+            "column_min": 631,
+            "row_min": 336,
+            "column_max": 677,
+            "row_max": 349,
+            "width": 46,
+            "height": 13
+        },
+        {
+            "id": 73,
+            "content": "بعقوب ليث توسط",
+            "column_min": 183,
+            "row_min": 362,
+            "column_max": 285,
+            "row_max": 376,
+            "width": 102,
+            "height": 14
+        },
+        {
+            "id": 74,
+            "content": "احياى زبان فارسى",
+            "column_min": 286,
+            "row_min": 359,
+            "column_max": 384,
+            "row_max": 379,
+            "width": 98,
+            "height": 20
+        },
+        {
+            "id": 75,
+            "content": "شاهنامه",
+            "column_min": 573,
+            "row_min": 359,
+            "column_max": 619,
+            "row_max": 373,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 76,
+            "content": "فردوسی",
+            "column_min": 631,
+            "row_min": 359,
+            "column_max": 677,
+            "row_max": 376,
+            "width": 46,
+            "height": 17
+        },
+        {
+            "id": 77,
+            "content": "تاريخ و جغرافياى بندر سيراف",
+            "column_min": 1031,
+            "row_min": 355,
+            "column_max": 1297,
+            "row_max": 394,
+            "width": 266,
+            "height": 39
+        },
+        {
+            "id": 78,
+            "content": "ايران ژمین فرهنک",
+            "column_min": 168,
+            "row_min": 380,
+            "column_max": 272,
+            "row_max": 402,
+            "width": 104,
+            "height": 22
+        },
+        {
+            "id": 79,
+            "content": "آتش فروغ جاويدان",
+            "column_min": 271,
+            "row_min": 385,
+            "column_max": 384,
+            "row_max": 405,
+            "width": 113,
+            "height": 20
+        },
+        {
+            "id": 80,
+            "content": "زمان",
+            "column_min": 491,
+            "row_min": 385,
+            "column_max": 522,
+            "row_max": 405,
+            "width": 31,
+            "height": 20
+        },
+        {
+            "id": 81,
+            "content": "نونسندگان",
+            "column_min": 538,
+            "row_min": 382,
+            "column_max": 598,
+            "row_max": 399,
+            "width": 60,
+            "height": 17
+        },
+        {
+            "id": 82,
+            "content": "نگاهی",
+            "column_min": 643,
+            "row_min": 382,
+            "column_max": 680,
+            "row_max": 402,
+            "width": 37,
+            "height": 20
+        },
+        {
+            "id": 83,
+            "content": "عصر هخامنشيان ; آيينى از دل",
+            "column_min": 174,
+            "row_min": 408,
+            "column_max": 338,
+            "row_max": 428,
+            "width": 164,
+            "height": 20
+        },
+        {
+            "id": 84,
+            "content": "توروزی",
+            "column_min": 353,
+            "row_min": 412,
+            "column_max": 384,
+            "row_max": 425,
+            "width": 31,
+            "height": 13
+        },
+        {
+            "id": 85,
+            "content": "ساسانيان",
+            "column_min": 626,
+            "row_min": 412,
+            "column_max": 680,
+            "row_max": 428,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 86,
+            "content": "بازدیده",
+            "column_min": 1138,
+            "row_min": 406,
+            "column_max": 1170,
+            "row_max": 420,
+            "width": 32,
+            "height": 14
+        },
+        {
+            "id": 87,
+            "content": " IF٠F ٥ مردادF",
+            "column_min": 1200,
+            "row_min": 406,
+            "column_max": 1269,
+            "row_max": 420,
+            "width": 69,
+            "height": 14
+        },
+        {
+            "id": 88,
+            "content": "تاریخ",
+            "column_min": 356,
+            "row_min": 435,
+            "column_max": 387,
+            "row_max": 455,
+            "width": 31,
+            "height": 20
+        },
+        {
+            "id": 89,
+            "content": "سوخته",
+            "column_min": 555,
+            "row_min": 435,
+            "column_max": 595,
+            "row_max": 449,
+            "width": 40,
+            "height": 14
+        },
+        {
+            "id": 90,
+            "content": "نخستين بانوى تاج دار ايران",
+            "column_min": 173,
+            "row_min": 458,
+            "column_max": 324,
+            "row_max": 482,
+            "width": 151,
+            "height": 24
+        },
+        {
+            "id": 91,
+            "content": "یور انلخت !",
+            "column_min": 327,
+            "row_min": 462,
+            "column_max": 384,
+            "row_max": 475,
+            "width": 57,
+            "height": 13
+        },
+        {
+            "id": 92,
+            "content": "فرهنگ و ادب يارسی",
+            "column_min": 497,
+            "row_min": 459,
+            "column_max": 610,
+            "row_max": 475,
+            "width": 113,
+            "height": 16
+        },
+        {
+            "id": 93,
+            "content": "خوزستان",
+            "column_min": 626,
+            "row_min": 462,
+            "column_max": 680,
+            "row_max": 478,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 94,
+            "content": "٢٥٥ فاصله",
+            "column_min": 737,
+            "row_min": 456,
+            "column_max": 801,
+            "row_max": 469,
+            "width": 64,
+            "height": 13
+        },
+        {
+            "id": 95,
+            "content": "كرانه شرقى خليج فارس",
+            "column_min": 816,
+            "row_min": 453,
+            "column_max": 956,
+            "row_max": 477,
+            "width": 140,
+            "height": 24
+        },
+        {
+            "id": 96,
+            "content": "حاشیه خلیج کوچکی",
+            "column_min": 971,
+            "row_min": 456,
+            "column_max": 1088,
+            "row_max": 475,
+            "width": 117,
+            "height": 19
+        },
+        {
+            "id": 97,
+            "content": "آثار  سبراف",
+            "column_min": 1106,
+            "row_min": 453,
+            "column_max": 1173,
+            "row_max": 469,
+            "width": 67,
+            "height": 16
+        },
+        {
+            "id": 98,
+            "content": "تحلده / سدكا",
+            "column_min": 225,
+            "row_min": 489,
+            "column_max": 278,
+            "row_max": 498,
+            "width": 53,
+            "height": 9
+        },
+        {
+            "id": 99,
+            "content": "زبان پارسى کمرنگ",
+            "column_min": 283,
+            "row_min": 485,
+            "column_max": 387,
+            "row_max": 505,
+            "width": 104,
+            "height": 20
+        },
+        {
+            "id": 100,
+            "content": "ايران",
+            "column_min": 479,
+            "row_min": 488,
+            "column_max": 510,
+            "row_max": 505,
+            "width": 31,
+            "height": 17
+        },
+        {
+            "id": 101,
+            "content": "دخت پری وار آن",
+            "column_min": 526,
+            "row_min": 485,
+            "column_max": 622,
+            "row_max": 505,
+            "width": 96,
+            "height": 20
+        },
+        {
+            "id": 102,
+            "content": "سروده ى",
+            "column_min": 626,
+            "row_min": 488,
+            "column_max": 677,
+            "row_max": 502,
+            "width": 51,
+            "height": 14
+        },
+        {
+            "id": 103,
+            "content": "بجشم عباس بئدر",
+            "column_min": 737,
+            "row_min": 482,
+            "column_max": 839,
+            "row_max": 496,
+            "width": 102,
+            "height": 14
+        },
+        {
+            "id": 104,
+            "content": "٥٠٥ كيلومترى غرب كيلومترى جنوب شرقى بوشهر وحدود",
+            "column_min": 845,
+            "row_min": 479,
+            "column_max": 1173,
+            "row_max": 499,
+            "width": 328,
+            "height": 20
+        },
+        {
+            "id": 105,
+            "content": "خاب خواب خاهر /",
+            "column_min": 151,
+            "row_min": 511,
+            "column_max": 264,
+            "row_max": 525,
+            "width": 113,
+            "height": 14
+        },
+        {
+            "id": 106,
+            "content": "دلیل اين که خواهر",
+            "column_min": 280,
+            "row_min": 511,
+            "column_max": 384,
+            "row_max": 528,
+            "width": 104,
+            "height": 17
+        },
+        {
+            "id": 107,
+            "content": "محوطه باستانى این",
+            "column_min": 737,
+            "row_min": 504,
+            "column_max": 848,
+            "row_max": 523,
+            "width": 111,
+            "height": 19
+        },
+        {
+            "id": 108,
+            "content": "شده `",
+            "column_min": 854,
+            "row_min": 505,
+            "column_max": 883,
+            "row_max": 519,
+            "width": 29,
+            "height": 14
+        },
+        {
+            "id": 109,
+            "content": "٢٤٥ كيلومترى شمال آن واقع",
+            "column_min": 883,
+            "row_min": 502,
+            "column_max": 1045,
+            "row_max": 526,
+            "width": 162,
+            "height": 24
+        },
+        {
+            "id": 110,
+            "content": "شهر شیراز میخورد",
+            "column_min": 1062,
+            "row_min": 503,
+            "column_max": 1171,
+            "row_max": 525,
+            "width": 109,
+            "height": 22
+        },
+        {
+            "id": 111,
+            "content": "واژگان دیگر را اين بسیاری",
+            "column_min": 163,
+            "row_min": 535,
+            "column_max": 317,
+            "row_max": 554,
+            "width": 154,
+            "height": 19
+        },
+        {
+            "id": 112,
+            "content": "خوانند '",
+            "column_min": 324,
+            "row_min": 538,
+            "column_max": 364,
+            "row_max": 551,
+            "width": 40,
+            "height": 13
+        },
+        {
+            "id": 113,
+            "content": "نخستين آثار از بناى شهر كرمان",
+            "column_min": 505,
+            "row_min": 534,
+            "column_max": 678,
+            "row_max": 554,
+            "width": 173,
+            "height": 20
+        },
+        {
+            "id": 114,
+            "content": "دابند است .",
+            "column_min": 857,
+            "row_min": 532,
+            "column_max": 924,
+            "row_max": 548,
+            "width": 67,
+            "height": 16
+        },
+        {
+            "id": 115,
+            "content": "مشرف گرفته",
+            "column_min": 957,
+            "row_min": 529,
+            "column_max": 1050,
+            "row_max": 548,
+            "width": 93,
+            "height": 19
+        },
+        {
+            "id": 116,
+            "content": "دامنه ارتفاعاتی",
+            "column_min": 1071,
+            "row_min": 532,
+            "column_max": 1155,
+            "row_max": 546,
+            "width": 84,
+            "height": 14
+        },
+        {
+            "id": 117,
+            "content": "گونه",
+            "column_min": 356,
+            "row_min": 558,
+            "column_max": 387,
+            "row_max": 578,
+            "width": 31,
+            "height": 20
+        },
+        {
+            "id": 118,
+            "content": "_ واژه",
+            "column_min": 450,
+            "row_min": 561,
+            "column_max": 475,
+            "row_max": 581,
+            "width": 25,
+            "height": 20
+        },
+        {
+            "id": 119,
+            "content": "جغرافیانی",
+            "column_min": 488,
+            "row_min": 561,
+            "column_max": 546,
+            "row_max": 581,
+            "width": 58,
+            "height": 20
+        },
+        {
+            "id": 120,
+            "content": "نامهای چهار",
+            "column_min": 611,
+            "row_min": 561,
+            "column_max": 680,
+            "row_max": 581,
+            "width": 69,
+            "height": 20
+        },
+        {
+            "id": 121,
+            "content": "بارسى",
+            "column_min": 186,
+            "row_min": 588,
+            "column_max": 220,
+            "row_max": 601,
+            "width": 34,
+            "height": 13
+        },
+        {
+            "id": 122,
+            "content": "کتاب \" زندگی پس از زندگی",
+            "column_min": 242,
+            "row_min": 585,
+            "column_max": 384,
+            "row_max": 604,
+            "width": 142,
+            "height": 19
+        },
+        {
+            "id": 123,
+            "content": "هاى پارسى",
+            "column_min": 590,
+            "row_min": 588,
+            "column_max": 651,
+            "row_max": 604,
+            "width": 61,
+            "height": 16
+        },
+        {
+            "id": 124,
+            "content": "واكنش مستندساز آذرى زبان به کارهای",
+            "column_min": 169,
+            "row_min": 610,
+            "column_max": 387,
+            "row_max": 632,
+            "width": 218,
+            "height": 22
+        },
+        {
+            "id": 125,
+            "content": "اعراب",
+            "column_min": 444,
+            "row_min": 614,
+            "column_max": 481,
+            "row_max": 631,
+            "width": 37,
+            "height": 17
+        },
+        {
+            "id": 126,
+            "content": "حملد",
+            "column_min": 492,
+            "row_min": 615,
+            "column_max": 521,
+            "row_max": 624,
+            "width": 29,
+            "height": 9
+        },
+        {
+            "id": 127,
+            "content": "ساساتی ",
+            "column_min": 532,
+            "row_min": 614,
+            "column_max": 578,
+            "row_max": 628,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 128,
+            "content": "ثناهدخت",
+            "column_min": 582,
+            "row_min": 611,
+            "column_max": 633,
+            "row_max": 625,
+            "width": 51,
+            "height": 14
+        },
+        {
+            "id": 129,
+            "content": "داستان",
+            "column_min": 635,
+            "row_min": 609,
+            "column_max": 683,
+            "row_max": 633,
+            "width": 48,
+            "height": 24
+        },
+        {
+            "id": 130,
+            "content": "خداهاته",
+            "column_min": 300,
+            "row_min": 637,
+            "column_max": 343,
+            "row_max": 651,
+            "width": 43,
+            "height": 14
+        },
+        {
+            "id": 131,
+            "content": "شكل نامه ها درايران باستان جنس",
+            "column_min": 956,
+            "row_min": 616,
+            "column_max": 1292,
+            "row_max": 650,
+            "width": 336,
+            "height": 34
+        },
+        {
+            "id": 132,
+            "content": "ى برخى از هواداران",
+            "column_min": 192,
+            "row_min": 637,
+            "column_max": 302,
+            "row_max": 657,
+            "width": 110,
+            "height": 20
+        },
+        {
+            "id": 133,
+            "content": "فیلم",
+            "column_min": 640,
+            "row_min": 637,
+            "column_max": 669,
+            "row_max": 657,
+            "width": 29,
+            "height": 20
+        },
+        {
+            "id": 134,
+            "content": "فرهنگ ایران",
+            "column_min": 462,
+            "row_min": 661,
+            "column_max": 534,
+            "row_max": 680,
+            "width": 72,
+            "height": 19
+        },
+        {
+            "id": 135,
+            "content": "توسعة",
+            "column_min": 567,
+            "row_min": 664,
+            "column_max": 604,
+            "row_max": 677,
+            "width": 37,
+            "height": 13
+        },
+        {
+            "id": 136,
+            "content": "قش رتان",
+            "column_min": 623,
+            "row_min": 664,
+            "column_max": 677,
+            "row_max": 677,
+            "width": 54,
+            "height": 13
+        },
+        {
+            "id": 137,
+            "content": "بازدید :",
+            "column_min": 1147,
+            "row_min": 664,
+            "column_max": 1179,
+            "row_max": 677,
+            "width": 32,
+            "height": 13
+        },
+        {
+            "id": 138,
+            "content": "١ ٣٠ ١",
+            "column_min": 1212,
+            "row_min": 664,
+            "column_max": 1237,
+            "row_max": 677,
+            "width": 25,
+            "height": 13
+        },
+        {
+            "id": 139,
+            "content": "٢٩ تير",
+            "column_min": 1238,
+            "row_min": 664,
+            "column_max": 1272,
+            "row_max": 683,
+            "width": 34,
+            "height": 19
+        },
+        {
+            "id": 140,
+            "content": "ماء",
+            "column_min": 151,
+            "row_min": 687,
+            "column_max": 173,
+            "row_max": 701,
+            "width": 22,
+            "height": 14
+        },
+        {
+            "id": 141,
+            "content": "وليست زيباترين وبهترين داستان",
+            "column_min": 176,
+            "row_min": 683,
+            "column_max": 366,
+            "row_max": 708,
+            "width": 190,
+            "height": 25
+        },
+        {
+            "id": 142,
+            "content": "استان",
+            "column_min": 640,
+            "row_min": 687,
+            "column_max": 677,
+            "row_max": 701,
+            "width": 37,
+            "height": 14
+        },
+        {
+            "id": 143,
+            "content": "شاهنا مه",
+            "column_min": 336,
+            "row_min": 711,
+            "column_max": 384,
+            "row_max": 724,
+            "width": 48,
+            "height": 13
+        },
+        {
+            "id": 144,
+            "content": "دوران معاصر! پیوند شعر پارسی",
+            "column_min": 488,
+            "row_min": 714,
+            "column_max": 677,
+            "row_max": 730,
+            "width": 189,
+            "height": 16
+        },
+        {
+            "id": 145,
+            "content": "هاى يستى وجود داشت",
+            "column_min": 737,
+            "row_min": 714,
+            "column_max": 868,
+            "row_max": 730,
+            "width": 131,
+            "height": 16
+        },
+        {
+            "id": 146,
+            "content": "كىسه",
+            "column_min": 872,
+            "row_min": 714,
+            "column_max": 903,
+            "row_max": 727,
+            "width": 31,
+            "height": 13
+        },
+        {
+            "id": 147,
+            "content": "عامه",
+            "column_min": 933,
+            "row_min": 714,
+            "column_max": 956,
+            "row_max": 727,
+            "width": 23,
+            "height": 13
+        },
+        {
+            "id": 148,
+            "content": "براى بستن",
+            "column_min": 960,
+            "row_min": 716,
+            "column_max": 1023,
+            "row_max": 733,
+            "width": 63,
+            "height": 17
+        },
+        {
+            "id": 149,
+            "content": "ديوان بريد افراد ويژه",
+            "column_min": 1039,
+            "row_min": 714,
+            "column_max": 1155,
+            "row_max": 733,
+            "width": 116,
+            "height": 19
+        },
+        {
+            "id": 150,
+            "content": "(IFفروردين ٥٣ وستايى توين الفبای",
+            "column_min": 180,
+            "row_min": 735,
+            "column_max": 389,
+            "row_max": 757,
+            "width": 209,
+            "height": 22
+        },
+        {
+            "id": 151,
+            "content": "نوگرایی",
+            "column_min": 637,
+            "row_min": 737,
+            "column_max": 680,
+            "row_max": 757,
+            "width": 43,
+            "height": 20
+        },
+        {
+            "id": 152,
+            "content": "محکم آنها دسته بندى اين دسته مطابق روش معمول مرسولات",
+            "column_min": 796,
+            "row_min": 737,
+            "column_max": 1170,
+            "row_max": 759,
+            "width": 374,
+            "height": 22
+        },
+        {
+            "id": 153,
+            "content": "بز رگمم ,آموزگار ف هنگ",
+            "column_min": 168,
+            "row_min": 763,
+            "column_max": 294,
+            "row_max": 777,
+            "width": 126,
+            "height": 14
+        },
+        {
+            "id": 154,
+            "content": "بررسی  كفتارهای",
+            "column_min": 292,
+            "row_min": 759,
+            "column_max": 384,
+            "row_max": 783,
+            "width": 92,
+            "height": 24
+        },
+        {
+            "id": 155,
+            "content": "بازى سنتى گانيه )يه",
+            "column_min": 566,
+            "row_min": 759,
+            "column_max": 681,
+            "row_max": 784,
+            "width": 115,
+            "height": 25
+        },
+        {
+            "id": 156,
+            "content": "نشان ويا  كيسه سربندزده و بر گلوگاه درون کیسه حریطه .",
+            "column_min": 737,
+            "row_min": 760,
+            "column_max": 1079,
+            "row_max": 783,
+            "width": 342,
+            "height": 23
+        },
+        {
+            "id": 157,
+            "content": "ذسند",
+            "column_min": 1110,
+            "row_min": 767,
+            "column_max": 1139,
+            "row_max": 776,
+            "width": 29,
+            "height": 9
+        },
+        {
+            "id": 158,
+            "content": "آنگاه",
+            "column_min": 1141,
+            "row_min": 760,
+            "column_max": 1173,
+            "row_max": 780,
+            "width": 32,
+            "height": 20
+        },
+        {
+            "id": 159,
+            "content": "ايران",
+            "column_min": 356,
+            "row_min": 790,
+            "column_max": 387,
+            "row_max": 806,
+            "width": 31,
+            "height": 16
+        },
+        {
+            "id": 160,
+            "content": "زبان هاى ايرانی",
+            "column_min": 494,
+            "row_min": 790,
+            "column_max": 581,
+            "row_max": 806,
+            "width": 87,
+            "height": 16
+        },
+        {
+            "id": 161,
+            "content": "نكته درباره",
+            "column_min": 593,
+            "row_min": 787,
+            "column_max": 657,
+            "row_max": 803,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 162,
+            "content": "کردند .",
+            "column_min": 1021,
+            "row_min": 790,
+            "column_max": 1058,
+            "row_max": 806,
+            "width": 37,
+            "height": 16
+        },
+        {
+            "id": 163,
+            "content": "ویژه آنرا ",
+            "column_min": 1123,
+            "row_min": 786,
+            "column_max": 1174,
+            "row_max": 810,
+            "width": 51,
+            "height": 24
+        },
+        {
+            "id": 164,
+            "content": "مست ؟ ثناهنامه",
+            "column_min": 218,
+            "row_min": 813,
+            "column_max": 308,
+            "row_max": 827,
+            "width": 90,
+            "height": 14
+        },
+        {
+            "id": 165,
+            "content": "لة ذٰ",
+            "column_min": 348,
+            "row_min": 817,
+            "column_max": 383,
+            "row_max": 826,
+            "width": 35,
+            "height": 9
+        },
+        {
+            "id": 166,
+            "content": "دوست دارم",
+            "column_min": 497,
+            "row_min": 813,
+            "column_max": 560,
+            "row_max": 833,
+            "width": 63,
+            "height": 20
+        },
+        {
+            "id": 167,
+            "content": "تورا اي کهن",
+            "column_min": 608,
+            "row_min": 813,
+            "column_max": 680,
+            "row_max": 833,
+            "width": 72,
+            "height": 20
+        },
+        {
+            "id": 168,
+            "content": "منطق4",
+            "column_min": 488,
+            "row_min": 837,
+            "column_max": 525,
+            "row_max": 850,
+            "width": 37,
+            "height": 13
+        },
+        {
+            "id": 169,
+            "content": "تأثیر فرهنگی زبان پارسی",
+            "column_min": 544,
+            "row_min": 837,
+            "column_max": 680,
+            "row_max": 856,
+            "width": 136,
+            "height": 19
+        },
+        {
+            "id": 170,
+            "content": "بيدليس وپيرامون آن",
+            "column_min": 561,
+            "row_min": 862,
+            "column_max": 678,
+            "row_max": 883,
+            "width": 117,
+            "height": 21
+        },
+        {
+            "id": 171,
+            "content": "هموندان",
+            "column_min": 283,
+            "row_min": 895,
+            "column_max": 335,
+            "row_max": 909,
+            "width": 52,
+            "height": 14
+        },
+        {
+            "id": 172,
+            "content": "به کوشش",
+            "column_min": 336,
+            "row_min": 892,
+            "column_max": 402,
+            "row_max": 912,
+            "width": 66,
+            "height": 20
+        },
+        {
+            "id": 173,
+            "content": "ايران باستان وايران پس از",
+            "column_min": 464,
+            "row_min": 889,
+            "column_max": 616,
+            "row_max": 909,
+            "width": 152,
+            "height": 20
+        },
+        {
+            "id": 174,
+            "content": "ناضيات",
+            "column_min": 631,
+            "row_min": 889,
+            "column_max": 677,
+            "row_max": 903,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 175,
+            "content": "تجارت پندهای غزالی در اقتصاد راهکارها",
+            "column_min": 903,
+            "row_min": 873,
+            "column_max": 1296,
+            "row_max": 909,
+            "width": 393,
+            "height": 36
+        },
+        {
+            "id": 176,
+            "content": "بازديد : ٥٤",
+            "column_min": 1130,
+            "row_min": 922,
+            "column_max": 1179,
+            "row_max": 938,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 177,
+            "content": "١F٠٤ ٢٦ تير *",
+            "column_min": 1212,
+            "row_min": 919,
+            "column_max": 1274,
+            "row_max": 944,
+            "width": 62,
+            "height": 25
+        },
+        {
+            "id": 178,
+            "content": "اگر زبان تركى آذربايجان نابود بشود ..",
+            "column_min": 183,
+            "row_min": 933,
+            "column_max": 387,
+            "row_max": 953,
+            "width": 204,
+            "height": 20
+        },
+        {
+            "id": 179,
+            "content": "مهربانی ) شعر مهربانی مریق",
+            "column_min": 470,
+            "row_min": 937,
+            "column_max": 628,
+            "row_max": 959,
+            "width": 158,
+            "height": 22
+        },
+        {
+            "id": 180,
+            "content": "حکامه .",
+            "column_min": 640,
+            "row_min": 939,
+            "column_max": 677,
+            "row_max": 953,
+            "width": 37,
+            "height": 14
+        },
+        {
+            "id": 181,
+            "content": "نشانى ها (",
+            "column_min": 154,
+            "row_min": 957,
+            "column_max": 217,
+            "row_max": 976,
+            "width": 63,
+            "height": 19
+        },
+        {
+            "id": 182,
+            "content": "زبان پارسی ) نسک توزایی",
+            "column_min": 244,
+            "row_min": 956,
+            "column_max": 384,
+            "row_max": 980,
+            "width": 140,
+            "height": 24
+        },
+        {
+            "id": 183,
+            "content": "ساژگاری (",
+            "column_min": 629,
+            "row_min": 963,
+            "column_max": 680,
+            "row_max": 982,
+            "width": 51,
+            "height": 19
+        },
+        {
+            "id": 184,
+            "content": "سدتا",
+            "column_min": 779,
+            "row_min": 975,
+            "column_max": 805,
+            "row_max": 984,
+            "width": 26,
+            "height": 9
+        },
+        {
+            "id": 185,
+            "content": "اسلام طلب علم واجب شده است باين بيان",
+            "column_min": 810,
+            "row_min": 971,
+            "column_max": 1058,
+            "row_max": 991,
+            "width": 248,
+            "height": 20
+        },
+        {
+            "id": 186,
+            "content": "بنظر غزالى اينكه",
+            "column_min": 1077,
+            "row_min": 971,
+            "column_max": 1173,
+            "row_max": 991,
+            "width": 96,
+            "height": 20
+        },
+        {
+            "id": 187,
+            "content": "وخشور .",
+            "column_min": 312,
+            "row_min": 986,
+            "column_max": 352,
+            "row_max": 1000,
+            "width": 40,
+            "height": 14
+        },
+        {
+            "id": 188,
+            "content": "بازوى توانا ) كار نيكو كردن(",
+            "column_min": 482,
+            "row_min": 989,
+            "column_max": 628,
+            "row_max": 1009,
+            "width": 146,
+            "height": 20
+        },
+        {
+            "id": 189,
+            "content": "سروده",
+            "column_min": 640,
+            "row_min": 992,
+            "column_max": 677,
+            "row_max": 1006,
+            "width": 37,
+            "height": 14
+        },
+        {
+            "id": 190,
+            "content": "براى كاسب",
+            "column_min": 749,
+            "row_min": 998,
+            "column_max": 815,
+            "row_max": 1017,
+            "width": 66,
+            "height": 19
+        },
+        {
+            "id": 191,
+            "content": "نیازمند  آست . بدان محتاج",
+            "column_min": 837,
+            "row_min": 998,
+            "column_max": 991,
+            "row_max": 1017,
+            "width": 154,
+            "height": 19
+        },
+        {
+            "id": 192,
+            "content": "بدست آورد",
+            "column_min": 1007,
+            "row_min": 995,
+            "column_max": 1070,
+            "row_max": 1014,
+            "width": 63,
+            "height": 19
+        },
+        {
+            "id": 193,
+            "content": "بايد علمى کس",
+            "column_min": 1086,
+            "row_min": 996,
+            "column_max": 1171,
+            "row_max": 1017,
+            "width": 85,
+            "height": 21
+        },
+        {
+            "id": 194,
+            "content": "پارسى",
+            "column_min": 183,
+            "row_min": 1012,
+            "column_max": 223,
+            "row_max": 1029,
+            "width": 40,
+            "height": 17
+        },
+        {
+            "id": 195,
+            "content": "کتاب  ژندگی پس از زندگی",
+            "column_min": 239,
+            "row_min": 1010,
+            "column_max": 387,
+            "row_max": 1029,
+            "width": 148,
+            "height": 19
+        },
+        {
+            "id": 196,
+            "content": "ذن در ربافبات",
+            "column_min": 538,
+            "row_min": 1015,
+            "column_max": 622,
+            "row_max": 1029,
+            "width": 84,
+            "height": 14
+        },
+        {
+            "id": 197,
+            "content": "روژ جهانی",
+            "column_min": 623,
+            "row_min": 1015,
+            "column_max": 680,
+            "row_max": 1035,
+            "width": 57,
+            "height": 20
+        },
+        {
+            "id": 198,
+            "content": "واجب",
+            "column_min": 737,
+            "row_min": 1024,
+            "column_max": 774,
+            "row_max": 1041,
+            "width": 37,
+            "height": 17
+        },
+        {
+            "id": 199,
+            "content": "دانش انجام آن كار لازم",
+            "column_min": 786,
+            "row_min": 1020,
+            "column_max": 922,
+            "row_max": 1045,
+            "width": 136,
+            "height": 25
+        },
+        {
+            "id": 200,
+            "content": "دارد فراگیری کاری اقتصادى",
+            "column_min": 960,
+            "row_min": 1019,
+            "column_max": 1120,
+            "row_max": 1044,
+            "width": 160,
+            "height": 25
+        },
+        {
+            "id": 201,
+            "content": "فردی .",
+            "column_min": 1138,
+            "row_min": 1024,
+            "column_max": 1170,
+            "row_max": 1038,
+            "width": 32,
+            "height": 14
+        },
+        {
+            "id": 202,
+            "content": " فرزاد بتهايى نبیگ های پارسی",
+            "column_min": 211,
+            "row_min": 1032,
+            "column_max": 385,
+            "row_max": 1056,
+            "width": 174,
+            "height": 24
+        },
+        {
+            "id": 203,
+            "content": "بانوی ايرانى",
+            "column_min": 614,
+            "row_min": 1039,
+            "column_max": 680,
+            "row_max": 1058,
+            "width": 66,
+            "height": 19
+        },
+        {
+            "id": 204,
+            "content": "للددتا",
+            "column_min": 1137,
+            "row_min": 1052,
+            "column_max": 1169,
+            "row_max": 1060,
+            "width": 32,
+            "height": 8
+        },
+        {
+            "id": 205,
+            "content": "پارسی دستور زبان",
+            "column_min": 253,
+            "row_min": 1062,
+            "column_max": 384,
+            "row_max": 1082,
+            "width": 131,
+            "height": 20
+        },
+        {
+            "id": 206,
+            "content": "_آداب مردمان خوی",
+            "column_min": 524,
+            "row_min": 1063,
+            "column_max": 631,
+            "row_max": 1082,
+            "width": 107,
+            "height": 19
+        },
+        {
+            "id": 207,
+            "content": "فرهنگ",
+            "column_min": 637,
+            "row_min": 1065,
+            "column_max": 677,
+            "row_max": 1079,
+            "width": 40,
+            "height": 14
+        },
+        {
+            "id": 208,
+            "content": "فرهنگ فرزاد ويراست ٢٥٢٤",
+            "column_min": 232,
+            "row_min": 1087,
+            "column_max": 388,
+            "row_max": 1111,
+            "width": 156,
+            "height": 24
+        },
+        {
+            "id": 209,
+            "content": "پديرای روشنايى باشيد",
+            "column_min": 558,
+            "row_min": 1092,
+            "column_max": 680,
+            "row_max": 1108,
+            "width": 122,
+            "height": 16
+        },
+        {
+            "id": 210,
+            "content": "دو پوشینه دریک پوشینه فرهنگ فرزاد",
+            "column_min": 157,
+            "row_min": 1112,
+            "column_max": 376,
+            "row_max": 1132,
+            "width": 219,
+            "height": 20
+        },
+        {
+            "id": 211,
+            "content": "زنان موسيقى ناصرالدين شاه",
+            "column_min": 462,
+            "row_min": 1113,
+            "column_max": 631,
+            "row_max": 1135,
+            "width": 169,
+            "height": 22
+        },
+        {
+            "id": 212,
+            "content": "علاقة",
+            "column_min": 646,
+            "row_min": 1115,
+            "column_max": 677,
+            "row_max": 1129,
+            "width": 31,
+            "height": 14
+        },
+        {
+            "id": 213,
+            "content": "ويراست نوين (",
+            "column_min": 292,
+            "row_min": 1138,
+            "column_max": 376,
+            "row_max": 1158,
+            "width": 84,
+            "height": 20
+        },
+        {
+            "id": 214,
+            "content": "دان",
+            "column_min": 655,
+            "row_min": 1141,
+            "column_max": 677,
+            "row_max": 1155,
+            "width": 22,
+            "height": 14
+        },
+        {
+            "id": 215,
+            "content": "هفت دانشمند جهان به ايران در زمان ساسانيان شدن پناهنده",
+            "column_min": 745,
+            "row_min": 1135,
+            "column_max": 1294,
+            "row_max": 1165,
+            "width": 549,
+            "height": 30
+        },
+        {
+            "id": 216,
+            "content": "كتاب يندهاى شاهنامه",
+            "column_min": 259,
+            "row_min": 1165,
+            "column_max": 384,
+            "row_max": 1184,
+            "width": 125,
+            "height": 19
+        },
+        {
+            "id": 217,
+            "content": "معذی خوزستان ماؤ مردمان",
+            "column_min": 447,
+            "row_min": 1168,
+            "column_max": 610,
+            "row_max": 1181,
+            "width": 163,
+            "height": 13
+        },
+        {
+            "id": 218,
+            "content": "فترب  المثل",
+            "column_min": 611,
+            "row_min": 1162,
+            "column_max": 677,
+            "row_max": 1187,
+            "width": 66,
+            "height": 25
+        },
+        {
+            "id": 219,
+            "content": "بازدید: .",
+            "column_min": 1144,
+            "row_min": 1182,
+            "column_max": 1179,
+            "row_max": 1196,
+            "width": 35,
+            "height": 14
+        },
+        {
+            "id": 220,
+            "content": "٢٢ تير",
+            "column_min": 1235,
+            "row_min": 1182,
+            "column_max": 1269,
+            "row_max": 1196,
+            "width": 34,
+            "height": 14
+        },
+        {
+            "id": 221,
+            "content": "آذری کتاب",
+            "column_min": 324,
+            "row_min": 1185,
+            "column_max": 389,
+            "row_max": 1209,
+            "width": 65,
+            "height": 24
+        },
+        {
+            "id": 222,
+            "content": "ثنان قاحار.",
+            "column_min": 508,
+            "row_min": 1191,
+            "column_max": 563,
+            "row_max": 1205,
+            "width": 55,
+            "height": 14
+        },
+        {
+            "id": 223,
+            "content": "داستان زان هئرمند",
+            "column_min": 576,
+            "row_min": 1191,
+            "column_max": 677,
+            "row_max": 1205,
+            "width": 101,
+            "height": 14
+        },
+        {
+            "id": 224,
+            "content": "الفباى اوستايى",
+            "column_min": 300,
+            "row_min": 1215,
+            "column_max": 387,
+            "row_max": 1234,
+            "width": 87,
+            "height": 19
+        },
+        {
+            "id": 225,
+            "content": "رستم",
+            "column_min": 491,
+            "row_min": 1218,
+            "column_max": 522,
+            "row_max": 1231,
+            "width": 31,
+            "height": 13
+        },
+        {
+            "id": 226,
+            "content": "خان",
+            "column_min": 523,
+            "row_min": 1215,
+            "column_max": 548,
+            "row_max": 1234,
+            "width": 25,
+            "height": 19
+        },
+        {
+            "id": 227,
+            "content": "7n٥",
+            "column_min": 550,
+            "row_min": 1219,
+            "column_max": 577,
+            "row_max": 1227,
+            "width": 27,
+            "height": 8
+        },
+        {
+            "id": 228,
+            "content": "متن نمايشنامه",
+            "column_min": 596,
+            "row_min": 1215,
+            "column_max": 677,
+            "row_max": 1231,
+            "width": 81,
+            "height": 16
+        },
+        {
+            "id": 229,
+            "content": "نامه",
+            "column_min": 336,
+            "row_min": 1238,
+            "column_max": 361,
+            "row_max": 1252,
+            "width": 25,
+            "height": 14
+        },
+        {
+            "id": 230,
+            "content": "شرقی تمصبی",
+            "column_min": 777,
+            "row_min": 1230,
+            "column_max": 871,
+            "row_max": 1252,
+            "width": 94,
+            "height": 22
+        },
+        {
+            "id": 231,
+            "content": "يزانس",
+            "column_min": 895,
+            "row_min": 1232,
+            "column_max": 935,
+            "row_max": 1246,
+            "width": 40,
+            "height": 14
+        },
+        {
+            "id": 232,
+            "content": "امپراطور ژوستین فرمانروای در سال ٥٢٩",
+            "column_min": 939,
+            "row_min": 1229,
+            "column_max": 1170,
+            "row_max": 1249,
+            "width": 231,
+            "height": 20
+        },
+        {
+            "id": 233,
+            "content": "پارسیک",
+            "column_min": 277,
+            "row_min": 1241,
+            "column_max": 323,
+            "row_max": 1261,
+            "width": 46,
+            "height": 20
+        },
+        {
+            "id": 234,
+            "content": "واژه",
+            "column_min": 362,
+            "row_min": 1241,
+            "column_max": 387,
+            "row_max": 1258,
+            "width": 25,
+            "height": 17
+        },
+        {
+            "id": 235,
+            "content": "توشت",
+            "column_min": 511,
+            "row_min": 1241,
+            "column_max": 548,
+            "row_max": 1255,
+            "width": 37,
+            "height": 14
+        },
+        {
+            "id": 236,
+            "content": "چرا فردوسی شاهنامه",
+            "column_min": 561,
+            "row_min": 1240,
+            "column_max": 680,
+            "row_max": 1261,
+            "width": 119,
+            "height": 21
+        },
+        {
+            "id": 237,
+            "content": "شمارى از كتابهاى",
+            "column_min": 737,
+            "row_min": 1256,
+            "column_max": 842,
+            "row_max": 1275,
+            "width": 105,
+            "height": 19
+        },
+        {
+            "id": 238,
+            "content": "ئ دد",
+            "column_min": 851,
+            "row_min": 1256,
+            "column_max": 880,
+            "row_max": 1269,
+            "width": 29,
+            "height": 13
+        },
+        {
+            "id": 239,
+            "content": "اسكندريه تعطيل دستور داد تا برخى آز مكاتب آتن",
+            "column_min": 884,
+            "row_min": 1256,
+            "column_max": 1170,
+            "row_max": 1275,
+            "width": 286,
+            "height": 19
+        },
+        {
+            "id": 240,
+            "content": "دان اوستاييک",
+            "column_min": 271,
+            "row_min": 1264,
+            "column_max": 346,
+            "row_max": 1284,
+            "width": 75,
+            "height": 20
+        },
+        {
+            "id": 241,
+            "content": "دشمت راستين انسان دوست",
+            "column_min": 511,
+            "row_min": 1267,
+            "column_max": 677,
+            "row_max": 1281,
+            "width": 166,
+            "height": 14
+        },
+        {
+            "id": 242,
+            "content": "شود .",
+            "column_min": 840,
+            "row_min": 1282,
+            "column_max": 871,
+            "row_max": 1299,
+            "width": 31,
+            "height": 17
+        },
+        {
+            "id": 243,
+            "content": "ر ١٩",
+            "column_min": 905,
+            "row_min": 1286,
+            "column_max": 937,
+            "row_max": 1295,
+            "width": 32,
+            "height": 9
+        },
+        {
+            "id": 244,
+            "content": "كتابخانه بزرگ ارسطو و سقراط",
+            "column_min": 939,
+            "row_min": 1279,
+            "column_max": 1114,
+            "row_max": 1299,
+            "width": 175,
+            "height": 20
+        },
+        {
+            "id": 245,
+            "content": " زبان اوستايى آموزش ",
+            "column_min": 266,
+            "row_min": 1287,
+            "column_max": 389,
+            "row_max": 1311,
+            "width": 123,
+            "height": 24
+        },
+        {
+            "id": 246,
+            "content": "سعدی",
+            "column_min": 640,
+            "row_min": 1294,
+            "column_max": 677,
+            "row_max": 1307,
+            "width": 37,
+            "height": 13
+        },
+        {
+            "id": 247,
+            "content": "شانامه",
+            "column_min": 239,
+            "row_min": 1314,
+            "column_max": 288,
+            "row_max": 1328,
+            "width": 49,
+            "height": 14
+        },
+        {
+            "id": 248,
+            "content": "نگاره های ژنده",
+            "column_min": 303,
+            "row_min": 1314,
+            "column_max": 387,
+            "row_max": 1334,
+            "width": 84,
+            "height": 20
+        },
+        {
+            "id": 249,
+            "content": "خوزستان",
+            "column_min": 450,
+            "row_min": 1317,
+            "column_max": 499,
+            "row_max": 1334,
+            "width": 49,
+            "height": 17
+        },
+        {
+            "id": 250,
+            "content": "مردمان",
+            "column_min": 503,
+            "row_min": 1317,
+            "column_max": 543,
+            "row_max": 1331,
+            "width": 40,
+            "height": 14
+        },
+        {
+            "id": 251,
+            "content": "باورهای قدیمی",
+            "column_min": 593,
+            "row_min": 1314,
+            "column_max": 680,
+            "row_max": 1339,
+            "width": 87,
+            "height": 25
+        },
+        {
+            "id": 252,
+            "content": "بزرگمهر بختگان  كفتارهای بررسى",
+            "column_min": 207,
+            "row_min": 1336,
+            "column_max": 384,
+            "row_max": 1361,
+            "width": 177,
+            "height": 25
+        },
+        {
+            "id": 253,
+            "content": "عيى سجادوا",
+            "column_min": 508,
+            "row_min": 1344,
+            "column_max": 590,
+            "row_max": 1357,
+            "width": 82,
+            "height": 13
+        },
+        {
+            "id": 254,
+            "content": "چکامه ی آینه",
+            "column_min": 602,
+            "row_min": 1341,
+            "column_max": 680,
+            "row_max": 1360,
+            "width": 78,
+            "height": 19
+        },
+        {
+            "id": 255,
+            "content": "رستاخیز",
+            "column_min": 485,
+            "row_min": 1367,
+            "column_max": 531,
+            "row_max": 1384,
+            "width": 46,
+            "height": 17
+        },
+        {
+            "id": 256,
+            "content": "توروژ",
+            "column_min": 541,
+            "row_min": 1370,
+            "column_max": 572,
+            "row_max": 1384,
+            "width": 31,
+            "height": 14
+        },
+        {
+            "id": 257,
+            "content": "میان های هماتندی",
+            "column_min": 573,
+            "row_min": 1363,
+            "column_max": 678,
+            "row_max": 1387,
+            "width": 105,
+            "height": 24
+        },
+        {
+            "id": 258,
+            "content": "أقرامت {",
+            "column_min": 631,
+            "row_min": 1390,
+            "column_max": 677,
+            "row_max": 1404,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 259,
+            "content": "خاطره ى پروفسور ادوارد براون از برخورد با زرتشتيان ايران",
+            "column_min": 782,
+            "row_min": 1391,
+            "column_max": 1292,
+            "row_max": 1427,
+            "width": 510,
+            "height": 36
+        },
+        {
+            "id": 260,
+            "content": "زمینه شماهم مى توانيد دستاوردهاى خود پهرست بالا از فرهنگ ايران را براى نمايش",
+            "column_min": 148,
+            "row_min": 1419,
+            "column_max": 400,
+            "row_max": 1461,
+            "width": 252,
+            "height": 42
+        },
+        {
+            "id": 261,
+            "content": "همه چيز پیرامون زبان دری",
+            "column_min": 529,
+            "row_min": 1420,
+            "column_max": 677,
+            "row_max": 1436,
+            "width": 148,
+            "height": 16
+        },
+        {
+            "id": 262,
+            "content": "بازدید: .",
+            "column_min": 1147,
+            "row_min": 1440,
+            "column_max": 1181,
+            "row_max": 1454,
+            "width": 34,
+            "height": 14
+        },
+        {
+            "id": 263,
+            "content": "٢ تير ٣ ١٣٠",
+            "column_min": 1212,
+            "row_min": 1440,
+            "column_max": 1269,
+            "row_max": 1454,
+            "width": 57,
+            "height": 14
+        },
+        {
+            "id": 264,
+            "content": "بفرستيد .",
+            "column_min": 233,
+            "row_min": 1470,
+            "column_max": 282,
+            "row_max": 1483,
+            "width": 49,
+            "height": 13
+        },
+        {
+            "id": 265,
+            "content": "اینجا",
+            "column_min": 286,
+            "row_min": 1467,
+            "column_max": 323,
+            "row_max": 1486,
+            "width": 37,
+            "height": 19
+        },
+        {
+            "id": 266,
+            "content": "پژوندگان فرهنک",
+            "column_min": 746,
+            "row_min": 1484,
+            "column_max": 856,
+            "row_max": 1509,
+            "width": 110,
+            "height": 25
+        },
+        {
+            "id": 267,
+            "content": "انشجویان ",
+            "column_min": 866,
+            "row_min": 1490,
+            "column_max": 921,
+            "row_max": 1504,
+            "width": 55,
+            "height": 14
+        },
+        {
+            "id": 268,
+            "content": "میان",
+            "column_min": 930,
+            "row_min": 1490,
+            "column_max": 962,
+            "row_max": 1507,
+            "width": 32,
+            "height": 17
+        },
+        {
+            "id": 269,
+            "content": "ایرانی , ميان دوستداران ايران",
+            "column_min": 980,
+            "row_min": 1490,
+            "column_max": 1155,
+            "row_max": 1507,
+            "width": 175,
+            "height": 17
+        },
+        {
+            "id": 270,
+            "content": "نامداران سخنی",
+            "column_min": 590,
+            "row_min": 1497,
+            "column_max": 693,
+            "row_max": 1518,
+            "width": 103,
+            "height": 21
+        },
+        {
+            "id": 271,
+            "content": "نام دانشمندان انكليسى پروفسور ادوارد براون استاد زبان فارسى فارسی  .",
+            "column_min": 751,
+            "row_min": 1510,
+            "column_max": 1144,
+            "row_max": 1534,
+            "width": 393,
+            "height": 24
+        },
+        {
+            "id": 272,
+            "content": "ادب",
+            "column_min": 1144,
+            "row_min": 1514,
+            "column_max": 1173,
+            "row_max": 1530,
+            "width": 29,
+            "height": 16
+        },
+        {
+            "id": 273,
+            "content": "كزينش نام براى فرزند",
+            "column_min": 270,
+            "row_min": 1538,
+            "column_max": 405,
+            "row_max": 1564,
+            "width": 135,
+            "height": 26
+        },
+        {
+            "id": 274,
+            "content": "بعروف است مسهور دانشگاه کمبریج",
+            "column_min": 960,
+            "row_min": 1536,
+            "column_max": 1174,
+            "row_max": 1561,
+            "width": 214,
+            "height": 25
+        },
+        {
+            "id": 275,
+            "content": "ایرانیان پیشرفت به پیشینه ی فرهنگی نگاهی",
+            "column_min": 871,
+            "row_min": 1670,
+            "column_max": 1295,
+            "row_max": 1709,
+            "width": 424,
+            "height": 39
+        },
+        {
+            "id": 276,
+            "content": "بازديد : ٥٢",
+            "column_min": 1132,
+            "row_min": 1721,
+            "column_max": 1182,
+            "row_max": 1740,
+            "width": 50,
+            "height": 19
+        },
+        {
+            "id": 277,
+            "content": "١١ تير ١٤٠٤",
+            "column_min": 1212,
+            "row_min": 1725,
+            "column_max": 1269,
+            "row_max": 1738,
+            "width": 57,
+            "height": 13
+        },
+        {
+            "id": 278,
+            "content": "مهرمیهن",
+            "column_min": 221,
+            "row_min": 1748,
+            "column_max": 270,
+            "row_max": 1762,
+            "width": 49,
+            "height": 14
+        },
+        {
+            "id": 279,
+            "content": "نام نامه",
+            "column_min": 286,
+            "row_min": 1745,
+            "column_max": 332,
+            "row_max": 1762,
+            "width": 46,
+            "height": 17
+        },
+        {
+            "id": 280,
+            "content": "دیده حمشید",
+            "column_min": 441,
+            "row_min": 1742,
+            "column_max": 513,
+            "row_max": 1756,
+            "width": 72,
+            "height": 14
+        },
+        {
+            "id": 281,
+            "content": "آخ 7ا",
+            "column_min": 521,
+            "row_min": 1743,
+            "column_max": 547,
+            "row_max": 1752,
+            "width": 26,
+            "height": 9
+        },
+        {
+            "id": 282,
+            "content": "برجسته نقوش",
+            "column_min": 567,
+            "row_min": 1742,
+            "column_max": 651,
+            "row_max": 1756,
+            "width": 84,
+            "height": 14
+        },
+        {
+            "id": 283,
+            "content": "آنجه",
+            "column_min": 670,
+            "row_min": 1739,
+            "column_max": 698,
+            "row_max": 1756,
+            "width": 28,
+            "height": 17
+        },
+        {
+            "id": 284,
+            "content": "است",
+            "column_min": 467,
+            "row_min": 1766,
+            "column_max": 499,
+            "row_max": 1779,
+            "width": 32,
+            "height": 13
+        },
+        {
+            "id": 285,
+            "content": "پاکی 9 بزرگی",
+            "column_min": 497,
+            "row_min": 1766,
+            "column_max": 575,
+            "row_max": 1785,
+            "width": 78,
+            "height": 19
+        },
+        {
+            "id": 286,
+            "content": "همه نشانه",
+            "column_min": 588,
+            "row_min": 1766,
+            "column_max": 648,
+            "row_max": 1779,
+            "width": 60,
+            "height": 13
+        },
+        {
+            "id": 287,
+            "content": "سرجشمه",
+            "column_min": 772,
+            "row_min": 1774,
+            "column_max": 827,
+            "row_max": 1788,
+            "width": 55,
+            "height": 14
+        },
+        {
+            "id": 288,
+            "content": "فرهنگ کهنسال ايران   زمين كه",
+            "column_min": 834,
+            "row_min": 1771,
+            "column_max": 1009,
+            "row_max": 1791,
+            "width": 175,
+            "height": 20
+        },
+        {
+            "id": 289,
+            "content": "تاریخچه",
+            "column_min": 1030,
+            "row_min": 1771,
+            "column_max": 1079,
+            "row_max": 1791,
+            "width": 49,
+            "height": 20
+        },
+        {
+            "id": 290,
+            "content": "7 ",
+            "column_min": 1104,
+            "row_min": 1775,
+            "column_max": 1131,
+            "row_max": 1784,
+            "width": 27,
+            "height": 9
+        },
+        {
+            "id": 291,
+            "content": "آشکار",
+            "column_min": 1136,
+            "row_min": 1771,
+            "column_max": 1170,
+            "row_max": 1788,
+            "width": 34,
+            "height": 17
+        },
+        {
+            "id": 292,
+            "content": "بخرا",
+            "column_min": 442,
+            "row_min": 1796,
+            "column_max": 471,
+            "row_max": 1805,
+            "width": 29,
+            "height": 9
+        },
+        {
+            "id": 293,
+            "content": "روم ويا",
+            "column_min": 476,
+            "row_min": 1792,
+            "column_max": 519,
+            "row_max": 1812,
+            "width": 43,
+            "height": 20
+        },
+        {
+            "id": 294,
+            "content": "مانند يونان",
+            "column_min": 529,
+            "row_min": 1792,
+            "column_max": 590,
+            "row_max": 1806,
+            "width": 61,
+            "height": 14
+        },
+        {
+            "id": 295,
+            "content": "عکس",
+            "column_min": 664,
+            "row_min": 1792,
+            "column_max": 698,
+            "row_max": 1806,
+            "width": 34,
+            "height": 14
+        },
+        {
+            "id": 296,
+            "content": "بهم  زدن",
+            "column_min": 737,
+            "row_min": 1801,
+            "column_max": 789,
+            "row_max": 1817,
+            "width": 52,
+            "height": 16
+        },
+        {
+            "id": 297,
+            "content": "دستهاى  بسيارى",
+            "column_min": 807,
+            "row_min": 1798,
+            "column_max": 897,
+            "row_max": 1817,
+            "width": 90,
+            "height": 19
+        },
+        {
+            "id": 298,
+            "content": "بویژه",
+            "column_min": 919,
+            "row_min": 1801,
+            "column_max": 950,
+            "row_max": 1817,
+            "width": 31,
+            "height": 16
+        },
+        {
+            "id": 299,
+            "content": "گنجد.",
+            "column_min": 954,
+            "row_min": 1798,
+            "column_max": 985,
+            "row_max": 1812,
+            "width": 31,
+            "height": 14
+        },
+        {
+            "id": 300,
+            "content": "تمی",
+            "column_min": 989,
+            "row_min": 1801,
+            "column_max": 1012,
+            "row_max": 1814,
+            "width": 23,
+            "height": 13
+        },
+        {
+            "id": 301,
+            "content": "گفتاری",
+            "column_min": 1015,
+            "row_min": 1798,
+            "column_max": 1058,
+            "row_max": 1817,
+            "width": 43,
+            "height": 19
+        },
+        {
+            "id": 302,
+            "content": "فرهنگ جهانست",
+            "column_min": 1076,
+            "row_min": 1796,
+            "column_max": 1170,
+            "row_max": 1815,
+            "width": 94,
+            "height": 19
+        },
+        {
+            "id": 303,
+            "content": "نقوش بردگی",
+            "column_min": 453,
+            "row_min": 1815,
+            "column_max": 531,
+            "row_max": 1835,
+            "width": 78,
+            "height": 20
+        },
+        {
+            "id": 304,
+            "content": "بداخلاقى",
+            "column_min": 555,
+            "row_min": 1815,
+            "column_max": 610,
+            "row_max": 1835,
+            "width": 55,
+            "height": 20
+        },
+        {
+            "id": 305,
+            "content": "زنان  عريان",
+            "column_min": 637,
+            "row_min": 1815,
+            "column_max": 701,
+            "row_max": 1835,
+            "width": 64,
+            "height": 20
+        },
+        {
+            "id": 306,
+            "content": "این",
+            "column_min": 737,
+            "row_min": 1824,
+            "column_max": 759,
+            "row_max": 1838,
+            "width": 22,
+            "height": 14
+        },
+        {
+            "id": 307,
+            "content": "بسيار",
+            "column_min": 778,
+            "row_min": 1824,
+            "column_max": 809,
+            "row_max": 1838,
+            "width": 31,
+            "height": 14
+        },
+        {
+            "id": 308,
+            "content": "آشفتگی آشوب دادن آن دركار بوده",
+            "column_min": 813,
+            "row_min": 1821,
+            "column_max": 1032,
+            "row_max": 1841,
+            "width": 219,
+            "height": 20
+        },
+        {
+            "id": 309,
+            "content": "شان",
+            "column_min": 1036,
+            "row_min": 1824,
+            "column_max": 1067,
+            "row_max": 1838,
+            "width": 31,
+            "height": 14
+        },
+        {
+            "id": 310,
+            "content": "گونه",
+            "column_min": 1071,
+            "row_min": 1821,
+            "column_max": 1099,
+            "row_max": 1841,
+            "width": 28,
+            "height": 20
+        },
+        {
+            "id": 311,
+            "content": "پربازدیدها",
+            "column_min": 337,
+            "row_min": 1828,
+            "column_max": 404,
+            "row_max": 1854,
+            "width": 67,
+            "height": 26
+        },
+        {
+            "id": 312,
+            "content": "آنها ديده نمىشود بندگی",
+            "column_min": 546,
+            "row_min": 1842,
+            "column_max": 701,
+            "row_max": 1861,
+            "width": 155,
+            "height": 19
+        },
+        {
+            "id": 313,
+            "content": "زمينه يديد آورده است.",
+            "column_min": 1045,
+            "row_min": 1848,
+            "column_max": 1170,
+            "row_max": 1864,
+            "width": 125,
+            "height": 16
+        },
+        {
+            "id": 314,
+            "content": "سرود ای ایران ای مرز پركهر",
+            "column_min": 236,
+            "row_min": 1871,
+            "column_max": 387,
+            "row_max": 1891,
+            "width": 151,
+            "height": 20
+        },
+        {
+            "id": 315,
+            "content": "على اكبر ولايتى",
+            "column_min": 526,
+            "row_min": 1883,
+            "column_max": 613,
+            "row_max": 1899,
+            "width": 87,
+            "height": 16
+        },
+        {
+            "id": 316,
+            "content": "تیره 9 نژاد لرها",
+            "column_min": 303,
+            "row_min": 1895,
+            "column_max": 384,
+            "row_max": 1914,
+            "width": 81,
+            "height": 19
+        },
+        {
+            "id": 317,
+            "content": "كه بامش بيش برفش بيشتر",
+            "column_min": 212,
+            "row_min": 1921,
+            "column_max": 364,
+            "row_max": 1940,
+            "width": 152,
+            "height": 19
+        },
+        {
+            "id": 318,
+            "content": "واقعيت عكر",
+            "column_min": 157,
+            "row_min": 1944,
+            "column_max": 244,
+            "row_max": 1962,
+            "width": 87,
+            "height": 18
+        },
+        {
+            "id": 319,
+            "content": "سوخته ثدمر",
+            "column_min": 256,
+            "row_min": 1947,
+            "column_max": 323,
+            "row_max": 1961,
+            "width": 67,
+            "height": 14
+        },
+        {
+            "id": 320,
+            "content": "شگفتیهای",
+            "column_min": 324,
+            "row_min": 1941,
+            "column_max": 389,
+            "row_max": 1967,
+            "width": 65,
+            "height": 26
+        },
+        {
+            "id": 321,
+            "content": "خروس در فرهنگ ایرانیان",
+            "column_min": 1058,
+            "row_min": 1933,
+            "column_max": 1291,
+            "row_max": 1965,
+            "width": 233,
+            "height": 32
+        },
+        {
+            "id": 322,
+            "content": "ياد ماندنی سخنان",
+            "column_min": 535,
+            "row_min": 1979,
+            "column_max": 669,
+            "row_max": 1999,
+            "width": 134,
+            "height": 20
+        },
+        {
+            "id": 323,
+            "content": "بازديد: ٥٩",
+            "column_min": 1136,
+            "row_min": 1982,
+            "column_max": 1184,
+            "row_max": 1996,
+            "width": 48,
+            "height": 14
+        },
+        {
+            "id": 324,
+            "content": "١ تير ١٣٠٣",
+            "column_min": 1218,
+            "row_min": 1982,
+            "column_max": 1269,
+            "row_max": 1996,
+            "width": 51,
+            "height": 14
+        },
+        {
+            "id": 325,
+            "content": "زبان ساده ) نثر روان(",
+            "column_min": 207,
+            "row_min": 1997,
+            "column_max": 323,
+            "row_max": 2017,
+            "width": 116,
+            "height": 20
+        },
+        {
+            "id": 326,
+            "content": "شاهنامه",
+            "column_min": 336,
+            "row_min": 1997,
+            "column_max": 384,
+            "row_max": 2011,
+            "width": 48,
+            "height": 14
+        },
+        {
+            "id": 327,
+            "content": "خنده تو-سالارعقیل",
+            "column_min": 174,
+            "row_min": 2021,
+            "column_max": 282,
+            "row_max": 2037,
+            "width": 108,
+            "height": 16
+        },
+        {
+            "id": 328,
+            "content": "اشک",
+            "column_min": 294,
+            "row_min": 2021,
+            "column_max": 326,
+            "row_max": 2034,
+            "width": 32,
+            "height": 13
+        },
+        {
+            "id": 329,
+            "content": "ايران فدای",
+            "column_min": 327,
+            "row_min": 2021,
+            "column_max": 387,
+            "row_max": 2040,
+            "width": 60,
+            "height": 19
+        },
+        {
+            "id": 330,
+            "content": "مرع تیزپرواز",
+            "column_min": 737,
+            "row_min": 2032,
+            "column_max": 809,
+            "row_max": 2052,
+            "width": 72,
+            "height": 20
+        },
+        {
+            "id": 331,
+            "content": "لا ق",
+            "column_min": 823,
+            "row_min": 2033,
+            "column_max": 852,
+            "row_max": 2042,
+            "width": 29,
+            "height": 9
+        },
+        {
+            "id": 332,
+            "content": " رشد",
+            "column_min": 901,
+            "row_min": 2032,
+            "column_max": 935,
+            "row_max": 2046,
+            "width": 34,
+            "height": 14
+        },
+        {
+            "id": 333,
+            "content": "زمان باستان كهركتاس خوانده",
+            "column_min": 945,
+            "row_min": 2032,
+            "column_max": 1114,
+            "row_max": 2049,
+            "width": 169,
+            "height": 17
+        },
+        {
+            "id": 334,
+            "content": "خروس",
+            "column_min": 1130,
+            "row_min": 2032,
+            "column_max": 1167,
+            "row_max": 2046,
+            "width": 37,
+            "height": 14
+        },
+        {
+            "id": 335,
+            "content": "زیبایی های زندگی روستایی",
+            "column_min": 236,
+            "row_min": 2047,
+            "column_max": 387,
+            "row_max": 2066,
+            "width": 151,
+            "height": 19
+        },
+        {
+            "id": 336,
+            "content": "پرندهای میشود ! نام پردرش )= از دور بیننده ( ياد",
+            "column_min": 737,
+            "row_min": 2052,
+            "column_max": 1007,
+            "row_max": 2077,
+            "width": 270,
+            "height": 25
+        },
+        {
+            "id": 337,
+            "content": "ینی ",
+            "column_min": 1042,
+            "row_min": 2059,
+            "column_max": 1073,
+            "row_max": 2072,
+            "width": 31,
+            "height": 13
+        },
+        {
+            "id": 338,
+            "content": "توشتههای",
+            "column_min": 1076,
+            "row_min": 2053,
+            "column_max": 1135,
+            "row_max": 2073,
+            "width": 59,
+            "height": 20
+        },
+        {
+            "id": 339,
+            "content": "صداى خودشان شعرهای استاد شهريار",
+            "column_min": 166,
+            "row_min": 2073,
+            "column_max": 384,
+            "row_max": 2090,
+            "width": 218,
+            "height": 17
+        },
+        {
+            "id": 340,
+            "content": "پرسشى داريد",
+            "column_min": 614,
+            "row_min": 2067,
+            "column_max": 692,
+            "row_max": 2087,
+            "width": 78,
+            "height": 20
+        },
+        {
+            "id": 341,
+            "content": "آوازهاى خويش مردمان ٩ با ",
+            "column_min": 766,
+            "row_min": 2079,
+            "column_max": 919,
+            "row_max": 2102,
+            "width": 153,
+            "height": 23
+        },
+        {
+            "id": 342,
+            "content": "می بیئل ",
+            "column_min": 919,
+            "row_min": 2085,
+            "column_max": 965,
+            "row_max": 2099,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 343,
+            "content": "سپید0دمان",
+            "column_min": 977,
+            "row_min": 2079,
+            "column_max": 1041,
+            "row_max": 2099,
+            "width": 64,
+            "height": 20
+        },
+        {
+            "id": 344,
+            "content": "عهرا",
+            "column_min": 1053,
+            "row_min": 2085,
+            "column_max": 1079,
+            "row_max": 2099,
+            "width": 26,
+            "height": 14
+        },
+        {
+            "id": 345,
+            "content": "دوره فروغ",
+            "column_min": 1083,
+            "row_min": 2082,
+            "column_max": 1140,
+            "row_max": 2102,
+            "width": 57,
+            "height": 20
+        },
+        {
+            "id": 346,
+            "content": "سرفراز باشى ميمن من",
+            "column_min": 189,
+            "row_min": 2097,
+            "column_max": 314,
+            "row_max": 2113,
+            "width": 125,
+            "height": 16
+        },
+        {
+            "id": 347,
+            "content": "سرود ژیباؤ",
+            "column_min": 321,
+            "row_min": 2100,
+            "column_max": 384,
+            "row_max": 2113,
+            "width": 63,
+            "height": 13
+        },
+        {
+            "id": 348,
+            "content": "دچار دیو خواب هستند   برمی انگیزاند .",
+            "column_min": 974,
+            "row_min": 2106,
+            "column_max": 1170,
+            "row_max": 2125,
+            "width": 196,
+            "height": 19
+        },
+        {
+            "id": 349,
+            "content": "تازه ها از ساخت فيلم كورش لبير",
+            "column_min": 199,
+            "row_min": 2121,
+            "column_max": 387,
+            "row_max": 2143,
+            "width": 188,
+            "height": 22
+        },
+        {
+            "id": 350,
+            "content": "پاسخ خود",
+            "column_min": 444,
+            "row_min": 2123,
+            "column_max": 505,
+            "row_max": 2143,
+            "width": 61,
+            "height": 20
+        },
+        {
+            "id": 351,
+            "content": "مهرمدمر  بنویسیل",
+            "column_min": 511,
+            "row_min": 2123,
+            "column_max": 610,
+            "row_max": 2137,
+            "width": 99,
+            "height": 14
+        },
+        {
+            "id": 352,
+            "content": "در تالار گفتمان",
+            "column_min": 610,
+            "row_min": 2119,
+            "column_max": 698,
+            "row_max": 2140,
+            "width": 88,
+            "height": 21
+        },
+        {
+            "id": 353,
+            "content": "٢٥٠ سال",
+            "column_min": 151,
+            "row_min": 2147,
+            "column_max": 200,
+            "row_max": 2163,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 354,
+            "content": "ايران",
+            "column_min": 218,
+            "row_min": 2149,
+            "column_max": 250,
+            "row_max": 2166,
+            "width": 32,
+            "height": 17
+        },
+        {
+            "id": 355,
+            "content": "ثمده",
+            "column_min": 259,
+            "row_min": 2147,
+            "column_max": 285,
+            "row_max": 2160,
+            "width": 26,
+            "height": 13
+        },
+        {
+            "id": 356,
+            "content": "های",
+            "column_min": 312,
+            "row_min": 2149,
+            "column_max": 335,
+            "row_max": 2163,
+            "width": 23,
+            "height": 14
+        },
+        {
+            "id": 357,
+            "content": "ر رمرت",
+            "column_min": 339,
+            "row_min": 2153,
+            "column_max": 383,
+            "row_max": 2162,
+            "width": 44,
+            "height": 9
+        },
+        {
+            "id": 358,
+            "content": "کندا",
+            "column_min": 529,
+            "row_min": 2147,
+            "column_max": 557,
+            "row_max": 2160,
+            "width": 28,
+            "height": 13
+        },
+        {
+            "id": 359,
+            "content": "دریافت",
+            "column_min": 558,
+            "row_min": 2147,
+            "column_max": 601,
+            "row_max": 2166,
+            "width": 43,
+            "height": 19
+        },
+        {
+            "id": 360,
+            "content": "حمله اعراب به ايران بتثيوة سندی درباره",
+            "column_min": 171,
+            "row_min": 2197,
+            "column_max": 384,
+            "row_max": 2216,
+            "width": 213,
+            "height": 19
+        },
+        {
+            "id": 361,
+            "content": "سعدى شيعه بود يا سنى ؟ مذهب سعدی",
+            "column_min": 909,
+            "row_min": 2189,
+            "column_max": 1295,
+            "row_max": 2220,
+            "width": 386,
+            "height": 31
+        },
+        {
+            "id": 362,
+            "content": "کریه کردن رضا شاه",
+            "column_min": 277,
+            "row_min": 2223,
+            "column_max": 384,
+            "row_max": 2242,
+            "width": 107,
+            "height": 19
+        },
+        {
+            "id": 363,
+            "content": "٧زدرد: ١٣٣",
+            "column_min": 1121,
+            "row_min": 2234,
+            "column_max": 1179,
+            "row_max": 2248,
+            "width": 58,
+            "height": 14
+        },
+        {
+            "id": 364,
+            "content": "١F٠٢ تير ٠٣",
+            "column_min": 1209,
+            "row_min": 2234,
+            "column_max": 1269,
+            "row_max": 2251,
+            "width": 60,
+            "height": 17
+        },
+        {
+            "id": 365,
+            "content": "داستان جوانمردى پورياى ولى",
+            "column_min": 224,
+            "row_min": 2249,
+            "column_max": 384,
+            "row_max": 2269,
+            "width": 160,
+            "height": 20
+        },
+        {
+            "id": 366,
+            "content": "تم1nو",
+            "column_min": 208,
+            "row_min": 2276,
+            "column_max": 240,
+            "row_max": 2285,
+            "width": 32,
+            "height": 9
+        },
+        {
+            "id": 367,
+            "content": "خاک دلیران   روژبه آهنگ",
+            "column_min": 242,
+            "row_min": 2273,
+            "column_max": 387,
+            "row_max": 2292,
+            "width": 145,
+            "height": 19
+        },
+        {
+            "id": 368,
+            "content": "شاهد",
+            "column_min": 752,
+            "row_min": 2284,
+            "column_max": 786,
+            "row_max": 2298,
+            "width": 34,
+            "height": 14
+        },
+        {
+            "id": 369,
+            "content": "قاطعترين",
+            "column_min": 787,
+            "row_min": 2281,
+            "column_max": 850,
+            "row_max": 2307,
+            "width": 63,
+            "height": 26
+        },
+        {
+            "id": 370,
+            "content": "بوده است. بهترين دليل",
+            "column_min": 860,
+            "row_min": 2287,
+            "column_max": 994,
+            "row_max": 2304,
+            "width": 134,
+            "height": 17
+        },
+        {
+            "id": 371,
+            "content": "تثدمل",
+            "column_min": 999,
+            "row_min": 2288,
+            "column_max": 1028,
+            "row_max": 2297,
+            "width": 29,
+            "height": 9
+        },
+        {
+            "id": 372,
+            "content": "ازعرفاء بزرگ",
+            "column_min": 1033,
+            "row_min": 2284,
+            "column_max": 1105,
+            "row_max": 2304,
+            "width": 72,
+            "height": 20
+        },
+        {
+            "id": 373,
+            "content": "سعدی",
+            "column_min": 1130,
+            "row_min": 2287,
+            "column_max": 1170,
+            "row_max": 2301,
+            "width": 40,
+            "height": 14
+        },
+        {
+            "id": 374,
+            "content": "اص ( درباره",
+            "column_min": 177,
+            "row_min": 2299,
+            "column_max": 244,
+            "row_max": 2319,
+            "width": 67,
+            "height": 20
+        },
+        {
+            "id": 375,
+            "content": "تحما",
+            "column_min": 246,
+            "row_min": 2303,
+            "column_max": 275,
+            "row_max": 2312,
+            "width": 29,
+            "height": 9
+        },
+        {
+            "id": 376,
+            "content": "حصرت",
+            "column_min": 280,
+            "row_min": 2299,
+            "column_max": 317,
+            "row_max": 2313,
+            "width": 37,
+            "height": 14
+        },
+        {
+            "id": 377,
+            "content": "كفتاوردی",
+            "column_min": 333,
+            "row_min": 2299,
+            "column_max": 384,
+            "row_max": 2316,
+            "width": 51,
+            "height": 17
+        },
+        {
+            "id": 378,
+            "content": " آداب وضوء ميگويد .",
+            "column_min": 889,
+            "row_min": 2308,
+            "column_max": 1000,
+            "row_max": 2327,
+            "width": 111,
+            "height": 19
+        },
+        {
+            "id": 379,
+            "content": "است",
+            "column_min": 1030,
+            "row_min": 2311,
+            "column_max": 1058,
+            "row_max": 2324,
+            "width": 28,
+            "height": 13
+        },
+        {
+            "id": 380,
+            "content": "تشيع  سعدى ابياتى",
+            "column_min": 1059,
+            "row_min": 2311,
+            "column_max": 1173,
+            "row_max": 2330,
+            "width": 114,
+            "height": 19
+        },
+        {
+            "id": 381,
+            "content": "کورش بزرگ",
+            "column_min": 318,
+            "row_min": 2322,
+            "column_max": 384,
+            "row_max": 2342,
+            "width": 66,
+            "height": 20
+        },
+        {
+            "id": 382,
+            "content": "اشکبوس",
+            "column_min": 265,
+            "row_min": 2349,
+            "column_max": 320,
+            "row_max": 2368,
+            "width": 55,
+            "height": 19
+        },
+        {
+            "id": 383,
+            "content": "تبرد رستم .",
+            "column_min": 327,
+            "row_min": 2352,
+            "column_max": 384,
+            "row_max": 2365,
+            "width": 57,
+            "height": 13
+        },
+        {
+            "id": 384,
+            "content": "باز هواى وطنم آرزوست ترانه ی",
+            "column_min": 209,
+            "row_min": 2373,
+            "column_max": 385,
+            "row_max": 2395,
+            "width": 176,
+            "height": 22
+        },
+        {
+            "id": 385,
+            "content": "_ زمان گشایش پل",
+            "column_min": 169,
+            "row_min": 2396,
+            "column_max": 268,
+            "row_max": 2423,
+            "width": 99,
+            "height": 27
+        },
+        {
+            "id": 386,
+            "content": "ضصاشام ",
+            "column_min": 280,
+            "row_min": 2399,
+            "column_max": 320,
+            "row_max": 2412,
+            "width": 40,
+            "height": 13
+        },
+        {
+            "id": 387,
+            "content": "کار شگفت",
+            "column_min": 327,
+            "row_min": 2399,
+            "column_max": 384,
+            "row_max": 2415,
+            "width": 57,
+            "height": 16
+        },
+        {
+            "id": 388,
+            "content": "پیشنهاد",
+            "column_min": 643,
+            "row_min": 2422,
+            "column_max": 695,
+            "row_max": 2442,
+            "width": 52,
+            "height": 20
+        },
+        {
+            "id": 389,
+            "content": "با ویژگی های آن  آشنایی سفربه قلب فرهنگ ايرانی 9",
+            "column_min": 818,
+            "row_min": 2412,
+            "column_max": 1295,
+            "row_max": 2451,
+            "width": 477,
+            "height": 39
+        },
+        {
+            "id": 390,
+            "content": ")داستان مرگ رستم (",
+            "column_min": 198,
+            "row_min": 2448,
+            "column_max": 311,
+            "row_max": 2468,
+            "width": 113,
+            "height": 20
+        },
+        {
+            "id": 391,
+            "content": "تطاا ",
+            "column_min": 310,
+            "row_min": 2452,
+            "column_max": 339,
+            "row_max": 2461,
+            "width": 29,
+            "height": 9
+        },
+        {
+            "id": 392,
+            "content": "ب٧ژدرد ؛ ٩٢",
+            "column_min": 1121,
+            "row_min": 2463,
+            "column_max": 1170,
+            "row_max": 2477,
+            "width": 49,
+            "height": 14
+        },
+        {
+            "id": 393,
+            "content": "١F١١ ٥رداد ٠٤",
+            "column_min": 1200,
+            "row_min": 2463,
+            "column_max": 1269,
+            "row_max": 2477,
+            "width": 69,
+            "height": 14
+        },
+        {
+            "id": 394,
+            "content": "مورميون أويد نوبنده .",
+            "column_min": 488,
+            "row_min": 2479,
+            "column_max": 630,
+            "row_max": 2495,
+            "width": 142,
+            "height": 16
+        },
+        {
+            "id": 395,
+            "content": "قلب فرهنگ ايرانى آغاز مىكنيم",
+            "column_min": 760,
+            "row_min": 2513,
+            "column_max": 944,
+            "row_max": 2532,
+            "width": 184,
+            "height": 19
+        },
+        {
+            "id": 396,
+            "content": "جذاب",
+            "column_min": 971,
+            "row_min": 2513,
+            "column_max": 1009,
+            "row_max": 2532,
+            "width": 38,
+            "height": 19
+        },
+        {
+            "id": 397,
+            "content": "اين   پژوهش",
+            "column_min": 1080,
+            "row_min": 2513,
+            "column_max": 1155,
+            "row_max": 2532,
+            "width": 75,
+            "height": 19
+        },
+        {
+            "id": 398,
+            "content": "ظریف",
+            "column_min": 737,
+            "row_min": 2539,
+            "column_max": 774,
+            "row_max": 2556,
+            "width": 37,
+            "height": 17
+        },
+        {
+            "id": 399,
+            "content": "هنر",
+            "column_min": 778,
+            "row_min": 2539,
+            "column_max": 801,
+            "row_max": 2553,
+            "width": 23,
+            "height": 14
+        },
+        {
+            "id": 400,
+            "content": "میشویم .",
+            "column_min": 824,
+            "row_min": 2537,
+            "column_max": 877,
+            "row_max": 2557,
+            "width": 53,
+            "height": 20
+        },
+        {
+            "id": 401,
+            "content": "آن   آشنا",
+            "column_min": 884,
+            "row_min": 2536,
+            "column_max": 932,
+            "row_max": 2553,
+            "width": 48,
+            "height": 17
+        },
+        {
+            "id": 402,
+            "content": "منحصربه فرد",
+            "column_min": 936,
+            "row_min": 2539,
+            "column_max": 1006,
+            "row_max": 2553,
+            "width": 70,
+            "height": 14
+        },
+        {
+            "id": 403,
+            "content": "کسبکهای   زندگی",
+            "column_min": 1012,
+            "row_min": 2536,
+            "column_max": 1105,
+            "row_max": 2556,
+            "width": 93,
+            "height": 20
+        },
+        {
+            "id": 404,
+            "content": "|٧ =٥١",
+            "column_min": 1128,
+            "row_min": 2540,
+            "column_max": 1169,
+            "row_max": 2549,
+            "width": 41,
+            "height": 9
+        },
+        {
+            "id": 405,
+            "content": "٥٨٥",
+            "column_min": 738,
+            "row_min": 2567,
+            "column_max": 761,
+            "row_max": 2575,
+            "width": 23,
+            "height": 8
+        },
+        {
+            "id": 406,
+            "content": "نماد کمال",
+            "column_min": 784,
+            "row_min": 2563,
+            "column_max": 847,
+            "row_max": 2582,
+            "width": 63,
+            "height": 19
+        },
+        {
+            "id": 407,
+            "content": "هفت",
+            "column_min": 866,
+            "row_min": 2563,
+            "column_max": 897,
+            "row_max": 2576,
+            "width": 31,
+            "height": 13
+        },
+        {
+            "id": 408,
+            "content": "ل»هفت &! عاد اهمئت",
+            "column_min": 945,
+            "row_min": 2563,
+            "column_max": 1067,
+            "row_max": 2576,
+            "width": 122,
+            "height": 13
+        },
+        {
+            "id": 409,
+            "content": "»تعارف @ کرفته",
+            "column_min": 1086,
+            "row_min": 2563,
+            "column_max": 1170,
+            "row_max": 2579,
+            "width": 84,
+            "height": 16
+        },
+        {
+            "id": 410,
+            "content": "درخواست همکاری",
+            "column_min": 510,
+            "row_min": 2565,
+            "column_max": 640,
+            "row_max": 2589,
+            "width": 130,
+            "height": 24
+        },
+        {
+            "id": 411,
+            "content": "بالايش زبان بارسى",
+            "column_min": 532,
+            "row_min": 2595,
+            "column_max": 622,
+            "row_max": 2614,
+            "width": 90,
+            "height": 19
+        },
+        {
+            "id": 412,
+            "content": "است",
+            "column_min": 1053,
+            "row_min": 2589,
+            "column_max": 1082,
+            "row_max": 2603,
+            "width": 29,
+            "height": 14
+        },
+        {
+            "id": 413,
+            "content": "جنبههای زندگی",
+            "column_min": 1082,
+            "row_min": 2586,
+            "column_max": 1168,
+            "row_max": 2610,
+            "width": 86,
+            "height": 24
+        },
+        {
+            "id": 414,
+            "content": "دیده ی اپران",
+            "column_min": 786,
+            "row_min": 2691,
+            "column_max": 904,
+            "row_max": 2715,
+            "width": 118,
+            "height": 24
+        },
+        {
+            "id": 415,
+            "content": "بازيابی طبیعت آسیب",
+            "column_min": 902,
+            "row_min": 2682,
+            "column_max": 1100,
+            "row_max": 2720,
+            "width": 198,
+            "height": 38
+        },
+        {
+            "id": 416,
+            "content": "روش های پاسداری",
+            "column_min": 1117,
+            "row_min": 2688,
+            "column_max": 1294,
+            "row_max": 2715,
+            "width": 177,
+            "height": 27
+        },
+        {
+            "id": 417,
+            "content": "دیدنی",
+            "column_min": 544,
+            "row_min": 2733,
+            "column_max": 584,
+            "row_max": 2752,
+            "width": 40,
+            "height": 19
+        },
+        {
+            "id": 418,
+            "content": "نکاره  هاى کمیاب",
+            "column_min": 592,
+            "row_min": 2729,
+            "column_max": 696,
+            "row_max": 2753,
+            "width": 104,
+            "height": 24
+        },
+        {
+            "id": 419,
+            "content": "بازديدة ٧٨",
+            "column_min": 1118,
+            "row_min": 2733,
+            "column_max": 1170,
+            "row_max": 2746,
+            "width": 52,
+            "height": 13
+        },
+        {
+            "id": 420,
+            "content": "IF٠F ١١ خرداد",
+            "column_min": 1200,
+            "row_min": 2733,
+            "column_max": 1269,
+            "row_max": 2746,
+            "width": 69,
+            "height": 13
+        },
+        {
+            "id": 421,
+            "content": "حشده آستء بيش",
+            "column_min": 737,
+            "row_min": 2782,
+            "column_max": 830,
+            "row_max": 2799,
+            "width": 93,
+            "height": 17
+        },
+        {
+            "id": 422,
+            "content": "خطرهاى جدى اکنون",
+            "column_min": 889,
+            "row_min": 2780,
+            "column_max": 1017,
+            "row_max": 2799,
+            "width": 128,
+            "height": 19
+        },
+        {
+            "id": 423,
+            "content": "لبيعت آيران",
+            "column_min": 1036,
+            "row_min": 2782,
+            "column_max": 1105,
+            "row_max": 2799,
+            "width": 69,
+            "height": 17
+        },
+        {
+            "id": 424,
+            "content": "یاسداری",
+            "column_min": 1124,
+            "row_min": 2782,
+            "column_max": 1170,
+            "row_max": 2796,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 425,
+            "content": "براى نجات اين ثروت خدادادى بيش از",
+            "column_min": 737,
+            "row_min": 2803,
+            "column_max": 950,
+            "row_max": 2823,
+            "width": 213,
+            "height": 20
+        },
+        {
+            "id": 426,
+            "content": "میشود",
+            "column_min": 977,
+            "row_min": 2803,
+            "column_max": 1020,
+            "row_max": 2823,
+            "width": 43,
+            "height": 20
+        },
+        {
+            "id": 427,
+            "content": "وقت ديگری",
+            "column_min": 1071,
+            "row_min": 2803,
+            "column_max": 1138,
+            "row_max": 2823,
+            "width": 67,
+            "height": 20
+        },
+        {
+            "id": 428,
+            "content": "اتحاد مردمى هم مدمنانمان داریم . همدلی",
+            "column_min": 810,
+            "row_min": 2826,
+            "column_max": 1047,
+            "row_max": 2840,
+            "width": 237,
+            "height": 14
+        },
+        {
+            "id": 429,
+            "content": "هر زمان دیگری نیاز",
+            "column_min": 1062,
+            "row_min": 2823,
+            "column_max": 1173,
+            "row_max": 2843,
+            "width": 111,
+            "height": 20
+        },
+        {
+            "id": 430,
+            "content": "نمایش نگاره",
+            "column_min": 544,
+            "row_min": 2999,
+            "column_max": 616,
+            "row_max": 3019,
+            "width": 72,
+            "height": 20
+        },
+        {
+            "id": 431,
+            "content": "جشن های ایرانی دریک نگاه",
+            "column_min": 207,
+            "row_min": 3245,
+            "column_max": 355,
+            "row_max": 3265,
+            "width": 148,
+            "height": 20
+        },
+        {
+            "id": 432,
+            "content": "جدول نام روزهای",
+            "column_min": 538,
+            "row_min": 3248,
+            "column_max": 631,
+            "row_max": 3262,
+            "width": 93,
+            "height": 14
+        },
+        {
+            "id": 433,
+            "content": "گردشگری ایران فرهنگی",
+            "column_min": 784,
+            "row_min": 3245,
+            "column_max": 906,
+            "row_max": 3265,
+            "width": 122,
+            "height": 20
+        },
+        {
+            "id": 434,
+            "content": "40٣5'",
+            "column_min": 923,
+            "row_min": 3249,
+            "column_max": 952,
+            "row_max": 3258,
+            "width": 29,
+            "height": 9
+        },
+        {
+            "id": 435,
+            "content": "ردشگری ایران",
+            "column_min": 1071,
+            "row_min": 3245,
+            "column_max": 1149,
+            "row_max": 3262,
+            "width": 78,
+            "height": 17
+        },
+        {
+            "id": 436,
+            "content": "جاذبه هاى فهرست",
+            "column_min": 1153,
+            "row_min": 3248,
+            "column_max": 1252,
+            "row_max": 3262,
+            "width": 99,
+            "height": 14
+        },
+        {
+            "id": 437,
+            "content": "تازه ترين آهنک ها",
+            "column_min": 291,
+            "row_min": 3309,
+            "column_max": 409,
+            "row_max": 3333,
+            "width": 118,
+            "height": 24
+        },
+        {
+            "id": 438,
+            "content": "تازه ترين نكاره ها",
+            "column_min": 592,
+            "row_min": 3309,
+            "column_max": 702,
+            "row_max": 3333,
+            "width": 110,
+            "height": 24
+        },
+        {
+            "id": 439,
+            "content": "تازه ترين كتاب ها",
+            "column_min": 884,
+            "row_min": 3313,
+            "column_max": 994,
+            "row_max": 3332,
+            "width": 110,
+            "height": 19
+        },
+        {
+            "id": 440,
+            "content": "رويدادهاى فرهنكى",
+            "column_min": 1174,
+            "row_min": 3313,
+            "column_max": 1287,
+            "row_max": 3332,
+            "width": 113,
+            "height": 19
+        },
+        {
+            "id": 441,
+            "content": "آهنگ زیبای ایرونی اصیل",
+            "column_min": 250,
+            "row_min": 3350,
+            "column_max": 391,
+            "row_max": 3374,
+            "width": 141,
+            "height": 24
+        },
+        {
+            "id": 442,
+            "content": "نمایی اژبازار تبریز درزمان پهلوی",
+            "column_min": 503,
+            "row_min": 3354,
+            "column_max": 686,
+            "row_max": 3373,
+            "width": 183,
+            "height": 19
+        },
+        {
+            "id": 443,
+            "content": "زبان اوستایی کهن دریافت کتاب آشنایی با ",
+            "column_min": 746,
+            "row_min": 3349,
+            "column_max": 977,
+            "row_max": 3376,
+            "width": 231,
+            "height": 27
+        },
+        {
+            "id": 444,
+            "content": "فردوسی",
+            "column_min": 1094,
+            "row_min": 3354,
+            "column_max": 1140,
+            "row_max": 3368,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 445,
+            "content": "آيین بزرگداشت | برگزاری",
+            "column_min": 1140,
+            "row_min": 3348,
+            "column_max": 1273,
+            "row_max": 3375,
+            "width": 133,
+            "height": 27
+        },
+        {
+            "id": 446,
+            "content": "دورت بگردم ايران",
+            "column_min": 195,
+            "row_min": 3377,
+            "column_max": 291,
+            "row_max": 3397,
+            "width": 96,
+            "height": 20
+        },
+        {
+            "id": 447,
+            "content": "سرود کودکانه",
+            "column_min": 315,
+            "row_min": 3377,
+            "column_max": 390,
+            "row_max": 3394,
+            "width": 75,
+            "height": 17
+        },
+        {
+            "id": 448,
+            "content": "دار آويختن شيخ فضل الله نورى",
+            "column_min": 497,
+            "row_min": 3377,
+            "column_max": 672,
+            "row_max": 3397,
+            "width": 175,
+            "height": 20
+        },
+        {
+            "id": 449,
+            "content": "دريافت كتاب وجه تسميه شهرهاى ايران",
+            "column_min": 757,
+            "row_min": 3377,
+            "column_max": 979,
+            "row_max": 3397,
+            "width": 222,
+            "height": 20
+        },
+        {
+            "id": 450,
+            "content": "قرآن طبری ) ماژندرانی ( رونمایی شد",
+            "column_min": 1086,
+            "row_min": 3377,
+            "column_max": 1272,
+            "row_max": 3397,
+            "width": 186,
+            "height": 20
+        },
+        {
+            "id": 451,
+            "content": "محمد اصفهانى آهنگ برای ايران",
+            "column_min": 207,
+            "row_min": 3401,
+            "column_max": 393,
+            "row_max": 3423,
+            "width": 186,
+            "height": 22
+        },
+        {
+            "id": 452,
+            "content": "چند نگاره ازكشاورزى ايرانيان درزمان قاجار",
+            "column_min": 446,
+            "row_min": 3400,
+            "column_max": 681,
+            "row_max": 3424,
+            "width": 235,
+            "height": 24
+        },
+        {
+            "id": 453,
+            "content": "_ ايران و پرورش . دریافت كتاب  آموزش",
+            "column_min": 763,
+            "row_min": 3399,
+            "column_max": 976,
+            "row_max": 3424,
+            "width": 213,
+            "height": 25
+        },
+        {
+            "id": 454,
+            "content": "شکِل داری ) پرده خوانی (  ٧ اللبم.",
+            "column_min": 1105,
+            "row_min": 3399,
+            "column_max": 1268,
+            "row_max": 3426,
+            "width": 163,
+            "height": 27
+        },
+        {
+            "id": 455,
+            "content": "آهنگ \" ايرانم \" با آواز سالار عقيلى",
+            "column_min": 209,
+            "row_min": 3427,
+            "column_max": 393,
+            "row_max": 3447,
+            "width": 184,
+            "height": 20
+        },
+        {
+            "id": 456,
+            "content": "حمايى قديمى ازشهر سمنان",
+            "column_min": 529,
+            "row_min": 3427,
+            "column_max": 680,
+            "row_max": 3447,
+            "width": 151,
+            "height": 20
+        },
+        {
+            "id": 457,
+            "content": "برگزار گردید",
+            "column_min": 1206,
+            "row_min": 3427,
+            "column_max": 1272,
+            "row_max": 3447,
+            "width": 66,
+            "height": 20
+        },
+        {
+            "id": 458,
+            "content": "محمدمهدی",
+            "column_min": 183,
+            "row_min": 3456,
+            "column_max": 247,
+            "row_max": 3470,
+            "width": 64,
+            "height": 14
+        },
+        {
+            "id": 459,
+            "content": "پارسی",
+            "column_min": 256,
+            "row_min": 3454,
+            "column_max": 296,
+            "row_max": 3473,
+            "width": 40,
+            "height": 19
+        },
+        {
+            "id": 460,
+            "content": "زیبای ترانه",
+            "column_min": 315,
+            "row_min": 3454,
+            "column_max": 393,
+            "row_max": 3473,
+            "width": 78,
+            "height": 19
+        },
+        {
+            "id": 461,
+            "content": "ثناه قاجار",
+            "column_min": 456,
+            "row_min": 3454,
+            "column_max": 510,
+            "row_max": 3470,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 462,
+            "content": "ناصرالدین",
+            "column_min": 513,
+            "row_min": 3450,
+            "column_max": 570,
+            "row_max": 3471,
+            "width": 57,
+            "height": 21
+        },
+        {
+            "id": 463,
+            "content": "حرمی رءر",
+            "column_min": 571,
+            "row_min": 3457,
+            "column_max": 621,
+            "row_max": 3466,
+            "width": 50,
+            "height": 9
+        },
+        {
+            "id": 464,
+            "content": "نگاره ای از -",
+            "column_min": 621,
+            "row_min": 3449,
+            "column_max": 688,
+            "row_max": 3476,
+            "width": 67,
+            "height": 27
+        },
+        {
+            "id": 465,
+            "content": "حسن",
+            "column_min": 757,
+            "row_min": 3456,
+            "column_max": 789,
+            "row_max": 3470,
+            "width": 32,
+            "height": 14
+        },
+        {
+            "id": 466,
+            "content": "دريافت كتاب تاريخ ايران باستان",
+            "column_min": 801,
+            "row_min": 3454,
+            "column_max": 976,
+            "row_max": 3473,
+            "width": 175,
+            "height": 19
+        },
+        {
+            "id": 467,
+            "content": "گزارشی از آموزشگاه خوشنویسی ایرانی",
+            "column_min": 1061,
+            "row_min": 3448,
+            "column_max": 1273,
+            "row_max": 3476,
+            "width": 212,
+            "height": 28
+        },
+        {
+            "id": 468,
+            "content": "ساوه",
+            "column_min": 359,
+            "row_min": 3480,
+            "column_max": 390,
+            "row_max": 3494,
+            "width": 31,
+            "height": 14
+        },
+        {
+            "id": 469,
+            "content": "ييرتيا",
+            "column_min": 945,
+            "row_min": 3480,
+            "column_max": 976,
+            "row_max": 3494,
+            "width": 31,
+            "height": 14
+        },
+        {
+            "id": 470,
+            "content": "اين",
+            "column_min": 1244,
+            "row_min": 3480,
+            "column_max": 1269,
+            "row_max": 3494,
+            "width": 25,
+            "height": 14
+        },
+        {
+            "id": 471,
+            "content": "آهنگ زیبای وطن ازپويا بیاتی",
+            "column_min": 227,
+            "row_min": 3503,
+            "column_max": 393,
+            "row_max": 3523,
+            "width": 166,
+            "height": 20
+        },
+        {
+            "id": 472,
+            "content": "دريافت كتاب آيران در زمان ساسانيان",
+            "column_min": 772,
+            "row_min": 3503,
+            "column_max": 979,
+            "row_max": 3523,
+            "width": 207,
+            "height": 20
+        },
+        {
+            "id": 473,
+            "content": "ك د !",
+            "column_min": 1051,
+            "row_min": 3503,
+            "column_max": 1082,
+            "row_max": 3517,
+            "width": 31,
+            "height": 14
+        },
+        {
+            "id": 474,
+            "content": "کرونا خواب سرباز اشكانی را آشفته",
+            "column_min": 1083,
+            "row_min": 3503,
+            "column_max": 1272,
+            "row_max": 3523,
+            "width": 189,
+            "height": 20
+        },
+        {
+            "id": 475,
+            "content": "بازی های تخته اندرويد. برنامک",
+            "column_min": 1106,
+            "row_min": 3528,
+            "column_max": 1269,
+            "row_max": 3547,
+            "width": 163,
+            "height": 19
+        },
+        {
+            "id": 476,
+            "content": "به ما",
+            "column_min": 579,
+            "row_min": 3644,
+            "column_max": 607,
+            "row_max": 3658,
+            "width": 28,
+            "height": 14
+        },
+        {
+            "id": 477,
+            "content": "پیام درباره ی ما",
+            "column_min": 608,
+            "row_min": 3642,
+            "column_max": 713,
+            "row_max": 3664,
+            "width": 105,
+            "height": 22
+        },
+        {
+            "id": 478,
+            "content": "همکاری با ما",
+            "column_min": 731,
+            "row_min": 3644,
+            "column_max": 803,
+            "row_max": 3664,
+            "width": 72,
+            "height": 20
+        },
+        {
+            "id": 479,
+            "content": "ییشنهاد",
+            "column_min": 818,
+            "row_min": 3641,
+            "column_max": 866,
+            "row_max": 3661,
+            "width": 48,
+            "height": 20
+        },
+        {
+            "id": 480,
+            "content": "بايكاه",
+            "column_min": 746,
+            "row_min": 3685,
+            "column_max": 771,
+            "row_max": 3699,
+            "width": 25,
+            "height": 14
+        },
+        {
+            "id": 481,
+            "content": "ورنما",
+            "column_min": 789,
+            "row_min": 0,
+            "column_max": 816,
+            "row_max": 15,
+            "width": 27,
+            "height": 15
+        },
+        {
+            "id": 482,
+            "content": "تمريجی",
+            "column_min": 547,
+            "row_min": 132,
+            "column_max": 597,
+            "row_max": 155,
+            "width": 50,
+            "height": 23
+        },
+        {
+            "id": 483,
+            "content": "دانش",
+            "column_min": 349,
+            "row_min": 156,
+            "column_max": 385,
+            "row_max": 174,
+            "width": 36,
+            "height": 18
+        },
+        {
+            "id": 484,
+            "content": "مقامی",
+            "column_min": 734,
+            "row_min": 197,
+            "column_max": 776,
+            "row_max": 220,
+            "width": 42,
+            "height": 23
+        },
+        {
+            "id": 485,
+            "content": "مکتب",
+            "column_min": 519,
+            "row_min": 232,
+            "column_max": 554,
+            "row_max": 250,
+            "width": 35,
+            "height": 18
+        },
+        {
+            "id": 486,
+            "content": "شمس .",
+            "column_min": 636,
+            "row_min": 308,
+            "column_max": 677,
+            "row_max": 326,
+            "width": 41,
+            "height": 18
+        },
+        {
+            "id": 487,
+            "content": "قفقاز",
+            "column_min": 520,
+            "row_min": 357,
+            "column_max": 559,
+            "row_max": 380,
+            "width": 39,
+            "height": 23
+        },
+        {
+            "id": 488,
+            "content": "هنری",
+            "column_min": 622,
+            "row_min": 434,
+            "column_max": 657,
+            "row_max": 452,
+            "width": 35,
+            "height": 18
+        },
+        {
+            "id": 489,
+            "content": "منست",
+            "column_min": 639,
+            "row_min": 510,
+            "column_max": 677,
+            "row_max": 525,
+            "width": 38,
+            "height": 15
+        },
+        {
+            "id": 490,
+            "content": "چیست؟ لويئد",
+            "column_min": 246,
+            "row_min": 560,
+            "column_max": 335,
+            "row_max": 578,
+            "width": 89,
+            "height": 18
+        },
+        {
+            "id": 491,
+            "content": "املی جهت",
+            "column_min": 544,
+            "row_min": 557,
+            "column_max": 612,
+            "row_max": 582,
+            "width": 68,
+            "height": 25
+        },
+        {
+            "id": 492,
+            "content": "باشکان ",
+            "column_min": 152,
+            "row_min": 631,
+            "column_max": 193,
+            "row_max": 653,
+            "width": 41,
+            "height": 22
+        },
+        {
+            "id": 493,
+            "content": "جدایی",
+            "column_min": 346,
+            "row_min": 636,
+            "column_max": 382,
+            "row_max": 654,
+            "width": 36,
+            "height": 18
+        },
+        {
+            "id": 494,
+            "content": "يستلد",
+            "column_min": 736,
+            "row_min": 738,
+            "column_max": 771,
+            "row_max": 754,
+            "width": 35,
+            "height": 16
+        },
+        {
+            "id": 495,
+            "content": "لنگه (",
+            "column_min": 532,
+            "row_min": 757,
+            "column_max": 568,
+            "row_max": 779,
+            "width": 36,
+            "height": 22
+        },
+        {
+            "id": 496,
+            "content": "اسلام",
+            "column_min": 645,
+            "row_min": 912,
+            "column_max": 678,
+            "row_max": 929,
+            "width": 33,
+            "height": 17
+        },
+        {
+            "id": 497,
+            "content": "افلاطون",
+            "column_min": 1121,
+            "row_min": 1275,
+            "column_max": 1175,
+            "row_max": 1304,
+            "width": 54,
+            "height": 29
+        },
+        {
+            "id": 498,
+            "content": "شكفت",
+            "column_min": 543,
+            "row_min": 1312,
+            "column_max": 584,
+            "row_max": 1331,
+            "width": 41,
+            "height": 19
+        },
+        {
+            "id": 499,
+            "content": "می شود",
+            "column_min": 650,
+            "row_min": 1762,
+            "column_max": 699,
+            "row_max": 1784,
+            "width": 49,
+            "height": 22
+        },
+        {
+            "id": 500,
+            "content": "مکاتب",
+            "column_min": 623,
+            "row_min": 1787,
+            "column_max": 664,
+            "row_max": 1807,
+            "width": 41,
+            "height": 20
+        },
+        {
+            "id": 501,
+            "content": "غربی",
+            "column_min": 592,
+            "row_min": 1791,
+            "column_max": 622,
+            "row_max": 1809,
+            "width": 30,
+            "height": 18
+        },
+        {
+            "id": 502,
+            "content": "تاریخ",
+            "column_min": 1135,
+            "row_min": 1818,
+            "column_max": 1175,
+            "row_max": 1846,
+            "width": 40,
+            "height": 28
+        },
+        {
+            "id": 503,
+            "content": "جدا ",
+            "column_min": 284,
+            "row_min": 2145,
+            "column_max": 310,
+            "row_max": 2164,
+            "width": 26,
+            "height": 19
+        },
+        {
+            "id": 504,
+            "content": "گذشته",
+            "column_min": 343,
+            "row_min": 2169,
+            "column_max": 385,
+            "row_max": 2188,
+            "width": 42,
+            "height": 19
+        },
+        {
+            "id": 505,
+            "content": "ورسک",
+            "column_min": 346,
+            "row_min": 2423,
+            "column_max": 385,
+            "row_max": 2442,
+            "width": 39,
+            "height": 19
+        },
+        {
+            "id": 506,
+            "content": "مقدس",
+            "column_min": 900,
+            "row_min": 2561,
+            "column_max": 941,
+            "row_max": 2579,
+            "width": 41,
+            "height": 18
+        },
+        {
+            "id": 507,
+            "content": "احساس",
+            "column_min": 1020,
+            "row_min": 2800,
+            "column_max": 1067,
+            "row_max": 2819,
+            "width": 47,
+            "height": 19
+        },
+        {
+            "id": 508,
+            "content": "حسیلی",
+            "column_min": 1064,
+            "row_min": 3403,
+            "column_max": 1105,
+            "row_max": 3421,
+            "width": 41,
+            "height": 18
+        },
+        {
+            "id": 509,
+            "content": "باستان",
+            "column_min": 935,
+            "row_min": 3426,
+            "column_max": 976,
+            "row_max": 3444,
+            "width": 41,
+            "height": 18
+        }
+    ]
+}

@@ -1,0 +1,543 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 67,
+            "width": 325,
+            "position": {
+                "column_min": 0,
+                "row_min": 24,
+                "column_max": 325,
+                "row_max": 91
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 9,
+            "width": 325,
+            "position": {
+                "column_min": 0,
+                "row_min": 93,
+                "column_max": 325,
+                "row_max": 102
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 58,
+            "width": 51,
+            "position": {
+                "column_min": 26,
+                "row_min": 109,
+                "column_max": 77,
+                "row_max": 167
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 58,
+            "width": 102,
+            "position": {
+                "column_min": 84,
+                "row_min": 109,
+                "column_max": 186,
+                "row_max": 167
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 58,
+            "width": 103,
+            "position": {
+                "column_min": 192,
+                "row_min": 109,
+                "column_max": 295,
+                "row_max": 167
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 64,
+            "width": 48,
+            "position": {
+                "column_min": 84,
+                "row_min": 189,
+                "column_max": 132,
+                "row_max": 253
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 64,
+            "width": 48,
+            "position": {
+                "column_min": 138,
+                "row_min": 189,
+                "column_max": 186,
+                "row_max": 253
+            }
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 64,
+            "width": 48,
+            "position": {
+                "column_min": 192,
+                "row_min": 189,
+                "column_max": 240,
+                "row_max": 253
+            }
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 64,
+            "width": 43,
+            "position": {
+                "column_min": 250,
+                "row_min": 189,
+                "column_max": 293,
+                "row_max": 253
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 35,
+            "width": 48,
+            "position": {
+                "column_min": 29,
+                "row_min": 218,
+                "column_max": 77,
+                "row_max": 253
+            }
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 76,
+            "width": 316,
+            "position": {
+                "column_min": 0,
+                "row_min": 299,
+                "column_max": 316,
+                "row_max": 375
+            }
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "height": 88,
+            "width": 133,
+            "position": {
+                "column_min": 160,
+                "row_min": 400,
+                "column_max": 293,
+                "row_max": 488
+            }
+        },
+        {
+            "id": 12,
+            "class": "Compo",
+            "height": 87,
+            "width": 11,
+            "position": {
+                "column_min": 29,
+                "row_min": 520,
+                "column_max": 40,
+                "row_max": 607
+            }
+        },
+        {
+            "id": 13,
+            "class": "Compo",
+            "height": 51,
+            "width": 62,
+            "position": {
+                "column_min": 45,
+                "row_min": 520,
+                "column_max": 107,
+                "row_max": 571
+            }
+        },
+        {
+            "id": 14,
+            "class": "Compo",
+            "height": 51,
+            "width": 63,
+            "position": {
+                "column_min": 179,
+                "row_min": 520,
+                "column_max": 242,
+                "row_max": 571
+            }
+        },
+        {
+            "id": 15,
+            "class": "Compo",
+            "height": 107,
+            "width": 49,
+            "position": {
+                "column_min": 246,
+                "row_min": 520,
+                "column_max": 295,
+                "row_max": 627
+            }
+        },
+        {
+            "id": 16,
+            "class": "Compo",
+            "height": 106,
+            "width": 63,
+            "position": {
+                "column_min": 112,
+                "row_min": 521,
+                "column_max": 175,
+                "row_max": 627
+            }
+        },
+        {
+            "id": 17,
+            "class": "Compo",
+            "height": 51,
+            "width": 63,
+            "position": {
+                "column_min": 179,
+                "row_min": 576,
+                "column_max": 242,
+                "row_max": 627
+            }
+        },
+        {
+            "id": 18,
+            "class": "Compo",
+            "height": 51,
+            "width": 62,
+            "position": {
+                "column_min": 45,
+                "row_min": 576,
+                "column_max": 107,
+                "row_max": 627
+            }
+        },
+        {
+            "id": 19,
+            "class": "Compo",
+            "height": 22,
+            "width": 60,
+            "position": {
+                "column_min": 30,
+                "row_min": 648,
+                "column_max": 90,
+                "row_max": 670
+            }
+        },
+        {
+            "id": 20,
+            "class": "Compo",
+            "height": 20,
+            "width": 60,
+            "position": {
+                "column_min": 98,
+                "row_min": 650,
+                "column_max": 158,
+                "row_max": 670
+            }
+        },
+        {
+            "id": 21,
+            "class": "Compo",
+            "height": 21,
+            "width": 60,
+            "position": {
+                "column_min": 166,
+                "row_min": 649,
+                "column_max": 226,
+                "row_max": 670
+            }
+        },
+        {
+            "id": 22,
+            "class": "Compo",
+            "height": 21,
+            "width": 60,
+            "position": {
+                "column_min": 234,
+                "row_min": 649,
+                "column_max": 294,
+                "row_max": 670
+            }
+        },
+        {
+            "id": 23,
+            "class": "Compo",
+            "height": 16,
+            "width": 78,
+            "position": {
+                "column_min": 123,
+                "row_min": 697,
+                "column_max": 201,
+                "row_max": 713
+            }
+        },
+        {
+            "id": 24,
+            "class": "Compo",
+            "height": 73,
+            "width": 296,
+            "position": {
+                "column_min": 0,
+                "row_min": 722,
+                "column_max": 296,
+                "row_max": 795
+            }
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 8,
+            "width": 39,
+            "position": {
+                "column_min": 260,
+                "row_min": 175,
+                "column_max": 299,
+                "row_max": 183
+            },
+            "text_content": "جدیدترین کتاب ها"
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 4,
+            "width": 17,
+            "position": {
+                "column_min": 34,
+                "row_min": 190,
+                "column_max": 51,
+                "row_max": 194
+            },
+            "text_content": "تس! لممورنی ذ :"
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 5,
+            "width": 30,
+            "position": {
+                "column_min": 33,
+                "row_min": 255,
+                "column_max": 63,
+                "row_max": 260
+            },
+            "text_content": "فرهنگ ژاپن ) جلد دوم ("
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 65,
+                "row_min": 255,
+                "column_max": 74,
+                "row_max": 258
+            },
+            "text_content": "جامعه"
+        },
+        {
+            "id": 29,
+            "class": "Text",
+            "height": 3,
+            "width": 5,
+            "position": {
+                "column_min": 51,
+                "row_min": 265,
+                "column_max": 56,
+                "row_max": 268
+            },
+            "text_content": "ملل"
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 6,
+            "width": 19,
+            "position": {
+                "column_min": 44,
+                "row_min": 269,
+                "column_max": 63,
+                "row_max": 275
+            },
+            "text_content": "٣٥٠تومان , ٥ ٥ ٥"
+        },
+        {
+            "id": 31,
+            "class": "Text",
+            "height": 6,
+            "width": 15,
+            "position": {
+                "column_min": 152,
+                "row_min": 269,
+                "column_max": 167,
+                "row_max": 275
+            },
+            "text_content": "٢٥٠٠تومان"
+        },
+        {
+            "id": 32,
+            "class": "Text",
+            "height": 6,
+            "width": 18,
+            "position": {
+                "column_min": 208,
+                "row_min": 269,
+                "column_max": 226,
+                "row_max": 275
+            },
+            "text_content": " ٢٥٠تومان و ٥ ٥ ."
+        },
+        {
+            "id": 33,
+            "class": "Text",
+            "height": 6,
+            "width": 15,
+            "position": {
+                "column_min": 262,
+                "row_min": 269,
+                "column_max": 277,
+                "row_max": 275
+            },
+            "text_content": ".ه٤٠تومان"
+        },
+        {
+            "id": 34,
+            "class": "Text",
+            "height": 6,
+            "width": 30,
+            "position": {
+                "column_min": 269,
+                "row_min": 288,
+                "column_max": 299,
+                "row_max": 294
+            },
+            "text_content": "آخرین نشريات"
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 7,
+            "width": 12,
+            "position": {
+                "column_min": 287,
+                "row_min": 385,
+                "column_max": 299,
+                "row_max": 392
+            },
+            "text_content": "اخبار"
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 3,
+            "width": 26,
+            "position": {
+                "column_min": 85,
+                "row_min": 419,
+                "column_max": 111,
+                "row_max": 422
+            },
+            "text_content": "اخیار   دستدلندی نشده"
+        },
+        {
+            "id": 37,
+            "class": "Text",
+            "height": 8,
+            "width": 112,
+            "position": {
+                "column_min": 42,
+                "row_min": 426,
+                "column_max": 154,
+                "row_max": 434
+            },
+            "text_content": "نشریه اسپانیایی زبان »آوای ایران ( در اجلاس جهانی صلح"
+        },
+        {
+            "id": 38,
+            "class": "Text",
+            "height": 4,
+            "width": 16,
+            "position": {
+                "column_min": 90,
+                "row_min": 456,
+                "column_max": 106,
+                "row_max": 460
+            },
+            "text_content": "ادامه مطلب"
+        },
+        {
+            "id": 39,
+            "class": "Text",
+            "height": 8,
+            "width": 38,
+            "position": {
+                "column_min": 259,
+                "row_min": 507,
+                "column_max": 297,
+                "row_max": 515
+            },
+            "text_content": "هنری خلاق صنایع"
+        },
+        {
+            "id": 40,
+            "class": "Text",
+            "height": 7,
+            "width": 61,
+            "position": {
+                "column_min": 238,
+                "row_min": 637,
+                "column_max": 299,
+                "row_max": 644
+            },
+            "text_content": "همکاران حوزه صادرات فرهنگی"
+        },
+        {
+            "id": 41,
+            "class": "Text",
+            "height": 4,
+            "width": 10,
+            "position": {
+                "column_min": 283,
+                "row_min": 679,
+                "column_max": 293,
+                "row_max": 683
+            },
+            "text_content": "٩٢،٤٦٤"
+        },
+        {
+            "id": 42,
+            "class": "Text",
+            "height": 5,
+            "width": 10,
+            "position": {
+                "column_min": 100,
+                "row_min": 436,
+                "column_max": 110,
+                "row_max": 441
+            },
+            "text_content": "المدی"
+        }
+    ],
+    "img_shape": [
+        800,
+        326,
+        3
+    ]
+}

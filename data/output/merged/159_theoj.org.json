@@ -1,0 +1,216 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 7,
+            "width": 34,
+            "position": {
+                "column_min": 211,
+                "row_min": 163,
+                "column_max": 245,
+                "row_max": 170
+            }
+        },
+        {
+            "id": 1,
+            "class": "Text",
+            "height": 17,
+            "width": 99,
+            "position": {
+                "column_min": 210,
+                "row_min": 17,
+                "column_max": 309,
+                "row_max": 34
+            },
+            "text_content": "Open Journals"
+        },
+        {
+            "id": 2,
+            "class": "Text",
+            "height": 10,
+            "width": 365,
+            "position": {
+                "column_min": 210,
+                "row_min": 39,
+                "column_max": 575,
+                "row_max": 49
+            },
+            "text_content": "Open Journals is a collection of open source open access journals We currently have four main publications:"
+        },
+        {
+            "id": 3,
+            "class": "Text",
+            "height": 27,
+            "width": 249,
+            "position": {
+                "column_min": 226,
+                "row_min": 65,
+                "column_max": 475,
+                "row_max": 92
+            },
+            "text_content": "Journal of Open Source Education Proceedings of the JuliaCon Conferences Journal of Brief Ideas ` https llbriefideas org The httرs liose theci org https lproceedings iuliacon crg"
+        },
+        {
+            "id": 4,
+            "class": "Text",
+            "height": 11,
+            "width": 60,
+            "position": {
+                "column_min": 211,
+                "row_min": 101,
+                "column_max": 271,
+                "row_max": 112
+            },
+            "text_content": "Open Source"
+        },
+        {
+            "id": 5,
+            "class": "Text",
+            "height": 8,
+            "width": 277,
+            "position": {
+                "column_min": 211,
+                "row_min": 118,
+                "column_max": 488,
+                "row_max": 126
+            },
+            "text_content": "All of our journals run on open source software which is available under our GitHub"
+        },
+        {
+            "id": 6,
+            "class": "Text",
+            "height": 11,
+            "width": 70,
+            "position": {
+                "column_min": 488,
+                "row_min": 117,
+                "column_max": 558,
+                "row_max": 128
+            },
+            "text_content": "organization profile :"
+        },
+        {
+            "id": 7,
+            "class": "Text",
+            "height": 11,
+            "width": 58,
+            "position": {
+                "column_min": 211,
+                "row_min": 146,
+                "column_max": 269,
+                "row_max": 157
+            },
+            "text_content": "Open Access"
+        },
+        {
+            "id": 8,
+            "class": "Text",
+            "height": 10,
+            "width": 253,
+            "position": {
+                "column_min": 246,
+                "row_min": 162,
+                "column_max": 499,
+                "row_max": 172
+            },
+            "text_content": "All of our journals are open access publications with content licensed under"
+        },
+        {
+            "id": 9,
+            "class": "Text",
+            "height": 8,
+            "width": 65,
+            "position": {
+                "column_min": 506,
+                "row_min": 163,
+                "column_max": 571,
+                "row_max": 171
+            },
+            "text_content": "Creative Commons"
+        },
+        {
+            "id": 10,
+            "class": "Text",
+            "height": 10,
+            "width": 279,
+            "position": {
+                "column_min": 211,
+                "row_min": 171,
+                "column_max": 490,
+                "row_max": 181
+            },
+            "text_content": "Attribution 4 Cnternational License. Copyright remains with the submitting authors"
+        },
+        {
+            "id": 11,
+            "class": "Text",
+            "height": 12,
+            "width": 118,
+            "position": {
+                "column_min": 210,
+                "row_min": 190,
+                "column_max": 328,
+                "row_max": 202
+            },
+            "text_content": "Ownership & Governance"
+        },
+        {
+            "id": 12,
+            "class": "Text",
+            "height": 17,
+            "width": 370,
+            "position": {
+                "column_min": 210,
+                "row_min": 208,
+                "column_max": 580,
+                "row_max": 225
+            },
+            "text_content": "Open Journals and each of its journals are communityorganized and volunteer led  with an editor-in chief who leads each journal Open Journals is fiscally sponsored by NumFOCUS and has a documentedgovernance"
+        },
+        {
+            "id": 13,
+            "class": "Text",
+            "height": 9,
+            "width": 33,
+            "position": {
+                "column_min": 210,
+                "row_min": 225,
+                "column_max": 243,
+                "row_max": 234
+            },
+            "text_content": "structue"
+        },
+        {
+            "id": 14,
+            "class": "Text",
+            "height": 10,
+            "width": 38,
+            "position": {
+                "column_min": 210,
+                "row_min": 244,
+                "column_max": 248,
+                "row_max": 254
+            },
+            "text_content": "Contact"
+        },
+        {
+            "id": 15,
+            "class": "Text",
+            "height": 11,
+            "width": 183,
+            "position": {
+                "column_min": 216,
+                "row_min": 260,
+                "column_max": 399,
+                "row_max": 271
+            },
+            "text_content": "Iike to get in touch then post an issue on GitHub you'd"
+        }
+    ],
+    "img_shape": [
+        466,
+        798,
+        3
+    ]
+}

@@ -1,0 +1,739 @@
+{
+    "img_shape": [
+        3162,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Programme",
+            "column_min": 574,
+            "row_min": 55,
+            "column_max": 682,
+            "row_max": 75,
+            "width": 108,
+            "height": 20
+        },
+        {
+            "id": 1,
+            "content": "Info & Support",
+            "column_min": 813,
+            "row_min": 54,
+            "column_max": 953,
+            "row_max": 78,
+            "width": 140,
+            "height": 24
+        },
+        {
+            "id": 2,
+            "content": "Dublin & community",
+            "column_min": 1058,
+            "row_min": 55,
+            "column_max": 1246,
+            "row_max": 75,
+            "width": 188,
+            "height": 20
+        },
+        {
+            "id": 3,
+            "content": "EuroPython DUBLIN July 11-17, 2022",
+            "column_min": 129,
+            "row_min": 60,
+            "column_max": 335,
+            "row_max": 132,
+            "width": 206,
+            "height": 72
+        },
+        {
+            "id": 4,
+            "content": "Code of Conduct",
+            "column_min": 1498,
+            "row_min": 80,
+            "column_max": 1668,
+            "row_max": 99,
+            "width": 170,
+            "height": 19
+        },
+        {
+            "id": 5,
+            "content": "tickets Buy",
+            "column_min": 1743,
+            "row_min": 78,
+            "column_max": 1863,
+            "row_max": 103,
+            "width": 120,
+            "height": 25
+        },
+        {
+            "id": 6,
+            "content": "Events",
+            "column_min": 574,
+            "row_min": 105,
+            "column_max": 638,
+            "row_max": 124,
+            "width": 64,
+            "height": 19
+        },
+        {
+            "id": 7,
+            "content": "Sponsorship",
+            "column_min": 816,
+            "row_min": 105,
+            "column_max": 932,
+            "row_max": 126,
+            "width": 116,
+            "height": 21
+        },
+        {
+            "id": 8,
+            "content": "Hybrid Participation",
+            "column_min": 1056,
+            "row_min": 105,
+            "column_max": 1241,
+            "row_max": 124,
+            "width": 185,
+            "height": 19
+        },
+        {
+            "id": 9,
+            "content": "#Contacts",
+            "column_min": 571,
+            "row_min": 279,
+            "column_max": 1042,
+            "row_max": 365,
+            "width": 471,
+            "height": 86
+        },
+        {
+            "id": 10,
+            "content": "EuroPython Helpdesk",
+            "column_min": 635,
+            "row_min": 419,
+            "column_max": 1085,
+            "row_max": 473,
+            "width": 450,
+            "height": 54
+        },
+        {
+            "id": 11,
+            "content": "We are here to help! If you have any questions or spot any",
+            "column_min": 635,
+            "row_min": 489,
+            "column_max": 1207,
+            "row_max": 518,
+            "width": 572,
+            "height": 29
+        },
+        {
+            "id": 12,
+            "content": "problems, reach out to us:",
+            "column_min": 638,
+            "row_min": 525,
+            "column_max": 895,
+            "row_max": 546,
+            "width": 257,
+            "height": 21
+        },
+        {
+            "id": 13,
+            "content": "helpdesk@eurcpython eu",
+            "column_min": 653,
+            "row_min": 565,
+            "column_max": 909,
+            "row_max": 601,
+            "width": 256,
+            "height": 36
+        },
+        {
+            "id": 14,
+            "content": "EuroPython Socials",
+            "column_min": 635,
+            "row_min": 629,
+            "column_max": 1039,
+            "row_max": 683,
+            "width": 404,
+            "height": 54
+        },
+        {
+            "id": 15,
+            "content": "Subscribe to our newsletter to receive the main EuroPython",
+            "column_min": 637,
+            "row_min": 700,
+            "column_max": 1214,
+            "row_max": 726,
+            "width": 577,
+            "height": 26
+        },
+        {
+            "id": 16,
+            "content": "conference news:",
+            "column_min": 638,
+            "row_min": 735,
+            "column_max": 811,
+            "row_max": 754,
+            "width": 173,
+            "height": 19
+        },
+        {
+            "id": 17,
+            "content": "EurcPython Conference Blog",
+            "column_min": 655,
+            "row_min": 777,
+            "column_max": 939,
+            "row_max": 808,
+            "width": 284,
+            "height": 31
+        },
+        {
+            "id": 18,
+            "content": "Hit us at newsoeurcpython eu if you have cool projectlevent to",
+            "column_min": 635,
+            "row_min": 840,
+            "column_max": 1269,
+            "row_max": 869,
+            "width": 634,
+            "height": 29
+        },
+        {
+            "id": 19,
+            "content": "suggest for our newsletter",
+            "column_min": 637,
+            "row_min": 874,
+            "column_max": 901,
+            "row_max": 903,
+            "width": 264,
+            "height": 29
+        },
+        {
+            "id": 20,
+            "content": "Follow us on these channels:",
+            "column_min": 637,
+            "row_min": 926,
+            "column_max": 919,
+            "row_max": 953,
+            "width": 282,
+            "height": 27
+        },
+        {
+            "id": 21,
+            "content": "EurcPython Youlube Channel - (conference videos)",
+            "column_min": 657,
+            "row_min": 971,
+            "column_max": 1158,
+            "row_max": 1000,
+            "width": 501,
+            "height": 29
+        },
+        {
+            "id": 22,
+            "content": "EurcPython Iwitter Acount -",
+            "column_min": 655,
+            "row_min": 1003,
+            "column_max": 945,
+            "row_max": 1029,
+            "width": 290,
+            "height": 26
+        },
+        {
+            "id": 23,
+            "content": "EurcPythen Linkedln -",
+            "column_min": 655,
+            "row_min": 1035,
+            "column_max": 878,
+            "row_max": 1061,
+            "width": 223,
+            "height": 26
+        },
+        {
+            "id": 24,
+            "content": "EUcPython eegram",
+            "column_min": 658,
+            "row_min": 1071,
+            "column_max": 868,
+            "row_max": 1092,
+            "width": 210,
+            "height": 21
+        },
+        {
+            "id": 25,
+            "content": "Please use the hashtag #EuroPython",
+            "column_min": 637,
+            "row_min": 1126,
+            "column_max": 998,
+            "row_max": 1158,
+            "width": 361,
+            "height": 32
+        },
+        {
+            "id": 26,
+            "content": "when referring to the",
+            "column_min": 1018,
+            "row_min": 1131,
+            "column_max": 1227,
+            "row_max": 1155,
+            "width": 209,
+            "height": 24
+        },
+        {
+            "id": 27,
+            "content": "conference",
+            "column_min": 638,
+            "row_min": 1164,
+            "column_max": 749,
+            "row_max": 1184,
+            "width": 111,
+            "height": 20
+        },
+        {
+            "id": 28,
+            "content": "code of conduct Report",
+            "column_min": 635,
+            "row_min": 1223,
+            "column_max": 1132,
+            "row_max": 1276,
+            "width": 497,
+            "height": 53
+        },
+        {
+            "id": 29,
+            "content": "Please see the Code of Conduct page for CoC contact",
+            "column_min": 637,
+            "row_min": 1292,
+            "column_max": 1177,
+            "row_max": 1321,
+            "width": 540,
+            "height": 29
+        },
+        {
+            "id": 30,
+            "content": "information ",
+            "column_min": 638,
+            "row_min": 1328,
+            "column_max": 754,
+            "row_max": 1349,
+            "width": 116,
+            "height": 21
+        },
+        {
+            "id": 31,
+            "content": "EuroPython Website Issues",
+            "column_min": 635,
+            "row_min": 1389,
+            "column_max": 1199,
+            "row_max": 1439,
+            "width": 564,
+            "height": 50
+        },
+        {
+            "id": 32,
+            "content": "For problems with the website ",
+            "column_min": 637,
+            "row_min": 1457,
+            "column_max": 933,
+            "row_max": 1484,
+            "width": 296,
+            "height": 27
+        },
+        {
+            "id": 33,
+            "content": "we have a",
+            "column_min": 940,
+            "row_min": 1461,
+            "column_max": 1041,
+            "row_max": 1480,
+            "width": 101,
+            "height": 19
+        },
+        {
+            "id": 34,
+            "content": "fancy option: report",
+            "column_min": 1039,
+            "row_min": 1456,
+            "column_max": 1240,
+            "row_max": 1485,
+            "width": 201,
+            "height": 29
+        },
+        {
+            "id": 35,
+            "content": "them using the GitHub issue tracker",
+            "column_min": 637,
+            "row_min": 1490,
+            "column_max": 990,
+            "row_max": 1517,
+            "width": 353,
+            "height": 27
+        },
+        {
+            "id": 36,
+            "content": "for our website ",
+            "column_min": 1009,
+            "row_min": 1493,
+            "column_max": 1159,
+            "row_max": 1512,
+            "width": 150,
+            "height": 19
+        },
+        {
+            "id": 37,
+            "content": "EuroPython Privacy Inquiries",
+            "column_min": 635,
+            "row_min": 1550,
+            "column_max": 1237,
+            "row_max": 1606,
+            "width": 602,
+            "height": 56
+        },
+        {
+            "id": 38,
+            "content": "For EurcPython privacy Z related questions and requests",
+            "column_min": 637,
+            "row_min": 1623,
+            "column_max": 1187,
+            "row_max": 1650,
+            "width": 550,
+            "height": 27
+        },
+        {
+            "id": 39,
+            "content": "contact",
+            "column_min": 1197,
+            "row_min": 1626,
+            "column_max": 1270,
+            "row_max": 1646,
+            "width": 73,
+            "height": 20
+        },
+        {
+            "id": 40,
+            "content": "Us at:",
+            "column_min": 638,
+            "row_min": 1659,
+            "column_max": 695,
+            "row_max": 1678,
+            "width": 57,
+            "height": 19
+        },
+        {
+            "id": 41,
+            "content": "privacy@eurcpython eu",
+            "column_min": 654,
+            "row_min": 1701,
+            "column_max": 891,
+            "row_max": 1732,
+            "width": 237,
+            "height": 31
+        },
+        {
+            "id": 42,
+            "content": "EuroPython Sponsor Contact",
+            "column_min": 635,
+            "row_min": 1763,
+            "column_max": 1234,
+            "row_max": 1817,
+            "width": 599,
+            "height": 54
+        },
+        {
+            "id": 43,
+            "content": "If you are interested in sponsoring EuroPython, please contact the",
+            "column_min": 635,
+            "row_min": 1833,
+            "column_max": 1277,
+            "row_max": 1862,
+            "width": 642,
+            "height": 29
+        },
+        {
+            "id": 44,
+            "content": "sponsoring team:",
+            "column_min": 637,
+            "row_min": 1868,
+            "column_max": 812,
+            "row_max": 1894,
+            "width": 175,
+            "height": 26
+        },
+        {
+            "id": 45,
+            "content": "sponsoring@eugpython eL",
+            "column_min": 657,
+            "row_min": 1917,
+            "column_max": 928,
+            "row_max": 1941,
+            "width": 271,
+            "height": 24
+        },
+        {
+            "id": 46,
+            "content": "EuroPython Society",
+            "column_min": 634,
+            "row_min": 1967,
+            "column_max": 1049,
+            "row_max": 2027,
+            "width": 415,
+            "height": 60
+        },
+        {
+            "id": 47,
+            "content": "The EuroPython Society (EPS) can be reached via one of the",
+            "column_min": 637,
+            "row_min": 2043,
+            "column_max": 1217,
+            "row_max": 2070,
+            "width": 580,
+            "height": 27
+        },
+        {
+            "id": 48,
+            "content": "following addresses ",
+            "column_min": 636,
+            "row_min": 2073,
+            "column_max": 839,
+            "row_max": 2104,
+            "width": 203,
+            "height": 31
+        },
+        {
+            "id": 49,
+            "content": "Website http llwww eurcpython society orgL z",
+            "column_min": 657,
+            "row_min": 2122,
+            "column_max": 1098,
+            "row_max": 2151,
+            "width": 441,
+            "height": 29
+        },
+        {
+            "id": 50,
+            "content": "EMail: board@eurcpython eu (to board members only)",
+            "column_min": 655,
+            "row_min": 2154,
+            "column_max": 1185,
+            "row_max": 2183,
+            "width": 530,
+            "height": 29
+        },
+        {
+            "id": 51,
+            "content": "Twitter:",
+            "column_min": 658,
+            "row_min": 2190,
+            "column_max": 732,
+            "row_max": 2209,
+            "width": 74,
+            "height": 19
+        },
+        {
+            "id": 52,
+            "content": "@eurcpythons",
+            "column_min": 733,
+            "row_min": 2185,
+            "column_max": 879,
+            "row_max": 2217,
+            "width": 146,
+            "height": 32
+        },
+        {
+            "id": 53,
+            "content": "More details about the EuroPython Society can be found on our",
+            "column_min": 637,
+            "row_min": 2248,
+            "column_max": 1249,
+            "row_max": 2274,
+            "width": 612,
+            "height": 26
+        },
+        {
+            "id": 54,
+            "content": "EPS About Page Z and the EPS website",
+            "column_min": 635,
+            "row_min": 2279,
+            "column_max": 1014,
+            "row_max": 2311,
+            "width": 379,
+            "height": 32
+        },
+        {
+            "id": 55,
+            "content": "Quicklinks",
+            "column_min": 405,
+            "row_min": 2409,
+            "column_max": 525,
+            "row_max": 2435,
+            "width": 120,
+            "height": 26
+        },
+        {
+            "id": 56,
+            "content": "CFP",
+            "column_min": 403,
+            "row_min": 2451,
+            "column_max": 517,
+            "row_max": 2503,
+            "width": 114,
+            "height": 52
+        },
+        {
+            "id": 57,
+            "content": "Community Voting Mentorship",
+            "column_min": 400,
+            "row_min": 2511,
+            "column_max": 914,
+            "row_max": 2659,
+            "width": 514,
+            "height": 148
+        },
+        {
+            "id": 58,
+            "content": "EuroPython Society (EPS)",
+            "column_min": 1236,
+            "row_min": 2617,
+            "column_max": 1418,
+            "row_max": 2636,
+            "width": 182,
+            "height": 19
+        },
+        {
+            "id": 59,
+            "content": "Ramnebacken 45",
+            "column_min": 1236,
+            "row_min": 2642,
+            "column_max": 1364,
+            "row_max": 2659,
+            "width": 128,
+            "height": 17
+        },
+        {
+            "id": 60,
+            "content": "424 38 Agnesberg",
+            "column_min": 1236,
+            "row_min": 2664,
+            "column_max": 1369,
+            "row_max": 2683,
+            "width": 133,
+            "height": 19
+        },
+        {
+            "id": 61,
+            "content": "FAQ",
+            "column_min": 406,
+            "row_min": 2666,
+            "column_max": 517,
+            "row_max": 2723,
+            "width": 111,
+            "height": 57
+        },
+        {
+            "id": 62,
+            "content": "Sweden",
+            "column_min": 1236,
+            "row_min": 2689,
+            "column_max": 1297,
+            "row_max": 2705,
+            "width": 61,
+            "height": 16
+        },
+        {
+            "id": 63,
+            "content": "Lحطء ممذر2عء 9ع",
+            "column_min": 1236,
+            "row_min": 2728,
+            "column_max": 1394,
+            "row_max": 2747,
+            "width": 158,
+            "height": 19
+        },
+        {
+            "id": 64,
+            "content": "Covid Info",
+            "column_min": 403,
+            "row_min": 2738,
+            "column_max": 685,
+            "row_max": 2792,
+            "width": 282,
+            "height": 54
+        },
+        {
+            "id": 65,
+            "content": "مفآر2شق شتفآ",
+            "column_min": 1234,
+            "row_min": 2753,
+            "column_max": 1409,
+            "row_max": 2770,
+            "width": 175,
+            "height": 17
+        },
+        {
+            "id": 66,
+            "content": "lمنkedنn omcompanyfeucpرthon",
+            "column_min": 1235,
+            "row_min": 2772,
+            "column_max": 1491,
+            "row_max": 2796,
+            "width": 256,
+            "height": 24
+        },
+        {
+            "id": 67,
+            "content": "حتآ رC2لق  قو",
+            "column_min": 1236,
+            "row_min": 2825,
+            "column_max": 1423,
+            "row_max": 2841,
+            "width": 187,
+            "height": 16
+        },
+        {
+            "id": 68,
+            "content": "Sponsor",
+            "column_min": 401,
+            "row_min": 2810,
+            "column_max": 640,
+            "row_max": 2879,
+            "width": 239,
+            "height": 69
+        },
+        {
+            "id": 69,
+            "content": "Powered by Vercel",
+            "column_min": 1294,
+            "row_min": 2873,
+            "column_max": 1437,
+            "row_max": 2897,
+            "width": 143,
+            "height": 24
+        },
+        {
+            "id": 70,
+            "content": "Contacts",
+            "column_min": 403,
+            "row_min": 2881,
+            "column_max": 651,
+            "row_max": 2936,
+            "width": 248,
+            "height": 55
+        },
+        {
+            "id": 71,
+            "content": "Terms",
+            "column_min": 403,
+            "row_min": 2952,
+            "column_max": 577,
+            "row_max": 3007,
+            "width": 174,
+            "height": 55
+        },
+        {
+            "id": 72,
+            "content": "Privacy Policy",
+            "column_min": 402,
+            "row_min": 3018,
+            "column_max": 791,
+            "row_max": 3093,
+            "width": 389,
+            "height": 75
+        }
+    ]
+}

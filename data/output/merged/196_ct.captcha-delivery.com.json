@@ -1,0 +1,135 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Block",
+            "height": 120,
+            "width": 246,
+            "position": {
+                "column_min": 276,
+                "row_min": 38,
+                "column_max": 522,
+                "row_max": 158
+            },
+            "children": [
+                2,
+                3,
+                4,
+                5
+            ]
+        },
+        {
+            "id": 1,
+            "class": "Text",
+            "height": 21,
+            "width": 57,
+            "position": {
+                "column_min": 44,
+                "row_min": 5,
+                "column_max": 101,
+                "row_max": 26
+            },
+            "text_content": "allegro"
+        },
+        {
+            "id": 2,
+            "class": "Text",
+            "height": 10,
+            "width": 102,
+            "position": {
+                "column_min": 282,
+                "row_min": 45,
+                "column_max": 384,
+                "row_max": 55
+            },
+            "text_content": "You have been blocked",
+            "parent": 0
+        },
+        {
+            "id": 3,
+            "class": "Text",
+            "height": 8,
+            "width": 235,
+            "position": {
+                "column_min": 282,
+                "row_min": 61,
+                "column_max": 517,
+                "row_max": 69
+            },
+            "text_content": "Why this blocking? Something about the behaviour of the browser has caught our",
+            "parent": 0
+        },
+        {
+            "id": 4,
+            "class": "Text",
+            "height": 18,
+            "width": 185,
+            "position": {
+                "column_min": 287,
+                "row_min": 116,
+                "column_max": 472,
+                "row_max": 134
+            },
+            "text_content": "there is robot on the same network IP 3.101143.25) as you something does not work please ٧ ٤٢5 ٥٧٧ ٨٨،",
+            "parent": 0
+        },
+        {
+            "id": 5,
+            "class": "Text",
+            "height": 8,
+            "width": 125,
+            "position": {
+                "column_min": 282,
+                "row_min": 139,
+                "column_max": 407,
+                "row_max": 147
+            },
+            "text_content": "|0: 21a092~3-9f94-4a00-9085-~13700048{~3",
+            "parent": 0
+        },
+        {
+            "id": 6,
+            "class": "Text",
+            "height": 7,
+            "width": 124,
+            "position": {
+                "column_min": 338,
+                "row_min": 395,
+                "column_max": 462,
+                "row_max": 402
+            },
+            "text_content": "|0: 213092-3-9f94-4300-9085-~13700048f~3"
+        },
+        {
+            "id": 7,
+            "class": "Text",
+            "height": 10,
+            "width": 199,
+            "position": {
+                "column_min": 49,
+                "row_min": 427,
+                "column_max": 248,
+                "row_max": 437
+            },
+            "text_content": "By using our site, ycu confirm that you accept Allegro User Agreement"
+        },
+        {
+            "id": 8,
+            "class": "Text",
+            "height": 24,
+            "width": 53,
+            "position": {
+                "column_min": 699,
+                "row_min": 420,
+                "column_max": 752,
+                "row_max": 444
+            },
+            "text_content": "allegro"
+        }
+    ],
+    "img_shape": [
+        450,
+        800,
+        3
+    ]
+}

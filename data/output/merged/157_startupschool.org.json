@@ -1,0 +1,161 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 11,
+            "width": 7,
+            "position": {
+                "column_min": 10,
+                "row_min": 26,
+                "column_max": 17,
+                "row_max": 37
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 66,
+            "width": 323,
+            "position": {
+                "column_min": 283,
+                "row_min": 69,
+                "column_max": 606,
+                "row_max": 135
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 19,
+            "width": 51,
+            "position": {
+                "column_min": 735,
+                "row_min": 462,
+                "column_max": 786,
+                "row_max": 481
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 9,
+            "width": 10,
+            "position": {
+                "column_min": 102,
+                "row_min": 467,
+                "column_max": 112,
+                "row_max": 476
+            }
+        },
+        {
+            "id": 4,
+            "class": "Text",
+            "height": 7,
+            "width": 49,
+            "position": {
+                "column_min": 28,
+                "row_min": 27,
+                "column_max": 77,
+                "row_max": 34
+            },
+            "text_content": "Create YC Account"
+        },
+        {
+            "id": 5,
+            "class": "Text",
+            "height": 16,
+            "width": 130,
+            "position": {
+                "column_min": 199,
+                "row_min": 21,
+                "column_max": 329,
+                "row_max": 37
+            },
+            "text_content": "Create YC Account"
+        },
+        {
+            "id": 6,
+            "class": "Text",
+            "height": 8,
+            "width": 44,
+            "position": {
+                "column_min": 114,
+                "row_min": 468,
+                "column_max": 158,
+                "row_max": 476
+            },
+            "text_content": "Startup School"
+        },
+        {
+            "id": 7,
+            "class": "Text",
+            "height": 7,
+            "width": 18,
+            "position": {
+                "column_min": 184,
+                "row_min": 468,
+                "column_max": 202,
+                "row_max": 475
+            },
+            "text_content": "About"
+        },
+        {
+            "id": 8,
+            "class": "Text",
+            "height": 7,
+            "width": 20,
+            "position": {
+                "column_min": 225,
+                "row_min": 468,
+                "column_max": 245,
+                "row_max": 475
+            },
+            "text_content": "Privacy"
+        },
+        {
+            "id": 9,
+            "class": "Text",
+            "height": 7,
+            "width": 13,
+            "position": {
+                "column_min": 269,
+                "row_min": 468,
+                "column_max": 282,
+                "row_max": 475
+            },
+            "text_content": "FAQ"
+        },
+        {
+            "id": 10,
+            "class": "Text",
+            "height": 7,
+            "width": 14,
+            "position": {
+                "column_min": 306,
+                "row_min": 468,
+                "column_max": 320,
+                "row_max": 475
+            },
+            "text_content": "Help"
+        },
+        {
+            "id": 11,
+            "class": "Text",
+            "height": 8,
+            "width": 80,
+            "position": {
+                "column_min": 645,
+                "row_min": 467,
+                "column_max": 725,
+                "row_max": 475
+            },
+            "text_content": "Make something people want"
+        }
+    ],
+    "img_shape": [
+        493,
+        799,
+        3
+    ]
+}

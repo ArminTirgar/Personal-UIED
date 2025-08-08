@@ -1,0 +1,308 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 10,
+            "width": 10,
+            "position": {
+                "column_min": 5,
+                "row_min": 11,
+                "column_max": 15,
+                "row_max": 21
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 19,
+            "width": 234,
+            "position": {
+                "column_min": 282,
+                "row_min": 163,
+                "column_max": 516,
+                "row_max": 182
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 92,
+            "width": 135,
+            "position": {
+                "column_min": 87,
+                "row_min": 284,
+                "column_max": 222,
+                "row_max": 376
+            },
+            "children": [
+                3,
+                4
+            ]
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 49,
+            "width": 4,
+            "position": {
+                "column_min": 170,
+                "row_min": 315,
+                "column_max": 174,
+                "row_max": 364
+            },
+            "parent": 2
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 49,
+            "width": 5,
+            "position": {
+                "column_min": 189,
+                "row_min": 315,
+                "column_max": 194,
+                "row_max": 364
+            },
+            "parent": 2
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 17,
+            "width": 84,
+            "position": {
+                "column_min": 283,
+                "row_min": 345,
+                "column_max": 367,
+                "row_max": 362
+            }
+        },
+        {
+            "id": 6,
+            "class": "Text",
+            "height": 8,
+            "width": 159,
+            "position": {
+                "column_min": 17,
+                "row_min": 12,
+                "column_max": 176,
+                "row_max": 20
+            },
+            "text_content": "Help us build better data censusgov Take our survey herel"
+        },
+        {
+            "id": 7,
+            "class": "Text",
+            "height": 8,
+            "width": 105,
+            "position": {
+                "column_min": 17,
+                "row_min": 28,
+                "column_max": 122,
+                "row_max": 36
+            },
+            "text_content": "Welcome to the new data census goV website"
+        },
+        {
+            "id": 8,
+            "class": "Text",
+            "height": 7,
+            "width": 62,
+            "position": {
+                "column_min": 690,
+                "row_min": 28,
+                "column_max": 752,
+                "row_max": 35
+            },
+            "text_content": "Micrudata H٤١٥ FA0"
+        },
+        {
+            "id": 9,
+            "class": "Text",
+            "height": 6,
+            "width": 24,
+            "position": {
+                "column_min": 759,
+                "row_min": 29,
+                "column_max": 783,
+                "row_max": 35
+            },
+            "text_content": "Feedback"
+        },
+        {
+            "id": 10,
+            "class": "Text",
+            "height": 17,
+            "width": 45,
+            "position": {
+                "column_min": 15,
+                "row_min": 43,
+                "column_max": 60,
+                "row_max": 60
+            },
+            "text_content": "Unitgd Slates CefSus  ٧٥٥٥٧"
+        },
+        {
+            "id": 11,
+            "class": "Text",
+            "height": 7,
+            "width": 19,
+            "position": {
+                "column_min": 697,
+                "row_min": 49,
+                "column_max": 716,
+                "row_max": 56
+            },
+            "text_content": "Tables"
+        },
+        {
+            "id": 12,
+            "class": "Text",
+            "height": 8,
+            "width": 17,
+            "position": {
+                "column_min": 731,
+                "row_min": 49,
+                "column_max": 748,
+                "row_max": 57
+            },
+            "text_content": "Maps"
+        },
+        {
+            "id": 13,
+            "class": "Text",
+            "height": 8,
+            "width": 18,
+            "position": {
+                "column_min": 764,
+                "row_min": 49,
+                "column_max": 782,
+                "row_max": 57
+            },
+            "text_content": "Pages"
+        },
+        {
+            "id": 14,
+            "class": "Text",
+            "height": 29,
+            "width": 246,
+            "position": {
+                "column_min": 277,
+                "row_min": 130,
+                "column_max": 523,
+                "row_max": 159
+            },
+            "text_content": "Explore Census Data The Census Bureau is the leading source of quality data about the nations people and economy"
+        },
+        {
+            "id": 15,
+            "class": "Text",
+            "height": 6,
+            "width": 40,
+            "position": {
+                "column_min": 342,
+                "row_min": 190,
+                "column_max": 382,
+                "row_max": 196
+            },
+            "text_content": "AUvanced Search"
+        },
+        {
+            "id": 16,
+            "class": "Text",
+            "height": 7,
+            "width": 12,
+            "position": {
+                "column_min": 402,
+                "row_min": 189,
+                "column_max": 414,
+                "row_max": 196
+            },
+            "text_content": "Help"
+        },
+        {
+            "id": 17,
+            "class": "Text",
+            "height": 7,
+            "width": 24,
+            "position": {
+                "column_min": 434,
+                "row_min": 189,
+                "column_max": 458,
+                "row_max": 196
+            },
+            "text_content": "Feedback"
+        },
+        {
+            "id": 18,
+            "class": "Text",
+            "height": 10,
+            "width": 32,
+            "position": {
+                "column_min": 283,
+                "row_min": 300,
+                "column_max": 315,
+                "row_max": 310
+            },
+            "text_content": "Tables"
+        },
+        {
+            "id": 19,
+            "class": "Text",
+            "height": 22,
+            "width": 484,
+            "position": {
+                "column_min": 283,
+                "row_min": 314,
+                "column_max": 767,
+                "row_max": 336
+            },
+            "text_content": "Check out our new table display which allows you to dynamically add geographies topics  or any applicable filters You can reorder pin and hide columns allwith simple drag and drop functionality Tab through different tables to make sure you found the right one, customize it, and then download multiple vintages of it quickly If you dont see ة functionality you need, find Or have comment, drop Us line at census data@census goV ٥U9-"
+        },
+        {
+            "id": 20,
+            "class": "Text",
+            "height": 10,
+            "width": 59,
+            "position": {
+                "column_min": 32,
+                "row_min": 440,
+                "column_max": 91,
+                "row_max": 450
+            },
+            "text_content": "Data Drofiles"
+        },
+        {
+            "id": 21,
+            "class": "Text",
+            "height": 10,
+            "width": 108,
+            "position": {
+                "column_min": 282,
+                "row_min": 440,
+                "column_max": 390,
+                "row_max": 450
+            },
+            "text_content": "Mans and Visualizations"
+        },
+        {
+            "id": 22,
+            "class": "Text",
+            "height": 10,
+            "width": 119,
+            "position": {
+                "column_min": 525,
+                "row_min": 440,
+                "column_max": 644,
+                "row_max": 450
+            },
+            "text_content": "Industrv and NICS codes"
+        }
+    ],
+    "img_shape": [
+        450,
+        800,
+        3
+    ]
+}

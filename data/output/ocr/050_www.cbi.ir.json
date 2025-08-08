@@ -1,0 +1,1459 @@
+{
+    "img_shape": [
+        1620,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "English",
+            "column_min": 187,
+            "row_min": 7,
+            "column_max": 231,
+            "row_max": 25,
+            "width": 44,
+            "height": 18
+        },
+        {
+            "id": 1,
+            "content": "جوی بیشرقته",
+            "column_min": 295,
+            "row_min": 9,
+            "column_max": 357,
+            "row_max": 23,
+            "width": 62,
+            "height": 14
+        },
+        {
+            "id": 2,
+            "content": "ال",
+            "column_min": 368,
+            "row_min": 10,
+            "column_max": 392,
+            "row_max": 18,
+            "width": 24,
+            "height": 8
+        },
+        {
+            "id": 3,
+            "content": "جو بری",
+            "column_min": 605,
+            "row_min": 11,
+            "column_max": 643,
+            "row_max": 25,
+            "width": 38,
+            "height": 14
+        },
+        {
+            "id": 4,
+            "content": "عمة",
+            "column_min": 654,
+            "row_min": 12,
+            "column_max": 678,
+            "row_max": 20,
+            "width": 24,
+            "height": 8
+        },
+        {
+            "id": 5,
+            "content": "مسکوک",
+            "column_min": 285,
+            "row_min": 167,
+            "column_max": 331,
+            "row_max": 183,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 6,
+            "content": "زیرساخت پرداخت نظام های",
+            "column_min": 422,
+            "row_min": 162,
+            "column_max": 581,
+            "row_max": 185,
+            "width": 159,
+            "height": 23
+        },
+        {
+            "id": 7,
+            "content": "نظارت بانکی ",
+            "column_min": 607,
+            "row_min": 164,
+            "column_max": 685,
+            "row_max": 185,
+            "width": 78,
+            "height": 21
+        },
+        {
+            "id": 8,
+            "content": "آمار و دادهها",
+            "column_min": 721,
+            "row_min": 167,
+            "column_max": 791,
+            "row_max": 183,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 9,
+            "content": "مقررات قوانین",
+            "column_min": 827,
+            "row_min": 165,
+            "column_max": 914,
+            "row_max": 185,
+            "width": 87,
+            "height": 20
+        },
+        {
+            "id": 10,
+            "content": "پژوهش ها ~ نشریات",
+            "column_min": 938,
+            "row_min": 164,
+            "column_max": 1059,
+            "row_max": 185,
+            "width": 121,
+            "height": 21
+        },
+        {
+            "id": 11,
+            "content": "سیاست پولى",
+            "column_min": 1093,
+            "row_min": 167,
+            "column_max": 1165,
+            "row_max": 185,
+            "width": 72,
+            "height": 18
+        },
+        {
+            "id": 12,
+            "content": "درباره بانک",
+            "column_min": 1201,
+            "row_min": 167,
+            "column_max": 1263,
+            "row_max": 183,
+            "width": 62,
+            "height": 16
+        },
+        {
+            "id": 13,
+            "content": "خبرها",
+            "column_min": 443,
+            "row_min": 225,
+            "column_max": 477,
+            "row_max": 241,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 14,
+            "content": "تمام تبتنام آربعین برداحت",
+            "column_min": 613,
+            "row_min": 234,
+            "column_max": 763,
+            "row_max": 252,
+            "width": 150,
+            "height": 18
+        },
+        {
+            "id": 15,
+            "content": "IFF ئتيجه هشتمين مرحله ازحراج اوراق مالى اسلامى دولتى درسال",
+            "column_min": 187,
+            "row_min": 255,
+            "column_max": 515,
+            "row_max": 275,
+            "width": 328,
+            "height": 20
+        },
+        {
+            "id": 16,
+            "content": "سامانه سماح فراهم قدا",
+            "column_min": 605,
+            "row_min": 257,
+            "column_max": 713,
+            "row_max": 273,
+            "width": 108,
+            "height": 16
+        },
+        {
+            "id": 17,
+            "content": "کنندکان",
+            "column_min": 725,
+            "row_min": 255,
+            "column_max": 763,
+            "row_max": 271,
+            "width": 38,
+            "height": 16
+        },
+        {
+            "id": 18,
+            "content": "٥٨ /٠٥ ١٤٠٤",
+            "column_min": 335,
+            "row_min": 275,
+            "column_max": 395,
+            "row_max": 287,
+            "width": 60,
+            "height": 12
+        },
+        {
+            "id": 19,
+            "content": "تاريخ بركزاري حراج نهم",
+            "column_min": 401,
+            "row_min": 273,
+            "column_max": 515,
+            "row_max": 291,
+            "width": 114,
+            "height": 18
+        },
+        {
+            "id": 20,
+            "content": "امكان بازحريد مازاد ارز فروحته شده از",
+            "column_min": 597,
+            "row_min": 275,
+            "column_max": 765,
+            "row_max": 291,
+            "width": 168,
+            "height": 16
+        },
+        {
+            "id": 21,
+            "content": "زرنی پ رئ مایایان",
+            "column_min": 899,
+            "row_min": 282,
+            "column_max": 1002,
+            "row_max": 309,
+            "width": 103,
+            "height": 27
+        },
+        {
+            "id": 22,
+            "content": "سامانه سماح فراهم شدا  ينج شنره زانرین اربعین تمام ثیتئام کنندگان امکان بازخرید مازاد ارز فروحته نادد پرداخت آرز اربعین",
+            "column_min": 179,
+            "row_min": 302,
+            "column_max": 515,
+            "row_max": 339,
+            "width": 336,
+            "height": 37
+        },
+        {
+            "id": 23,
+            "content": "بانك مركزى طى بحشنامه اى تاكيد كرد ;",
+            "column_min": 587,
+            "row_min": 307,
+            "column_max": 763,
+            "row_max": 323,
+            "width": 176,
+            "height": 16
+        },
+        {
+            "id": 24,
+            "content": "احذ كادمزد اضافى درازاى",
+            "column_min": 649,
+            "row_min": 327,
+            "column_max": 763,
+            "row_max": 343,
+            "width": 114,
+            "height": 16
+        },
+        {
+            "id": 25,
+            "content": "IFoFroro٨ مرداد",
+            "column_min": 415,
+            "row_min": 339,
+            "column_max": 515,
+            "row_max": 353,
+            "width": 100,
+            "height": 14
+        },
+        {
+            "id": 26,
+            "content": "ممنوع",
+            "column_min": 691,
+            "row_min": 347,
+            "column_max": 721,
+            "row_max": 363,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 27,
+            "content": "تبدیل",
+            "column_min": 733,
+            "row_min": 347,
+            "column_max": 763,
+            "row_max": 361,
+            "width": 30,
+            "height": 14
+        },
+        {
+            "id": 28,
+            "content": "٠٧ ١٤٠٤/٠٥",
+            "column_min": 271,
+            "row_min": 367,
+            "column_max": 333,
+            "row_max": 381,
+            "width": 62,
+            "height": 14
+        },
+        {
+            "id": 29,
+            "content": "گزارش عملیات اجرایی سیاست پولی",
+            "column_min": 343,
+            "row_min": 366,
+            "column_max": 516,
+            "row_max": 385,
+            "width": 173,
+            "height": 19
+        },
+        {
+            "id": 30,
+            "content": "١٥،٣ ارز واردات امسال تامین میزان",
+            "column_min": 595,
+            "row_min": 394,
+            "column_max": 761,
+            "row_max": 411,
+            "width": 166,
+            "height": 17
+        },
+        {
+            "id": 31,
+            "content": "حرفهای مدیران لغو تأييديه صلاحيت عمومى احراز نحوه دسقورالعمل",
+            "column_min": 173,
+            "row_min": 413,
+            "column_max": 515,
+            "row_max": 431,
+            "width": 342,
+            "height": 18
+        },
+        {
+            "id": 32,
+            "content": "میلیارد  دلار عبور کرد",
+            "column_min": 671,
+            "row_min": 413,
+            "column_max": 761,
+            "row_max": 429,
+            "width": 90,
+            "height": 16
+        },
+        {
+            "id": 33,
+            "content": "|F٠٣٧٠٥/٠٣",
+            "column_min": 315,
+            "row_min": 431,
+            "column_max": 375,
+            "row_max": 445,
+            "width": 60,
+            "height": 14
+        },
+        {
+            "id": 34,
+            "content": "شرکت های صرافی ابلاع",
+            "column_min": 401,
+            "row_min": 431,
+            "column_max": 515,
+            "row_max": 449,
+            "width": 114,
+            "height": 18
+        },
+        {
+            "id": 35,
+            "content": "IF٠FfeF ٢٨",
+            "column_min": 921,
+            "row_min": 443,
+            "column_max": 987,
+            "row_max": 457,
+            "width": 66,
+            "height": 14
+        },
+        {
+            "id": 36,
+            "content": "يائك مركرى طى بحشنامه اى تاكيد كرد;",
+            "column_min": 349,
+            "row_min": 461,
+            "column_max": 523,
+            "row_max": 477,
+            "width": 174,
+            "height": 16
+        },
+        {
+            "id": 37,
+            "content": "تبديل ارز ممنوع انتقال اخذ كارمزد اضافى درازاى ئقل",
+            "column_min": 245,
+            "row_min": 477,
+            "column_max": 515,
+            "row_max": 495,
+            "width": 270,
+            "height": 18
+        },
+        {
+            "id": 38,
+            "content": "بيش ازدو ميليون چک الکترونیک صادر",
+            "column_min": 587,
+            "row_min": 473,
+            "column_max": 763,
+            "row_max": 489,
+            "width": 176,
+            "height": 16
+        },
+        {
+            "id": 39,
+            "content": "ارز واردات امسال از ١٥٠٣ ميليارد دلار تامین عبور میزان",
+            "column_min": 908,
+            "row_min": 480,
+            "column_max": 1274,
+            "row_max": 506,
+            "width": 366,
+            "height": 26
+        },
+        {
+            "id": 40,
+            "content": "IF٠F ٥٥ oF",
+            "column_min": 447,
+            "row_min": 495,
+            "column_max": 509,
+            "row_max": 509,
+            "width": 62,
+            "height": 14
+        },
+        {
+            "id": 41,
+            "content": "RSS ج",
+            "column_min": 395,
+            "row_min": 527,
+            "column_max": 437,
+            "row_max": 543,
+            "width": 42,
+            "height": 16
+        },
+        {
+            "id": 42,
+            "content": "حبرها",
+            "column_min": 453,
+            "row_min": 531,
+            "column_max": 487,
+            "row_max": 545,
+            "width": 34,
+            "height": 14
+        },
+        {
+            "id": 43,
+            "content": "حک قانون حدید",
+            "column_min": 626,
+            "row_min": 566,
+            "column_max": 818,
+            "row_max": 610,
+            "width": 192,
+            "height": 44
+        },
+        {
+            "id": 44,
+            "content": "IFoF مرداد",
+            "column_min": 557,
+            "row_min": 641,
+            "column_max": 615,
+            "row_max": 659,
+            "width": 58,
+            "height": 18
+        },
+        {
+            "id": 45,
+            "content": "نرخ ارز",
+            "column_min": 648,
+            "row_min": 640,
+            "column_max": 694,
+            "row_max": 664,
+            "width": 46,
+            "height": 24
+        },
+        {
+            "id": 46,
+            "content": "IFoF مرداد",
+            "column_min": 1119,
+            "row_min": 641,
+            "column_max": 1179,
+            "row_max": 659,
+            "width": 60,
+            "height": 18
+        },
+        {
+            "id": 47,
+            "content": "نرخ سود",
+            "column_min": 1211,
+            "row_min": 643,
+            "column_max": 1263,
+            "row_max": 663,
+            "width": 52,
+            "height": 20
+        },
+        {
+            "id": 48,
+            "content": "حداقل نرخ",
+            "column_min": 1049,
+            "row_min": 693,
+            "column_max": 1109,
+            "row_max": 713,
+            "width": 60,
+            "height": 20
+        },
+        {
+            "id": 49,
+            "content": "پ9رؤ",
+            "column_min": 255,
+            "row_min": 725,
+            "column_max": 281,
+            "row_max": 739,
+            "width": 26,
+            "height": 14
+        },
+        {
+            "id": 50,
+            "content": "يکصدین ژاپن",
+            "column_min": 325,
+            "row_min": 721,
+            "column_max": 403,
+            "row_max": 739,
+            "width": 78,
+            "height": 18
+        },
+        {
+            "id": 51,
+            "content": "فرانک سؤيس",
+            "column_min": 421,
+            "row_min": 721,
+            "column_max": 497,
+            "row_max": 739,
+            "width": 76,
+            "height": 18
+        },
+        {
+            "id": 52,
+            "content": "پوند",
+            "column_min": 565,
+            "row_min": 723,
+            "column_max": 589,
+            "row_max": 739,
+            "width": 24,
+            "height": 16
+        },
+        {
+            "id": 53,
+            "content": "دلار آمریکا",
+            "column_min": 623,
+            "row_min": 721,
+            "column_max": 677,
+            "row_max": 737,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 54,
+            "content": "قاعد ه مند",
+            "column_min": 773,
+            "row_min": 715,
+            "column_max": 819,
+            "row_max": 727,
+            "width": 46,
+            "height": 12
+        },
+        {
+            "id": 55,
+            "content": "سپرد گذاری",
+            "column_min": 821,
+            "row_min": 710,
+            "column_max": 888,
+            "row_max": 734,
+            "width": 67,
+            "height": 24
+        },
+        {
+            "id": 56,
+            "content": "قاعد نمئل",
+            "column_min": 903,
+            "row_min": 715,
+            "column_max": 951,
+            "row_max": 727,
+            "width": 48,
+            "height": 12
+        },
+        {
+            "id": 57,
+            "content": "اعتبارگیری",
+            "column_min": 950,
+            "row_min": 709,
+            "column_max": 1009,
+            "row_max": 734,
+            "width": 59,
+            "height": 25
+        },
+        {
+            "id": 58,
+            "content": "توافق بازحريد",
+            "column_min": 1043,
+            "row_min": 715,
+            "column_max": 1117,
+            "row_max": 731,
+            "width": 74,
+            "height": 16
+        },
+        {
+            "id": 59,
+            "content": "بازار بین بائکی",
+            "column_min": 1169,
+            "row_min": 715,
+            "column_max": 1243,
+            "row_max": 733,
+            "width": 74,
+            "height": 18
+        },
+        {
+            "id": 60,
+            "content": "٦٤٧ FF|",
+            "column_min": 243,
+            "row_min": 747,
+            "column_max": 293,
+            "row_max": 763,
+            "width": 50,
+            "height": 16
+        },
+        {
+            "id": 61,
+            "content": "٣٧٧،٨٤٤",
+            "column_min": 337,
+            "row_min": 747,
+            "column_max": 391,
+            "row_max": 761,
+            "width": 54,
+            "height": 14
+        },
+        {
+            "id": 62,
+            "content": "٦٩٥،٤٨٩",
+            "column_min": 433,
+            "row_min": 747,
+            "column_max": 485,
+            "row_max": 761,
+            "width": 52,
+            "height": 14
+        },
+        {
+            "id": 63,
+            "content": "٧F٨,٨٥e",
+            "column_min": 529,
+            "row_min": 747,
+            "column_max": 581,
+            "row_max": 763,
+            "width": 52,
+            "height": 16
+        },
+        {
+            "id": 64,
+            "content": "٤٢٧ ٥٦١",
+            "column_min": 625,
+            "row_min": 747,
+            "column_max": 675,
+            "row_max": 763,
+            "width": 50,
+            "height": 16
+        },
+        {
+            "id": 65,
+            "content": "%١٧",
+            "column_min": 817,
+            "row_min": 747,
+            "column_max": 843,
+            "row_max": 761,
+            "width": 26,
+            "height": 14
+        },
+        {
+            "id": 66,
+            "content": "٦٥٢٤",
+            "column_min": 941,
+            "row_min": 747,
+            "column_max": 969,
+            "row_max": 761,
+            "width": 28,
+            "height": 14
+        },
+        {
+            "id": 67,
+            "content": "%٢٣",
+            "column_min": 1067,
+            "row_min": 747,
+            "column_max": 1095,
+            "row_max": 761,
+            "width": 28,
+            "height": 14
+        },
+        {
+            "id": 68,
+            "content": "٩٢٣،٨٩",
+            "column_min": 1181,
+            "row_min": 747,
+            "column_max": 1229,
+            "row_max": 761,
+            "width": 48,
+            "height": 14
+        },
+        {
+            "id": 69,
+            "content": "RSS .5",
+            "column_min": 559,
+            "row_min": 787,
+            "column_max": 601,
+            "row_max": 803,
+            "width": 42,
+            "height": 16
+        },
+        {
+            "id": 70,
+            "content": "نرخ ها",
+            "column_min": 617,
+            "row_min": 789,
+            "column_max": 653,
+            "row_max": 807,
+            "width": 36,
+            "height": 18
+        },
+        {
+            "id": 71,
+            "content": "بیشتر",
+            "column_min": 1213,
+            "row_min": 789,
+            "column_max": 1247,
+            "row_max": 805,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 72,
+            "content": "چندرسانهای",
+            "column_min": 541,
+            "row_min": 942,
+            "column_max": 622,
+            "row_max": 966,
+            "width": 81,
+            "height": 24
+        },
+        {
+            "id": 73,
+            "content": "انتشارات",
+            "column_min": 1107,
+            "row_min": 940,
+            "column_max": 1170,
+            "row_max": 965,
+            "width": 63,
+            "height": 25
+        },
+        {
+            "id": 74,
+            "content": "سى ويكمين همايش سالانه سياست",
+            "column_min": 223,
+            "row_min": 995,
+            "column_max": 415,
+            "row_max": 1015,
+            "width": 192,
+            "height": 20
+        },
+        {
+            "id": 75,
+            "content": "فیلم",
+            "column_min": 669,
+            "row_min": 997,
+            "column_max": 693,
+            "row_max": 1013,
+            "width": 24,
+            "height": 16
+        },
+        {
+            "id": 76,
+            "content": "غدمات مصرفى شاخص بهاى كالاها",
+            "column_min": 777,
+            "row_min": 995,
+            "column_max": 971,
+            "row_max": 1015,
+            "width": 194,
+            "height": 20
+        },
+        {
+            "id": 77,
+            "content": "فصلنامه  روند",
+            "column_min": 1181,
+            "row_min": 997,
+            "column_max": 1251,
+            "row_max": 1013,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 78,
+            "content": "سومين همايش بانكدارى",
+            "column_min": 251,
+            "row_min": 1023,
+            "column_max": 381,
+            "row_max": 1041,
+            "width": 130,
+            "height": 18
+        },
+        {
+            "id": 79,
+            "content": "یا",
+            "column_min": 391,
+            "row_min": 1027,
+            "column_max": 413,
+            "row_max": 1039,
+            "width": 22,
+            "height": 12
+        },
+        {
+            "id": 80,
+            "content": "اینفوگرافیک",
+            "column_min": 629,
+            "row_min": 1019,
+            "column_max": 693,
+            "row_max": 1039,
+            "width": 64,
+            "height": 20
+        },
+        {
+            "id": 81,
+            "content": "تالمن",
+            "column_min": 862,
+            "row_min": 1026,
+            "column_max": 896,
+            "row_max": 1034,
+            "width": 34,
+            "height": 8
+        },
+        {
+            "id": 82,
+            "content": "شاخص توليد",
+            "column_min": 901,
+            "row_min": 1023,
+            "column_max": 971,
+            "row_max": 1039,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 83,
+            "content": "خلاصه تحولات اقتصادى کشور",
+            "column_min": 1085,
+            "row_min": 1018,
+            "column_max": 1249,
+            "row_max": 1044,
+            "width": 164,
+            "height": 26
+        },
+        {
+            "id": 84,
+            "content": "دومين همايش بانكدارى اسلاعی",
+            "column_min": 211,
+            "row_min": 1047,
+            "column_max": 381,
+            "row_max": 1067,
+            "width": 170,
+            "height": 20
+        },
+        {
+            "id": 85,
+            "content": "سیا",
+            "column_min": 391,
+            "row_min": 1053,
+            "column_max": 415,
+            "row_max": 1067,
+            "width": 24,
+            "height": 14
+        },
+        {
+            "id": 86,
+            "content": "موشن گرافیک",
+            "column_min": 617,
+            "row_min": 1047,
+            "column_max": 693,
+            "row_max": 1067,
+            "width": 76,
+            "height": 20
+        },
+        {
+            "id": 87,
+            "content": "آمارهاى ساختمانى",
+            "column_min": 873,
+            "row_min": 1048,
+            "column_max": 973,
+            "row_max": 1067,
+            "width": 100,
+            "height": 19
+        },
+        {
+            "id": 88,
+            "content": " اقتصادى نماکرهای",
+            "column_min": 1149,
+            "row_min": 1046,
+            "column_max": 1251,
+            "row_max": 1067,
+            "width": 102,
+            "height": 21
+        },
+        {
+            "id": 89,
+            "content": "دوازدهمين دوره كردهمایی رؤسای",
+            "column_min": 237,
+            "row_min": 1075,
+            "column_max": 415,
+            "row_max": 1095,
+            "width": 178,
+            "height": 20
+        },
+        {
+            "id": 90,
+            "content": "های",
+            "column_min": 631,
+            "row_min": 1079,
+            "column_max": 655,
+            "row_max": 1093,
+            "width": 24,
+            "height": 14
+        },
+        {
+            "id": 91,
+            "content": "گزارش",
+            "column_min": 655,
+            "row_min": 1073,
+            "column_max": 693,
+            "row_max": 1093,
+            "width": 38,
+            "height": 20
+        },
+        {
+            "id": 92,
+            "content": "شاخص بهاى توليد",
+            "column_min": 873,
+            "row_min": 1075,
+            "column_max": 971,
+            "row_max": 1095,
+            "width": 98,
+            "height": 20
+        },
+        {
+            "id": 93,
+            "content": "ترازنامه گزارش اقتصادى",
+            "column_min": 1115,
+            "row_min": 1074,
+            "column_max": 1251,
+            "row_max": 1093,
+            "width": 136,
+            "height": 19
+        },
+        {
+            "id": 94,
+            "content": "يكمين همايش سالائه",
+            "column_min": 267,
+            "row_min": 1102,
+            "column_max": 381,
+            "row_max": 1121,
+            "width": 114,
+            "height": 19
+        },
+        {
+            "id": 95,
+            "content": "سیا",
+            "column_min": 391,
+            "row_min": 1107,
+            "column_max": 415,
+            "row_max": 1121,
+            "width": 24,
+            "height": 14
+        },
+        {
+            "id": 96,
+            "content": "اخبار",
+            "column_min": 663,
+            "row_min": 1103,
+            "column_max": 693,
+            "row_max": 1119,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 97,
+            "content": "اخبار اقتصادی",
+            "column_min": 1172,
+            "row_min": 1099,
+            "column_max": 1251,
+            "row_max": 1119,
+            "width": 79,
+            "height": 20
+        },
+        {
+            "id": 98,
+            "content": "بنجره واحد",
+            "column_min": 387,
+            "row_min": 1219,
+            "column_max": 437,
+            "row_max": 1235,
+            "width": 50,
+            "height": 16
+        },
+        {
+            "id": 99,
+            "content": "اطلاع بایخاء",
+            "column_min": 763,
+            "row_min": 1222,
+            "column_max": 832,
+            "row_max": 1244,
+            "width": 69,
+            "height": 22
+        },
+        {
+            "id": 100,
+            "content": "ارتباط مستقیم",
+            "column_min": 955,
+            "row_min": 1225,
+            "column_max": 1029,
+            "row_max": 1241,
+            "width": 74,
+            "height": 16
+        },
+        {
+            "id": 101,
+            "content": "خدمان الكترونبء",
+            "column_min": 359,
+            "row_min": 1235,
+            "column_max": 437,
+            "row_max": 1251,
+            "width": 78,
+            "height": 16
+        },
+        {
+            "id": 102,
+            "content": "سوالات مدادل",
+            "column_min": 554,
+            "row_min": 1234,
+            "column_max": 642,
+            "row_max": 1264,
+            "width": 88,
+            "height": 30
+        },
+        {
+            "id": 103,
+            "content": "رسانی دولت",
+            "column_min": 763,
+            "row_min": 1243,
+            "column_max": 829,
+            "row_max": 1257,
+            "width": 66,
+            "height": 14
+        },
+        {
+            "id": 104,
+            "content": "با رنیس كل",
+            "column_min": 967,
+            "row_min": 1241,
+            "column_max": 1029,
+            "row_max": 1257,
+            "width": 62,
+            "height": 16
+        },
+        {
+            "id": 105,
+            "content": "بانک مرکزی",
+            "column_min": 382,
+            "row_min": 1251,
+            "column_max": 439,
+            "row_max": 1271,
+            "width": 57,
+            "height": 20
+        },
+        {
+            "id": 106,
+            "content": "اطلاعات",
+            "column_min": 375,
+            "row_min": 1325,
+            "column_max": 425,
+            "row_max": 1339,
+            "width": 50,
+            "height": 14
+        },
+        {
+            "id": 107,
+            "content": "نقشه سايت",
+            "column_min": 643,
+            "row_min": 1359,
+            "column_max": 707,
+            "row_max": 1373,
+            "width": 64,
+            "height": 14
+        },
+        {
+            "id": 108,
+            "content": "راهنماى رفع سوء اثراز سوابق چک هاى بركشتى",
+            "column_min": 745,
+            "row_min": 1357,
+            "column_max": 993,
+            "row_max": 1375,
+            "width": 248,
+            "height": 18
+        },
+        {
+            "id": 109,
+            "content": "خبرها",
+            "column_min": 1219,
+            "row_min": 1359,
+            "column_max": 1251,
+            "row_max": 1373,
+            "width": 32,
+            "height": 14
+        },
+        {
+            "id": 110,
+            "content": " ایران  اسلامی جمهوری مرکزی",
+            "column_min": 200,
+            "row_min": 1384,
+            "column_max": 388,
+            "row_max": 1414,
+            "width": 188,
+            "height": 30
+        },
+        {
+            "id": 111,
+            "content": "بانک",
+            "column_min": 387,
+            "row_min": 1389,
+            "column_max": 423,
+            "row_max": 1409,
+            "width": 36,
+            "height": 20
+        },
+        {
+            "id": 112,
+            "content": "پیوندها",
+            "column_min": 665,
+            "row_min": 1389,
+            "column_max": 707,
+            "row_max": 1405,
+            "width": 42,
+            "height": 16
+        },
+        {
+            "id": 113,
+            "content": "استعلام مبالغ مسدود شده حسابها بابت چك",
+            "column_min": 761,
+            "row_min": 1389,
+            "column_max": 993,
+            "row_max": 1407,
+            "width": 232,
+            "height": 18
+        },
+        {
+            "id": 114,
+            "content": "رویدادها",
+            "column_min": 1229,
+            "row_min": 1389,
+            "column_max": 1277,
+            "row_max": 1405,
+            "width": 48,
+            "height": 16
+        },
+        {
+            "id": 115,
+            "content": "برکشتی",
+            "column_min": 949,
+            "row_min": 1407,
+            "column_max": 993,
+            "row_max": 1425,
+            "width": 44,
+            "height": 18
+        },
+        {
+            "id": 116,
+            "content": "بلوار میرداماد - شماره ١٩٨ تهران",
+            "column_min": 217,
+            "row_min": 1423,
+            "column_max": 391,
+            "row_max": 1443,
+            "width": 174,
+            "height": 20
+        },
+        {
+            "id": 117,
+            "content": "پرسش های  متداول",
+            "column_min": 1170,
+            "row_min": 1417,
+            "column_max": 1279,
+            "row_max": 1439,
+            "width": 109,
+            "height": 22
+        },
+        {
+            "id": 118,
+            "content": "مجموعه مقررات ارزى",
+            "column_min": 883,
+            "row_min": 1439,
+            "column_max": 991,
+            "row_max": 1457,
+            "width": 108,
+            "height": 18
+        },
+        {
+            "id": 119,
+            "content": "پستى ; ١٥٤٩٤٠٣٣١١١",
+            "column_min": 269,
+            "row_min": 1455,
+            "column_max": 373,
+            "row_max": 1473,
+            "width": 104,
+            "height": 18
+        },
+        {
+            "id": 120,
+            "content": "موارد قانونی",
+            "column_min": 641,
+            "row_min": 1451,
+            "column_max": 707,
+            "row_max": 1469,
+            "width": 66,
+            "height": 18
+        },
+        {
+            "id": 121,
+            "content": "حساب های منی ایران",
+            "column_min": 1161,
+            "row_min": 1453,
+            "column_max": 1277,
+            "row_max": 1469,
+            "width": 116,
+            "height": 16
+        },
+        {
+            "id": 122,
+            "content": "بحشنامه ها",
+            "column_min": 929,
+            "row_min": 1471,
+            "column_max": 993,
+            "row_max": 1485,
+            "width": 64,
+            "height": 14
+        },
+        {
+            "id": 123,
+            "content": "I٥٨VO/YIYY ;صندوق يستى",
+            "column_min": 241,
+            "row_min": 1485,
+            "column_max": 389,
+            "row_max": 1503,
+            "width": 148,
+            "height": 18
+        },
+        {
+            "id": 124,
+            "content": "مسنول سایت",
+            "column_min": 633,
+            "row_min": 1485,
+            "column_max": 707,
+            "row_max": 1501,
+            "width": 74,
+            "height": 16
+        },
+        {
+            "id": 125,
+            "content": "RSS حدمات",
+            "column_min": 923,
+            "row_min": 1501,
+            "column_max": 993,
+            "row_max": 1517,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 126,
+            "content": "٢٩٩٥٠٥٠٠",
+            "column_min": 277,
+            "row_min": 1513,
+            "column_max": 329,
+            "row_max": 1527,
+            "width": 52,
+            "height": 14
+        },
+        {
+            "id": 127,
+            "content": "مرکز",
+            "column_min": 365,
+            "row_min": 1513,
+            "column_max": 389,
+            "row_max": 1531,
+            "width": 24,
+            "height": 18
+        },
+        {
+            "id": 128,
+            "content": "است",
+            "column_min": 487,
+            "row_min": 1591,
+            "column_max": 515,
+            "row_max": 1603,
+            "width": 28,
+            "height": 12
+        },
+        {
+            "id": 129,
+            "content": "ایران اسلامی متعلق به بانك مركزى جمهورى  يآيكاه",
+            "column_min": 517,
+            "row_min": 1585,
+            "column_max": 779,
+            "row_max": 1610,
+            "width": 262,
+            "height": 25
+        },
+        {
+            "id": 130,
+            "content": "معنوی آين",
+            "column_min": 777,
+            "row_min": 1593,
+            "column_max": 835,
+            "row_max": 1609,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 131,
+            "content": "حقوق  تمامی   مادی",
+            "column_min": 841,
+            "row_min": 1586,
+            "column_max": 947,
+            "row_max": 1611,
+            "width": 106,
+            "height": 25
+        },
+        {
+            "id": 132,
+            "content": "اسکناس",
+            "column_min": 338,
+            "row_min": 163,
+            "column_max": 390,
+            "row_max": 184,
+            "width": 52,
+            "height": 21
+        },
+        {
+            "id": 133,
+            "content": "آخرین",
+            "column_min": 476,
+            "row_min": 221,
+            "column_max": 520,
+            "row_max": 243,
+            "width": 44,
+            "height": 22
+        },
+        {
+            "id": 134,
+            "content": "شاعا ",
+            "column_min": 792,
+            "row_min": 315,
+            "column_max": 824,
+            "row_max": 328,
+            "width": 32,
+            "height": 13
+        },
+        {
+            "id": 135,
+            "content": "انمقال",
+            "column_min": 591,
+            "row_min": 326,
+            "column_max": 623,
+            "row_max": 343,
+            "width": 32,
+            "height": 17
+        },
+        {
+            "id": 136,
+            "content": "اتدليس",
+            "column_min": 519,
+            "row_min": 719,
+            "column_max": 563,
+            "row_max": 738,
+            "width": 44,
+            "height": 19
+        },
+        {
+            "id": 137,
+            "content": "رویدادها",
+            "column_min": 272,
+            "row_min": 938,
+            "column_max": 334,
+            "row_max": 965,
+            "width": 62,
+            "height": 27
+        },
+        {
+            "id": 138,
+            "content": "آمار",
+            "column_min": 843,
+            "row_min": 940,
+            "column_max": 875,
+            "row_max": 963,
+            "width": 32,
+            "height": 23
+        },
+        {
+            "id": 139,
+            "content": " اسلام",
+            "column_min": 206,
+            "row_min": 1019,
+            "column_max": 252,
+            "row_max": 1041,
+            "width": 46,
+            "height": 22
+        },
+        {
+            "id": 140,
+            "content": "تصویری",
+            "column_min": 583,
+            "row_min": 1076,
+            "column_max": 631,
+            "row_max": 1095,
+            "width": 48,
+            "height": 19
+        },
+        {
+            "id": 141,
+            "content": "0آن٥",
+            "column_min": 840,
+            "row_min": 1076,
+            "column_max": 870,
+            "row_max": 1088,
+            "width": 30,
+            "height": 12
+        },
+        {
+            "id": 142,
+            "content": "تماس",
+            "column_min": 334,
+            "row_min": 1320,
+            "column_max": 376,
+            "row_max": 1345,
+            "width": 42,
+            "height": 25
+        },
+        {
+            "id": 143,
+            "content": "تماس",
+            "column_min": 671,
+            "row_min": 1417,
+            "column_max": 709,
+            "row_max": 1438,
+            "width": 38,
+            "height": 21
+        },
+        {
+            "id": 144,
+            "content": "تلفن",
+            "column_min": 333,
+            "row_min": 1509,
+            "column_max": 367,
+            "row_max": 1533,
+            "width": 34,
+            "height": 24
+        }
+    ]
+}

@@ -1,0 +1,329 @@
+{
+    "img_shape": [
+        925,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "قوالين انجمن",
+            "column_min": 1103,
+            "row_min": 16,
+            "column_max": 1173,
+            "row_max": 35,
+            "width": 70,
+            "height": 19
+        },
+        {
+            "id": 1,
+            "content": "ارسال پرسش",
+            "column_min": 1191,
+            "row_min": 17,
+            "column_max": 1259,
+            "row_max": 35,
+            "width": 68,
+            "height": 18
+        },
+        {
+            "id": 2,
+            "content": "آذج",
+            "column_min": 1325,
+            "row_min": 17,
+            "column_max": 1351,
+            "row_max": 31,
+            "width": 26,
+            "height": 14
+        },
+        {
+            "id": 3,
+            "content": "خاله",
+            "column_min": 1371,
+            "row_min": 17,
+            "column_max": 1395,
+            "row_max": 31,
+            "width": 24,
+            "height": 14
+        },
+        {
+            "id": 4,
+            "content": "پاسخکو",
+            "column_min": 146,
+            "row_min": 225,
+            "column_max": 189,
+            "row_max": 245,
+            "width": 43,
+            "height": 20
+        },
+        {
+            "id": 5,
+            "content": "نام كاربری يا ايميل",
+            "column_min": 1230,
+            "row_min": 230,
+            "column_max": 1340,
+            "row_max": 254,
+            "width": 110,
+            "height": 24
+        },
+        {
+            "id": 6,
+            "content": "مجموعه شبهات يک ائنیست !",
+            "column_min": 681,
+            "row_min": 261,
+            "column_max": 819,
+            "row_max": 277,
+            "width": 138,
+            "height": 16
+        },
+        {
+            "id": 7,
+            "content": "لرم افزار احكام روزه",
+            "column_min": 121,
+            "row_min": 273,
+            "column_max": 215,
+            "row_max": 289,
+            "width": 94,
+            "height": 16
+        },
+        {
+            "id": 8,
+            "content": "گذرواژه",
+            "column_min": 1293,
+            "row_min": 279,
+            "column_max": 1341,
+            "row_max": 303,
+            "width": 48,
+            "height": 24
+        },
+        {
+            "id": 9,
+            "content": "سبمانى ييرامون لاخمس ١",
+            "column_min": 697,
+            "row_min": 297,
+            "column_max": 821,
+            "row_max": 313,
+            "width": 124,
+            "height": 16
+        },
+        {
+            "id": 10,
+            "content": "پرسش کرونا",
+            "column_min": 137,
+            "row_min": 317,
+            "column_max": 199,
+            "row_max": 335,
+            "width": 62,
+            "height": 18
+        },
+        {
+            "id": 11,
+            "content": "مرا بحاطر بسیار",
+            "column_min": 1255,
+            "row_min": 325,
+            "column_max": 1331,
+            "row_max": 339,
+            "width": 76,
+            "height": 14
+        },
+        {
+            "id": 12,
+            "content": "يإر ",
+            "column_min": 689,
+            "row_min": 333,
+            "column_max": 713,
+            "row_max": 347,
+            "width": 24,
+            "height": 14
+        },
+        {
+            "id": 13,
+            "content": "رولمایی از تقويم تمیم",
+            "column_min": 711,
+            "row_min": 329,
+            "column_max": 823,
+            "row_max": 347,
+            "width": 112,
+            "height": 18
+        },
+        {
+            "id": 14,
+            "content": "جديل",
+            "column_min": 1157,
+            "row_min": 355,
+            "column_max": 1185,
+            "row_max": 369,
+            "width": 28,
+            "height": 14
+        },
+        {
+            "id": 15,
+            "content": "درخواست کذرواژن",
+            "column_min": 1184,
+            "row_min": 352,
+            "column_max": 1273,
+            "row_max": 372,
+            "width": 89,
+            "height": 20
+        },
+        {
+            "id": 16,
+            "content": "پرسمان ائقلاب املامی",
+            "column_min": 110,
+            "row_min": 361,
+            "column_max": 223,
+            "row_max": 379,
+            "width": 113,
+            "height": 18
+        },
+        {
+            "id": 17,
+            "content": "برهان مذيقين مماذرن",
+            "column_min": 693,
+            "row_min": 367,
+            "column_max": 807,
+            "row_max": 383,
+            "width": 114,
+            "height": 16
+        },
+        {
+            "id": 18,
+            "content": "فاصله وارد نماييد زبدون پایتخت ایران کجاست ؟",
+            "column_min": 1025,
+            "row_min": 389,
+            "column_max": 1261,
+            "row_max": 408,
+            "width": 236,
+            "height": 19
+        },
+        {
+            "id": 19,
+            "content": "مذهب فقهى لأحسن بصرى ١",
+            "column_min": 678,
+            "row_min": 400,
+            "column_max": 819,
+            "row_max": 418,
+            "width": 141,
+            "height": 18
+        },
+        {
+            "id": 20,
+            "content": "لماز شبا",
+            "column_min": 143,
+            "row_min": 407,
+            "column_max": 191,
+            "row_max": 425,
+            "width": 48,
+            "height": 18
+        },
+        {
+            "id": 21,
+            "content": "پاسخلو",
+            "column_min": 429,
+            "row_min": 409,
+            "column_max": 471,
+            "row_max": 425,
+            "width": 42,
+            "height": 16
+        },
+        {
+            "id": 22,
+            "content": "اما میت بپوشم جاذر فة م",
+            "column_min": 687,
+            "row_min": 435,
+            "column_max": 814,
+            "row_max": 452,
+            "width": 127,
+            "height": 17
+        },
+        {
+            "id": 23,
+            "content": "شبهات محرم",
+            "column_min": 115,
+            "row_min": 455,
+            "column_max": 179,
+            "row_max": 471,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 24,
+            "content": "پاسخ",
+            "column_min": 193,
+            "row_min": 455,
+            "column_max": 221,
+            "row_max": 471,
+            "width": 28,
+            "height": 16
+        },
+        {
+            "id": 25,
+            "content": "حقیقت »ُور ا سفهبدیه « چیست",
+            "column_min": 669,
+            "row_min": 471,
+            "column_max": 821,
+            "row_max": 487,
+            "width": 152,
+            "height": 16
+        },
+        {
+            "id": 26,
+            "content": "كاربران آئلاين آخرین",
+            "column_min": 677,
+            "row_min": 534,
+            "column_max": 797,
+            "row_max": 560,
+            "width": 120,
+            "height": 26
+        },
+        {
+            "id": 27,
+            "content": "1398",
+            "column_min": 1039,
+            "row_min": 875,
+            "column_max": 1071,
+            "row_max": 891,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 28,
+            "content": "كليه حقوق متعلمق به مركزملى ياسخنويى به سوالات دينى",
+            "column_min": 1131,
+            "row_min": 875,
+            "column_max": 1413,
+            "row_max": 893,
+            "width": 282,
+            "height": 18
+        },
+        {
+            "id": 29,
+            "content": "!/[33 )٧$/ |٢8٨",
+            "column_min": 57,
+            "row_min": 893,
+            "column_max": 157,
+            "row_max": 907,
+            "width": 100,
+            "height": 14
+        },
+        {
+            "id": 30,
+            "content": "کورود",
+            "column_min": 1112,
+            "row_min": 458,
+            "column_max": 1158,
+            "row_max": 484,
+            "width": 46,
+            "height": 26
+        },
+        {
+            "id": 31,
+            "content": "میباشد",
+            "column_min": 1088,
+            "row_min": 871,
+            "column_max": 1132,
+            "row_max": 895,
+            "width": 44,
+            "height": 24
+        }
+    ]
+}

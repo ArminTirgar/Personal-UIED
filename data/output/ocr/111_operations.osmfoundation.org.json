@@ -1,0 +1,629 @@
+{
+    "img_shape": [
+        1668,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "OSMF OWG",
+            "column_min": 403,
+            "row_min": 15,
+            "column_max": 511,
+            "row_max": 35,
+            "width": 108,
+            "height": 20
+        },
+        {
+            "id": 1,
+            "content": "Home",
+            "column_min": 539,
+            "row_min": 19,
+            "column_max": 585,
+            "row_max": 35,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 2,
+            "content": "Reports",
+            "column_min": 611,
+            "row_min": 19,
+            "column_max": 669,
+            "row_max": 35,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 3,
+            "content": "Policies",
+            "column_min": 695,
+            "row_min": 19,
+            "column_max": 751,
+            "row_max": 35,
+            "width": 56,
+            "height": 16
+        },
+        {
+            "id": 4,
+            "content": "Meetings",
+            "column_min": 778,
+            "row_min": 17,
+            "column_max": 847,
+            "row_max": 37,
+            "width": 69,
+            "height": 20
+        },
+        {
+            "id": 5,
+            "content": "Tile Usage Policy",
+            "column_min": 384,
+            "row_min": 66,
+            "column_max": 697,
+            "row_max": 119,
+            "width": 313,
+            "height": 53
+        },
+        {
+            "id": 6,
+            "content": "We are in principle happy for our map tiles to be used by external users for creative and unexpected uses in contrast to most web mapping providers  which",
+            "column_min": 389,
+            "row_min": 123,
+            "column_max": 1507,
+            "row_max": 144,
+            "width": 1118,
+            "height": 21
+        },
+        {
+            "id": 7,
+            "content": "insist that you use only their supplied API",
+            "column_min": 387,
+            "row_min": 143,
+            "column_max": 683,
+            "row_max": 163,
+            "width": 296,
+            "height": 20
+        },
+        {
+            "id": 8,
+            "content": "However openstreetMap's own servers are run entirely on donated resources  They have strictly limited capacity Heavy use of OSM tiles adversely",
+            "column_min": 389,
+            "row_min": 173,
+            "column_max": 1505,
+            "row_max": 193,
+            "width": 1116,
+            "height": 20
+        },
+        {
+            "id": 9,
+            "content": "affects people s ability to edit the map and is an abuse of the individual donations and sponsorship which provide hardware and bandwidth. As result, we",
+            "column_min": 389,
+            "row_min": 193,
+            "column_max": 1489,
+            "row_max": 213,
+            "width": 1100,
+            "height": 20
+        },
+        {
+            "id": 10,
+            "content": "require that users of the tiles abide by this tile usage policy",
+            "column_min": 388,
+            "row_min": 213,
+            "column_max": 811,
+            "row_max": 234,
+            "width": 423,
+            "height": 21
+        },
+        {
+            "id": 11,
+            "content": "openstreetMap data is free for everyone to use. Our tile servers are not",
+            "column_min": 389,
+            "row_min": 243,
+            "column_max": 981,
+            "row_max": 263,
+            "width": 592,
+            "height": 20
+        },
+        {
+            "id": 12,
+            "content": "Below are the minimum requirements that users of tile openstreetmap org must adhere to These may change in future, depending on available resources",
+            "column_min": 389,
+            "row_min": 273,
+            "column_max": 1489,
+            "row_max": 293,
+            "width": 1100,
+            "height": 20
+        },
+        {
+            "id": 13,
+            "content": "Should any users or patterns of usage nevertheless cause problems to the service  access may still be blocked without prior notice We will try to contact",
+            "column_min": 389,
+            "row_min": 293,
+            "column_max": 1473,
+            "row_max": 314,
+            "width": 1084,
+            "height": 21
+        },
+        {
+            "id": 14,
+            "content": "relevant parties if possible but cannot guarantee this ",
+            "column_min": 389,
+            "row_min": 314,
+            "column_max": 771,
+            "row_max": 333,
+            "width": 382,
+            "height": 19
+        },
+        {
+            "id": 15,
+            "content": "But because OpenstreetMap data is free many other organisations provide map tiles made from OSM data If your project doesn t meet these requirements, you",
+            "column_min": 389,
+            "row_min": 343,
+            "column_max": 1533,
+            "row_max": 364,
+            "width": 1144,
+            "height": 21
+        },
+        {
+            "id": 16,
+            "content": "ca٨",
+            "column_min": 389,
+            "row_min": 367,
+            "column_max": 419,
+            "row_max": 381,
+            "width": 30,
+            "height": 14
+        },
+        {
+            "id": 17,
+            "content": "get OSM derived map tiles elsewhere ",
+            "column_min": 417,
+            "row_min": 363,
+            "column_max": 687,
+            "row_max": 383,
+            "width": 270,
+            "height": 20
+        },
+        {
+            "id": 18,
+            "content": "Use of ٥٨٧ OSMF provided service is further governed by the OSMF Terms of Use",
+            "column_min": 389,
+            "row_min": 393,
+            "column_max": 959,
+            "row_max": 413,
+            "width": 570,
+            "height": 20
+        },
+        {
+            "id": 19,
+            "content": "Requirements",
+            "column_min": 389,
+            "row_min": 431,
+            "column_max": 601,
+            "row_max": 471,
+            "width": 212,
+            "height": 40
+        },
+        {
+            "id": 20,
+            "content": "Heavy use (e g. distributing an app that uses tiles from openstreetmap org) is forbidden without prior permission from the Operations Working Group.",
+            "column_min": 428,
+            "row_min": 474,
+            "column_max": 1496,
+            "row_max": 498,
+            "width": 1068,
+            "height": 24
+        },
+        {
+            "id": 21,
+            "content": "5٤٤",
+            "column_min": 1499,
+            "row_min": 479,
+            "column_max": 1529,
+            "row_max": 493,
+            "width": 30,
+            "height": 14
+        },
+        {
+            "id": 22,
+            "content": "below for alternatives ",
+            "column_min": 429,
+            "row_min": 497,
+            "column_max": 587,
+            "row_max": 513,
+            "width": 158,
+            "height": 16
+        },
+        {
+            "id": 23,
+            "content": "Clearly display license attribution",
+            "column_min": 429,
+            "row_min": 517,
+            "column_max": 669,
+            "row_max": 535,
+            "width": 240,
+            "height": 18
+        },
+        {
+            "id": 24,
+            "content": "Do not actively or passively encourage copyright infringement  Calls to /cgi binexport may only be triggered by direct end user action",
+            "column_min": 428,
+            "row_min": 534,
+            "column_max": 947,
+            "row_max": 577,
+            "width": 519,
+            "height": 43
+        },
+        {
+            "id": 25,
+            "content": "(For example  click here to export The export call is an expensive (CPU+RAM)",
+            "column_min": 953,
+            "row_min": 556,
+            "column_max": 1526,
+            "row_max": 575,
+            "width": 573,
+            "height": 19
+        },
+        {
+            "id": 26,
+            "content": "function to run and will frequently reject when server is under high load doing so will limit your ability to react quickly if the service is disrupted or blocked Recommended: Do not hardcode any URL at tile openstreetmap org as",
+            "column_min": 429,
+            "row_min": 575,
+            "column_max": 1522,
+            "row_max": 616,
+            "width": 1093,
+            "height": 41
+        },
+        {
+            "id": 27,
+            "content": "Recommended: add link to https  wWwopenstreetmap org fixthemap to allow your users to report ٥٨٥ fix problems in our data ",
+            "column_min": 429,
+            "row_min": 614,
+            "column_max": 1353,
+            "row_max": 636,
+            "width": 924,
+            "height": 22
+        },
+        {
+            "id": 28,
+            "content": "Technical Usage Requirements",
+            "column_min": 387,
+            "row_min": 653,
+            "column_max": 850,
+            "row_max": 696,
+            "width": 463,
+            "height": 43
+        },
+        {
+            "id": 29,
+            "content": "Valid HTTP User Agent identifying application Faking another app s User Agent WILL get",
+            "column_min": 426,
+            "row_min": 696,
+            "column_max": 1080,
+            "row_max": 720,
+            "width": 654,
+            "height": 24
+        },
+        {
+            "id": 30,
+            "content": "you blocked.",
+            "column_min": 1079,
+            "row_min": 701,
+            "column_max": 1173,
+            "row_max": 719,
+            "width": 94,
+            "height": 18
+        },
+        {
+            "id": 31,
+            "content": "If Known",
+            "column_min": 429,
+            "row_min": 721,
+            "column_max": 491,
+            "row_max": 737,
+            "width": 62,
+            "height": 16
+        },
+        {
+            "id": 32,
+            "content": "valid HTTP Referer",
+            "column_min": 509,
+            "row_min": 721,
+            "column_max": 665,
+            "row_max": 737,
+            "width": 156,
+            "height": 16
+        },
+        {
+            "id": 33,
+            "content": "DO NOT send no-cache headers ( Cache control: no cache \"  \"Pragma: no cache etc  )",
+            "column_min": 427,
+            "row_min": 739,
+            "column_max": 1075,
+            "row_max": 759,
+            "width": 648,
+            "height": 20
+        },
+        {
+            "id": 34,
+            "content": "Cache Tile downloads locally according to HTTP Expiry Header  alternatively minimumn of day5.",
+            "column_min": 429,
+            "row_min": 760,
+            "column_max": 1137,
+            "row_max": 779,
+            "width": 708,
+            "height": 19
+        },
+        {
+            "id": 35,
+            "content": "Maximumn of 2 download threads tuUnmodified web browsers download thread limits are acceptable  )",
+            "column_min": 429,
+            "row_min": 779,
+            "column_max": 1179,
+            "row_max": 797,
+            "width": 750,
+            "height": 18
+        },
+        {
+            "id": 36,
+            "content": "Note: modern web browsers in standard",
+            "column_min": 389,
+            "row_min": 811,
+            "column_max": 675,
+            "row_max": 827,
+            "width": 286,
+            "height": 16
+        },
+        {
+            "id": 37,
+            "content": "configuration generally pass all the above technical requirements.",
+            "column_min": 675,
+            "row_min": 806,
+            "column_max": 1148,
+            "row_max": 832,
+            "width": 473,
+            "height": 26
+        },
+        {
+            "id": 38,
+            "content": "Bulk Downloading",
+            "column_min": 389,
+            "row_min": 843,
+            "column_max": 663,
+            "row_max": 887,
+            "width": 274,
+            "height": 44
+        },
+        {
+            "id": 39,
+            "content": "Bulk downloading is strongly discouraged Do not download tiles unnecessarily",
+            "column_min": 389,
+            "row_min": 891,
+            "column_max": 971,
+            "row_max": 911,
+            "width": 582,
+            "height": 20
+        },
+        {
+            "id": 40,
+            "content": "particular  downloa  ding",
+            "column_min": 406,
+            "row_min": 918,
+            "column_max": 578,
+            "row_max": 942,
+            "width": 172,
+            "height": 24
+        },
+        {
+            "id": 41,
+            "content": "an area of over 250 tiles at zoom level 13 or higher for offline or later usage is forbidden These tiles are generally not available",
+            "column_min": 579,
+            "row_min": 923,
+            "column_max": 1497,
+            "row_max": 941,
+            "width": 918,
+            "height": 18
+        },
+        {
+            "id": 42,
+            "content": "tcachedi on the server in advance  and have to be rendered specifically for those requests  putting an unjustified burden on the available resources ",
+            "column_min": 389,
+            "row_min": 941,
+            "column_max": 1439,
+            "row_max": 962,
+            "width": 1050,
+            "height": 21
+        },
+        {
+            "id": 43,
+            "content": "Privacy",
+            "column_min": 387,
+            "row_min": 978,
+            "column_max": 504,
+            "row_max": 1021,
+            "width": 117,
+            "height": 43
+        },
+        {
+            "id": 44,
+            "content": "Use of all services is subject to the OpenstreetMap Foundation privacy policy Please do not submit personal data or other confidential materia to any of our",
+            "column_min": 389,
+            "row_min": 1025,
+            "column_max": 1499,
+            "row_max": 1045,
+            "width": 1110,
+            "height": 20
+        },
+        {
+            "id": 45,
+            "content": "services ",
+            "column_min": 389,
+            "row_min": 1047,
+            "column_max": 451,
+            "row_max": 1063,
+            "width": 62,
+            "height": 16
+        },
+        {
+            "id": 46,
+            "content": "Changes to this policy",
+            "column_min": 386,
+            "row_min": 1081,
+            "column_max": 728,
+            "row_max": 1125,
+            "width": 342,
+            "height": 44
+        },
+        {
+            "id": 47,
+            "content": "This policy may change at any time subject to the needs and constraints of the project Commercial services OF those that seek donations, should be especially",
+            "column_min": 387,
+            "row_min": 1127,
+            "column_max": 1521,
+            "row_max": 1147,
+            "width": 1134,
+            "height": 20
+        },
+        {
+            "id": 48,
+            "content": "aware that access may be withdrawn at any point you may no longer be able to serve your paying customers if access is withdrawn.",
+            "column_min": 388,
+            "row_min": 1146,
+            "column_max": 1332,
+            "row_max": 1170,
+            "width": 944,
+            "height": 24
+        },
+        {
+            "id": 49,
+            "content": "Alternative OpenStreetMap Tile Providers",
+            "column_min": 389,
+            "row_min": 1185,
+            "column_max": 1009,
+            "row_max": 1226,
+            "width": 620,
+            "height": 41
+        },
+        {
+            "id": 50,
+            "content": "Tile servers based on OSM data '",
+            "column_min": 389,
+            "row_min": 1233,
+            "column_max": 621,
+            "row_max": 1249,
+            "width": 232,
+            "height": 16
+        },
+        {
+            "id": 51,
+            "content": "Wiki tile server list",
+            "column_min": 429,
+            "row_min": 1263,
+            "column_max": 563,
+            "row_max": 1279,
+            "width": 134,
+            "height": 16
+        },
+        {
+            "id": 52,
+            "content": "Wiki TMS page",
+            "column_min": 429,
+            "row_min": 1283,
+            "column_max": 537,
+            "row_max": 1301,
+            "width": 108,
+            "height": 18
+        },
+        {
+            "id": 53,
+            "content": "Paid for tile servers ",
+            "column_min": 389,
+            "row_min": 1311,
+            "column_max": 533,
+            "row_max": 1329,
+            "width": 144,
+            "height": 18
+        },
+        {
+            "id": 54,
+            "content": "See Commercial OSM Software and Services",
+            "column_min": 429,
+            "row_min": 1343,
+            "column_max": 749,
+            "row_max": 1359,
+            "width": 320,
+            "height": 16
+        },
+        {
+            "id": 55,
+            "content": "Setting up your own tile server ",
+            "column_min": 389,
+            "row_min": 1373,
+            "column_max": 613,
+            "row_max": 1391,
+            "width": 224,
+            "height": 18
+        },
+        {
+            "id": 56,
+            "content": "the switchzosm website , with up to date information on running your own OSM based services",
+            "column_min": 429,
+            "row_min": 1402,
+            "column_max": 1095,
+            "row_max": 1421,
+            "width": 666,
+            "height": 19
+        },
+        {
+            "id": 57,
+            "content": "This policy relates to the Standard \" M3pn/ tiles rendered and served by {a b c } tile openstreetmap org as part of the OpenStreetMap project It does not",
+            "column_min": 391,
+            "row_min": 1462,
+            "column_max": 1515,
+            "row_max": 1483,
+            "width": 1124,
+            "height": 21
+        },
+        {
+            "id": 58,
+            "content": "reiate [o",
+            "column_min": 389,
+            "row_min": 1485,
+            "column_max": 453,
+            "row_max": 1501,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 59,
+            "content": "tiles that are vewable on the OpenStreetMap org homepage  which may have their own usage policies You shouid contact the mndivioual projects other -",
+            "column_min": 453,
+            "row_min": 1480,
+            "column_max": 1529,
+            "row_max": 1502,
+            "width": 1076,
+            "height": 22
+        },
+        {
+            "id": 60,
+            "content": "such as OpenCycleMap If you wish to use therr tiles",
+            "column_min": 388,
+            "row_min": 1503,
+            "column_max": 757,
+            "row_max": 1521,
+            "width": 369,
+            "height": 18
+        },
+        {
+            "id": 61,
+            "content": "You can contribute to this website at github com openstreetmapowg website",
+            "column_min": 405,
+            "row_min": 1603,
+            "column_max": 953,
+            "row_max": 1623,
+            "width": 548,
+            "height": 20
+        }
+    ]
+}

@@ -1,0 +1,3239 @@
+{
+    "img_shape": [
+        3026,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "کتا بخائه",
+            "column_min": 299,
+            "row_min": 13,
+            "column_max": 336,
+            "row_max": 27,
+            "width": 37,
+            "height": 14
+        },
+        {
+            "id": 1,
+            "content": "تدات",
+            "column_min": 378,
+            "row_min": 14,
+            "column_max": 401,
+            "row_max": 23,
+            "width": 23,
+            "height": 9
+        },
+        {
+            "id": 2,
+            "content": "وبدنو",
+            "column_min": 445,
+            "row_min": 10,
+            "column_max": 469,
+            "row_max": 24,
+            "width": 24,
+            "height": 14
+        },
+        {
+            "id": 3,
+            "content": "ارسال سؤال",
+            "column_min": 514,
+            "row_min": 10,
+            "column_max": 570,
+            "row_max": 27,
+            "width": 56,
+            "height": 17
+        },
+        {
+            "id": 4,
+            "content": "مقاله ارسال",
+            "column_min": 613,
+            "row_min": 9,
+            "column_max": 670,
+            "row_max": 27,
+            "width": 57,
+            "height": 18
+        },
+        {
+            "id": 5,
+            "content": "تولیسدات",
+            "column_min": 712,
+            "row_min": 9,
+            "column_max": 760,
+            "row_max": 28,
+            "width": 48,
+            "height": 19
+        },
+        {
+            "id": 6,
+            "content": "الایت",
+            "column_min": 1093,
+            "row_min": 10,
+            "column_max": 1128,
+            "row_max": 24,
+            "width": 35,
+            "height": 14
+        },
+        {
+            "id": 7,
+            "content": "جستجو",
+            "column_min": 1144,
+            "row_min": 8,
+            "column_max": 1183,
+            "row_max": 25,
+            "width": 39,
+            "height": 17
+        },
+        {
+            "id": 8,
+            "content": "پرسش وپاسخ عرفان هاى نوظنور ملفبت ووهابيت تمری اهل حق ذرتشت وباستان ترابی",
+            "column_min": 292,
+            "row_min": 51,
+            "column_max": 707,
+            "row_max": 69,
+            "width": 415,
+            "height": 18
+        },
+        {
+            "id": 9,
+            "content": "ستجمت",
+            "column_min": 716,
+            "row_min": 54,
+            "column_max": 756,
+            "row_max": 63,
+            "width": 40,
+            "height": 9
+        },
+        {
+            "id": 10,
+            "content": "مکانب امل سنت",
+            "column_min": 767,
+            "row_min": 53,
+            "column_max": 840,
+            "row_max": 67,
+            "width": 73,
+            "height": 14
+        },
+        {
+            "id": 11,
+            "content": "خخیه",
+            "column_min": 848,
+            "row_min": 54,
+            "column_max": 879,
+            "row_max": 63,
+            "width": 31,
+            "height": 9
+        },
+        {
+            "id": 12,
+            "content": "بمالیت نوتاه نوشته",
+            "column_min": 887,
+            "row_min": 53,
+            "column_max": 982,
+            "row_max": 67,
+            "width": 95,
+            "height": 14
+        },
+        {
+            "id": 13,
+            "content": "بیگایجعنذنأیاچی ٥٥ yan٨ et cDIi",
+            "column_min": 1029,
+            "row_min": 45,
+            "column_max": 1180,
+            "row_max": 93,
+            "width": 151,
+            "height": 48
+        },
+        {
+            "id": 14,
+            "content": "م نیونیزم   مدعیان دروعین مندویت جریان های افراطی",
+            "column_min": 729,
+            "row_min": 86,
+            "column_max": 982,
+            "row_max": 105,
+            "width": 253,
+            "height": 19
+        },
+        {
+            "id": 15,
+            "content": "تولیدات",
+            "column_min": 583,
+            "row_min": 129,
+            "column_max": 1165,
+            "row_max": 302,
+            "width": 582,
+            "height": 173
+        },
+        {
+            "id": 16,
+            "content": "شیخیه",
+            "column_min": 760,
+            "row_min": 351,
+            "column_max": 800,
+            "row_max": 367,
+            "width": 40,
+            "height": 16
+        },
+        {
+            "id": 17,
+            "content": "مکاتب اهل سنت",
+            "column_min": 1067,
+            "row_min": 351,
+            "column_max": 1164,
+            "row_max": 367,
+            "width": 97,
+            "height": 16
+        },
+        {
+            "id": 18,
+            "content": "مسبحیان  نجران مباهل  پيامبر)صا",
+            "column_min": 365,
+            "row_min": 521,
+            "column_max": 542,
+            "row_max": 543,
+            "width": 177,
+            "height": 22
+        },
+        {
+            "id": 19,
+            "content": "مورد جمعبت ...",
+            "column_min": 651,
+            "row_min": 526,
+            "column_max": 729,
+            "row_max": 540,
+            "width": 78,
+            "height": 14
+        },
+        {
+            "id": 20,
+            "content": "ارانهی آمارهای دروغبن",
+            "column_min": 741,
+            "row_min": 523,
+            "column_max": 854,
+            "row_max": 540,
+            "width": 113,
+            "height": 17
+        },
+        {
+            "id": 21,
+            "content": "اسراری از مباهله دركلام اهل سنت",
+            "column_min": 1001,
+            "row_min": 523,
+            "column_max": 1164,
+            "row_max": 540,
+            "width": 163,
+            "height": 17
+        },
+        {
+            "id": 22,
+            "content": "صور لزوم  برای",
+            "column_min": 280,
+            "row_min": 549,
+            "column_max": 365,
+            "row_max": 568,
+            "width": 85,
+            "height": 19
+        },
+        {
+            "id": 23,
+            "content": "پبامبران الهی",
+            "column_min": 384,
+            "row_min": 549,
+            "column_max": 447,
+            "row_max": 568,
+            "width": 63,
+            "height": 19
+        },
+        {
+            "id": 24,
+            "content": "بکی",
+            "column_min": 519,
+            "row_min": 552,
+            "column_max": 542,
+            "row_max": 568,
+            "width": 23,
+            "height": 16
+        },
+        {
+            "id": 25,
+            "content": "ار جمله ابزارهای تبلیغاتی بهائبتء انتشار آمار اغراف آمبز",
+            "column_min": 589,
+            "row_min": 547,
+            "column_max": 854,
+            "row_max": 568,
+            "width": 265,
+            "height": 21
+        },
+        {
+            "id": 26,
+            "content": "لانساء نا ن تفدبم »ابناءنا «",
+            "column_min": 897,
+            "row_min": 549,
+            "column_max": 1022,
+            "row_max": 568,
+            "width": 125,
+            "height": 19
+        },
+        {
+            "id": 27,
+            "content": "من-ت",
+            "column_min": 1037,
+            "row_min": 553,
+            "column_max": 1061,
+            "row_max": 562,
+            "width": 24,
+            "height": 9
+        },
+        {
+            "id": 28,
+            "content": "رُمخشری , مدسر",
+            "column_min": 1085,
+            "row_min": 550,
+            "column_max": 1162,
+            "row_max": 567,
+            "width": 77,
+            "height": 17
+        },
+        {
+            "id": 29,
+            "content": "لامباهله \" بوده است می داذن اثبات حقّانیت خود انجام",
+            "column_min": 282,
+            "row_min": 576,
+            "column_max": 544,
+            "row_max": 594,
+            "width": 262,
+            "height": 18
+        },
+        {
+            "id": 30,
+            "content": "درمورد جمعیت خود است . بهائبان اعلام کردداند که در",
+            "column_min": 587,
+            "row_min": 577,
+            "column_max": 849,
+            "row_max": 596,
+            "width": 262,
+            "height": 19
+        },
+        {
+            "id": 31,
+            "content": "اا  ذفار",
+            "column_min": 919,
+            "row_min": 579,
+            "column_max": 943,
+            "row_max": 588,
+            "width": 24,
+            "height": 9
+        },
+        {
+            "id": 32,
+            "content": "سوره آل عمران میگوبد !",
+            "column_min": 942,
+            "row_min": 575,
+            "column_max": 1062,
+            "row_max": 594,
+            "width": 120,
+            "height": 19
+        },
+        {
+            "id": 33,
+            "content": "دانفسنا « درآبه",
+            "column_min": 1077,
+            "row_min": 575,
+            "column_max": 1149,
+            "row_max": 594,
+            "width": 72,
+            "height": 19
+        },
+        {
+            "id": 34,
+            "content": "بزرگ تاربخى مباهله ببامبر  راقعهی سالروزُ الحبم 24 دی",
+            "column_min": 280,
+            "row_min": 602,
+            "column_max": 540,
+            "row_max": 622,
+            "width": 260,
+            "height": 20
+        },
+        {
+            "id": 35,
+            "content": "مجموع",
+            "column_min": 587,
+            "row_min": 606,
+            "column_max": 627,
+            "row_max": 622,
+            "width": 40,
+            "height": 16
+        },
+        {
+            "id": 36,
+            "content": "دارند  در حالی تشکبلات رسمی کسورا",
+            "column_min": 644,
+            "row_min": 602,
+            "column_max": 829,
+            "row_max": 622,
+            "width": 185,
+            "height": 20
+        },
+        {
+            "id": 37,
+            "content": "داست مقدع",
+            "column_min": 899,
+            "row_min": 606,
+            "column_max": 963,
+            "row_max": 620,
+            "width": 64,
+            "height": 14
+        },
+        {
+            "id": 38,
+            "content": "رازذ ٠  ",
+            "column_min": 969,
+            "row_min": 605,
+            "column_max": 1009,
+            "row_max": 614,
+            "width": 40,
+            "height": 9
+        },
+        {
+            "id": 39,
+            "content": "لانسساذنا «",
+            "column_min": 1041,
+            "row_min": 604,
+            "column_max": 1083,
+            "row_max": 618,
+            "width": 42,
+            "height": 14
+        },
+        {
+            "id": 40,
+            "content": "قران دابنائنا ت&",
+            "column_min": 1095,
+            "row_min": 604,
+            "column_max": 1161,
+            "row_max": 622,
+            "width": 66,
+            "height": 18
+        },
+        {
+            "id": 41,
+            "content": "اكرم أصلى الله علبه وء٠٠",
+            "column_min": 426,
+            "row_min": 630,
+            "column_max": 544,
+            "row_max": 651,
+            "width": 118,
+            "height": 21
+        },
+        {
+            "id": 42,
+            "content": "کشورهای جهان . كمنر .٠٠",
+            "column_min": 735,
+            "row_min": 630,
+            "column_max": 852,
+            "row_max": 649,
+            "width": 117,
+            "height": 19
+        },
+        {
+            "id": 43,
+            "content": "امام حسن علیه ...",
+            "column_min": 1051,
+            "row_min": 632,
+            "column_max": 1138,
+            "row_max": 648,
+            "width": 87,
+            "height": 16
+        },
+        {
+            "id": 44,
+            "content": "٥٧٢ت٩",
+            "column_min": 378,
+            "row_min": 678,
+            "column_max": 411,
+            "row_max": 687,
+            "width": 33,
+            "height": 9
+        },
+        {
+            "id": 45,
+            "content": "7ا",
+            "column_min": 425,
+            "row_min": 680,
+            "column_max": 463,
+            "row_max": 687,
+            "width": 38,
+            "height": 7
+        },
+        {
+            "id": 46,
+            "content": "روزم داری",
+            "column_min": 483,
+            "row_min": 677,
+            "column_max": 530,
+            "row_max": 691,
+            "width": 47,
+            "height": 14
+        },
+        {
+            "id": 47,
+            "content": ". 7",
+            "column_min": 754,
+            "row_min": 680,
+            "column_max": 782,
+            "row_max": 687,
+            "width": 28,
+            "height": 7
+        },
+        {
+            "id": 48,
+            "content": "ابرار نبلیع",
+            "column_min": 783,
+            "row_min": 677,
+            "column_max": 842,
+            "row_max": 693,
+            "width": 59,
+            "height": 16
+        },
+        {
+            "id": 49,
+            "content": "امام رضاء ازءءء ذرس *",
+            "column_min": 1017,
+            "row_min": 676,
+            "column_max": 1111,
+            "row_max": 692,
+            "width": 94,
+            "height": 16
+        },
+        {
+            "id": 50,
+            "content": "دزنجیرن",
+            "column_min": 1112,
+            "row_min": 679,
+            "column_max": 1149,
+            "row_max": 691,
+            "width": 37,
+            "height": 12
+        },
+        {
+            "id": 51,
+            "content": "كعنكوى امام على )٤( وراهب مسبحى",
+            "column_min": 345,
+            "row_min": 698,
+            "column_max": 532,
+            "row_max": 714,
+            "width": 187,
+            "height": 16
+        },
+        {
+            "id": 52,
+            "content": "ترانم كالدر الر3ر",
+            "column_min": 716,
+            "row_min": 702,
+            "column_max": 803,
+            "row_max": 711,
+            "width": 87,
+            "height": 9
+        },
+        {
+            "id": 53,
+            "content": "9قوی",
+            "column_min": 807,
+            "row_min": 698,
+            "column_max": 840,
+            "row_max": 710,
+            "width": 33,
+            "height": 12
+        },
+        {
+            "id": 54,
+            "content": "ر9الن .ء.",
+            "column_min": 973,
+            "row_min": 702,
+            "column_max": 1009,
+            "row_max": 711,
+            "width": 36,
+            "height": 9
+        },
+        {
+            "id": 55,
+            "content": "(٤١",
+            "column_min": 1022,
+            "row_min": 698,
+            "column_max": 1043,
+            "row_max": 714,
+            "width": 21,
+            "height": 16
+        },
+        {
+            "id": 56,
+            "content": "معرفٰی کماب دامار",
+            "column_min": 1062,
+            "row_min": 698,
+            "column_max": 1149,
+            "row_max": 712,
+            "width": 87,
+            "height": 14
+        },
+        {
+            "id": 57,
+            "content": "،n ٥١٢ ٤",
+            "column_min": 453,
+            "row_min": 723,
+            "column_max": 494,
+            "row_max": 732,
+            "width": 41,
+            "height": 9
+        },
+        {
+            "id": 58,
+            "content": "روزن",
+            "column_min": 509,
+            "row_min": 724,
+            "column_max": 530,
+            "row_max": 736,
+            "width": 21,
+            "height": 12
+        },
+        {
+            "id": 59,
+            "content": "فَصاحت قرآن ارَ نظر علٰى",
+            "column_min": 724,
+            "row_min": 720,
+            "column_max": 840,
+            "row_max": 738,
+            "width": 116,
+            "height": 18
+        },
+        {
+            "id": 60,
+            "content": " ماد ع( استاد عالمان",
+            "column_min": 1020,
+            "row_min": 722,
+            "column_max": 1131,
+            "row_max": 738,
+            "width": 111,
+            "height": 16
+        },
+        {
+            "id": 61,
+            "content": "جىن",
+            "column_min": 382,
+            "row_min": 747,
+            "column_max": 425,
+            "row_max": 756,
+            "width": 43,
+            "height": 9
+        },
+        {
+            "id": 62,
+            "content": "حکم رورن",
+            "column_min": 441,
+            "row_min": 746,
+            "column_max": 487,
+            "row_max": 759,
+            "width": 46,
+            "height": 13
+        },
+        {
+            "id": 63,
+            "content": "نذاتم .",
+            "column_min": 501,
+            "row_min": 747,
+            "column_max": 529,
+            "row_max": 756,
+            "width": 28,
+            "height": 9
+        },
+        {
+            "id": 64,
+            "content": "جرايو حضرت امامر اءء",
+            "column_min": 630,
+            "row_min": 746,
+            "column_max": 733,
+            "row_max": 759,
+            "width": 103,
+            "height": 13
+        },
+        {
+            "id": 65,
+            "content": "مداذ",
+            "column_min": 737,
+            "row_min": 747,
+            "column_max": 761,
+            "row_max": 756,
+            "width": 24,
+            "height": 9
+        },
+        {
+            "id": 66,
+            "content": "نمت بهائین",
+            "column_min": 776,
+            "row_min": 746,
+            "column_max": 840,
+            "row_max": 759,
+            "width": 64,
+            "height": 13
+        },
+        {
+            "id": 67,
+            "content": "ذذ عدداكا اشاء٠٠",
+            "column_min": 971,
+            "row_min": 747,
+            "column_max": 1049,
+            "row_max": 756,
+            "width": 78,
+            "height": 9
+        },
+        {
+            "id": 68,
+            "content": "جابگان امام صادی)ع(",
+            "column_min": 1051,
+            "row_min": 743,
+            "column_max": 1149,
+            "row_max": 762,
+            "width": 98,
+            "height": 19
+        },
+        {
+            "id": 69,
+            "content": " آئسوان بارا حسين )٤(",
+            "column_min": 403,
+            "row_min": 767,
+            "column_max": 506,
+            "row_max": 783,
+            "width": 103,
+            "height": 16
+        },
+        {
+            "id": 70,
+            "content": "تئوری حکمرانی واحد دفاع بهائیت",
+            "column_min": 675,
+            "row_min": 767,
+            "column_max": 842,
+            "row_max": 783,
+            "width": 167,
+            "height": 16
+        },
+        {
+            "id": 71,
+            "content": "درباره  امام مادل ٠٠ قادی زا",
+            "column_min": 964,
+            "row_min": 765,
+            "column_max": 1090,
+            "row_max": 784,
+            "width": 126,
+            "height": 19
+        },
+        {
+            "id": 72,
+            "content": "ذشی",
+            "column_min": 1100,
+            "row_min": 769,
+            "column_max": 1131,
+            "row_max": 781,
+            "width": 31,
+            "height": 12
+        },
+        {
+            "id": 73,
+            "content": "باستان زرتشت",
+            "column_min": 450,
+            "row_min": 821,
+            "column_max": 542,
+            "row_max": 840,
+            "width": 92,
+            "height": 19
+        },
+        {
+            "id": 74,
+            "content": "اهل",
+            "column_min": 828,
+            "row_min": 821,
+            "column_max": 854,
+            "row_max": 837,
+            "width": 26,
+            "height": 16
+        },
+        {
+            "id": 75,
+            "content": "وهابيت وسلفيت",
+            "column_min": 1067,
+            "row_min": 821,
+            "column_max": 1161,
+            "row_max": 837,
+            "width": 94,
+            "height": 16
+        },
+        {
+            "id": 76,
+            "content": "چرااعام حسین  درصعرای کربلا طلب باران نکردا",
+            "column_min": 918,
+            "row_min": 878,
+            "column_max": 1128,
+            "row_max": 894,
+            "width": 210,
+            "height": 16
+        },
+        {
+            "id": 77,
+            "content": "م ذرل",
+            "column_min": 748,
+            "row_min": 883,
+            "column_max": 821,
+            "row_max": 904,
+            "width": 73,
+            "height": 21
+        },
+        {
+            "id": 78,
+            "content": "زلده نکه داشته حسین )ع( ایران ائک بر",
+            "column_min": 348,
+            "row_min": 991,
+            "column_max": 544,
+            "row_max": 1010,
+            "width": 196,
+            "height": 19
+        },
+        {
+            "id": 79,
+            "content": "روزه محصوص اهل حق",
+            "column_min": 748,
+            "row_min": 994,
+            "column_max": 852,
+            "row_max": 1010,
+            "width": 104,
+            "height": 16
+        },
+        {
+            "id": 80,
+            "content": "طلب آب ازدشمن ودعا نكردن براى باران ٠٠٠",
+            "column_min": 958,
+            "row_min": 991,
+            "column_max": 1161,
+            "row_max": 1010,
+            "width": 203,
+            "height": 19
+        },
+        {
+            "id": 81,
+            "content": "جوانان ابران جان دادند  يک مبدس. دفاع",
+            "column_min": 280,
+            "row_min": 1020,
+            "column_max": 473,
+            "row_max": 1038,
+            "width": 193,
+            "height": 18
+        },
+        {
+            "id": 82,
+            "content": "ونم",
+            "column_min": 496,
+            "row_min": 1023,
+            "column_max": 524,
+            "row_max": 1030,
+            "width": 28,
+            "height": 7
+        },
+        {
+            "id": 83,
+            "content": "جابگاه ذامی",
+            "column_min": 587,
+            "row_min": 1018,
+            "column_max": 655,
+            "row_max": 1037,
+            "width": 68,
+            "height": 19
+        },
+        {
+            "id": 84,
+            "content": "ادیان اسمانی",
+            "column_min": 670,
+            "row_min": 1020,
+            "column_max": 736,
+            "row_max": 1038,
+            "width": 66,
+            "height": 18
+        },
+        {
+            "id": 85,
+            "content": "روزد غممی",
+            "column_min": 800,
+            "row_min": 1022,
+            "column_max": 854,
+            "row_max": 1038,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 86,
+            "content": "حسیناع ا در کربلا برای آب",
+            "column_min": 918,
+            "row_min": 1020,
+            "column_max": 1050,
+            "row_max": 1038,
+            "width": 132,
+            "height": 18
+        },
+        {
+            "id": 87,
+            "content": "سؤال میکنند چرا",
+            "column_min": 1074,
+            "row_min": 1020,
+            "column_max": 1161,
+            "row_max": 1038,
+            "width": 87,
+            "height": 18
+        },
+        {
+            "id": 88,
+            "content": "درآن دورانء قوّت جوانان",
+            "column_min": 280,
+            "row_min": 1046,
+            "column_max": 412,
+            "row_max": 1064,
+            "width": 132,
+            "height": 18
+        },
+        {
+            "id": 89,
+            "content": "وجب خاک ندادند  آنجه",
+            "column_min": 424,
+            "row_min": 1046,
+            "column_max": 542,
+            "row_max": 1064,
+            "width": 118,
+            "height": 18
+        },
+        {
+            "id": 90,
+            "content": "ادبان",
+            "column_min": 587,
+            "row_min": 1048,
+            "column_max": 613,
+            "row_max": 1064,
+            "width": 26,
+            "height": 16
+        },
+        {
+            "id": 91,
+            "content": "تبعیت",
+            "column_min": 630,
+            "row_min": 1048,
+            "column_max": 662,
+            "row_max": 1064,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 92,
+            "content": "برخوردار است. آبینهای خود ساخنه",
+            "column_min": 677,
+            "row_min": 1046,
+            "column_max": 852,
+            "row_max": 1064,
+            "width": 175,
+            "height": 18
+        },
+        {
+            "id": 93,
+            "content": "نکرد , ولی ازدشمن طلب آب کرد؟ درپاسخ میتوان گفت",
+            "column_min": 899,
+            "row_min": 1046,
+            "column_max": 1161,
+            "row_max": 1067,
+            "width": 262,
+            "height": 21
+        },
+        {
+            "id": 94,
+            "content": "امام علبه السلاد ا بود . اشک",
+            "column_min": 277,
+            "row_min": 1074,
+            "column_max": 419,
+            "row_max": 1093,
+            "width": 142,
+            "height": 19
+        },
+        {
+            "id": 95,
+            "content": "تسمن",
+            "column_min": 423,
+            "row_min": 1078,
+            "column_max": 451,
+            "row_max": 1087,
+            "width": 28,
+            "height": 9
+        },
+        {
+            "id": 96,
+            "content": "ذاذ ' ذقد",
+            "column_min": 477,
+            "row_min": 1078,
+            "column_max": 524,
+            "row_max": 1087,
+            "width": 47,
+            "height": 9
+        },
+        {
+            "id": 97,
+            "content": "در چارچوب اعمال الهی",
+            "column_min": 615,
+            "row_min": 1071,
+            "column_max": 760,
+            "row_max": 1096,
+            "width": 145,
+            "height": 25
+        },
+        {
+            "id": 98,
+            "content": "دلابلی",
+            "column_min": 909,
+            "row_min": 1074,
+            "column_max": 944,
+            "row_max": 1093,
+            "width": 35,
+            "height": 19
+        },
+        {
+            "id": 99,
+            "content": "ابن عمل",
+            "column_min": 956,
+            "row_min": 1077,
+            "column_max": 1000,
+            "row_max": 1090,
+            "width": 44,
+            "height": 13
+        },
+        {
+            "id": 100,
+            "content": "ارت شود",
+            "column_min": 1003,
+            "row_min": 1074,
+            "column_max": 1050,
+            "row_max": 1088,
+            "width": 47,
+            "height": 14
+        },
+        {
+            "id": 101,
+            "content": "نانمد `",
+            "column_min": 1054,
+            "row_min": 1078,
+            "column_max": 1082,
+            "row_max": 1087,
+            "width": 28,
+            "height": 9
+        },
+        {
+            "id": 102,
+            "content": "اگر طلب آب ار",
+            "column_min": 1084,
+            "row_min": 1072,
+            "column_max": 1164,
+            "row_max": 1090,
+            "width": 80,
+            "height": 18
+        },
+        {
+            "id": 103,
+            "content": "حسبن وبرسر",
+            "column_min": 474,
+            "row_min": 1105,
+            "column_max": 540,
+            "row_max": 1119,
+            "width": 66,
+            "height": 14
+        },
+        {
+            "id": 104,
+            "content": "درببان عت وفنی گنجاند هاند . اما",
+            "column_min": 691,
+            "row_min": 1100,
+            "column_max": 852,
+            "row_max": 1119,
+            "width": 161,
+            "height": 19
+        },
+        {
+            "id": 105,
+            "content": "جمله انمام حجت . اثبات . . .",
+            "column_min": 1034,
+            "row_min": 1100,
+            "column_max": 1159,
+            "row_max": 1119,
+            "width": 125,
+            "height": 19
+        },
+        {
+            "id": 106,
+            "content": "ساشنا مه",
+            "column_min": 348,
+            "row_min": 1147,
+            "column_max": 393,
+            "row_max": 1159,
+            "width": 45,
+            "height": 12
+        },
+        {
+            "id": 107,
+            "content": "ذرقلدر تی",
+            "column_min": 406,
+            "row_min": 1151,
+            "column_max": 439,
+            "row_max": 1158,
+            "width": 33,
+            "height": 7
+        },
+        {
+            "id": 108,
+            "content": "مسلمادر [ منتلق .",
+            "column_min": 450,
+            "row_min": 1147,
+            "column_max": 530,
+            "row_max": 1159,
+            "width": 80,
+            "height": 12
+        },
+        {
+            "id": 109,
+            "content": " اشل روزه كولناس",
+            "column_min": 717,
+            "row_min": 1147,
+            "column_max": 809,
+            "row_max": 1161,
+            "width": 92,
+            "height": 14
+        },
+        {
+            "id": 110,
+            "content": "لامم",
+            "column_min": 813,
+            "row_min": 1151,
+            "column_max": 839,
+            "row_max": 1158,
+            "width": 26,
+            "height": 7
+        },
+        {
+            "id": 111,
+            "content": "داسىنء غمما",
+            "column_min": 977,
+            "row_min": 1147,
+            "column_max": 1036,
+            "row_max": 1159,
+            "width": 59,
+            "height": 12
+        },
+        {
+            "id": 112,
+            "content": "تسبن )٤(",
+            "column_min": 1058,
+            "row_min": 1147,
+            "column_max": 1109,
+            "row_max": 1164,
+            "width": 51,
+            "height": 17
+        },
+        {
+            "id": 113,
+            "content": "ماجب -ج",
+            "column_min": 309,
+            "row_min": 1170,
+            "column_max": 349,
+            "row_max": 1179,
+            "width": 40,
+            "height": 9
+        },
+        {
+            "id": 114,
+            "content": "فردوسى براساس مئن مدشم",
+            "column_min": 353,
+            "row_min": 1169,
+            "column_max": 492,
+            "row_max": 1183,
+            "width": 139,
+            "height": 14
+        },
+        {
+            "id": 115,
+            "content": "نكان بارسان على )٤( خوردن ضریت",
+            "column_min": 668,
+            "row_min": 1169,
+            "column_max": 840,
+            "row_max": 1185,
+            "width": 172,
+            "height": 16
+        },
+        {
+            "id": 116,
+            "content": "فخر رازى وابن تبمبه نداؤت",
+            "column_min": 984,
+            "row_min": 1171,
+            "column_max": 1116,
+            "row_max": 1185,
+            "width": 132,
+            "height": 14
+        },
+        {
+            "id": 117,
+            "content": "مسلمان سبعه بوذء وسبدرى : فرذوسى بك",
+            "column_min": 303,
+            "row_min": 1192,
+            "column_max": 504,
+            "row_max": 1206,
+            "width": 201,
+            "height": 14
+        },
+        {
+            "id": 118,
+            "content": "دموبل",
+            "column_min": 508,
+            "row_min": 1196,
+            "column_max": 529,
+            "row_max": 1205,
+            "width": 21,
+            "height": 9
+        },
+        {
+            "id": 119,
+            "content": "رامدنا",
+            "column_min": 683,
+            "row_min": 1196,
+            "column_max": 706,
+            "row_max": 1205,
+            "width": 23,
+            "height": 9
+        },
+        {
+            "id": 120,
+            "content": "کوبی فرفه اهل ندانص",
+            "column_min": 738,
+            "row_min": 1191,
+            "column_max": 839,
+            "row_max": 1209,
+            "width": 101,
+            "height": 18
+        },
+        {
+            "id": 121,
+            "content": "کسانی فاتلبن امام حسبن )٤(",
+            "column_min": 989,
+            "row_min": 1192,
+            "column_max": 1152,
+            "row_max": 1209,
+            "width": 163,
+            "height": 17
+        },
+        {
+            "id": 122,
+            "content": "يودن معبره فردوسى",
+            "column_min": 364,
+            "row_min": 1216,
+            "column_max": 459,
+            "row_max": 1230,
+            "width": 95,
+            "height": 14
+        },
+        {
+            "id": 123,
+            "content": "حعدج.",
+            "column_min": 463,
+            "row_min": 1217,
+            "column_max": 489,
+            "row_max": 1226,
+            "width": 26,
+            "height": 9
+        },
+        {
+            "id": 124,
+            "content": "فرقه اشل",
+            "column_min": 717,
+            "row_min": 1216,
+            "column_max": 762,
+            "row_max": 1230,
+            "width": 45,
+            "height": 14
+        },
+        {
+            "id": 125,
+            "content": "١٦=  ، ٨٠",
+            "column_min": 775,
+            "row_min": 1215,
+            "column_max": 839,
+            "row_max": 1224,
+            "width": 64,
+            "height": 9
+        },
+        {
+            "id": 126,
+            "content": "از آن",
+            "column_min": 961,
+            "row_min": 1214,
+            "column_max": 986,
+            "row_max": 1230,
+            "width": 25,
+            "height": 16
+        },
+        {
+            "id": 127,
+            "content": "لدة ا ٤ بلدا حداذر",
+            "column_min": 985,
+            "row_min": 1217,
+            "column_max": 1080,
+            "row_max": 1226,
+            "width": 95,
+            "height": 9
+        },
+        {
+            "id": 128,
+            "content": "کارنامه",
+            "column_min": 1117,
+            "row_min": 1214,
+            "column_max": 1152,
+            "row_max": 1230,
+            "width": 35,
+            "height": 16
+        },
+        {
+            "id": 129,
+            "content": "٥ 7 ر٧ر٠",
+            "column_min": 340,
+            "row_min": 1241,
+            "column_max": 406,
+            "row_max": 1248,
+            "width": 66,
+            "height": 7
+        },
+        {
+            "id": 130,
+            "content": "فردوسی : راه رسنگاری",
+            "column_min": 422,
+            "row_min": 1237,
+            "column_max": 530,
+            "row_max": 1253,
+            "width": 108,
+            "height": 16
+        },
+        {
+            "id": 131,
+            "content": "فرقه حضرت علی ٤(",
+            "column_min": 651,
+            "row_min": 1237,
+            "column_max": 757,
+            "row_max": 1253,
+            "width": 106,
+            "height": 16
+        },
+        {
+            "id": 132,
+            "content": "ظاشری",
+            "column_min": 773,
+            "row_min": 1236,
+            "column_max": 808,
+            "row_max": 1252,
+            "width": 35,
+            "height": 16
+        },
+        {
+            "id": 133,
+            "content": "7٦ا",
+            "column_min": 810,
+            "row_min": 1241,
+            "column_max": 839,
+            "row_max": 1248,
+            "width": 29,
+            "height": 7
+        },
+        {
+            "id": 134,
+            "content": "کریلا",
+            "column_min": 1046,
+            "row_min": 1237,
+            "column_max": 1071,
+            "row_max": 1253,
+            "width": 25,
+            "height": 16
+        },
+        {
+            "id": 135,
+            "content": "فدا کردن نوزاد",
+            "column_min": 1084,
+            "row_min": 1237,
+            "column_max": 1152,
+            "row_max": 1253,
+            "width": 68,
+            "height": 16
+        },
+        {
+            "id": 136,
+            "content": "عرفانهای کاذب",
+            "column_min": 455,
+            "row_min": 1289,
+            "column_max": 542,
+            "row_max": 1308,
+            "width": 87,
+            "height": 19
+        },
+        {
+            "id": 137,
+            "content": "مدعیان دروعین مهدویت",
+            "column_min": 710,
+            "row_min": 1292,
+            "column_max": 852,
+            "row_max": 1310,
+            "width": 142,
+            "height": 18
+        },
+        {
+            "id": 138,
+            "content": "تصوف",
+            "column_min": 1124,
+            "row_min": 1289,
+            "column_max": 1164,
+            "row_max": 1308,
+            "width": 40,
+            "height": 19
+        },
+        {
+            "id": 139,
+            "content": "سکوت برخی مروجان قائون جذب در روز قدس",
+            "column_min": 325,
+            "row_min": 1462,
+            "column_max": 542,
+            "row_max": 1480,
+            "width": 217,
+            "height": 18
+        },
+        {
+            "id": 140,
+            "content": "معجزات حجت الٰهی از منفظر قرآن",
+            "column_min": 694,
+            "row_min": 1462,
+            "column_max": 852,
+            "row_max": 1480,
+            "width": 158,
+            "height": 18
+        },
+        {
+            "id": 141,
+            "content": "ئناقض در كفنار وكردار فرقه گنابادبه",
+            "column_min": 987,
+            "row_min": 1462,
+            "column_max": 1161,
+            "row_max": 1480,
+            "width": 174,
+            "height": 18
+        },
+        {
+            "id": 142,
+            "content": "جربان کشتار کودکان ورنان درغزد . بکی از حوادث ناگوار",
+            "column_min": 277,
+            "row_min": 1490,
+            "column_max": 542,
+            "row_max": 1506,
+            "width": 265,
+            "height": 16
+        },
+        {
+            "id": 143,
+            "content": "دروغبن بمانی | تلاش",
+            "column_min": 587,
+            "row_min": 1490,
+            "column_max": 686,
+            "row_max": 1506,
+            "width": 99,
+            "height": 16
+        },
+        {
+            "id": 144,
+            "content": "٥؟ الق .",
+            "column_min": 690,
+            "row_min": 1494,
+            "column_max": 747,
+            "row_max": 1503,
+            "width": 57,
+            "height": 9
+        },
+        {
+            "id": 145,
+            "content": "احمد اسماعبل",
+            "column_min": 750,
+            "row_min": 1490,
+            "column_max": 818,
+            "row_max": 1506,
+            "width": 68,
+            "height": 16
+        },
+        {
+            "id": 146,
+            "content": "اقطاب",
+            "column_min": 899,
+            "row_min": 1490,
+            "column_max": 930,
+            "row_max": 1504,
+            "width": 31,
+            "height": 14
+        },
+        {
+            "id": 147,
+            "content": "مواضع متناقض",
+            "column_min": 935,
+            "row_min": 1490,
+            "column_max": 1010,
+            "row_max": 1509,
+            "width": 75,
+            "height": 19
+        },
+        {
+            "id": 148,
+            "content": "اشاره",
+            "column_min": 1027,
+            "row_min": 1490,
+            "column_max": 1055,
+            "row_max": 1506,
+            "width": 28,
+            "height": 16
+        },
+        {
+            "id": 149,
+            "content": "حجت الاسلام بیانی",
+            "column_min": 1069,
+            "row_min": 1490,
+            "column_max": 1161,
+            "row_max": 1506,
+            "width": 92,
+            "height": 16
+        },
+        {
+            "id": 150,
+            "content": "می کنند",
+            "column_min": 277,
+            "row_min": 1519,
+            "column_max": 317,
+            "row_max": 1535,
+            "width": 40,
+            "height": 16
+        },
+        {
+            "id": 151,
+            "content": "جدب 9 رؤيافروشی ذانون مروجان",
+            "column_min": 344,
+            "row_min": 1516,
+            "column_max": 499,
+            "row_max": 1535,
+            "width": 155,
+            "height": 19
+        },
+        {
+            "id": 152,
+            "content": "الت",
+            "column_min": 517,
+            "row_min": 1520,
+            "column_max": 541,
+            "row_max": 1529,
+            "width": 24,
+            "height": 9
+        },
+        {
+            "id": 153,
+            "content": "روابات را شناخت حجت الهی موجود  قانون .",
+            "column_min": 586,
+            "row_min": 1514,
+            "column_max": 806,
+            "row_max": 1536,
+            "width": 220,
+            "height": 22
+        },
+        {
+            "id": 154,
+            "content": "کرده اند",
+            "column_min": 812,
+            "row_min": 1519,
+            "column_max": 852,
+            "row_max": 1532,
+            "width": 40,
+            "height": 13
+        },
+        {
+            "id": 155,
+            "content": "گنابادیه در مواجهه با مسائل فرقه صوفب",
+            "column_min": 946,
+            "row_min": 1516,
+            "column_max": 1159,
+            "row_max": 1535,
+            "width": 213,
+            "height": 19
+        },
+        {
+            "id": 156,
+            "content": "جذب جنک جند فکر كنندء چون به آن فکر",
+            "column_min": 277,
+            "row_min": 1542,
+            "column_max": 542,
+            "row_max": 1561,
+            "width": 265,
+            "height": 19
+        },
+        {
+            "id": 157,
+            "content": "را غلء",
+            "column_min": 587,
+            "row_min": 1545,
+            "column_max": 622,
+            "row_max": 1561,
+            "width": 35,
+            "height": 16
+        },
+        {
+            "id": 158,
+            "content": "مام آن راه ابن ذ اطر",
+            "column_min": 637,
+            "row_min": 1542,
+            "column_max": 750,
+            "row_max": 1563,
+            "width": 113,
+            "height": 21
+        },
+        {
+            "id": 159,
+            "content": "بی اعت بار کن ند !",
+            "column_min": 767,
+            "row_min": 1545,
+            "column_max": 852,
+            "row_max": 1561,
+            "width": 85,
+            "height": 16
+        },
+        {
+            "id": 160,
+            "content": "ادعاهای افطاب اجتماعی مختلف تأكبد کردء شعارها",
+            "column_min": 897,
+            "row_min": 1542,
+            "column_max": 1164,
+            "row_max": 1561,
+            "width": 267,
+            "height": 19
+        },
+        {
+            "id": 161,
+            "content": "خدمت .",
+            "column_min": 390,
+            "row_min": 1570,
+            "column_max": 427,
+            "row_max": 1586,
+            "width": 37,
+            "height": 16
+        },
+        {
+            "id": 162,
+            "content": "حدم",
+            "column_min": 442,
+            "row_min": 1574,
+            "column_max": 468,
+            "row_max": 1583,
+            "width": 26,
+            "height": 9
+        },
+        {
+            "id": 163,
+            "content": "لننل",
+            "column_min": 503,
+            "row_min": 1574,
+            "column_max": 539,
+            "row_max": 1583,
+            "width": 36,
+            "height": 9
+        },
+        {
+            "id": 164,
+            "content": "صورنی",
+            "column_min": 750,
+            "row_min": 1573,
+            "column_max": 785,
+            "row_max": 1589,
+            "width": 35,
+            "height": 16
+        },
+        {
+            "id": 165,
+            "content": "دانستهاند !",
+            "column_min": 797,
+            "row_min": 1568,
+            "column_max": 850,
+            "row_max": 1585,
+            "width": 53,
+            "height": 17
+        },
+        {
+            "id": 166,
+            "content": "ابن فرقه ضاله  فقط تا جابی معنبر .",
+            "column_min": 1006,
+            "row_min": 1571,
+            "column_max": 1164,
+            "row_max": 1589,
+            "width": 158,
+            "height": 18
+        },
+        {
+            "id": 167,
+            "content": "اندن",
+            "column_min": 359,
+            "row_min": 1619,
+            "column_max": 380,
+            "row_max": 1628,
+            "width": 21,
+            "height": 9
+        },
+        {
+            "id": 168,
+            "content": "ادعاشاء واثو. مروحان",
+            "column_min": 384,
+            "row_min": 1616,
+            "column_max": 490,
+            "row_max": 1629,
+            "width": 106,
+            "height": 13
+        },
+        {
+            "id": 169,
+            "content": "٠٦ ١ ٤ ٣",
+            "column_min": 503,
+            "row_min": 1619,
+            "column_max": 529,
+            "row_max": 1626,
+            "width": 26,
+            "height": 7
+        },
+        {
+            "id": 170,
+            "content": "فرآن",
+            "column_min": 689,
+            "row_min": 1616,
+            "column_max": 712,
+            "row_max": 1632,
+            "width": 23,
+            "height": 16
+        },
+        {
+            "id": 171,
+            "content": "معحذات ححن الهن",
+            "column_min": 746,
+            "row_min": 1616,
+            "column_max": 840,
+            "row_max": 1629,
+            "width": 94,
+            "height": 13
+        },
+        {
+            "id": 172,
+            "content": "د؟٠ ٦ ٠٠٠٤",
+            "column_min": 947,
+            "row_min": 1619,
+            "column_max": 997,
+            "row_max": 1628,
+            "width": 50,
+            "height": 9
+        },
+        {
+            "id": 173,
+            "content": "٠ ٠٠١٧١ ٤ ١  ٠ء ٠ خلاؤ ٠٠",
+            "column_min": 1023,
+            "row_min": 1617,
+            "column_max": 1132,
+            "row_max": 1626,
+            "width": 109,
+            "height": 9
+        },
+        {
+            "id": 174,
+            "content": "تعنذلناش كء٠. يرخر,",
+            "column_min": 340,
+            "row_min": 1643,
+            "column_max": 432,
+            "row_max": 1652,
+            "width": 92,
+            "height": 9
+        },
+        {
+            "id": 175,
+            "content": "عالم مثال",
+            "column_min": 448,
+            "row_min": 1639,
+            "column_max": 495,
+            "row_max": 1653,
+            "width": 47,
+            "height": 14
+        },
+        {
+            "id": 176,
+            "content": "٩» ؟ذ",
+            "column_min": 508,
+            "row_min": 1643,
+            "column_max": 529,
+            "row_max": 1652,
+            "width": 21,
+            "height": 9
+        },
+        {
+            "id": 177,
+            "content": "حاتىمت",
+            "column_min": 644,
+            "row_min": 1639,
+            "column_max": 679,
+            "row_max": 1651,
+            "width": 35,
+            "height": 12
+        },
+        {
+            "id": 178,
+            "content": "فوهای انحرافی مسىركان",
+            "column_min": 710,
+            "row_min": 1639,
+            "column_max": 840,
+            "row_max": 1655,
+            "width": 130,
+            "height": 16
+        },
+        {
+            "id": 179,
+            "content": "دلا9ت .٠٠",
+            "column_min": 954,
+            "row_min": 1639,
+            "column_max": 996,
+            "row_max": 1651,
+            "width": 42,
+            "height": 12
+        },
+        {
+            "id": 180,
+            "content": "دبدكاه  دراوبس کنايادی",
+            "column_min": 1043,
+            "row_min": 1639,
+            "column_max": 1149,
+            "row_max": 1653,
+            "width": 106,
+            "height": 14
+        },
+        {
+            "id": 181,
+            "content": "معفويت اودالبسنی",
+            "column_min": 441,
+            "row_min": 1663,
+            "column_max": 530,
+            "row_max": 1677,
+            "width": 89,
+            "height": 14
+        },
+        {
+            "id": 182,
+            "content": "ور ٥",
+            "column_min": 673,
+            "row_min": 1664,
+            "column_max": 697,
+            "row_max": 1673,
+            "width": 24,
+            "height": 9
+        },
+        {
+            "id": 183,
+            "content": "رچمهای روابان حروح",
+            "column_min": 698,
+            "row_min": 1661,
+            "column_max": 802,
+            "row_max": 1677,
+            "width": 104,
+            "height": 16
+        },
+        {
+            "id": 184,
+            "content": "١ ٠١ ٥٠ا؟ م0قرء",
+            "column_min": 940,
+            "row_min": 1664,
+            "column_max": 1023,
+            "row_max": 1673,
+            "width": 83,
+            "height": 9
+        },
+        {
+            "id": 185,
+            "content": "نمو ئ",
+            "column_min": 1035,
+            "row_min": 1664,
+            "column_max": 1063,
+            "row_max": 1673,
+            "width": 28,
+            "height": 9
+        },
+        {
+            "id": 186,
+            "content": "عرفان",
+            "column_min": 1069,
+            "row_min": 1663,
+            "column_max": 1100,
+            "row_max": 1677,
+            "width": 31,
+            "height": 14
+        },
+        {
+            "id": 187,
+            "content": " ٣٠٢ ٨",
+            "column_min": 1111,
+            "row_min": 1664,
+            "column_max": 1148,
+            "row_max": 1673,
+            "width": 37,
+            "height": 9
+        },
+        {
+            "id": 188,
+            "content": "جوابهای سبصینک کاران سوال لعدی",
+            "column_min": 337,
+            "row_min": 1684,
+            "column_max": 530,
+            "row_max": 1700,
+            "width": 193,
+            "height": 16
+        },
+        {
+            "id": 189,
+            "content": "امام زمان )عج ( از غرب اإفسم دوما",
+            "column_min": 642,
+            "row_min": 1684,
+            "column_max": 816,
+            "row_max": 1700,
+            "width": 174,
+            "height": 16
+        },
+        {
+            "id": 190,
+            "content": "صودی کری",
+            "column_min": 991,
+            "row_min": 1686,
+            "column_max": 1043,
+            "row_max": 1700,
+            "width": 52,
+            "height": 14
+        },
+        {
+            "id": 191,
+            "content": "عام صادی)ع( ",
+            "column_min": 1051,
+            "row_min": 1686,
+            "column_max": 1116,
+            "row_max": 1703,
+            "width": 65,
+            "height": 17
+        },
+        {
+            "id": 192,
+            "content": "میارزن",
+            "column_min": 1121,
+            "row_min": 1686,
+            "column_max": 1152,
+            "row_max": 1700,
+            "width": 31,
+            "height": 14
+        },
+        {
+            "id": 193,
+            "content": "fhtn aut",
+            "column_min": 380,
+            "row_min": 1709,
+            "column_max": 420,
+            "row_max": 1718,
+            "width": 40,
+            "height": 9
+        },
+        {
+            "id": 194,
+            "content": "٧=",
+            "column_min": 437,
+            "row_min": 1711,
+            "column_max": 472,
+            "row_max": 1718,
+            "width": 35,
+            "height": 7
+        },
+        {
+            "id": 195,
+            "content": "نمربن تتمم",
+            "column_min": 475,
+            "row_min": 1708,
+            "column_max": 530,
+            "row_max": 1722,
+            "width": 55,
+            "height": 14
+        },
+        {
+            "id": 196,
+            "content": "ظهور امام زمان علی السلام - عرب ا!",
+            "column_min": 667,
+            "row_min": 1705,
+            "column_max": 842,
+            "row_max": 1726,
+            "width": 175,
+            "height": 21
+        },
+        {
+            "id": 197,
+            "content": "خغ ٨9",
+            "column_min": 988,
+            "row_min": 1709,
+            "column_max": 1014,
+            "row_max": 1718,
+            "width": 26,
+            "height": 9
+        },
+        {
+            "id": 198,
+            "content": "نحربمات تاربحی مثنوی اغزون",
+            "column_min": 1017,
+            "row_min": 1706,
+            "column_max": 1149,
+            "row_max": 1722,
+            "width": 132,
+            "height": 16
+        },
+        {
+            "id": 199,
+            "content": "اسلام ناب",
+            "column_min": 483,
+            "row_min": 1762,
+            "column_max": 544,
+            "row_max": 1781,
+            "width": 61,
+            "height": 19
+        },
+        {
+            "id": 200,
+            "content": "صهیونیزم",
+            "column_min": 793,
+            "row_min": 1762,
+            "column_max": 852,
+            "row_max": 1781,
+            "width": 59,
+            "height": 19
+        },
+        {
+            "id": 201,
+            "content": "جریان های افراطی",
+            "column_min": 1060,
+            "row_min": 1760,
+            "column_max": 1161,
+            "row_max": 1781,
+            "width": 101,
+            "height": 21
+        },
+        {
+            "id": 202,
+            "content": "غذم",
+            "column_min": 327,
+            "row_min": 1836,
+            "column_max": 421,
+            "row_max": 1872,
+            "width": 94,
+            "height": 36
+        },
+        {
+            "id": 203,
+            "content": "قدٌ",
+            "column_min": 422,
+            "row_min": 1857,
+            "column_max": 468,
+            "row_max": 1894,
+            "width": 46,
+            "height": 37
+        },
+        {
+            "id": 204,
+            "content": "حضرت رقیه . سند مظلومبت امام حسین )ع",
+            "column_min": 341,
+            "row_min": 1935,
+            "column_max": 542,
+            "row_max": 1951,
+            "width": 201,
+            "height": 16
+        },
+        {
+            "id": 205,
+            "content": "نجاوز آشکار رژبم مهیونیستی به اصل آذادی ...",
+            "column_min": 637,
+            "row_min": 1935,
+            "column_max": 852,
+            "row_max": 1953,
+            "width": 215,
+            "height": 18
+        },
+        {
+            "id": 206,
+            "content": "اده ( از قمه زُنی حمینی نهی امام",
+            "column_min": 1010,
+            "row_min": 1933,
+            "column_max": 1161,
+            "row_max": 1953,
+            "width": 151,
+            "height": 20
+        },
+        {
+            "id": 207,
+            "content": "دانمی",
+            "column_min": 280,
+            "row_min": 1961,
+            "column_max": 310,
+            "row_max": 1977,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 208,
+            "content": "عنوان",
+            "column_min": 348,
+            "row_min": 1963,
+            "column_max": 379,
+            "row_max": 1977,
+            "width": 31,
+            "height": 14
+        },
+        {
+            "id": 209,
+            "content": "اعلبج السلاد ا رقیه",
+            "column_min": 405,
+            "row_min": 1961,
+            "column_max": 499,
+            "row_max": 1977,
+            "width": 94,
+            "height": 16
+        },
+        {
+            "id": 210,
+            "content": "حف ",
+            "column_min": 508,
+            "row_min": 1964,
+            "column_max": 539,
+            "row_max": 1973,
+            "width": 31,
+            "height": 9
+        },
+        {
+            "id": 211,
+            "content": "ممنوعیت ورود مردان زبر 40",
+            "column_min": 590,
+            "row_min": 1961,
+            "column_max": 731,
+            "row_max": 1977,
+            "width": 141,
+            "height": 16
+        },
+        {
+            "id": 212,
+            "content": "مب ",
+            "column_min": 747,
+            "row_min": 1964,
+            "column_max": 768,
+            "row_max": 1973,
+            "width": 21,
+            "height": 9
+        },
+        {
+            "id": 213,
+            "content": "محد ودبت ابجاد",
+            "column_min": 771,
+            "row_min": 1960,
+            "column_max": 854,
+            "row_max": 1977,
+            "width": 83,
+            "height": 17
+        },
+        {
+            "id": 214,
+            "content": "ازپیروژی انقلاب اسلامی ابران, جریانی",
+            "column_min": 953,
+            "row_min": 1959,
+            "column_max": 1142,
+            "row_max": 1983,
+            "width": 189,
+            "height": 24
+        },
+        {
+            "id": 215,
+            "content": "لامت",
+            "column_min": 297,
+            "row_min": 1990,
+            "column_max": 319,
+            "row_max": 1999,
+            "width": 22,
+            "height": 9
+        },
+        {
+            "id": 216,
+            "content": "عالم",
+            "column_min": 327,
+            "row_min": 1987,
+            "column_max": 350,
+            "row_max": 2005,
+            "width": 23,
+            "height": 18
+        },
+        {
+            "id": 217,
+            "content": "أعلیهالسّلام ( حمین امام مظالومبت",
+            "column_min": 370,
+            "row_min": 1987,
+            "column_max": 542,
+            "row_max": 2005,
+            "width": 172,
+            "height": 18
+        },
+        {
+            "id": 218,
+            "content": "توسط رزبم م هیونیسنی . غبر ودمرا قائونی",
+            "column_min": 608,
+            "row_min": 1984,
+            "column_max": 812,
+            "row_max": 2007,
+            "width": 204,
+            "height": 23
+        },
+        {
+            "id": 219,
+            "content": "سال",
+            "column_min": 831,
+            "row_min": 1987,
+            "column_max": 852,
+            "row_max": 2003,
+            "width": 21,
+            "height": 16
+        },
+        {
+            "id": 220,
+            "content": "محافل روشنفکری درابران شکل گرفت که با عزاداری امام",
+            "column_min": 898,
+            "row_min": 1983,
+            "column_max": 1162,
+            "row_max": 2007,
+            "width": 264,
+            "height": 24
+        },
+        {
+            "id": 221,
+            "content": "شهادن رسبدن",
+            "column_min": 277,
+            "row_min": 2015,
+            "column_max": 353,
+            "row_max": 2031,
+            "width": 76,
+            "height": 16
+        },
+        {
+            "id": 222,
+            "content": "طول",
+            "column_min": 415,
+            "row_min": 2015,
+            "column_max": 438,
+            "row_max": 2031,
+            "width": 23,
+            "height": 16
+        },
+        {
+            "id": 223,
+            "content": "مورخان بیشماری",
+            "column_min": 457,
+            "row_min": 2015,
+            "column_max": 542,
+            "row_max": 2031,
+            "width": 85,
+            "height": 16
+        },
+        {
+            "id": 224,
+            "content": "اساس",
+            "column_min": 587,
+            "row_min": 2015,
+            "column_max": 620,
+            "row_max": 2031,
+            "width": 33,
+            "height": 16
+        },
+        {
+            "id": 225,
+            "content": "مواد اعلامبه جهانی حفوف بشر سارگار نبست",
+            "column_min": 637,
+            "row_min": 2013,
+            "column_max": 852,
+            "row_max": 2031,
+            "width": 215,
+            "height": 18
+        },
+        {
+            "id": 226,
+            "content": "پرداخت که در",
+            "column_min": 897,
+            "row_min": 2015,
+            "column_max": 972,
+            "row_max": 2034,
+            "width": 75,
+            "height": 19
+        },
+        {
+            "id": 227,
+            "content": "مخالف",
+            "column_min": 982,
+            "row_min": 2013,
+            "column_max": 1015,
+            "row_max": 2029,
+            "width": 33,
+            "height": 16
+        },
+        {
+            "id": 228,
+            "content": "حسبن اع ( به صورت سننی",
+            "column_min": 1032,
+            "row_min": 2015,
+            "column_max": 1159,
+            "row_max": 2031,
+            "width": 127,
+            "height": 16
+        },
+        {
+            "id": 229,
+            "content": "دادداند . ابشانء..",
+            "column_min": 363,
+            "row_min": 2041,
+            "column_max": 443,
+            "row_max": 2055,
+            "width": 80,
+            "height": 14
+        },
+        {
+            "id": 230,
+            "content": "ابشان درشام کراهی",
+            "column_min": 441,
+            "row_min": 2040,
+            "column_max": 544,
+            "row_max": 2060,
+            "width": 103,
+            "height": 20
+        },
+        {
+            "id": 231,
+            "content": "مسلمانان ماده 18 اين اعلامیه",
+            "column_min": 715,
+            "row_min": 2039,
+            "column_max": 852,
+            "row_max": 2058,
+            "width": 137,
+            "height": 19
+        },
+        {
+            "id": 232,
+            "content": "ذر.ء .",
+            "column_min": 1029,
+            "row_min": 2043,
+            "column_max": 1053,
+            "row_max": 2055,
+            "width": 24,
+            "height": 12
+        },
+        {
+            "id": 233,
+            "content": "خمبنی أرها",
+            "column_min": 1058,
+            "row_min": 2041,
+            "column_max": 1109,
+            "row_max": 2060,
+            "width": 51,
+            "height": 19
+        },
+        {
+            "id": 234,
+            "content": "ننبجه",
+            "column_min": 1131,
+            "row_min": 2043,
+            "column_max": 1161,
+            "row_max": 2057,
+            "width": 30,
+            "height": 14
+        },
+        {
+            "id": 235,
+            "content": "وافسه عاسورا",
+            "column_min": 327,
+            "row_min": 2086,
+            "column_max": 388,
+            "row_max": 2102,
+            "width": 61,
+            "height": 16
+        },
+        {
+            "id": 236,
+            "content": "٠ = -",
+            "column_min": 392,
+            "row_min": 2089,
+            "column_max": 418,
+            "row_max": 2096,
+            "width": 26,
+            "height": 7
+        },
+        {
+            "id": 237,
+            "content": "مام سجاد )٤(",
+            "column_min": 433,
+            "row_min": 2086,
+            "column_max": 499,
+            "row_max": 2102,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 238,
+            "content": "مبارزه ..٠ امار خمینی )رن ( پرای",
+            "column_min": 644,
+            "row_min": 2088,
+            "column_max": 785,
+            "row_max": 2102,
+            "width": 141,
+            "height": 14
+        },
+        {
+            "id": 239,
+            "content": "،٢٠ ٢ ٤٤",
+            "column_min": 789,
+            "row_min": 2087,
+            "column_max": 839,
+            "row_max": 2096,
+            "width": 50,
+            "height": 9
+        },
+        {
+            "id": 240,
+            "content": "وافعه غدبرءء٠ ععلى )٤( حضرت موارد استیاد",
+            "column_min": 939,
+            "row_min": 2086,
+            "column_max": 1149,
+            "row_max": 2102,
+            "width": 210,
+            "height": 16
+        },
+        {
+            "id": 241,
+            "content": "دمر بذاء٠٠",
+            "column_min": 330,
+            "row_min": 2113,
+            "column_max": 373,
+            "row_max": 2122,
+            "width": 43,
+            "height": 9
+        },
+        {
+            "id": 242,
+            "content": "زبان",
+            "column_min": 374,
+            "row_min": 2110,
+            "column_max": 398,
+            "row_max": 2126,
+            "width": 24,
+            "height": 16
+        },
+        {
+            "id": 243,
+            "content": "؟  ٠ ٨٤و",
+            "column_min": 406,
+            "row_min": 2111,
+            "column_max": 460,
+            "row_max": 2120,
+            "width": 54,
+            "height": 9
+        },
+        {
+            "id": 244,
+            "content": "ذوازدن",
+            "column_min": 501,
+            "row_min": 2113,
+            "column_max": 529,
+            "row_max": 2122,
+            "width": 28,
+            "height": 9
+        },
+        {
+            "id": 245,
+            "content": "مذ ٥ ",
+            "column_min": 645,
+            "row_min": 2111,
+            "column_max": 680,
+            "row_max": 2120,
+            "width": 35,
+            "height": 9
+        },
+        {
+            "id": 246,
+            "content": "اره ( برای",
+            "column_min": 682,
+            "row_min": 2110,
+            "column_max": 729,
+            "row_max": 2126,
+            "width": 47,
+            "height": 16
+        },
+        {
+            "id": 247,
+            "content": "ذا٢ت ٠٢ما؟ ا٦اه خامذج-",
+            "column_min": 728,
+            "row_min": 2111,
+            "column_max": 839,
+            "row_max": 2120,
+            "width": 111,
+            "height": 9
+        },
+        {
+            "id": 248,
+            "content": "حتضرت ذبىب أس (",
+            "column_min": 935,
+            "row_min": 2110,
+            "column_max": 1015,
+            "row_max": 2123,
+            "width": 80,
+            "height": 13
+        },
+        {
+            "id": 249,
+            "content": "محمل کوببدن",
+            "column_min": 1017,
+            "row_min": 2110,
+            "column_max": 1081,
+            "row_max": 2126,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 250,
+            "content": "٩ر ز و",
+            "column_min": 1115,
+            "row_min": 2111,
+            "column_max": 1148,
+            "row_max": 2120,
+            "width": 33,
+            "height": 9
+        },
+        {
+            "id": 251,
+            "content": "سين )٤( ",
+            "column_min": 379,
+            "row_min": 2133,
+            "column_max": 424,
+            "row_max": 2149,
+            "width": 45,
+            "height": 16
+        },
+        {
+            "id": 252,
+            "content": "دلبل عدر بیعت امام",
+            "column_min": 436,
+            "row_min": 2133,
+            "column_max": 532,
+            "row_max": 2147,
+            "width": 96,
+            "height": 14
+        },
+        {
+            "id": 253,
+            "content": "خمبئی ارد ( برای مبارزه  ..",
+            "column_min": 644,
+            "row_min": 2133,
+            "column_max": 762,
+            "row_max": 2147,
+            "width": 118,
+            "height": 14
+        },
+        {
+            "id": 254,
+            "content": "داكىكتاى",
+            "column_min": 786,
+            "row_min": 2133,
+            "column_max": 840,
+            "row_max": 2145,
+            "width": 54,
+            "height": 12
+        },
+        {
+            "id": 255,
+            "content": "نحریب",
+            "column_min": 1015,
+            "row_min": 2133,
+            "column_max": 1045,
+            "row_max": 2145,
+            "width": 30,
+            "height": 12
+        },
+        {
+            "id": 256,
+            "content": "امام رضا )٤( دىدکان ",
+            "column_min": 339,
+            "row_min": 2153,
+            "column_max": 429,
+            "row_max": 2171,
+            "width": 90,
+            "height": 18
+        },
+        {
+            "id": 257,
+            "content": "غد >ه",
+            "column_min": 442,
+            "row_min": 2158,
+            "column_max": 477,
+            "row_max": 2167,
+            "width": 35,
+            "height": 9
+        },
+        {
+            "id": 258,
+            "content": "٠  ؟ ",
+            "column_min": 496,
+            "row_min": 2156,
+            "column_max": 529,
+            "row_max": 2165,
+            "width": 33,
+            "height": 9
+        },
+        {
+            "id": 259,
+            "content": "وفاحت بردايان صهونبستنا",
+            "column_min": 703,
+            "row_min": 2155,
+            "column_max": 840,
+            "row_max": 2170,
+            "width": 137,
+            "height": 15
+        },
+        {
+            "id": 260,
+            "content": " راناء. وسد",
+            "column_min": 955,
+            "row_min": 2158,
+            "column_max": 1016,
+            "row_max": 2167,
+            "width": 61,
+            "height": 9
+        },
+        {
+            "id": 261,
+            "content": "محالعت با آرمان آزادى تدس",
+            "column_min": 1019,
+            "row_min": 2155,
+            "column_max": 1149,
+            "row_max": 2171,
+            "width": 130,
+            "height": 16
+        },
+        {
+            "id": 262,
+            "content": "برحى آداب روز",
+            "column_min": 462,
+            "row_min": 2178,
+            "column_max": 530,
+            "row_max": 2192,
+            "width": 68,
+            "height": 14
+        },
+        {
+            "id": 263,
+            "content": "وحسبائه صهبونبست شا کسفا عاى",
+            "column_min": 649,
+            "row_min": 2177,
+            "column_max": 809,
+            "row_max": 2192,
+            "width": 160,
+            "height": 15
+        },
+        {
+            "id": 264,
+            "content": "وثابنا",
+            "column_min": 1004,
+            "row_min": 2182,
+            "column_max": 1037,
+            "row_max": 2191,
+            "width": 33,
+            "height": 9
+        },
+        {
+            "id": 265,
+            "content": ".٦ ",
+            "column_min": 1042,
+            "row_min": 2182,
+            "column_max": 1068,
+            "row_max": 2189,
+            "width": 26,
+            "height": 7
+        },
+        {
+            "id": 266,
+            "content": "رثعر",
+            "column_min": 1085,
+            "row_min": 2182,
+            "column_max": 1113,
+            "row_max": 2191,
+            "width": 28,
+            "height": 9
+        },
+        {
+            "id": 267,
+            "content": "کرابش",
+            "column_min": 1117,
+            "row_min": 2178,
+            "column_max": 1152,
+            "row_max": 2194,
+            "width": 35,
+            "height": 16
+        },
+        {
+            "id": 268,
+            "content": "فیلم کلیب",
+            "column_min": 795,
+            "row_min": 2317,
+            "column_max": 863,
+            "row_max": 2340,
+            "width": 68,
+            "height": 23
+        },
+        {
+            "id": 269,
+            "content": "کتابحاله",
+            "column_min": 1129,
+            "row_min": 2320,
+            "column_max": 1171,
+            "row_max": 2334,
+            "width": 42,
+            "height": 14
+        },
+        {
+            "id": 270,
+            "content": "آبا محابه عقد موقت لمیکردند ؟",
+            "column_min": 1020,
+            "row_min": 2365,
+            "column_max": 1173,
+            "row_max": 2383,
+            "width": 153,
+            "height": 18
+        },
+        {
+            "id": 271,
+            "content": "مبv ثا",
+            "column_min": 605,
+            "row_min": 2378,
+            "column_max": 626,
+            "row_max": 2387,
+            "width": 21,
+            "height": 9
+        },
+        {
+            "id": 272,
+            "content": "100007~3060",
+            "column_min": 725,
+            "row_min": 2380,
+            "column_max": 775,
+            "row_max": 2387,
+            "width": 50,
+            "height": 7
+        },
+        {
+            "id": 273,
+            "content": "آيابرای امام حسین )ع( دختری اسا وجود داشته بهاسم",
+            "column_min": 332,
+            "row_min": 2470,
+            "column_max": 519,
+            "row_max": 2531,
+            "width": 187,
+            "height": 61
+        },
+        {
+            "id": 274,
+            "content": "شماتابهحال صحبت های اس( راشنیده ايل ٢>",
+            "column_min": 610,
+            "row_min": 2477,
+            "column_max": 770,
+            "row_max": 2529,
+            "width": 160,
+            "height": 52
+        },
+        {
+            "id": 275,
+            "content": "پرسش باسخ",
+            "column_min": 488,
+            "row_min": 2668,
+            "column_max": 542,
+            "row_max": 2684,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 276,
+            "content": "آبااز نظر تاریدی ورود کاروان اشل بیت",
+            "column_min": 360,
+            "row_min": 2710,
+            "column_max": 532,
+            "row_max": 2726,
+            "width": 172,
+            "height": 16
+        },
+        {
+            "id": 277,
+            "content": "اعاممادى )٤( نزد سبعء واهل",
+            "column_min": 694,
+            "row_min": 2710,
+            "column_max": 842,
+            "row_max": 2726,
+            "width": 148,
+            "height": 16
+        },
+        {
+            "id": 278,
+            "content": "سبس چراء .",
+            "column_min": 341,
+            "row_min": 2734,
+            "column_max": 414,
+            "row_max": 2748,
+            "width": 73,
+            "height": 14
+        },
+        {
+            "id": 279,
+            "content": "قذر سناسی",
+            "column_min": 753,
+            "row_min": 2734,
+            "column_max": 814,
+            "row_max": 2748,
+            "width": 61,
+            "height": 14
+        },
+        {
+            "id": 280,
+            "content": "آبا بهئر نبود امام عمیء إلن ملجم را ععوءءء",
+            "column_min": 339,
+            "row_min": 2755,
+            "column_max": 532,
+            "row_max": 2771,
+            "width": 193,
+            "height": 16
+        },
+        {
+            "id": 281,
+            "content": "تعکیکا",
+            "column_min": 668,
+            "row_min": 2755,
+            "column_max": 703,
+            "row_max": 2769,
+            "width": 35,
+            "height": 14
+        },
+        {
+            "id": 282,
+            "content": "٢ذ>١چ,",
+            "column_min": 716,
+            "row_min": 2758,
+            "column_max": 747,
+            "row_max": 2765,
+            "width": 31,
+            "height": 7
+        },
+        {
+            "id": 283,
+            "content": "وربع ثروث در ایالات",
+            "column_min": 750,
+            "row_min": 2755,
+            "column_max": 837,
+            "row_max": 2771,
+            "width": 87,
+            "height": 16
+        },
+        {
+            "id": 284,
+            "content": "اشتراک درخبرنامه روزانه",
+            "column_min": 975,
+            "row_min": 2764,
+            "column_max": 1090,
+            "row_max": 2781,
+            "width": 115,
+            "height": 17
+        },
+        {
+            "id": 285,
+            "content": "ددوزم ندر سعر< حرام .٠٠",
+            "column_min": 335,
+            "row_min": 2782,
+            "column_max": 437,
+            "row_max": 2791,
+            "width": 102,
+            "height": 9
+        },
+        {
+            "id": 286,
+            "content": "چرا از دیدکان ",
+            "column_min": 468,
+            "row_min": 2777,
+            "column_max": 530,
+            "row_max": 2795,
+            "width": 62,
+            "height": 18
+        },
+        {
+            "id": 287,
+            "content": "محرم تعظيم سعائر الهىاست",
+            "column_min": 696,
+            "row_min": 2779,
+            "column_max": 837,
+            "row_max": 2795,
+            "width": 141,
+            "height": 16
+        },
+        {
+            "id": 288,
+            "content": "ابمىل سها",
+            "column_min": 909,
+            "row_min": 2795,
+            "column_max": 958,
+            "row_max": 2807,
+            "width": 49,
+            "height": 12
+        },
+        {
+            "id": 289,
+            "content": "رؤرانه وبزث ,",
+            "column_min": 970,
+            "row_min": 2795,
+            "column_max": 1022,
+            "row_max": 2807,
+            "width": 52,
+            "height": 12
+        },
+        {
+            "id": 290,
+            "content": "١را س.",
+            "column_min": 1026,
+            "row_min": 2794,
+            "column_max": 1054,
+            "row_max": 2803,
+            "width": 28,
+            "height": 9
+        },
+        {
+            "id": 291,
+            "content": "خبرنامه",
+            "column_min": 1058,
+            "row_min": 2795,
+            "column_max": 1093,
+            "row_max": 2807,
+            "width": 35,
+            "height": 12
+        },
+        {
+            "id": 292,
+            "content": "عصوبن",
+            "column_min": 1107,
+            "row_min": 2795,
+            "column_max": 1142,
+            "row_max": 2807,
+            "width": 35,
+            "height": 12
+        },
+        {
+            "id": 293,
+            "content": "بنهای هندو است؟ عرادت آبا يوکا",
+            "column_min": 372,
+            "row_min": 2800,
+            "column_max": 532,
+            "row_max": 2818,
+            "width": 160,
+            "height": 18
+        },
+        {
+            "id": 294,
+            "content": "نوسط حضرت",
+            "column_min": 623,
+            "row_min": 2802,
+            "column_max": 684,
+            "row_max": 2814,
+            "width": 61,
+            "height": 12
+        },
+        {
+            "id": 295,
+            "content": "اعداف قباء امام حسبن )٤",
+            "column_min": 684,
+            "row_min": 2802,
+            "column_max": 814,
+            "row_max": 2818,
+            "width": 130,
+            "height": 16
+        },
+        {
+            "id": 296,
+            "content": "ارسال خواشد",
+            "column_min": 1091,
+            "row_min": 2814,
+            "column_max": 1152,
+            "row_max": 2826,
+            "width": 61,
+            "height": 12
+        },
+        {
+            "id": 297,
+            "content": "حضرت حديجه فبل از ازدواج با ببامبر",
+            "column_min": 346,
+            "row_min": 2824,
+            "column_max": 518,
+            "row_max": 2840,
+            "width": 172,
+            "height": 16
+        },
+        {
+            "id": 298,
+            "content": "عربن بباعبراع درحق دسمنان على )٤ا٠٠٠",
+            "column_min": 632,
+            "row_min": 2824,
+            "column_max": 837,
+            "row_max": 2840,
+            "width": 205,
+            "height": 16
+        },
+        {
+            "id": 299,
+            "content": "للرثتن٠٠ء",
+            "column_min": 356,
+            "row_min": 2851,
+            "column_max": 399,
+            "row_max": 2860,
+            "width": 43,
+            "height": 9
+        },
+        {
+            "id": 300,
+            "content": "٤١ حر ابتدا از ولی چرا امام",
+            "column_min": 403,
+            "row_min": 2845,
+            "column_max": 530,
+            "row_max": 2863,
+            "width": 127,
+            "height": 18
+        },
+        {
+            "id": 301,
+            "content": "خلهای ...",
+            "column_min": 639,
+            "row_min": 2847,
+            "column_max": 679,
+            "row_max": 2859,
+            "width": 40,
+            "height": 12
+        },
+        {
+            "id": 302,
+            "content": "سیو0های مباززه امام هادی )٤{",
+            "column_min": 691,
+            "row_min": 2846,
+            "column_max": 840,
+            "row_max": 2863,
+            "width": 149,
+            "height": 17
+        },
+        {
+            "id": 303,
+            "content": "RSS",
+            "column_min": 1009,
+            "row_min": 2839,
+            "column_max": 1065,
+            "row_max": 2864,
+            "width": 56,
+            "height": 25
+        },
+        {
+            "id": 304,
+            "content": "٢ ٦٦  ٥ ٨ ٨ ١٦  ٦ ٤ ٨٥٨٧١",
+            "column_min": 390,
+            "row_min": 2992,
+            "column_max": 472,
+            "row_max": 2999,
+            "width": 82,
+            "height": 7
+        },
+        {
+            "id": 305,
+            "content": "٦7 ٦٢",
+            "column_min": 489,
+            "row_min": 2990,
+            "column_max": 510,
+            "row_max": 2999,
+            "width": 21,
+            "height": 9
+        },
+        {
+            "id": 306,
+            "content": "بلاسان ,",
+            "column_min": 549,
+            "row_min": 2991,
+            "column_max": 577,
+            "row_max": 3003,
+            "width": 28,
+            "height": 12
+        },
+        {
+            "id": 307,
+            "content": "داسد ااسىسادة ار سعالب",
+            "column_min": 623,
+            "row_min": 2991,
+            "column_max": 724,
+            "row_max": 3003,
+            "width": 101,
+            "height": 12
+        },
+        {
+            "id": 308,
+            "content": "ات +",
+            "column_min": 742,
+            "row_min": 2992,
+            "column_max": 768,
+            "row_max": 2999,
+            "width": 26,
+            "height": 7
+        },
+        {
+            "id": 309,
+            "content": "بابكاه جامع فرف . ادبان  معنوىی ا سايت مىعلى",
+            "column_min": 776,
+            "row_min": 2989,
+            "column_max": 974,
+            "row_max": 3005,
+            "width": 198,
+            "height": 16
+        },
+        {
+            "id": 310,
+            "content": "نسام تفوق",
+            "column_min": 1006,
+            "row_min": 2991,
+            "column_max": 1050,
+            "row_max": 3003,
+            "width": 44,
+            "height": 12
+        },
+        {
+            "id": 311,
+            "content": "یوندها",
+            "column_min": 790,
+            "row_min": 8,
+            "column_max": 831,
+            "row_max": 30,
+            "width": 41,
+            "height": 22
+        },
+        {
+            "id": 312,
+            "content": "_کارهایی",
+            "column_min": 464,
+            "row_min": 548,
+            "column_max": 508,
+            "row_max": 568,
+            "width": 44,
+            "height": 20
+        },
+        {
+            "id": 313,
+            "content": "دتالبت",
+            "column_min": 707,
+            "row_min": 675,
+            "column_max": 740,
+            "row_max": 691,
+            "width": 33,
+            "height": 16
+        },
+        {
+            "id": 314,
+            "content": "کرابی",
+            "column_min": 414,
+            "row_min": 817,
+            "column_max": 452,
+            "row_max": 841,
+            "width": 38,
+            "height": 24
+        },
+        {
+            "id": 315,
+            "content": "دبدگان",
+            "column_min": 1118,
+            "row_min": 1167,
+            "column_max": 1149,
+            "row_max": 1182,
+            "width": 31,
+            "height": 15
+        },
+        {
+            "id": 316,
+            "content": "بلادنر٢",
+            "column_min": 957,
+            "row_min": 1192,
+            "column_max": 986,
+            "row_max": 1206,
+            "width": 29,
+            "height": 14
+        },
+        {
+            "id": 317,
+            "content": "ببروان",
+            "column_min": 817,
+            "row_min": 1488,
+            "column_max": 853,
+            "row_max": 1510,
+            "width": 36,
+            "height": 22
+        },
+        {
+            "id": 318,
+            "content": " فانون ",
+            "column_min": 467,
+            "row_min": 1567,
+            "column_max": 502,
+            "row_max": 1591,
+            "width": 35,
+            "height": 24
+        },
+        {
+            "id": 319,
+            "content": "حدب",
+            "column_min": 329,
+            "row_min": 1616,
+            "column_max": 355,
+            "row_max": 1630,
+            "width": 26,
+            "height": 14
+        },
+        {
+            "id": 320,
+            "content": "نعت تالبر",
+            "column_min": 896,
+            "row_min": 1954,
+            "column_max": 952,
+            "row_max": 1979,
+            "width": 56,
+            "height": 25
+        },
+        {
+            "id": 321,
+            "content": " ئاریخ",
+            "column_min": 381,
+            "row_min": 2010,
+            "column_max": 416,
+            "row_max": 2035,
+            "width": 35,
+            "height": 25
+        },
+        {
+            "id": 322,
+            "content": "اسلامی ااف",
+            "column_min": 416,
+            "row_min": 2729,
+            "column_max": 487,
+            "row_max": 2746,
+            "width": 71,
+            "height": 17
+        }
+    ]
+}

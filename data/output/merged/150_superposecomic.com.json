@@ -1,0 +1,376 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Block",
+            "height": 114,
+            "width": 432,
+            "position": {
+                "column_min": 194,
+                "row_min": 3,
+                "column_max": 626,
+                "row_max": 117
+            },
+            "children": [
+                1,
+                2
+            ]
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 30,
+            "width": 18,
+            "position": {
+                "column_min": 309,
+                "row_min": 25,
+                "column_max": 327,
+                "row_max": 55
+            },
+            "parent": 0
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 26,
+            "width": 10,
+            "position": {
+                "column_min": 391,
+                "row_min": 24,
+                "column_max": 401,
+                "row_max": 50
+            },
+            "parent": 0
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 7,
+            "width": 26,
+            "position": {
+                "column_min": 453,
+                "row_min": 128,
+                "column_max": 479,
+                "row_max": 135
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 45,
+            "width": 30,
+            "position": {
+                "column_min": 293,
+                "row_min": 136,
+                "column_max": 323,
+                "row_max": 181
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 24,
+            "width": 16,
+            "position": {
+                "column_min": 458,
+                "row_min": 138,
+                "column_max": 474,
+                "row_max": 162
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 43,
+            "width": 31,
+            "position": {
+                "column_min": 360,
+                "row_min": 144,
+                "column_max": 391,
+                "row_max": 187
+            }
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 24,
+            "width": 14,
+            "position": {
+                "column_min": 432,
+                "row_min": 143,
+                "column_max": 446,
+                "row_max": 167
+            }
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 7,
+            "width": 341,
+            "position": {
+                "column_min": 228,
+                "row_min": 205,
+                "column_max": 569,
+                "row_max": 212
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 22,
+            "width": 342,
+            "position": {
+                "column_min": 228,
+                "row_min": 214,
+                "column_max": 570,
+                "row_max": 236
+            }
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 14,
+            "width": 229,
+            "position": {
+                "column_min": 321,
+                "row_min": 256,
+                "column_max": 550,
+                "row_max": 270
+            }
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "height": 17,
+            "width": 30,
+            "position": {
+                "column_min": 269,
+                "row_min": 273,
+                "column_max": 299,
+                "row_max": 290
+            }
+        },
+        {
+            "id": 12,
+            "class": "Compo",
+            "height": 11,
+            "width": 11,
+            "position": {
+                "column_min": 301,
+                "row_min": 280,
+                "column_max": 312,
+                "row_max": 291
+            }
+        },
+        {
+            "id": 13,
+            "class": "Compo",
+            "height": 23,
+            "width": 47,
+            "position": {
+                "column_min": 716,
+                "row_min": 320,
+                "column_max": 763,
+                "row_max": 343
+            }
+        },
+        {
+            "id": 14,
+            "class": "Compo",
+            "height": 59,
+            "width": 188,
+            "position": {
+                "column_min": 315,
+                "row_min": 436,
+                "column_max": 503,
+                "row_max": 495
+            }
+        },
+        {
+            "id": 15,
+            "class": "Compo",
+            "height": 22,
+            "width": 39,
+            "position": {
+                "column_min": 389,
+                "row_min": 531,
+                "column_max": 428,
+                "row_max": 553
+            }
+        },
+        {
+            "id": 16,
+            "class": "Text",
+            "height": 10,
+            "width": 70,
+            "position": {
+                "column_min": 725,
+                "row_min": 258,
+                "column_max": 795,
+                "row_max": 268
+            },
+            "text_content": "STAPT P EA DIG"
+        },
+        {
+            "id": 17,
+            "class": "Text",
+            "height": 8,
+            "width": 57,
+            "position": {
+                "column_min": 725,
+                "row_min": 275,
+                "column_max": 782,
+                "row_max": 283
+            },
+            "text_content": "٤ ٥ ٥٥ ٦٢؟٥٦٤"
+        },
+        {
+            "id": 18,
+            "class": "Text",
+            "height": 12,
+            "width": 192,
+            "position": {
+                "column_min": 313,
+                "row_min": 289,
+                "column_max": 505,
+                "row_max": 301
+            },
+            "text_content": "An ongoing queer sci-fi horror comic about physics"
+        },
+        {
+            "id": 19,
+            "class": "Text",
+            "height": 10,
+            "width": 59,
+            "position": {
+                "column_min": 717,
+                "row_min": 288,
+                "column_max": 776,
+                "row_max": 298
+            },
+            "text_content": "CURRENT ARC:"
+        },
+        {
+            "id": 20,
+            "class": "Text",
+            "height": 17,
+            "width": 132,
+            "position": {
+                "column_min": 343,
+                "row_min": 305,
+                "column_max": 475,
+                "row_max": 322
+            },
+            "text_content": "On the Atlantic coast, there s a town named PORT CITY-"
+        },
+        {
+            "id": 21,
+            "class": "Text",
+            "height": 10,
+            "width": 48,
+            "position": {
+                "column_min": 716,
+                "row_min": 303,
+                "column_max": 764,
+                "row_max": 313
+            },
+            "text_content": "E٧ENT 1981="
+        },
+        {
+            "id": 22,
+            "class": "Text",
+            "height": 10,
+            "width": 67,
+            "position": {
+                "column_min": 380,
+                "row_min": 328,
+                "column_max": 447,
+                "row_max": 338
+            },
+            "text_content": "place out of time"
+        },
+        {
+            "id": 23,
+            "class": "Text",
+            "height": 23,
+            "width": 38,
+            "position": {
+                "column_min": 14,
+                "row_min": 341,
+                "column_max": 52,
+                "row_max": 364
+            },
+            "text_content": "از٩; 5ا%"
+        },
+        {
+            "id": 24,
+            "class": "Text",
+            "height": 28,
+            "width": 255,
+            "position": {
+                "column_min": 282,
+                "row_min": 340,
+                "column_max": 537,
+                "row_max": 368
+            },
+            "text_content": "While a tourist destination Port City is also home to ROMAN LABS company now floundering in the 198Os tech boom  boasting popular beach and boardwalk an aerospace turned tech"
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 42,
+            "width": 189,
+            "position": {
+                "column_min": 314,
+                "row_min": 372,
+                "column_max": 503,
+                "row_max": 414
+            },
+            "text_content": "Rafael and Royal grew up here These are the shores where Kas is beached struggding and desperate for change put into something to finally shake town and their Iives from standstill theyhe Each of them"
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 13,
+            "width": 161,
+            "position": {
+                "column_min": 328,
+                "row_min": 416,
+                "column_max": 489,
+                "row_max": 429
+            },
+            "text_content": "Changing history begins with the machine "
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 27,
+            "width": 180,
+            "position": {
+                "column_min": 320,
+                "row_min": 579,
+                "column_max": 500,
+                "row_max": 606
+            },
+            "text_content": "SUPERPOSE and all related conceptsIsites created by seosamh and anka 198X-201 6-ongoing"
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 13,
+            "width": 35,
+            "position": {
+                "column_min": 392,
+                "row_min": 611,
+                "column_max": 427,
+                "row_max": 624
+            },
+            "text_content": "AeoCues ك٥٧R ٧ ك٧ ٤٤لن ٥٧٤"
+        }
+    ],
+    "img_shape": [
+        639,
+        799,
+        3
+    ]
+}

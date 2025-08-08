@@ -1,0 +1,1369 @@
+{
+    "img_shape": [
+        7843,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "علم و فناورى",
+            "column_min": 434,
+            "row_min": 48,
+            "column_max": 503,
+            "row_max": 68,
+            "width": 69,
+            "height": 20
+        },
+        {
+            "id": 1,
+            "content": "شمارن رند اختصاصى ويژه شما",
+            "column_min": 109,
+            "row_min": 139,
+            "column_max": 319,
+            "row_max": 160,
+            "width": 210,
+            "height": 21
+        },
+        {
+            "id": 2,
+            "content": "آخرین اخبار",
+            "column_min": 495,
+            "row_min": 164,
+            "column_max": 564,
+            "row_max": 184,
+            "width": 69,
+            "height": 20
+        },
+        {
+            "id": 3,
+            "content": "مهاجم برزيلى به",
+            "column_min": 421,
+            "row_min": 201,
+            "column_max": 509,
+            "row_max": 221,
+            "width": 88,
+            "height": 20
+        },
+        {
+            "id": 4,
+            "content": "تخفیفل رئال ماددید",
+            "column_min": 579,
+            "row_min": 199,
+            "column_max": 683,
+            "row_max": 241,
+            "width": 104,
+            "height": 42
+        },
+        {
+            "id": 5,
+            "content": "رفاه کا گ ان",
+            "column_min": 115,
+            "row_min": 244,
+            "column_max": 221,
+            "row_max": 264,
+            "width": 106,
+            "height": 20
+        },
+        {
+            "id": 6,
+            "content": "خريد جديد براى باشكاه",
+            "column_min": 556,
+            "row_min": 244,
+            "column_max": 681,
+            "row_max": 264,
+            "width": 125,
+            "height": 20
+        },
+        {
+            "id": 7,
+            "content": "جهارم نهایی",
+            "column_min": 440,
+            "row_min": 268,
+            "column_max": 503,
+            "row_max": 288,
+            "width": 63,
+            "height": 20
+        },
+        {
+            "id": 8,
+            "content": "نجراز بزرك اردوى يرسيوليسر",
+            "column_min": 483,
+            "row_min": 317,
+            "column_max": 638,
+            "row_max": 331,
+            "width": 155,
+            "height": 14
+        },
+        {
+            "id": 9,
+            "content": "اینترنت پرحجم برای",
+            "column_min": 137,
+            "row_min": 346,
+            "column_max": 364,
+            "row_max": 382,
+            "width": 227,
+            "height": 36
+        },
+        {
+            "id": 10,
+            "content": "ولاذ مدتط",
+            "column_min": 187,
+            "row_min": 384,
+            "column_max": 357,
+            "row_max": 412,
+            "width": 170,
+            "height": 28
+        },
+        {
+            "id": 11,
+            "content": "زلزله در جزی",
+            "column_min": 550,
+            "row_min": 385,
+            "column_max": 613,
+            "row_max": 405,
+            "width": 63,
+            "height": 20
+        },
+        {
+            "id": 12,
+            "content": "ساخالين در شرق |",
+            "column_min": 587,
+            "row_min": 403,
+            "column_max": 681,
+            "row_max": 423,
+            "width": 94,
+            "height": 20
+        },
+        {
+            "id": 13,
+            "content": "هم دنبال صدور رأى",
+            "column_min": 434,
+            "row_min": 427,
+            "column_max": 534,
+            "row_max": 448,
+            "width": 100,
+            "height": 21
+        },
+        {
+            "id": 14,
+            "content": "نوجوانان ايران برا",
+            "column_min": 855,
+            "row_min": 451,
+            "column_max": 988,
+            "row_max": 479,
+            "width": 133,
+            "height": 28
+        },
+        {
+            "id": 15,
+            "content": "دفاع",
+            "column_min": 1327,
+            "row_min": 451,
+            "column_max": 1368,
+            "row_max": 479,
+            "width": 41,
+            "height": 28
+        },
+        {
+            "id": 16,
+            "content": "الستاد",
+            "column_min": 1316,
+            "row_min": 483,
+            "column_max": 1367,
+            "row_max": 503,
+            "width": 51,
+            "height": 20
+        },
+        {
+            "id": 17,
+            "content": "يان تلويزب",
+            "column_min": 452,
+            "row_min": 513,
+            "column_max": 503,
+            "row_max": 534,
+            "width": 51,
+            "height": 21
+        },
+        {
+            "id": 18,
+            "content": "مورد يرونده عليرضا",
+            "column_min": 581,
+            "row_min": 532,
+            "column_max": 681,
+            "row_max": 552,
+            "width": 100,
+            "height": 20
+        },
+        {
+            "id": 19,
+            "content": "ادزونترین بلیط هواپیما",
+            "column_min": 181,
+            "row_min": 573,
+            "column_max": 363,
+            "row_max": 602,
+            "width": 182,
+            "height": 29
+        },
+        {
+            "id": 20,
+            "content": "تعطیلی یاک کردن صورت مسئله است نه چاره م مشکل کم آب",
+            "column_min": 851,
+            "row_min": 569,
+            "column_max": 1173,
+            "row_max": 608,
+            "width": 322,
+            "height": 39
+        },
+        {
+            "id": 21,
+            "content": "خارجی ,",
+            "column_min": 187,
+            "row_min": 610,
+            "column_max": 253,
+            "row_max": 639,
+            "width": 66,
+            "height": 29
+        },
+        {
+            "id": 22,
+            "content": " داخلی |",
+            "column_min": 284,
+            "row_min": 609,
+            "column_max": 370,
+            "row_max": 646,
+            "width": 86,
+            "height": 37
+        },
+        {
+            "id": 23,
+            "content": "خواضنوده شدنیای گرو در نپال .",
+            "column_min": 438,
+            "row_min": 671,
+            "column_max": 589,
+            "row_max": 713,
+            "width": 151,
+            "height": 42
+        },
+        {
+            "id": 24,
+            "content": "١ ٨٠٧ ریشتر",
+            "column_min": 415,
+            "row_min": 715,
+            "column_max": 478,
+            "row_max": 736,
+            "width": 63,
+            "height": 21
+        },
+        {
+            "id": 25,
+            "content": "مركز لرزدنگاری آمریکا قدرت زلزله ",
+            "column_min": 513,
+            "row_min": 715,
+            "column_max": 681,
+            "row_max": 736,
+            "width": 168,
+            "height": 21
+        },
+        {
+            "id": 26,
+            "content": "آمبولانس درمرز شلمح",
+            "column_min": 746,
+            "row_min": 728,
+            "column_max": 883,
+            "row_max": 748,
+            "width": 137,
+            "height": 20
+        },
+        {
+            "id": 27,
+            "content": "تجهیذ ا١ یا",
+            "column_min": 1108,
+            "row_min": 728,
+            "column_max": 1171,
+            "row_max": 748,
+            "width": 63,
+            "height": 20
+        },
+        {
+            "id": 28,
+            "content": "وابقاعد وفوفریت",
+            "column_min": 536,
+            "row_min": 854,
+            "column_max": 603,
+            "row_max": 891,
+            "width": 67,
+            "height": 37
+        },
+        {
+            "id": 29,
+            "content": "خگاوج ت  برق سد کرج از = شبکه تهران",
+            "column_min": 497,
+            "row_min": 897,
+            "column_max": 683,
+            "row_max": 941,
+            "width": 186,
+            "height": 44
+        },
+        {
+            "id": 30,
+            "content": "کسردار نائینی : جنگ تحمیلی ١٢ روزه رژیم صهیونیستی وآمریکاء جنگ ایران",
+            "column_min": 771,
+            "row_min": 905,
+            "column_max": 1165,
+            "row_max": 926,
+            "width": 394,
+            "height": 21
+        },
+        {
+            "id": 31,
+            "content": "باکل ناتوبود",
+            "column_min": 1089,
+            "row_min": 930,
+            "column_max": 1171,
+            "row_max": 950,
+            "width": 82,
+            "height": 20
+        },
+        {
+            "id": 32,
+            "content": "فت قيمت سكه وطلاهمزمان با كاهش",
+            "column_min": 470,
+            "row_min": 942,
+            "column_max": 675,
+            "row_max": 962,
+            "width": 205,
+            "height": 20
+        },
+        {
+            "id": 33,
+            "content": " ایقتْداز",
+            "column_min": 1069,
+            "row_min": 952,
+            "column_max": 1112,
+            "row_max": 995,
+            "width": 43,
+            "height": 43
+        },
+        {
+            "id": 34,
+            "content": "بیرتَری اقَتة",
+            "column_min": 634,
+            "row_min": 1032,
+            "column_max": 683,
+            "row_max": 1075,
+            "width": 49,
+            "height": 43
+        },
+        {
+            "id": 35,
+            "content": "آغاز فروش بلیط اربعین با نرخ مصوب",
+            "column_min": 960,
+            "row_min": 1077,
+            "column_max": 1171,
+            "row_max": 1097,
+            "width": 211,
+            "height": 20
+        },
+        {
+            "id": 36,
+            "content": "موركشتهای مشترک و نظارت بر",
+            "column_min": 807,
+            "row_min": 1095,
+            "column_max": 975,
+            "row_max": 1116,
+            "width": 168,
+            "height": 21
+        },
+        {
+            "id": 37,
+            "content": "جداب : آبا قطع",
+            "column_min": 507,
+            "row_min": 1114,
+            "column_max": 589,
+            "row_max": 1134,
+            "width": 82,
+            "height": 20
+        },
+        {
+            "id": 38,
+            "content": "بمانه ا دراى كسرء",
+            "column_min": 440,
+            "row_min": 1163,
+            "column_max": 534,
+            "row_max": 1177,
+            "width": 94,
+            "height": 14
+        },
+        {
+            "id": 39,
+            "content": "کشتی فعال ترین فدراسیون آیران در جنگ 1٢",
+            "column_min": 924,
+            "row_min": 1248,
+            "column_max": 1165,
+            "row_max": 1269,
+            "width": 241,
+            "height": 21
+        },
+        {
+            "id": 40,
+            "content": "نرايط بحرانى به |",
+            "column_min": 875,
+            "row_min": 1291,
+            "column_max": 962,
+            "row_max": 1312,
+            "width": 87,
+            "height": 21
+        },
+        {
+            "id": 41,
+            "content": "يادداشت |",
+            "column_min": 629,
+            "row_min": 1303,
+            "column_max": 700,
+            "row_max": 1331,
+            "width": 71,
+            "height": 28
+        },
+        {
+            "id": 42,
+            "content": "ُزنْدایص عدا یومیکا می3ْ",
+            "column_min": 516,
+            "row_min": 1344,
+            "column_max": 622,
+            "row_max": 1394,
+            "width": 106,
+            "height": 50
+        },
+        {
+            "id": 43,
+            "content": "صهیونی جنگ ایران واسراییل درگفتوگوبا یک تحلیلگر مسائل",
+            "column_min": 731,
+            "row_min": 1407,
+            "column_max": 1063,
+            "row_max": 1443,
+            "width": 332,
+            "height": 36
+        },
+        {
+            "id": 44,
+            "content": "يلماسى ترانزيه",
+            "column_min": 421,
+            "row_min": 1432,
+            "column_max": 497,
+            "row_max": 1453,
+            "width": 76,
+            "height": 21
+        },
+        {
+            "id": 45,
+            "content": "تخوانى در تهران",
+            "column_min": 115,
+            "row_min": 1463,
+            "column_max": 221,
+            "row_max": 1483,
+            "width": 106,
+            "height": 20
+        },
+        {
+            "id": 46,
+            "content": "هترين جراح بينى",
+            "column_min": 237,
+            "row_min": 1463,
+            "column_max": 350,
+            "row_max": 1483,
+            "width": 113,
+            "height": 20
+        },
+        {
+            "id": 47,
+            "content": "ابَّران بقا وِیبرزَئ زقٌَْ",
+            "column_min": 510,
+            "row_min": 1429,
+            "column_max": 622,
+            "row_max": 1480,
+            "width": 112,
+            "height": 51
+        },
+        {
+            "id": 48,
+            "content": "انسجام ایرانیان : روایت ایران ضعیف رادرهم شکست",
+            "column_min": 874,
+            "row_min": 1456,
+            "column_max": 1172,
+            "row_max": 1484,
+            "width": 298,
+            "height": 28
+        },
+        {
+            "id": 49,
+            "content": "کنندگان",
+            "column_min": 758,
+            "row_min": 1481,
+            "column_max": 803,
+            "row_max": 1502,
+            "width": 45,
+            "height": 21
+        },
+        {
+            "id": 50,
+            "content": "د بُرای اَةٍ",
+            "column_min": 873,
+            "row_min": 1485,
+            "column_max": 915,
+            "row_max": 1528,
+            "width": 42,
+            "height": 43
+        },
+        {
+            "id": 51,
+            "content": "اين روایت",
+            "column_min": 1059,
+            "row_min": 1524,
+            "column_max": 1110,
+            "row_max": 1545,
+            "width": 51,
+            "height": 21
+        },
+        {
+            "id": 52,
+            "content": "خريد انواء يكيج",
+            "column_min": 250,
+            "row_min": 1536,
+            "column_max": 350,
+            "row_max": 1557,
+            "width": 100,
+            "height": 21
+        },
+        {
+            "id": 53,
+            "content": "هران 9 واشنكتن ; بازيكران",
+            "column_min": 476,
+            "row_min": 1604,
+            "column_max": 607,
+            "row_max": 1624,
+            "width": 131,
+            "height": 20
+        },
+        {
+            "id": 54,
+            "content": "موزبلاگ",
+            "column_min": 152,
+            "row_min": 1653,
+            "column_max": 203,
+            "row_max": 1673,
+            "width": 51,
+            "height": 20
+        },
+        {
+            "id": 55,
+            "content": "صرافى بيت يونيكس",
+            "column_min": 231,
+            "row_min": 1653,
+            "column_max": 356,
+            "row_max": 1673,
+            "width": 125,
+            "height": 20
+        },
+        {
+            "id": 56,
+            "content": "اطلاء رسانى دقيق",
+            "column_min": 930,
+            "row_min": 1653,
+            "column_max": 1024,
+            "row_max": 1673,
+            "width": 94,
+            "height": 20
+        },
+        {
+            "id": 57,
+            "content": "اینفوگراف",
+            "column_min": 636,
+            "row_min": 1720,
+            "column_max": 699,
+            "row_max": 1741,
+            "width": 63,
+            "height": 21
+        },
+        {
+            "id": 58,
+            "content": "نمایندگی خدمات",
+            "column_min": 243,
+            "row_min": 1762,
+            "column_max": 357,
+            "row_max": 1791,
+            "width": 114,
+            "height": 29
+        },
+        {
+            "id": 59,
+            "content": "اطلاعیة مهم فدراسیون تکو",
+            "column_min": 1016,
+            "row_min": 1763,
+            "column_max": 1171,
+            "row_max": 1784,
+            "width": 155,
+            "height": 21
+        },
+        {
+            "id": 60,
+            "content": "GBA Roms",
+            "column_min": 274,
+            "row_min": 1800,
+            "column_max": 356,
+            "row_max": 1820,
+            "width": 82,
+            "height": 20
+        },
+        {
+            "id": 61,
+            "content": "صرافى توبيت",
+            "column_min": 146,
+            "row_min": 1843,
+            "column_max": 233,
+            "row_max": 1863,
+            "width": 87,
+            "height": 20
+        },
+        {
+            "id": 62,
+            "content": "صرافى ال بانك",
+            "column_min": 256,
+            "row_min": 1843,
+            "column_max": 356,
+            "row_max": 1863,
+            "width": 100,
+            "height": 20
+        },
+        {
+            "id": 63,
+            "content": "ا برتر جهان",
+            "column_min": 917,
+            "row_min": 1934,
+            "column_max": 982,
+            "row_max": 1962,
+            "width": 65,
+            "height": 28
+        },
+        {
+            "id": 64,
+            "content": "جمع کاراته",
+            "column_min": 1003,
+            "row_min": 1935,
+            "column_max": 1067,
+            "row_max": 1955,
+            "width": 64,
+            "height": 20
+        },
+        {
+            "id": 65,
+            "content": "تپ بپت",
+            "column_min": 250,
+            "row_min": 1959,
+            "column_max": 307,
+            "row_max": 1980,
+            "width": 57,
+            "height": 21
+        },
+        {
+            "id": 66,
+            "content": "کضور خُوا وُرذ یافْ تي",
+            "column_min": 1063,
+            "row_min": 1963,
+            "column_max": 1161,
+            "row_max": 2000,
+            "width": 98,
+            "height": 37
+        },
+        {
+            "id": 67,
+            "content": "دبی در",
+            "column_min": 244,
+            "row_min": 2033,
+            "column_max": 295,
+            "row_max": 2053,
+            "width": 51,
+            "height": 20
+        },
+        {
+            "id": 68,
+            "content": "آزاد با رویكرد مدیدیتی دولت",
+            "column_min": 887,
+            "row_min": 2106,
+            "column_max": 1048,
+            "row_max": 2127,
+            "width": 161,
+            "height": 21
+        },
+        {
+            "id": 69,
+            "content": "ای کمک",
+            "column_min": 917,
+            "row_min": 2142,
+            "column_max": 957,
+            "row_max": 2171,
+            "width": 40,
+            "height": 29
+        },
+        {
+            "id": 70,
+            "content": "افزایش قیمت کالاهای اساسی ممنوع شد اد هرژثوؤه أَف زتیثی قَید تد",
+            "column_min": 859,
+            "row_min": 2277,
+            "column_max": 1172,
+            "row_max": 2350,
+            "width": 313,
+            "height": 73
+        },
+        {
+            "id": 71,
+            "content": "خانةتكانى نیروی انسانی",
+            "column_min": 532,
+            "row_min": 2296,
+            "column_max": 656,
+            "row_max": 2317,
+            "width": 124,
+            "height": 21
+        },
+        {
+            "id": 72,
+            "content": "بنوعى / وقتى",
+            "column_min": 452,
+            "row_min": 2364,
+            "column_max": 521,
+            "row_max": 2384,
+            "width": 69,
+            "height": 20
+        },
+        {
+            "id": 73,
+            "content": "لگه نتدها کارگ دانء 3",
+            "column_min": 574,
+            "row_min": 2382,
+            "column_max": 675,
+            "row_max": 2402,
+            "width": 101,
+            "height": 20
+        },
+        {
+            "id": 74,
+            "content": "صنوع بسترى براى تجربه :",
+            "column_min": 501,
+            "row_min": 2413,
+            "column_max": 638,
+            "row_max": 2427,
+            "width": 137,
+            "height": 14
+        },
+        {
+            "id": 75,
+            "content": "مولكوا , نابابداری درآب",
+            "column_min": 556,
+            "row_min": 2431,
+            "column_max": 681,
+            "row_max": 2451,
+            "width": 125,
+            "height": 20
+        },
+        {
+            "id": 76,
+            "content": "ستا آنطوركه فكرمىكرديه نيست",
+            "column_min": 495,
+            "row_min": 2456,
+            "column_max": 675,
+            "row_max": 2476,
+            "width": 180,
+            "height": 20
+        },
+        {
+            "id": 77,
+            "content": "انسان در مدار قمری آغاز",
+            "column_min": 415,
+            "row_min": 2480,
+            "column_max": 540,
+            "row_max": 2500,
+            "width": 125,
+            "height": 20
+        },
+        {
+            "id": 78,
+            "content": "مسير ترویج  جماؤورداه ونزوئُلادرا يزشكيان : ازابتكارات  استقبال می کنیم",
+            "column_min": 881,
+            "row_min": 2450,
+            "column_max": 1172,
+            "row_max": 2526,
+            "width": 291,
+            "height": 76
+        },
+        {
+            "id": 79,
+            "content": "طبس را شنود",
+            "column_min": 427,
+            "row_min": 2523,
+            "column_max": 503,
+            "row_max": 2543,
+            "width": 76,
+            "height": 20
+        },
+        {
+            "id": 80,
+            "content": "هوش مصنوعی بازيگر",
+            "column_min": 565,
+            "row_min": 2563,
+            "column_max": 677,
+            "row_max": 2599,
+            "width": 112,
+            "height": 36
+        },
+        {
+            "id": 81,
+            "content": "دها تدادم .",
+            "column_min": 1040,
+            "row_min": 2578,
+            "column_max": 1097,
+            "row_max": 2598,
+            "width": 57,
+            "height": 20
+        },
+        {
+            "id": 82,
+            "content": "ستارگان نوترون",
+            "column_min": 538,
+            "row_min": 2615,
+            "column_max": 625,
+            "row_max": 2635,
+            "width": 87,
+            "height": 20
+        },
+        {
+            "id": 83,
+            "content": "سازى ارزبابى دائش",
+            "column_min": 538,
+            "row_min": 2639,
+            "column_max": 638,
+            "row_max": 2660,
+            "width": 100,
+            "height": 21
+        },
+        {
+            "id": 84,
+            "content": "با كرم كردن فوق",
+            "column_min": 893,
+            "row_min": 2670,
+            "column_max": 975,
+            "row_max": 2690,
+            "width": 82,
+            "height": 20
+        },
+        {
+            "id": 85,
+            "content": "كاشناس + حوذه منابه آب د كفت  كه",
+            "column_min": 985,
+            "row_min": 2811,
+            "column_max": 1171,
+            "row_max": 2831,
+            "width": 186,
+            "height": 20
+        },
+        {
+            "id": 86,
+            "content": "صرفه جویی",
+            "column_min": 734,
+            "row_min": 2835,
+            "column_max": 809,
+            "row_max": 2856,
+            "width": 75,
+            "height": 21
+        },
+        {
+            "id": 87,
+            "content": "مسنولان به جای جاره جویی آز مردم می خواهند صرف جویی",
+            "column_min": 838,
+            "row_min": 2835,
+            "column_max": 1171,
+            "row_max": 2856,
+            "width": 333,
+            "height": 21
+        },
+        {
+            "id": 88,
+            "content": "٥٠ درصدی نا استفاده از شیرآلات '",
+            "column_min": 985,
+            "row_min": 2860,
+            "column_max": 1165,
+            "row_max": 2880,
+            "width": 180,
+            "height": 20
+        },
+        {
+            "id": 89,
+            "content": "ستفاده آب شرب د فضاى سبزء",
+            "column_min": 820,
+            "row_min": 2921,
+            "column_max": 981,
+            "row_max": 2942,
+            "width": 161,
+            "height": 21
+        },
+        {
+            "id": 90,
+            "content": "د ایرانیان خارجی| ست وآن را بيكيرى مىكنم",
+            "column_min": 885,
+            "row_min": 3036,
+            "column_max": 1030,
+            "row_max": 3089,
+            "width": 145,
+            "height": 53
+        },
+        {
+            "id": 91,
+            "content": "بُیرزانی",
+            "column_min": 1142,
+            "row_min": 3030,
+            "column_max": 1179,
+            "row_max": 3072,
+            "width": 37,
+            "height": 42
+        },
+        {
+            "id": 92,
+            "content": "رگزار می شودا تواشتنور مُقابل اجسمًقددت ازخیزبانی ب حروم آست",
+            "column_min": 427,
+            "row_min": 5231,
+            "column_max": 720,
+            "row_max": 5285,
+            "width": 293,
+            "height": 54
+        },
+        {
+            "id": 93,
+            "content": "شحاعی نکی از دلائلم برای نفّت آبادان بود/ قول د",
+            "column_min": 740,
+            "row_min": 5231,
+            "column_max": 1000,
+            "row_max": 5277,
+            "width": 260,
+            "height": 46
+        },
+        {
+            "id": 94,
+            "content": "جهانی : از٧",
+            "column_min": 1114,
+            "row_min": 5231,
+            "column_max": 1183,
+            "row_max": 5252,
+            "width": 69,
+            "height": 21
+        },
+        {
+            "id": 95,
+            "content": "اسنوک ابران در",
+            "column_min": 1242,
+            "row_min": 5231,
+            "column_max": 1330,
+            "row_max": 5252,
+            "width": 88,
+            "height": 21
+        },
+        {
+            "id": 96,
+            "content": "صعود می کردیم / با یرسیولیس قرارداد ن املی بانوان :",
+            "column_min": 139,
+            "row_min": 5225,
+            "column_max": 374,
+            "row_max": 5276,
+            "width": 235,
+            "height": 51
+        },
+        {
+            "id": 97,
+            "content": "وكر رشته '",
+            "column_min": 1132,
+            "row_min": 5256,
+            "column_max": 1189,
+            "row_max": 5276,
+            "width": 57,
+            "height": 20
+        },
+        {
+            "id": 98,
+            "content": "روی میز بیلیارد بزرگ شددام /",
+            "column_min": 1206,
+            "row_min": 5256,
+            "column_max": 1379,
+            "row_max": 5276,
+            "width": 173,
+            "height": 20
+        },
+        {
+            "id": 99,
+            "content": "ن بازی",
+            "column_min": 78,
+            "row_min": 5623,
+            "column_max": 123,
+            "row_max": 5644,
+            "width": 45,
+            "height": 21
+        },
+        {
+            "id": 100,
+            "content": " : طرح ت",
+            "column_min": 237,
+            "row_min": 5623,
+            "column_max": 288,
+            "row_max": 5644,
+            "width": 51,
+            "height": 21
+        },
+        {
+            "id": 101,
+            "content": "دراوین",
+            "column_min": 789,
+            "row_min": 5623,
+            "column_max": 840,
+            "row_max": 5644,
+            "width": 51,
+            "height": 21
+        },
+        {
+            "id": 102,
+            "content": "رد خون بر دیوارهای ملاقات |",
+            "column_min": 875,
+            "row_min": 5623,
+            "column_max": 1048,
+            "row_max": 5644,
+            "width": 173,
+            "height": 21
+        },
+        {
+            "id": 103,
+            "content": "فضای مجاذی رای",
+            "column_min": 1077,
+            "row_min": 5623,
+            "column_max": 1183,
+            "row_max": 5644,
+            "width": 106,
+            "height": 21
+        },
+        {
+            "id": 104,
+            "content": "ترانزیت برای",
+            "column_min": 115,
+            "row_min": 5991,
+            "column_max": 190,
+            "row_max": 6011,
+            "width": 75,
+            "height": 20
+        },
+        {
+            "id": 105,
+            "content": " درییچ زنگز",
+            "column_min": 274,
+            "row_min": 5991,
+            "column_max": 344,
+            "row_max": 6011,
+            "width": 70,
+            "height": 20
+        },
+        {
+            "id": 106,
+            "content": "جنگ 1٢ روزم, کارگر )",
+            "column_min": 593,
+            "row_min": 5991,
+            "column_max": 705,
+            "row_max": 6011,
+            "width": 112,
+            "height": 20
+        },
+        {
+            "id": 107,
+            "content": "توسعه سهم بازار کالاهای ایرانی در کشورهای صادراتی",
+            "column_min": 777,
+            "row_min": 5991,
+            "column_max": 1043,
+            "row_max": 6037,
+            "width": 266,
+            "height": 46
+        },
+        {
+            "id": 108,
+            "content": "مناطق آزاد در",
+            "column_min": 1114,
+            "row_min": 5991,
+            "column_max": 1189,
+            "row_max": 6011,
+            "width": 75,
+            "height": 20
+        },
+        {
+            "id": 109,
+            "content": "وجود ندارد",
+            "column_min": 587,
+            "row_min": 6016,
+            "column_max": 656,
+            "row_max": 6036,
+            "width": 69,
+            "height": 20
+        },
+        {
+            "id": 110,
+            "content": "بازگشت آراذر",
+            "column_min": 250,
+            "row_min": 6359,
+            "column_max": 331,
+            "row_max": 6379,
+            "width": 81,
+            "height": 20
+        },
+        {
+            "id": 111,
+            "content": "آموزان 9 فرهنگیان بخاطر جنگ تحمیلی / طرح میدان پویا اجرایی لفو مسابقات ملی",
+            "column_min": 397,
+            "row_min": 6359,
+            "column_max": 712,
+            "row_max": 6405,
+            "width": 315,
+            "height": 46
+        },
+        {
+            "id": 112,
+            "content": "مردم می صرفه جویی کنند/ صرفه جوی ٥٠ درصدی با استفاد  مسئولان به جای ",
+            "column_min": 733,
+            "row_min": 6359,
+            "column_max": 1043,
+            "row_max": 6405,
+            "width": 310,
+            "height": 46
+        },
+        {
+            "id": 113,
+            "content": "های فرسوده تهران / الزام استفاده رانندگان تاکسی ازکولر تاستانه مساقا . در",
+            "column_min": 1089,
+            "row_min": 6359,
+            "column_max": 1381,
+            "row_max": 6408,
+            "width": 292,
+            "height": 49
+        },
+        {
+            "id": 114,
+            "content": "فرهنگ وهنر",
+            "column_min": 1278,
+            "row_min": 6486,
+            "column_max": 1380,
+            "row_max": 6515,
+            "width": 102,
+            "height": 29
+        },
+        {
+            "id": 115,
+            "content": "«به فیلم فجرمی آيد",
+            "column_min": 114,
+            "row_min": 6744,
+            "column_max": 234,
+            "row_max": 6772,
+            "width": 120,
+            "height": 28
+        },
+        {
+            "id": 116,
+            "content": "ابراهیم هادی با»",
+            "column_min": 271,
+            "row_min": 6741,
+            "column_max": 378,
+            "row_max": 6779,
+            "width": 107,
+            "height": 38
+        },
+        {
+            "id": 117,
+            "content": "اشاخانه ایرانشهر در آستانه تفییرات مدیریتی / تئاتر سازمان فرهنگی , شهرام کرمی",
+            "column_min": 419,
+            "row_min": 6738,
+            "column_max": 711,
+            "row_max": 6790,
+            "width": 292,
+            "height": 52
+        },
+        {
+            "id": 118,
+            "content": "موسیقایی از زندکی میان",
+            "column_min": 764,
+            "row_min": 6751,
+            "column_max": 913,
+            "row_max": 6771,
+            "width": 149,
+            "height": 20
+        },
+        {
+            "id": 119,
+            "content": "»آهوی بوشهر و تهران |",
+            "column_min": 954,
+            "row_min": 6744,
+            "column_max": 1049,
+            "row_max": 6790,
+            "width": 95,
+            "height": 46
+        },
+        {
+            "id": 120,
+            "content": "فیلم های آخر هفته تلویزیون : ازکارآگاه شرلوک تا مرد",
+            "column_min": 1070,
+            "row_min": 6744,
+            "column_max": 1380,
+            "row_max": 6772,
+            "width": 310,
+            "height": 28
+        },
+        {
+            "id": 121,
+            "content": " ذبانی اعتراضی که ازدل طبی",
+            "column_min": 764,
+            "row_min": 6769,
+            "column_max": 926,
+            "row_max": 6790,
+            "width": 162,
+            "height": 21
+        },
+        {
+            "id": 122,
+            "content": "بازمی گردد ؟",
+            "column_min": 636,
+            "row_min": 6794,
+            "column_max": 711,
+            "row_max": 6814,
+            "width": 75,
+            "height": 20
+        },
+        {
+            "id": 123,
+            "content": "استاث ما",
+            "column_min": 1310,
+            "row_min": 6880,
+            "column_max": 1379,
+            "row_max": 6900,
+            "width": 69,
+            "height": 20
+        },
+        {
+            "id": 124,
+            "content": "نیروهای مسلح فارس",
+            "column_min": 146,
+            "row_min": 7137,
+            "column_max": 276,
+            "row_max": 7157,
+            "width": 130,
+            "height": 20
+        },
+        {
+            "id": 125,
+            "content": "رونمایی از سردیس خلبان \"",
+            "column_min": 550,
+            "row_min": 7137,
+            "column_max": 711,
+            "row_max": 7157,
+            "width": 161,
+            "height": 20
+        },
+        {
+            "id": 126,
+            "content": "سند تالاب گاوخونی ,",
+            "column_min": 924,
+            "row_min": 7137,
+            "column_max": 1042,
+            "row_max": 7157,
+            "width": 118,
+            "height": 20
+        },
+        {
+            "id": 127,
+            "content": "صل در مدیریت",
+            "column_min": 1077,
+            "row_min": 7137,
+            "column_max": 1171,
+            "row_max": 7157,
+            "width": 94,
+            "height": 20
+        },
+        {
+            "id": 128,
+            "content": "رئيس جمهور : تفییر دفتار",
+            "column_min": 1229,
+            "row_min": 7136,
+            "column_max": 1380,
+            "row_max": 7164,
+            "width": 151,
+            "height": 28
+        },
+        {
+            "id": 129,
+            "content": "فناوری",
+            "column_min": 1157,
+            "row_min": 7247,
+            "column_max": 1208,
+            "row_max": 7268,
+            "width": 51,
+            "height": 21
+        },
+        {
+            "id": 130,
+            "content": "هزار كلوين هم ذوب",
+            "column_min": 164,
+            "row_min": 7504,
+            "column_max": 282,
+            "row_max": 7525,
+            "width": 118,
+            "height": 21
+        },
+        {
+            "id": 131,
+            "content": "دانشمندان رمز برتری کوا",
+            "column_min": 562,
+            "row_min": 7504,
+            "column_max": 711,
+            "row_max": 7525,
+            "width": 149,
+            "height": 21
+        },
+        {
+            "id": 132,
+            "content": "رازانتخاب ريبوز براى RNA فاش ن",
+            "column_min": 850,
+            "row_min": 7504,
+            "column_max": 1048,
+            "row_max": 7525,
+            "width": 198,
+            "height": 21
+        },
+        {
+            "id": 133,
+            "content": "بين الملل",
+            "column_min": 1304,
+            "row_min": 7590,
+            "column_max": 1379,
+            "row_max": 7611,
+            "width": 75,
+            "height": 21
+        },
+        {
+            "id": 134,
+            "content": "محتوای خلاف",
+            "column_min": 601,
+            "row_min": 865,
+            "column_max": 683,
+            "row_max": 899,
+            "width": 82,
+            "height": 34
+        },
+        {
+            "id": 135,
+            "content": "فُوضدی مجا زی به فوریّت آن رای دادند",
+            "column_min": 484,
+            "row_min": 5619,
+            "column_max": 717,
+            "row_max": 5691,
+            "width": 233,
+            "height": 72
+        }
+    ]
+}

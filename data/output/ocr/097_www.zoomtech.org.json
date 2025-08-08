@@ -1,0 +1,3249 @@
+{
+    "img_shape": [
+        5969,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "زوم تک",
+            "column_min": 1085,
+            "row_min": 22,
+            "column_max": 1129,
+            "row_max": 42,
+            "width": 44,
+            "height": 20
+        },
+        {
+            "id": 1,
+            "content": "اخبار فناوری",
+            "column_min": 1323,
+            "row_min": 185,
+            "column_max": 1395,
+            "row_max": 206,
+            "width": 72,
+            "height": 21
+        },
+        {
+            "id": 2,
+            "content": "مصنوعی هوش",
+            "column_min": 912,
+            "row_min": 231,
+            "column_max": 1083,
+            "row_max": 263,
+            "width": 171,
+            "height": 32
+        },
+        {
+            "id": 3,
+            "content": "سن تغييرات   جديد   احراز يوتیوب : آنچه  IF٥F مرداد ماه بايد بدانيد ميد هادی شریفی  ",
+            "column_min": 1122,
+            "row_min": 225,
+            "column_max": 1409,
+            "row_max": 330,
+            "width": 287,
+            "height": 105
+        },
+        {
+            "id": 4,
+            "content": "يوتيوب قراراست به",
+            "column_min": 1020,
+            "row_min": 358,
+            "column_max": 1138,
+            "row_max": 378,
+            "width": 118,
+            "height": 20
+        },
+        {
+            "id": 5,
+            "content": "Guide به نقل از",
+            "column_min": 1192,
+            "row_min": 358,
+            "column_max": 1292,
+            "row_max": 378,
+            "width": 100,
+            "height": 20
+        },
+        {
+            "id": 6,
+            "content": "به گزارش زوم",
+            "column_min": 1318,
+            "row_min": 358,
+            "column_max": 1399,
+            "row_max": 378,
+            "width": 81,
+            "height": 20
+        },
+        {
+            "id": 7,
+            "content": "حساب كاردري متعلق به نوجوان است با بزركساا.",
+            "column_min": 913,
+            "row_min": 390,
+            "column_max": 1199,
+            "row_max": 406,
+            "width": 286,
+            "height": 16
+        },
+        {
+            "id": 8,
+            "content": "مصنوعى براى تشخيص اينكه",
+            "column_min": 1230,
+            "row_min": 390,
+            "column_max": 1399,
+            "row_max": 411,
+            "width": 169,
+            "height": 21
+        },
+        {
+            "id": 9,
+            "content": "يوتیوب ,",
+            "column_min": 1052,
+            "row_min": 423,
+            "column_max": 1101,
+            "row_max": 439,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 10,
+            "content": "استفاده كند وبراساس آن اقداماتى را اعمال ذ",
+            "column_min": 1135,
+            "row_min": 413,
+            "column_max": 1401,
+            "row_max": 442,
+            "width": 266,
+            "height": 29
+        },
+        {
+            "id": 11,
+            "content": "بيشتر بخوانيد",
+            "column_min": 1309,
+            "row_min": 460,
+            "column_max": 1399,
+            "row_max": 481,
+            "width": 90,
+            "height": 21
+        },
+        {
+            "id": 12,
+            "content": "پیشنهاد سردبیر",
+            "column_min": 1238,
+            "row_min": 674,
+            "column_max": 1391,
+            "row_max": 706,
+            "width": 153,
+            "height": 32
+        },
+        {
+            "id": 13,
+            "content": "اخبار فناوری ",
+            "column_min": 607,
+            "row_min": 824,
+            "column_max": 684,
+            "row_max": 856,
+            "width": 77,
+            "height": 32
+        },
+        {
+            "id": 14,
+            "content": "اخبار فناوری",
+            "column_min": 263,
+            "row_min": 851,
+            "column_max": 337,
+            "row_max": 878,
+            "width": 74,
+            "height": 27
+        },
+        {
+            "id": 15,
+            "content": "سامسونگ گلکسی",
+            "column_min": 403,
+            "row_min": 860,
+            "column_max": 528,
+            "row_max": 888,
+            "width": 125,
+            "height": 28
+        },
+        {
+            "id": 16,
+            "content": "Character",
+            "column_min": 838,
+            "row_min": 852,
+            "column_max": 952,
+            "row_max": 873,
+            "width": 114,
+            "height": 21
+        },
+        {
+            "id": 17,
+            "content": "خبارِ فناوری",
+            "column_min": 959,
+            "row_min": 857,
+            "column_max": 1026,
+            "row_max": 877,
+            "width": 67,
+            "height": 20
+        },
+        {
+            "id": 18,
+            "content": "خبارِ فناوری",
+            "column_min": 1304,
+            "row_min": 857,
+            "column_max": 1372,
+            "row_max": 877,
+            "width": 68,
+            "height": 20
+        },
+        {
+            "id": 19,
+            "content": " هاى يرجمدار",
+            "column_min": 82,
+            "row_min": 889,
+            "column_max": 182,
+            "row_max": 910,
+            "width": 100,
+            "height": 21
+        },
+        {
+            "id": 20,
+            "content": "كامل بهترين",
+            "column_min": 213,
+            "row_min": 889,
+            "column_max": 294,
+            "row_max": 910,
+            "width": 81,
+            "height": 21
+        },
+        {
+            "id": 21,
+            "content": "ندرويدى ييروز ميدان .",
+            "column_min": 418,
+            "row_min": 889,
+            "column_max": 555,
+            "row_max": 910,
+            "width": 137,
+            "height": 21
+        },
+        {
+            "id": 22,
+            "content": "٠ ١٢ ",
+            "column_min": 623,
+            "row_min": 889,
+            "column_max": 667,
+            "row_max": 905,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 23,
+            "content": "Al با",
+            "column_min": 1001,
+            "row_min": 889,
+            "column_max": 1036,
+            "row_max": 910,
+            "width": 35,
+            "height": 21
+        },
+        {
+            "id": 24,
+            "content": "حراز سن با هوش",
+            "column_min": 1174,
+            "row_min": 894,
+            "column_max": 1283,
+            "row_max": 910,
+            "width": 109,
+            "height": 16
+        },
+        {
+            "id": 25,
+            "content": "تغییرات",
+            "column_min": 1328,
+            "row_min": 889,
+            "column_max": 1381,
+            "row_max": 910,
+            "width": 53,
+            "height": 21
+        },
+        {
+            "id": 26,
+            "content": "٢٥٢٥",
+            "column_min": 297,
+            "row_min": 913,
+            "column_max": 332,
+            "row_max": 933,
+            "width": 35,
+            "height": 20
+        },
+        {
+            "id": 27,
+            "content": "كودك ءام ١٠ \" ذنده كردم \" ! آنجه اتفاق افتاد",
+            "column_min": 777,
+            "row_min": 913,
+            "column_max": 1036,
+            "row_max": 933,
+            "width": 259,
+            "height": 20
+        },
+        {
+            "id": 28,
+            "content": "پوتیوب :",
+            "column_min": 1328,
+            "row_min": 917,
+            "column_max": 1381,
+            "row_max": 933,
+            "width": 53,
+            "height": 16
+        },
+        {
+            "id": 29,
+            "content": "آتا 0 رایلیكیش",
+            "column_min": 748,
+            "row_min": 1012,
+            "column_max": 848,
+            "row_max": 1078,
+            "width": 100,
+            "height": 66
+        },
+        {
+            "id": 30,
+            "content": "مقاهده خاافی هم اه باتصویر",
+            "column_min": 888,
+            "row_min": 1014,
+            "column_max": 1181,
+            "row_max": 1046,
+            "width": 293,
+            "height": 32
+        },
+        {
+            "id": 31,
+            "content": "برای امنیت گوشی 9 سیستمت",
+            "column_min": 204,
+            "row_min": 1026,
+            "column_max": 582,
+            "row_max": 1076,
+            "width": 378,
+            "height": 50
+        },
+        {
+            "id": 32,
+            "content": "عه آنی خلاف `",
+            "column_min": 954,
+            "row_min": 1052,
+            "column_max": 1031,
+            "row_max": 1068,
+            "width": 77,
+            "height": 16
+        },
+        {
+            "id": 33,
+            "content": "استعلام وز",
+            "column_min": 1052,
+            "row_min": 1052,
+            "column_max": 1124,
+            "row_max": 1068,
+            "width": 72,
+            "height": 16
+        },
+        {
+            "id": 34,
+            "content": "آموزش",
+            "column_min": 180,
+            "row_min": 1141,
+            "column_max": 234,
+            "row_max": 1162,
+            "width": 54,
+            "height": 21
+        },
+        {
+            "id": 35,
+            "content": "زوم شو",
+            "column_min": 1332,
+            "row_min": 1141,
+            "column_max": 1385,
+            "row_max": 1162,
+            "width": 53,
+            "height": 21
+        },
+        {
+            "id": 36,
+            "content": "مقالات",
+            "column_min": 987,
+            "row_min": 1160,
+            "column_max": 1054,
+            "row_max": 1180,
+            "width": 67,
+            "height": 20
+        },
+        {
+            "id": 37,
+            "content": "جدیدترین",
+            "column_min": 1056,
+            "row_min": 1159,
+            "column_max": 1158,
+            "row_max": 1191,
+            "width": 102,
+            "height": 32
+        },
+        {
+            "id": 38,
+            "content": "خطر بزرگ امنیت سایبری",
+            "column_min": 50,
+            "row_min": 1188,
+            "column_max": 168,
+            "row_max": 1208,
+            "width": 118,
+            "height": 20
+        },
+        {
+            "id": 39,
+            "content": "ناشی از قانون .",
+            "column_min": 110,
+            "row_min": 1211,
+            "column_max": 178,
+            "row_max": 1227,
+            "width": 68,
+            "height": 16
+        },
+        {
+            "id": 40,
+            "content": "پیکسل 1٥ گوگل به احتمال زیاد ازشارژ مفناطیسی Qi٢ پشتیبانی می کند: رقیب",
+            "column_min": 310,
+            "row_min": 1243,
+            "column_max": 860,
+            "row_max": 1270,
+            "width": 550,
+            "height": 27
+        },
+        {
+            "id": 41,
+            "content": "لمترد فيلم",
+            "column_min": 1328,
+            "row_min": 1253,
+            "column_max": 1390,
+            "row_max": 1269,
+            "width": 62,
+            "height": 16
+        },
+        {
+            "id": 42,
+            "content": "عوج جدید حملات سایبری ;",
+            "column_min": 48,
+            "row_min": 1255,
+            "column_max": 174,
+            "row_max": 1281,
+            "width": 126,
+            "height": 26
+        },
+        {
+            "id": 43,
+            "content": "نفوذ برای .",
+            "column_min": 82,
+            "row_min": 1281,
+            "column_max": 131,
+            "row_max": 1297,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 44,
+            "content": "جدید مگ سیف ایل در راه است ؟",
+            "column_min": 628,
+            "row_min": 1276,
+            "column_max": 854,
+            "row_max": 1297,
+            "width": 226,
+            "height": 21
+        },
+        {
+            "id": 45,
+            "content": "فيلم هاى عاشقائه هئدى جديد",
+            "column_min": 1200,
+            "row_min": 1278,
+            "column_max": 1354,
+            "row_max": 1306,
+            "width": 154,
+            "height": 28
+        },
+        {
+            "id": 46,
+            "content": "سرى ييكسل ١٥",
+            "column_min": 288,
+            "row_min": 1318,
+            "column_max": 378,
+            "row_max": 1334,
+            "width": 90,
+            "height": 16
+        },
+        {
+            "id": 47,
+            "content": "افزايش نشان مىا ء",
+            "column_min": 423,
+            "row_min": 1318,
+            "column_max": 527,
+            "row_max": 1334,
+            "width": 104,
+            "height": 16
+        },
+        {
+            "id": 48,
+            "content": "از ورج ",
+            "column_min": 605,
+            "row_min": 1318,
+            "column_max": 644,
+            "row_max": 1334,
+            "width": 39,
+            "height": 16
+        },
+        {
+            "id": 49,
+            "content": "به گزارش بحش اخبار فناورى",
+            "column_min": 693,
+            "row_min": 1314,
+            "column_max": 859,
+            "row_max": 1334,
+            "width": 166,
+            "height": 20
+        },
+        {
+            "id": 50,
+            "content": "لىنک درسه النستاک ام",
+            "column_min": 73,
+            "row_min": 1328,
+            "column_max": 178,
+            "row_max": 1344,
+            "width": 105,
+            "height": 16
+        },
+        {
+            "id": 51,
+            "content": "اين اتفاق مى",
+            "column_min": 358,
+            "row_min": 1342,
+            "column_max": 439,
+            "row_max": 1362,
+            "width": 81,
+            "height": 20
+        },
+        {
+            "id": 52,
+            "content": "آهنرباهاى داخلىء يشتيبانى خواهد",
+            "column_min": 465,
+            "row_min": 1342,
+            "column_max": 663,
+            "row_max": 1362,
+            "width": 198,
+            "height": 20
+        },
+        {
+            "id": 53,
+            "content": "،٥iگوگل ار شارژ بی سیم ٢",
+            "column_min": 707,
+            "row_min": 1342,
+            "column_max": 859,
+            "row_max": 1362,
+            "width": 152,
+            "height": 20
+        },
+        {
+            "id": 54,
+            "content": "جایکزین .٠٠ -",
+            "column_min": 768,
+            "row_min": 1370,
+            "column_max": 835,
+            "row_max": 1385,
+            "width": 67,
+            "height": 15
+        },
+        {
+            "id": 55,
+            "content": "حکهنه آىفه ٠ کمشده خهد |",
+            "column_min": 45,
+            "row_min": 1397,
+            "column_max": 178,
+            "row_max": 1413,
+            "width": 133,
+            "height": 16
+        },
+        {
+            "id": 56,
+            "content": "معرفى ١٦ ابزار تعمب بهترين ابزارها",
+            "column_min": 1296,
+            "row_min": 1382,
+            "column_max": 1393,
+            "row_max": 1436,
+            "width": 97,
+            "height": 54
+        },
+        {
+            "id": 57,
+            "content": "با آيل واچ ,",
+            "column_min": 124,
+            "row_min": 1416,
+            "column_max": 178,
+            "row_max": 1437,
+            "width": 54,
+            "height": 21
+        },
+        {
+            "id": 58,
+            "content": "اخبار تلفن هاى هوشمند",
+            "column_min": 288,
+            "row_min": 1435,
+            "column_max": 425,
+            "row_max": 1455,
+            "width": 137,
+            "height": 20
+        },
+        {
+            "id": 59,
+            "content": "اخبارِ فناوری",
+            "column_min": 442,
+            "row_min": 1435,
+            "column_max": 513,
+            "row_max": 1455,
+            "width": 71,
+            "height": 20
+        },
+        {
+            "id": 60,
+            "content": "دیدگاه",
+            "column_min": 829,
+            "row_min": 1435,
+            "column_max": 868,
+            "row_max": 1451,
+            "width": 39,
+            "height": 16
+        },
+        {
+            "id": 61,
+            "content": "مرداد ,",
+            "column_min": 978,
+            "row_min": 1435,
+            "column_max": 1012,
+            "row_max": 1451,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 62,
+            "content": "رقیه نقوى",
+            "column_min": 1076,
+            "row_min": 1435,
+            "column_max": 1134,
+            "row_max": 1455,
+            "width": 58,
+            "height": 20
+        },
+        {
+            "id": 63,
+            "content": "چطوری بفعمیم کاعپیوتریا",
+            "column_min": 52,
+            "row_min": 1466,
+            "column_max": 178,
+            "row_max": 1489,
+            "width": 126,
+            "height": 23
+        },
+        {
+            "id": 64,
+            "content": "دسترس (",
+            "column_min": 386,
+            "row_min": 1537,
+            "column_max": 444,
+            "row_max": 1553,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 65,
+            "content": "قىمت",
+            "column_min": 507,
+            "row_min": 1533,
+            "column_max": 551,
+            "row_max": 1553,
+            "width": 44,
+            "height": 20
+        },
+        {
+            "id": 66,
+            "content": "٧١ ،١ M٤",
+            "column_min": 619,
+            "row_min": 1533,
+            "column_max": 681,
+            "row_max": 1553,
+            "width": 62,
+            "height": 20
+        },
+        {
+            "id": 67,
+            "content": "بوک",
+            "column_min": 703,
+            "row_min": 1537,
+            "column_max": 737,
+            "row_max": 1553,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 68,
+            "content": "فرصت وژ0 :",
+            "column_min": 768,
+            "row_min": 1533,
+            "column_max": 859,
+            "row_max": 1553,
+            "width": 91,
+            "height": 20
+        },
+        {
+            "id": 69,
+            "content": "وارد بحث شويد",
+            "column_min": 120,
+            "row_min": 1551,
+            "column_max": 234,
+            "row_max": 1572,
+            "width": 114,
+            "height": 21
+        },
+        {
+            "id": 70,
+            "content": "قدرلمند 9 سبك .",
+            "column_min": 367,
+            "row_min": 1575,
+            "column_max": 462,
+            "row_max": 1591,
+            "width": 95,
+            "height": 16
+        },
+        {
+            "id": 71,
+            "content": "دئبال ,",
+            "column_min": 535,
+            "row_min": 1575,
+            "column_max": 565,
+            "row_max": 1591,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 72,
+            "content": "به گزارش بخش اخبار فناورى",
+            "column_min": 693,
+            "row_min": 1575,
+            "column_max": 859,
+            "row_max": 1595,
+            "width": 166,
+            "height": 20
+        },
+        {
+            "id": 73,
+            "content": "رايگان كانال تلگرام",
+            "column_min": 64,
+            "row_min": 1593,
+            "column_max": 150,
+            "row_max": 1614,
+            "width": 86,
+            "height": 21
+        },
+        {
+            "id": 74,
+            "content": "حال ٠٠٠",
+            "column_min": 367,
+            "row_min": 1603,
+            "column_max": 402,
+            "row_max": 1619,
+            "width": 35,
+            "height": 16
+        },
+        {
+            "id": 75,
+            "content": "ست که مک بوک ایر 1٣ اینچی",
+            "column_min": 511,
+            "row_min": 1598,
+            "column_max": 681,
+            "row_max": 1619,
+            "width": 170,
+            "height": 21
+        },
+        {
+            "id": 76,
+            "content": "محل كارهستيد خبرخود",
+            "column_min": 717,
+            "row_min": 1598,
+            "column_max": 859,
+            "row_max": 1619,
+            "width": 142,
+            "height": 21
+        },
+        {
+            "id": 77,
+            "content": "کامپیوتر نصب اینستا گرام به 5",
+            "column_min": 68,
+            "row_min": 1649,
+            "column_max": 203,
+            "row_max": 1678,
+            "width": 135,
+            "height": 29
+        },
+        {
+            "id": 78,
+            "content": "خانکی ولب",
+            "column_min": 143,
+            "row_min": 1677,
+            "column_max": 201,
+            "row_max": 1693,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 79,
+            "content": "خبار لپ تاپ",
+            "column_min": 288,
+            "row_min": 1696,
+            "column_max": 360,
+            "row_max": 1717,
+            "width": 72,
+            "height": 21
+        },
+        {
+            "id": 80,
+            "content": "اخبار فناوری",
+            "column_min": 378,
+            "row_min": 1689,
+            "column_max": 455,
+            "row_max": 1720,
+            "width": 77,
+            "height": 31
+        },
+        {
+            "id": 81,
+            "content": "مرداد ,",
+            "column_min": 978,
+            "row_min": 1696,
+            "column_max": 1012,
+            "row_max": 1712,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 82,
+            "content": "A",
+            "column_min": 1135,
+            "row_min": 1690,
+            "column_max": 1163,
+            "row_max": 1722,
+            "width": 28,
+            "height": 32
+        },
+        {
+            "id": 83,
+            "content": "تلكرام : آه",
+            "column_min": 92,
+            "row_min": 1719,
+            "column_max": 140,
+            "row_max": 1735,
+            "width": 48,
+            "height": 16
+        },
+        {
+            "id": 84,
+            "content": "تصويرى وقدم",
+            "column_min": 129,
+            "row_min": 1738,
+            "column_max": 201,
+            "row_max": 1759,
+            "width": 72,
+            "height": 21
+        },
+        {
+            "id": 85,
+            "content": "درراه است : iPadOS I٨.٦ i0S I٨.٦٠ وديگر نسخه",
+            "column_min": 305,
+            "row_min": 1765,
+            "column_max": 668,
+            "row_max": 1792,
+            "width": 363,
+            "height": 27
+        },
+        {
+            "id": 86,
+            "content": "جديل |",
+            "column_min": 693,
+            "row_min": 1766,
+            "column_max": 733,
+            "row_max": 1787,
+            "width": 40,
+            "height": 21
+        },
+        {
+            "id": 87,
+            "content": "به روزرسانی",
+            "column_min": 773,
+            "row_min": 1766,
+            "column_max": 859,
+            "row_max": 1787,
+            "width": 86,
+            "height": 21
+        },
+        {
+            "id": 88,
+            "content": "موبایل دزدیده شده . ..",
+            "column_min": 104,
+            "row_min": 1796,
+            "column_max": 203,
+            "row_max": 1823,
+            "width": 99,
+            "height": 27
+        },
+        {
+            "id": 89,
+            "content": "منتش شدند",
+            "column_min": 749,
+            "row_min": 1799,
+            "column_max": 835,
+            "row_max": 1815,
+            "width": 86,
+            "height": 16
+        },
+        {
+            "id": 90,
+            "content": "حبررايکار",
+            "column_min": 50,
+            "row_min": 1845,
+            "column_max": 89,
+            "row_max": 1861,
+            "width": 39,
+            "height": 16
+        },
+        {
+            "id": 91,
+            "content": "حال كه نذها .",
+            "column_min": 479,
+            "row_min": 1840,
+            "column_max": 555,
+            "row_max": 1856,
+            "width": 76,
+            "height": 16
+        },
+        {
+            "id": 92,
+            "content": "نك ازآرس تكنيكاء .",
+            "column_min": 567,
+            "row_min": 1836,
+            "column_max": 672,
+            "row_max": 1856,
+            "width": 105,
+            "height": 20
+        },
+        {
+            "id": 93,
+            "content": "فناوری",
+            "column_min": 698,
+            "row_min": 1840,
+            "column_max": 737,
+            "row_max": 1856,
+            "width": 39,
+            "height": 16
+        },
+        {
+            "id": 94,
+            "content": "به کزارش",
+            "column_min": 801,
+            "row_min": 1840,
+            "column_max": 859,
+            "row_max": 1856,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 95,
+            "content": "ادامه",
+            "column_min": 344,
+            "row_min": 1864,
+            "column_max": 374,
+            "row_max": 1880,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 96,
+            "content": "سيستم عامل هاى ايل باقى مائدهء اين شركت هنوز به يشتيبائى",
+            "column_min": 488,
+            "row_min": 1864,
+            "column_max": 859,
+            "row_max": 1884,
+            "width": 371,
+            "height": 20
+        },
+        {
+            "id": 97,
+            "content": "اکرام روی",
+            "column_min": 73,
+            "row_min": 1887,
+            "column_max": 117,
+            "row_max": 1903,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 98,
+            "content": "آموزش ",
+            "column_min": 171,
+            "row_min": 1887,
+            "column_max": 210,
+            "row_max": 1903,
+            "width": 39,
+            "height": 16
+        },
+        {
+            "id": 99,
+            "content": "کامپیوتر به کمک برنامه",
+            "column_min": 101,
+            "row_min": 1906,
+            "column_max": 210,
+            "row_max": 1926,
+            "width": 109,
+            "height": 20
+        },
+        {
+            "id": 100,
+            "content": "اخبار فناوری ",
+            "column_min": 336,
+            "row_min": 1950,
+            "column_max": 418,
+            "row_max": 1980,
+            "width": 82,
+            "height": 30
+        },
+        {
+            "id": 101,
+            "content": "دیدگاه",
+            "column_min": 829,
+            "row_min": 1957,
+            "column_max": 868,
+            "row_max": 1973,
+            "width": 39,
+            "height": 16
+        },
+        {
+            "id": 102,
+            "content": "مرداد ,",
+            "column_min": 978,
+            "row_min": 1957,
+            "column_max": 1012,
+            "row_max": 1973,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 103,
+            "content": "دلیل تاکتیک های \" فریبند \" اج شکايت کرد اوپرا از مایکروسافت",
+            "column_min": 285,
+            "row_min": 2035,
+            "column_max": 752,
+            "row_max": 2073,
+            "width": 467,
+            "height": 38
+        },
+        {
+            "id": 104,
+            "content": "جنگ مرورگر",
+            "column_min": 772,
+            "row_min": 2040,
+            "column_max": 860,
+            "row_max": 2067,
+            "width": 88,
+            "height": 27
+        },
+        {
+            "id": 105,
+            "content": "مايکروسافت را متهم به گزارش بخش اخبار فناورى زوم ئك ازورج شركت اويرا با طرح شكايتى  در برزبل,",
+            "column_min": 288,
+            "row_min": 2080,
+            "column_max": 859,
+            "row_max": 2108,
+            "width": 571,
+            "height": 28
+        },
+        {
+            "id": 106,
+            "content": "ت  او",
+            "column_min": 359,
+            "row_min": 2112,
+            "column_max": 410,
+            "row_max": 2121,
+            "width": 51,
+            "height": 9
+        },
+        {
+            "id": 107,
+            "content": "طراحی فریبنده \"٠ کاربران `",
+            "column_min": 474,
+            "row_min": 2111,
+            "column_max": 616,
+            "row_max": 2127,
+            "width": 142,
+            "height": 16
+        },
+        {
+            "id": 108,
+            "content": "نا کتیک",
+            "column_min": 647,
+            "row_min": 2111,
+            "column_max": 695,
+            "row_max": 2127,
+            "width": 48,
+            "height": 16
+        },
+        {
+            "id": 109,
+            "content": "استفاده `",
+            "column_min": 712,
+            "row_min": 2111,
+            "column_max": 761,
+            "row_max": 2127,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 110,
+            "content": "کرده است",
+            "column_min": 796,
+            "row_min": 2106,
+            "column_max": 859,
+            "row_max": 2127,
+            "width": 63,
+            "height": 21
+        },
+        {
+            "id": 111,
+            "content": ")Edge( سوق مىء.",
+            "column_min": 752,
+            "row_min": 2130,
+            "column_max": 861,
+            "row_max": 2159,
+            "width": 109,
+            "height": 29
+        },
+        {
+            "id": 112,
+            "content": "اخبار فناوری ",
+            "column_min": 285,
+            "row_min": 2211,
+            "column_max": 362,
+            "row_max": 2242,
+            "width": 77,
+            "height": 31
+        },
+        {
+            "id": 113,
+            "content": "مرداد ,",
+            "column_min": 978,
+            "row_min": 2218,
+            "column_max": 1012,
+            "row_max": 2234,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 114,
+            "content": "اين نسخهء آخرین",
+            "column_min": 323,
+            "row_min": 2283,
+            "column_max": 450,
+            "row_max": 2315,
+            "width": 127,
+            "height": 32
+        },
+        {
+            "id": 115,
+            "content": "S٢٥ منتشرشد : گلكسی",
+            "column_min": 474,
+            "row_min": 2284,
+            "column_max": 646,
+            "row_max": 2312,
+            "width": 172,
+            "height": 28
+        },
+        {
+            "id": 116,
+            "content": "One براى چهارمین بتای ٨ ٧١ د",
+            "column_min": 646,
+            "row_min": 2281,
+            "column_max": 857,
+            "row_max": 2319,
+            "width": 211,
+            "height": 38
+        },
+        {
+            "id": 117,
+            "content": "توقف ييش ازانتشار عمومى",
+            "column_min": 661,
+            "row_min": 2321,
+            "column_max": 859,
+            "row_max": 2341,
+            "width": 198,
+            "height": 20
+        },
+        {
+            "id": 118,
+            "content": "One UI را",
+            "column_min": 288,
+            "row_min": 2358,
+            "column_max": 350,
+            "row_max": 2379,
+            "width": 62,
+            "height": 21
+        },
+        {
+            "id": 119,
+            "content": "وزرسائی",
+            "column_min": 390,
+            "row_min": 2363,
+            "column_max": 439,
+            "row_max": 2379,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 120,
+            "content": "سامسونگ .",
+            "column_min": 507,
+            "row_min": 2358,
+            "column_max": 569,
+            "row_max": 2379,
+            "width": 62,
+            "height": 21
+        },
+        {
+            "id": 121,
+            "content": "فناوری /",
+            "column_min": 693,
+            "row_min": 2363,
+            "column_max": 737,
+            "row_max": 2379,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 122,
+            "content": "به گزارش",
+            "column_min": 801,
+            "row_min": 2358,
+            "column_max": 859,
+            "row_max": 2379,
+            "width": 58,
+            "height": 21
+        },
+        {
+            "id": 123,
+            "content": "آرمادش , درک",
+            "column_min": 288,
+            "row_min": 2386,
+            "column_max": 364,
+            "row_max": 2402,
+            "width": 76,
+            "height": 16
+        },
+        {
+            "id": 124,
+            "content": "اسایی",
+            "column_min": 428,
+            "row_min": 2386,
+            "column_max": 462,
+            "row_max": 2407,
+            "width": 34,
+            "height": 21
+        },
+        {
+            "id": 125,
+            "content": "اين خبر که مدتی پیس با",
+            "column_min": 479,
+            "row_min": 2386,
+            "column_max": 625,
+            "row_max": 2407,
+            "width": 146,
+            "height": 21
+        },
+        {
+            "id": 126,
+            "content": "براى سرى كلكسى S٢٥ منتشر كرده",
+            "column_min": 661,
+            "row_min": 2386,
+            "column_max": 859,
+            "row_max": 2407,
+            "width": 198,
+            "height": 21
+        },
+        {
+            "id": 127,
+            "content": "در سرورهای",
+            "column_min": 787,
+            "row_min": 2414,
+            "column_max": 859,
+            "row_max": 2430,
+            "width": 72,
+            "height": 16
+        },
+        {
+            "id": 128,
+            "content": "اخبار فناوری",
+            "column_min": 285,
+            "row_min": 2473,
+            "column_max": 362,
+            "row_max": 2502,
+            "width": 77,
+            "height": 29
+        },
+        {
+            "id": 129,
+            "content": "دیدگاه",
+            "column_min": 829,
+            "row_min": 2479,
+            "column_max": 868,
+            "row_max": 2495,
+            "width": 39,
+            "height": 16
+        },
+        {
+            "id": 130,
+            "content": "خودروهای الکتریکی میپیوند",
+            "column_min": 323,
+            "row_min": 2562,
+            "column_max": 528,
+            "row_max": 2593,
+            "width": 205,
+            "height": 31
+        },
+        {
+            "id": 131,
+            "content": "موفقیت",
+            "column_min": 586,
+            "row_min": 2568,
+            "column_max": 644,
+            "row_max": 2584,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 132,
+            "content": "کادیلاک صورتی مری کی :",
+            "column_min": 678,
+            "row_min": 2562,
+            "column_max": 860,
+            "row_max": 2590,
+            "width": 182,
+            "height": 28
+        },
+        {
+            "id": 133,
+            "content": "و نیازی",
+            "column_min": 423,
+            "row_min": 2605,
+            "column_max": 471,
+            "row_max": 2626,
+            "width": 48,
+            "height": 21
+        },
+        {
+            "id": 134,
+            "content": "دوران مدرن قدم '",
+            "column_min": 511,
+            "row_min": 2605,
+            "column_max": 607,
+            "row_max": 2626,
+            "width": 96,
+            "height": 21
+        },
+        {
+            "id": 135,
+            "content": "سرائحامء ",
+            "column_min": 805,
+            "row_min": 2605,
+            "column_max": 859,
+            "row_max": 2621,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 136,
+            "content": "بیشرائهای",
+            "column_min": 372,
+            "row_min": 2633,
+            "column_max": 430,
+            "row_max": 2649,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 137,
+            "content": "ظاهری ",
+            "column_min": 535,
+            "row_min": 2629,
+            "column_max": 579,
+            "row_max": 2649,
+            "width": 44,
+            "height": 20
+        },
+        {
+            "id": 138,
+            "content": "فودروى جديدء ئه ننها |",
+            "column_min": 614,
+            "row_min": 2633,
+            "column_max": 742,
+            "row_max": 2649,
+            "width": 128,
+            "height": 16
+        },
+        {
+            "id": 139,
+            "content": "نخواهل `",
+            "column_min": 810,
+            "row_min": 2633,
+            "column_max": 859,
+            "row_max": 2649,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 140,
+            "content": "تعهد مری کی به پایداری ,",
+            "column_min": 717,
+            "row_min": 2657,
+            "column_max": 859,
+            "row_max": 2677,
+            "width": 142,
+            "height": 20
+        },
+        {
+            "id": 141,
+            "content": "اخبارخودرو",
+            "column_min": 285,
+            "row_min": 2734,
+            "column_max": 362,
+            "row_max": 2763,
+            "width": 77,
+            "height": 29
+        },
+        {
+            "id": 142,
+            "content": "٥ دیدگاه",
+            "column_min": 829,
+            "row_min": 2741,
+            "column_max": 882,
+            "row_max": 2756,
+            "width": 53,
+            "height": 15
+        },
+        {
+            "id": 143,
+            "content": "قوع",
+            "column_min": 1076,
+            "row_min": 2741,
+            "column_max": 1106,
+            "row_max": 2756,
+            "width": 30,
+            "height": 15
+        },
+        {
+            "id": 144,
+            "content": "پروبا رُنگ نارنجی جسورانه : یک تفییر بزرگ در راه است ؟ آیفون '",
+            "column_min": 399,
+            "row_min": 2820,
+            "column_max": 863,
+            "row_max": 2854,
+            "width": 464,
+            "height": 34
+        },
+        {
+            "id": 145,
+            "content": "افشا گری انكیزئرین هیجان",
+            "column_min": 288,
+            "row_min": 2863,
+            "column_max": 439,
+            "row_max": 2887,
+            "width": 151,
+            "height": 24
+        },
+        {
+            "id": 146,
+            "content": "اختگى ) dummy models( آيفون",
+            "column_min": 463,
+            "row_min": 2861,
+            "column_max": 664,
+            "row_max": 2889,
+            "width": 201,
+            "height": 28
+        },
+        {
+            "id": 147,
+            "content": "ان مداء تصاویری ",
+            "column_min": 707,
+            "row_min": 2863,
+            "column_max": 805,
+            "row_max": 2889,
+            "width": 98,
+            "height": 26
+        },
+        {
+            "id": 148,
+            "content": "هاى يرو است که",
+            "column_min": 288,
+            "row_min": 2890,
+            "column_max": 383,
+            "row_max": 2910,
+            "width": 95,
+            "height": 20
+        },
+        {
+            "id": 149,
+            "content": "سورائه",
+            "column_min": 442,
+            "row_min": 2894,
+            "column_max": 481,
+            "row_max": 2910,
+            "width": 39,
+            "height": 16
+        },
+        {
+            "id": 150,
+            "content": "يک رئگ نارئجی",
+            "column_min": 493,
+            "row_min": 2890,
+            "column_max": 583,
+            "row_max": 2910,
+            "width": 90,
+            "height": 20
+        },
+        {
+            "id": 151,
+            "content": "رنک بندی",
+            "column_min": 745,
+            "row_min": 2894,
+            "column_max": 803,
+            "row_max": 2910,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 152,
+            "content": "مىثواند به آيفون هاى پرو جلوهاى كاملأ  ,٠",
+            "column_min": 623,
+            "row_min": 2918,
+            "column_max": 859,
+            "row_max": 2938,
+            "width": 236,
+            "height": 20
+        },
+        {
+            "id": 153,
+            "content": "اخبار فناورى",
+            "column_min": 337,
+            "row_min": 2994,
+            "column_max": 418,
+            "row_max": 3024,
+            "width": 81,
+            "height": 30
+        },
+        {
+            "id": 154,
+            "content": "9 دیدکاه",
+            "column_min": 829,
+            "row_min": 3002,
+            "column_max": 882,
+            "row_max": 3018,
+            "width": 53,
+            "height": 16
+        },
+        {
+            "id": 155,
+            "content": "رقیه نقوی",
+            "column_min": 1076,
+            "row_min": 3002,
+            "column_max": 1134,
+            "row_max": 3018,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 156,
+            "content": "و ٧ واقعا تخريب ناپذير تسلا مدل",
+            "column_min": 463,
+            "row_min": 3082,
+            "column_max": 720,
+            "row_max": 3112,
+            "width": 257,
+            "height": 30
+        },
+        {
+            "id": 157,
+            "content": "های ",
+            "column_min": 759,
+            "row_min": 3090,
+            "column_max": 793,
+            "row_max": 3111,
+            "width": 34,
+            "height": 21
+        },
+        {
+            "id": 158,
+            "content": "Road Warrior\" خود براى نسلا مدل ٣ و٧،",
+            "column_min": 288,
+            "row_min": 3128,
+            "column_max": 537,
+            "row_max": 3148,
+            "width": 249,
+            "height": 20
+        },
+        {
+            "id": 159,
+            "content": "معرفٰی رینگ",
+            "column_min": 567,
+            "row_min": 3128,
+            "column_max": 639,
+            "row_max": 3148,
+            "width": 72,
+            "height": 20
+        },
+        {
+            "id": 160,
+            "content": "Unplucced Performance شركت",
+            "column_min": 651,
+            "row_min": 3128,
+            "column_max": 859,
+            "row_max": 3144,
+            "width": 208,
+            "height": 16
+        },
+        {
+            "id": 161,
+            "content": "شدهء با",
+            "column_min": 367,
+            "row_min": 3156,
+            "column_max": 411,
+            "row_max": 3172,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 162,
+            "content": "الومينيومى",
+            "column_min": 446,
+            "row_min": 3156,
+            "column_max": 509,
+            "row_max": 3172,
+            "width": 63,
+            "height": 16
+        },
+        {
+            "id": 163,
+            "content": "دارد ,",
+            "column_min": 595,
+            "row_min": 3151,
+            "column_max": 630,
+            "row_max": 3172,
+            "width": 35,
+            "height": 21
+        },
+        {
+            "id": 164,
+            "content": "ايذیری",
+            "column_min": 651,
+            "row_min": 3156,
+            "column_max": 695,
+            "row_max": 3172,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 165,
+            "content": "ادعای ",
+            "column_min": 819,
+            "row_min": 3151,
+            "column_max": 859,
+            "row_max": 3172,
+            "width": 40,
+            "height": 21
+        },
+        {
+            "id": 166,
+            "content": "لبه قابل تعويضء  براى.",
+            "column_min": 656,
+            "row_min": 3179,
+            "column_max": 779,
+            "row_max": 3200,
+            "width": 123,
+            "height": 21
+        },
+        {
+            "id": 167,
+            "content": "له 9 د",
+            "column_min": 819,
+            "row_min": 3179,
+            "column_max": 859,
+            "row_max": 3195,
+            "width": 40,
+            "height": 16
+        },
+        {
+            "id": 168,
+            "content": "اخبارخودرو",
+            "column_min": 285,
+            "row_min": 3256,
+            "column_max": 362,
+            "row_max": 3285,
+            "width": 77,
+            "height": 29
+        },
+        {
+            "id": 169,
+            "content": "9 دیدکاه",
+            "column_min": 829,
+            "row_min": 3263,
+            "column_max": 882,
+            "row_max": 3279,
+            "width": 53,
+            "height": 16
+        },
+        {
+            "id": 170,
+            "content": "IFoF ٤ ٩ مرداد ماه",
+            "column_min": 931,
+            "row_min": 3258,
+            "column_max": 1050,
+            "row_max": 3279,
+            "width": 119,
+            "height": 21
+        },
+        {
+            "id": 171,
+            "content": "رقیه نقوی",
+            "column_min": 1076,
+            "row_min": 3263,
+            "column_max": 1134,
+            "row_max": 3279,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 172,
+            "content": "بمانىم ؟",
+            "column_min": 306,
+            "row_min": 3347,
+            "column_max": 360,
+            "row_max": 3367,
+            "width": 54,
+            "height": 20
+        },
+        {
+            "id": 173,
+            "content": "ذمان خریل نينتندو سوييچ ٢: آيا اكنون ;",
+            "column_min": 591,
+            "row_min": 3341,
+            "column_max": 860,
+            "row_max": 3374,
+            "width": 269,
+            "height": 33
+        },
+        {
+            "id": 174,
+            "content": "کنسوا ,",
+            "column_min": 288,
+            "row_min": 3389,
+            "column_max": 327,
+            "row_max": 3405,
+            "width": 39,
+            "height": 16
+        },
+        {
+            "id": 175,
+            "content": "علاقة مندان",
+            "column_min": 507,
+            "row_min": 3389,
+            "column_max": 569,
+            "row_max": 3405,
+            "width": 62,
+            "height": 16
+        },
+        {
+            "id": 176,
+            "content": "حالاخره",
+            "column_min": 712,
+            "row_min": 3389,
+            "column_max": 751,
+            "row_max": 3405,
+            "width": 39,
+            "height": 16
+        },
+        {
+            "id": 177,
+            "content": "لينتندو سوييج",
+            "column_min": 768,
+            "row_min": 3389,
+            "column_max": 859,
+            "row_max": 3409,
+            "width": 91,
+            "height": 20
+        },
+        {
+            "id": 178,
+            "content": "0!2",
+            "column_min": 962,
+            "row_min": 3373,
+            "column_max": 1028,
+            "row_max": 3416,
+            "width": 66,
+            "height": 43
+        },
+        {
+            "id": 179,
+            "content": "احتمالى \"بلك فرايدى\" )جمعه سياه( تخفیف های ,",
+            "column_min": 324,
+            "row_min": 3408,
+            "column_max": 603,
+            "row_max": 3437,
+            "width": 279,
+            "height": 29
+        },
+        {
+            "id": 180,
+            "content": "يده آست ",
+            "column_min": 707,
+            "row_min": 3412,
+            "column_max": 770,
+            "row_max": 3433,
+            "width": 63,
+            "height": 21
+        },
+        {
+            "id": 181,
+            "content": "هیبریدی",
+            "column_min": 805,
+            "row_min": 3417,
+            "column_max": 859,
+            "row_max": 3433,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 182,
+            "content": "افزايش احتمالى قيمتها ٠٠٠9 نوجه به | لمائىد ؟ ٧ ",
+            "column_min": 598,
+            "row_min": 3435,
+            "column_max": 859,
+            "row_max": 3463,
+            "width": 261,
+            "height": 28
+        },
+        {
+            "id": 183,
+            "content": "و کنسول",
+            "column_min": 288,
+            "row_min": 3524,
+            "column_max": 341,
+            "row_max": 3540,
+            "width": 53,
+            "height": 16
+        },
+        {
+            "id": 184,
+            "content": "بازی",
+            "column_min": 358,
+            "row_min": 3524,
+            "column_max": 388,
+            "row_max": 3540,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 185,
+            "content": "اخبار فناوری ",
+            "column_min": 397,
+            "row_min": 3517,
+            "column_max": 478,
+            "row_max": 3547,
+            "width": 81,
+            "height": 30
+        },
+        {
+            "id": 186,
+            "content": "9 دیدکاه",
+            "column_min": 829,
+            "row_min": 3524,
+            "column_max": 882,
+            "row_max": 3540,
+            "width": 53,
+            "height": 16
+        },
+        {
+            "id": 187,
+            "content": "IFoF ٤ ٩ مرداد ماه",
+            "column_min": 931,
+            "row_min": 3519,
+            "column_max": 1050,
+            "row_max": 3540,
+            "width": 119,
+            "height": 21
+        },
+        {
+            "id": 188,
+            "content": "رقیه نقوی",
+            "column_min": 1076,
+            "row_min": 3524,
+            "column_max": 1134,
+            "row_max": 3540,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 189,
+            "content": "به زودى وارد بازارمى",
+            "column_min": 302,
+            "row_min": 3594,
+            "column_max": 448,
+            "row_max": 3615,
+            "width": 146,
+            "height": 21
+        },
+        {
+            "id": 190,
+            "content": "قيمت فوق العاده ارزان",
+            "column_min": 455,
+            "row_min": 3593,
+            "column_max": 612,
+            "row_max": 3620,
+            "width": 157,
+            "height": 27
+        },
+        {
+            "id": 191,
+            "content": "شوكه شويد : شورولت بولت ٢٠٢٧ ١",
+            "column_min": 623,
+            "row_min": 3594,
+            "column_max": 859,
+            "row_max": 3615,
+            "width": 236,
+            "height": 21
+        },
+        {
+            "id": 192,
+            "content": "شهد",
+            "column_min": 824,
+            "row_min": 3627,
+            "column_max": 859,
+            "row_max": 3643,
+            "width": 35,
+            "height": 16
+        },
+        {
+            "id": 193,
+            "content": "خودروی برفی",
+            "column_min": 661,
+            "row_min": 3669,
+            "column_max": 737,
+            "row_max": 3684,
+            "width": 76,
+            "height": 15
+        },
+        {
+            "id": 194,
+            "content": "شورولت ]",
+            "column_min": 805,
+            "row_min": 3664,
+            "column_max": 859,
+            "row_max": 3684,
+            "width": 54,
+            "height": 20
+        },
+        {
+            "id": 195,
+            "content": "بسیاری از",
+            "column_min": 283,
+            "row_min": 3692,
+            "column_max": 346,
+            "row_max": 3712,
+            "width": 63,
+            "height": 20
+        },
+        {
+            "id": 196,
+            "content": "خبر درحالى منتشر مى",
+            "column_min": 395,
+            "row_min": 3692,
+            "column_max": 532,
+            "row_max": 3712,
+            "width": 137,
+            "height": 20
+        },
+        {
+            "id": 197,
+            "content": "جارى ميلادى آغازمى شود.",
+            "column_min": 558,
+            "row_min": 3692,
+            "column_max": 714,
+            "row_max": 3712,
+            "width": 156,
+            "height": 20
+        },
+        {
+            "id": 198,
+            "content": "9 توليد آن ازْ اواخر",
+            "column_min": 745,
+            "row_min": 3692,
+            "column_max": 859,
+            "row_max": 3712,
+            "width": 114,
+            "height": 20
+        },
+        {
+            "id": 199,
+            "content": "خود روسازان ,",
+            "column_min": 787,
+            "row_min": 3715,
+            "column_max": 859,
+            "row_max": 3736,
+            "width": 72,
+            "height": 21
+        },
+        {
+            "id": 200,
+            "content": "اخبار خودرو",
+            "column_min": 288,
+            "row_min": 3785,
+            "column_max": 360,
+            "row_max": 3806,
+            "width": 72,
+            "height": 21
+        },
+        {
+            "id": 201,
+            "content": "و دیدکاه",
+            "column_min": 829,
+            "row_min": 3785,
+            "column_max": 877,
+            "row_max": 3801,
+            "width": 48,
+            "height": 16
+        },
+        {
+            "id": 202,
+            "content": "IFoF 9 مرداد ماه ٥",
+            "column_min": 931,
+            "row_min": 3779,
+            "column_max": 1055,
+            "row_max": 3807,
+            "width": 124,
+            "height": 28
+        },
+        {
+            "id": 203,
+            "content": "مقوی",
+            "column_min": 1076,
+            "row_min": 3785,
+            "column_max": 1106,
+            "row_max": 3801,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 204,
+            "content": "اس ١1 اولترا آشکار شد",
+            "column_min": 493,
+            "row_min": 3869,
+            "column_max": 644,
+            "row_max": 3890,
+            "width": 151,
+            "height": 21
+        },
+        {
+            "id": 205,
+            "content": "ویژگ هاء",
+            "column_min": 777,
+            "row_min": 3869,
+            "column_max": 859,
+            "row_max": 3890,
+            "width": 82,
+            "height": 21
+        },
+        {
+            "id": 206,
+            "content": "سامسونگ هرسال فسل جديدى ازتبلت هاى پرچمدار و ميان رده",
+            "column_min": 288,
+            "row_min": 3911,
+            "column_max": 649,
+            "row_max": 3932,
+            "width": 361,
+            "height": 21
+        },
+        {
+            "id": 207,
+            "content": "گزارش بحش اخبار فناورى زوم",
+            "column_min": 675,
+            "row_min": 3911,
+            "column_max": 845,
+            "row_max": 3932,
+            "width": 170,
+            "height": 21
+        },
+        {
+            "id": 208,
+            "content": "كلكسى تب اس ١١ اولتراء تبلت قدرتمند",
+            "column_min": 288,
+            "row_min": 3934,
+            "column_max": 513,
+            "row_max": 3955,
+            "width": 225,
+            "height": 21
+        },
+        {
+            "id": 209,
+            "content": "٢٠٢٥ نيز جنين",
+            "column_min": 549,
+            "row_min": 3934,
+            "column_max": 639,
+            "row_max": 3955,
+            "width": 90,
+            "height": 21
+        },
+        {
+            "id": 210,
+            "content": "خود را معرفی 9 عرضه ,",
+            "column_min": 723,
+            "row_min": 3931,
+            "column_max": 859,
+            "row_max": 3959,
+            "width": 136,
+            "height": 28
+        },
+        {
+            "id": 211,
+            "content": "اخبار فناوری ",
+            "column_min": 285,
+            "row_min": 4039,
+            "column_max": 362,
+            "row_max": 4069,
+            "width": 77,
+            "height": 30
+        },
+        {
+            "id": 212,
+            "content": "ه دیدکاه",
+            "column_min": 791,
+            "row_min": 4046,
+            "column_max": 840,
+            "row_max": 4062,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 213,
+            "content": " IFoF ٨ مرداد ماه",
+            "column_min": 889,
+            "row_min": 4046,
+            "column_max": 989,
+            "row_max": 4062,
+            "width": 100,
+            "height": 16
+        },
+        {
+            "id": 214,
+            "content": "ويسنده زوم تك",
+            "column_min": 1038,
+            "row_min": 4046,
+            "column_max": 1129,
+            "row_max": 4062,
+            "width": 91,
+            "height": 16
+        },
+        {
+            "id": 215,
+            "content": "هX Fold دربازارهاى بيشتر تاشو ويوو ) عرضه گوشی",
+            "column_min": 496,
+            "row_min": 4125,
+            "column_max": 860,
+            "row_max": 4159,
+            "width": 364,
+            "height": 34
+        },
+        {
+            "id": 216,
+            "content": "معرفی",
+            "column_min": 288,
+            "row_min": 4172,
+            "column_max": 327,
+            "row_max": 4193,
+            "width": 39,
+            "height": 21
+        },
+        {
+            "id": 217,
+            "content": "اخبار فناورى زوم تكء ويوو هرسال نسل جديدى ازكوشى",
+            "column_min": 442,
+            "row_min": 4172,
+            "column_max": 765,
+            "row_max": 4193,
+            "width": 323,
+            "height": 21
+        },
+        {
+            "id": 218,
+            "content": "کذارش",
+            "column_min": 801,
+            "row_min": 4172,
+            "column_max": 840,
+            "row_max": 4188,
+            "width": 39,
+            "height": 16
+        },
+        {
+            "id": 219,
+            "content": "كوشى هوشمند تاشو X Foldo كه به تازكى",
+            "column_min": 325,
+            "row_min": 4195,
+            "column_max": 574,
+            "row_max": 4216,
+            "width": 249,
+            "height": 21
+        },
+        {
+            "id": 220,
+            "content": "٢٥٢٥ نيز جنين",
+            "column_min": 609,
+            "row_min": 4195,
+            "column_max": 700,
+            "row_max": 4216,
+            "width": 91,
+            "height": 21
+        },
+        {
+            "id": 221,
+            "content": "عرضه ",
+            "column_min": 810,
+            "row_min": 4200,
+            "column_max": 845,
+            "row_max": 4216,
+            "width": 35,
+            "height": 16
+        },
+        {
+            "id": 222,
+            "content": "٧ ،٠i٧٥",
+            "column_min": 777,
+            "row_min": 4223,
+            "column_max": 821,
+            "row_max": 4239,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 223,
+            "content": "اخبار فناوری",
+            "column_min": 288,
+            "row_min": 4303,
+            "column_max": 360,
+            "row_max": 4323,
+            "width": 72,
+            "height": 20
+        },
+        {
+            "id": 224,
+            "content": "٥ ١رر٢ا٨",
+            "column_min": 791,
+            "row_min": 4303,
+            "column_max": 840,
+            "row_max": 4319,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 225,
+            "content": " IF٠F ٥ ٨ مرداد ماه",
+            "column_min": 887,
+            "row_min": 4299,
+            "column_max": 1018,
+            "row_max": 4329,
+            "width": 131,
+            "height": 30
+        },
+        {
+            "id": 226,
+            "content": "ويسنده زوم تك",
+            "column_min": 1038,
+            "row_min": 4307,
+            "column_max": 1129,
+            "row_max": 4323,
+            "width": 91,
+            "height": 16
+        },
+        {
+            "id": 227,
+            "content": "٧٤٩ ٢",
+            "column_min": 647,
+            "row_min": 4382,
+            "column_max": 691,
+            "row_max": 4403,
+            "width": 44,
+            "height": 21
+        },
+        {
+            "id": 228,
+            "content": "بررسی",
+            "column_min": 1322,
+            "row_min": 4502,
+            "column_max": 1391,
+            "row_max": 4534,
+            "width": 69,
+            "height": 32
+        },
+        {
+            "id": 229,
+            "content": "مشاهده همه",
+            "column_min": 64,
+            "row_min": 4531,
+            "column_max": 131,
+            "row_max": 4552,
+            "width": 67,
+            "height": 21
+        },
+        {
+            "id": 230,
+            "content": "ولب تاب مى بردازيم ! بررسى تخصصى كوشى ; ٠ تبلت ",
+            "column_min": 996,
+            "row_min": 4561,
+            "column_max": 1306,
+            "row_max": 4587,
+            "width": 310,
+            "height": 26
+        },
+        {
+            "id": 231,
+            "content": "دراين بخش .",
+            "column_min": 1318,
+            "row_min": 4569,
+            "column_max": 1399,
+            "row_max": 4585,
+            "width": 81,
+            "height": 16
+        },
+        {
+            "id": 232,
+            "content": "شگفتی تازه گوگل : پیکسل واچ F با رنگ .",
+            "column_min": 137,
+            "row_min": 4637,
+            "column_max": 384,
+            "row_max": 4665,
+            "width": 247,
+            "height": 28
+        },
+        {
+            "id": 233,
+            "content": "از طراحی آشنا",
+            "column_min": 59,
+            "row_min": 4685,
+            "column_max": 131,
+            "row_max": 4706,
+            "width": 72,
+            "height": 21
+        },
+        {
+            "id": 234,
+            "content": "فته ازپیكسل /",
+            "column_min": 194,
+            "row_min": 4685,
+            "column_max": 266,
+            "row_max": 4706,
+            "width": 72,
+            "height": 21
+        },
+        {
+            "id": 235,
+            "content": "ندرهای",
+            "column_min": 283,
+            "row_min": 4690,
+            "column_max": 327,
+            "row_max": 4706,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 236,
+            "content": "اجدیدتفی!",
+            "column_min": 342,
+            "row_min": 4688,
+            "column_max": 390,
+            "row_max": 4726,
+            "width": 48,
+            "height": 38
+        },
+        {
+            "id": 237,
+            "content": "Pro ٣ CMF Watch: فراترا انتظار در .",
+            "column_min": 131,
+            "row_min": 4802,
+            "column_max": 383,
+            "row_max": 4829,
+            "width": 252,
+            "height": 27
+        },
+        {
+            "id": 238,
+            "content": "بخش اخبار فناورى زوم تك ازانكج",
+            "column_min": 157,
+            "row_min": 4853,
+            "column_max": 336,
+            "row_max": 4874,
+            "width": 179,
+            "height": 21
+        },
+        {
+            "id": 239,
+            "content": " گز ارِش",
+            "column_min": 337,
+            "row_min": 4851,
+            "column_max": 390,
+            "row_max": 4894,
+            "width": 53,
+            "height": 43
+        },
+        {
+            "id": 240,
+            "content": "که نظرم را جلب کرده است F ويژگی هیجان انگیز گلكسی واچ ٦٨",
+            "column_min": 832,
+            "row_min": 4943,
+            "column_max": 1378,
+            "row_max": 4986,
+            "width": 546,
+            "height": 43
+        },
+        {
+            "id": 241,
+            "content": "فلزی ..",
+            "column_min": 87,
+            "row_min": 4974,
+            "column_max": 136,
+            "row_max": 4995,
+            "width": 49,
+            "height": 21
+        },
+        {
+            "id": 242,
+            "content": "مدا ,",
+            "column_min": 166,
+            "row_min": 4974,
+            "column_max": 196,
+            "row_max": 4990,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 243,
+            "content": "شاک :",
+            "column_min": 218,
+            "row_min": 4970,
+            "column_max": 257,
+            "row_max": 4990,
+            "width": 39,
+            "height": 20
+        },
+        {
+            "id": 244,
+            "content": "ا;گشت باشكو ",
+            "column_min": 283,
+            "row_min": 4970,
+            "column_max": 383,
+            "row_max": 4990,
+            "width": 100,
+            "height": 20
+        },
+        {
+            "id": 245,
+            "content": "هوش مصنوعى براى كوشى هاى كلكسى خود",
+            "column_min": 633,
+            "row_min": 4993,
+            "column_max": 896,
+            "row_max": 5014,
+            "width": 263,
+            "height": 21
+        },
+        {
+            "id": 246,
+            "content": "ستجو برای جایگزین",
+            "column_min": 926,
+            "row_min": 4993,
+            "column_max": 1054,
+            "row_max": 5014,
+            "width": 128,
+            "height": 21
+        },
+        {
+            "id": 247,
+            "content": "مبنى براينكه سامسونگ ,",
+            "column_min": 1103,
+            "row_min": 4987,
+            "column_max": 1251,
+            "row_max": 5015,
+            "width": 148,
+            "height": 28
+        },
+        {
+            "id": 248,
+            "content": "كمانه زنى",
+            "column_min": 1267,
+            "row_min": 4993,
+            "column_max": 1325,
+            "row_max": 5014,
+            "width": 58,
+            "height": 21
+        },
+        {
+            "id": 249,
+            "content": "سری جی",
+            "column_min": 54,
+            "row_min": 5021,
+            "column_max": 103,
+            "row_max": 5037,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 250,
+            "content": "دو ساعت .",
+            "column_min": 218,
+            "row_min": 5021,
+            "column_max": 271,
+            "row_max": 5037,
+            "width": 53,
+            "height": 16
+        },
+        {
+            "id": 251,
+            "content": " 3 ًncاkشرکت ) ک",
+            "column_min": 304,
+            "row_min": 5014,
+            "column_max": 390,
+            "row_max": 5057,
+            "width": 86,
+            "height": 43
+        },
+        {
+            "id": 252,
+            "content": "ا9ردن ..",
+            "column_min": 810,
+            "row_min": 5026,
+            "column_max": 854,
+            "row_max": 5042,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 253,
+            "content": "دهد که",
+            "column_min": 926,
+            "row_min": 5021,
+            "column_max": 970,
+            "row_max": 5037,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 254,
+            "content": "فزایش",
+            "column_min": 1118,
+            "row_min": 5021,
+            "column_max": 1162,
+            "row_max": 5042,
+            "width": 44,
+            "height": 21
+        },
+        {
+            "id": 255,
+            "content": "سهام آلفابت همچنان",
+            "column_min": 1211,
+            "row_min": 5021,
+            "column_max": 1339,
+            "row_max": 5042,
+            "width": 128,
+            "height": 21
+        },
+        {
+            "id": 256,
+            "content": "اخبار واطلاعيه هاى زوم ;",
+            "column_min": 1243,
+            "row_min": 5169,
+            "column_max": 1400,
+            "row_max": 5196,
+            "width": 157,
+            "height": 27
+        },
+        {
+            "id": 257,
+            "content": "خبارها",
+            "column_min": 1043,
+            "row_min": 5189,
+            "column_max": 1078,
+            "row_max": 5205,
+            "width": 35,
+            "height": 16
+        },
+        {
+            "id": 258,
+            "content": "نك ! جايى كه تكنولوژى زنده ,",
+            "column_min": 1216,
+            "row_min": 5203,
+            "column_max": 1376,
+            "row_max": 5223,
+            "width": 160,
+            "height": 20
+        },
+        {
+            "id": 259,
+            "content": "کاربردی",
+            "column_min": 246,
+            "row_min": 5315,
+            "column_max": 294,
+            "row_max": 5335,
+            "width": 48,
+            "height": 20
+        },
+        {
+            "id": 260,
+            "content": "دنباا , جه هستند ؟",
+            "column_min": 1174,
+            "row_min": 5315,
+            "column_max": 1297,
+            "row_max": 5331,
+            "width": 123,
+            "height": 16
+        },
+        {
+            "id": 261,
+            "content": "كاربران بيشتر",
+            "column_min": 1312,
+            "row_min": 5308,
+            "column_max": 1402,
+            "row_max": 5340,
+            "width": 90,
+            "height": 32
+        },
+        {
+            "id": 262,
+            "content": "سفارش تبليفات",
+            "column_min": 274,
+            "row_min": 5366,
+            "column_max": 364,
+            "row_max": 5387,
+            "width": 90,
+            "height": 21
+        },
+        {
+            "id": 263,
+            "content": "تکنولوژی",
+            "column_min": 1304,
+            "row_min": 5366,
+            "column_max": 1358,
+            "row_max": 5387,
+            "width": 54,
+            "height": 21
+        },
+        {
+            "id": 264,
+            "content": "وب سايت زوم تك درسال ٩١ تاسيس شدء اين وب سايت با هدف ارتقا سطح دانش فنى كاربران ايرانى درحوزه",
+            "column_min": 427,
+            "row_min": 5401,
+            "column_max": 1037,
+            "row_max": 5429,
+            "width": 610,
+            "height": 28
+        },
+        {
+            "id": 265,
+            "content": "اخبار داغ تكنولوژى  ",
+            "column_min": 1290,
+            "row_min": 5408,
+            "column_max": 1399,
+            "row_max": 5424,
+            "width": 109,
+            "height": 16
+        },
+        {
+            "id": 266,
+            "content": "هاى ديجيتال راه اندازى",
+            "column_min": 549,
+            "row_min": 5436,
+            "column_max": 681,
+            "row_max": 5457,
+            "width": 132,
+            "height": 21
+        },
+        {
+            "id": 267,
+            "content": "كوشى هاى موبايل , تبلت",
+            "column_min": 735,
+            "row_min": 5436,
+            "column_max": 877,
+            "row_max": 5457,
+            "width": 142,
+            "height": 21
+        },
+        {
+            "id": 268,
+            "content": "تکنولوژی های جدید /",
+            "column_min": 917,
+            "row_min": 5436,
+            "column_max": 1036,
+            "row_max": 5457,
+            "width": 119,
+            "height": 21
+        },
+        {
+            "id": 269,
+            "content": "تماس با ما ",
+            "column_min": 297,
+            "row_min": 5445,
+            "column_max": 364,
+            "row_max": 5466,
+            "width": 67,
+            "height": 21
+        },
+        {
+            "id": 270,
+            "content": "اخبار تکنولوژی",
+            "column_min": 1318,
+            "row_min": 5445,
+            "column_max": 1399,
+            "row_max": 5466,
+            "width": 81,
+            "height": 21
+        },
+        {
+            "id": 271,
+            "content": "رلورتاژ آکهی",
+            "column_min": 292,
+            "row_min": 5487,
+            "column_max": 364,
+            "row_max": 5503,
+            "width": 72,
+            "height": 16
+        },
+        {
+            "id": 272,
+            "content": "رچسب هاى يرطرفدار",
+            "column_min": 889,
+            "row_min": 5483,
+            "column_max": 1031,
+            "row_max": 5503,
+            "width": 142,
+            "height": 20
+        },
+        {
+            "id": 273,
+            "content": "معرفى ابليكبشن .",
+            "column_min": 1304,
+            "row_min": 5487,
+            "column_max": 1399,
+            "row_max": 5503,
+            "width": 95,
+            "height": 16
+        },
+        {
+            "id": 274,
+            "content": "Sit2mجn",
+            "column_min": 302,
+            "row_min": 5524,
+            "column_max": 364,
+            "row_max": 5540,
+            "width": 62,
+            "height": 16
+        },
+        {
+            "id": 275,
+            "content": "آموزش حذف سابقه جستجو يوتيوب دردسكتاي و موبايل",
+            "column_min": 1080,
+            "row_min": 5524,
+            "column_max": 1399,
+            "row_max": 5545,
+            "width": 319,
+            "height": 21
+        },
+        {
+            "id": 276,
+            "content": "آيفون ١٦",
+            "column_min": 493,
+            "row_min": 5538,
+            "column_max": 541,
+            "row_max": 5559,
+            "width": 48,
+            "height": 21
+        },
+        {
+            "id": 277,
+            "content": "آيفون ١٧",
+            "column_min": 567,
+            "row_min": 5538,
+            "column_max": 625,
+            "row_max": 5559,
+            "width": 58,
+            "height": 21
+        },
+        {
+            "id": 278,
+            "content": "آيفون ١٦ ",
+            "column_min": 647,
+            "row_min": 5538,
+            "column_max": 705,
+            "row_max": 5559,
+            "width": 58,
+            "height": 21
+        },
+        {
+            "id": 279,
+            "content": "آموزش اينستاكرام",
+            "column_min": 796,
+            "row_min": 5538,
+            "column_max": 896,
+            "row_max": 5559,
+            "width": 100,
+            "height": 21
+        },
+        {
+            "id": 280,
+            "content": "i0$ 1٨",
+            "column_min": 982,
+            "row_min": 5538,
+            "column_max": 1031,
+            "row_max": 5554,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 281,
+            "content": "ايران خودرو ی",
+            "column_min": 516,
+            "row_min": 5580,
+            "column_max": 588,
+            "row_max": 5596,
+            "width": 72,
+            "height": 16
+        },
+        {
+            "id": 282,
+            "content": "اندروید 10",
+            "column_min": 665,
+            "row_min": 5576,
+            "column_max": 728,
+            "row_max": 5596,
+            "width": 63,
+            "height": 20
+        },
+        {
+            "id": 283,
+            "content": "سنب چت",
+            "column_min": 824,
+            "row_min": 5576,
+            "column_max": 882,
+            "row_max": 5596,
+            "width": 58,
+            "height": 20
+        },
+        {
+            "id": 284,
+            "content": "اسنپ",
+            "column_min": 913,
+            "row_min": 5576,
+            "column_max": 947,
+            "row_max": 5596,
+            "width": 34,
+            "height": 20
+        },
+        {
+            "id": 285,
+            "content": "آيفون ١٧",
+            "column_min": 973,
+            "row_min": 5576,
+            "column_max": 1031,
+            "row_max": 5596,
+            "width": 58,
+            "height": 20
+        },
+        {
+            "id": 286,
+            "content": "نلگرام .",
+            "column_min": 600,
+            "row_min": 5613,
+            "column_max": 639,
+            "row_max": 5634,
+            "width": 39,
+            "height": 21
+        },
+        {
+            "id": 287,
+            "content": "بيت کوين -",
+            "column_min": 665,
+            "row_min": 5613,
+            "column_max": 728,
+            "row_max": 5634,
+            "width": 63,
+            "height": 21
+        },
+        {
+            "id": 288,
+            "content": "هترین لپ تاپ",
+            "column_min": 759,
+            "row_min": 5613,
+            "column_max": 840,
+            "row_max": 5634,
+            "width": 81,
+            "height": 21
+        },
+        {
+            "id": 289,
+            "content": "ینستاگرام",
+            "column_min": 871,
+            "row_min": 5613,
+            "column_max": 928,
+            "row_max": 5634,
+            "width": 57,
+            "height": 21
+        },
+        {
+            "id": 290,
+            "content": "يلان ماسک",
+            "column_min": 959,
+            "row_min": 5613,
+            "column_max": 1026,
+            "row_max": 5634,
+            "width": 67,
+            "height": 21
+        },
+        {
+            "id": 291,
+            "content": "فاركس",
+            "column_min": 451,
+            "row_min": 5650,
+            "column_max": 490,
+            "row_max": 5671,
+            "width": 39,
+            "height": 21
+        },
+        {
+            "id": 292,
+            "content": "شيائومى  ",
+            "column_min": 516,
+            "row_min": 5650,
+            "column_max": 569,
+            "row_max": 5671,
+            "width": 53,
+            "height": 21
+        },
+        {
+            "id": 293,
+            "content": "شاتل  ",
+            "column_min": 595,
+            "row_min": 5650,
+            "column_max": 630,
+            "row_max": 5671,
+            "width": 35,
+            "height": 21
+        },
+        {
+            "id": 294,
+            "content": "سامسونگ",
+            "column_min": 721,
+            "row_min": 5650,
+            "column_max": 784,
+            "row_max": 5671,
+            "width": 63,
+            "height": 21
+        },
+        {
+            "id": 295,
+            "content": "بالی بابیت",
+            "column_min": 810,
+            "row_min": 5655,
+            "column_max": 877,
+            "row_max": 5671,
+            "width": 67,
+            "height": 16
+        },
+        {
+            "id": 296,
+            "content": "دیسکورد",
+            "column_min": 903,
+            "row_min": 5650,
+            "column_max": 956,
+            "row_max": 5671,
+            "width": 53,
+            "height": 21
+        },
+        {
+            "id": 297,
+            "content": "جمینای ,",
+            "column_min": 982,
+            "row_min": 5655,
+            "column_max": 1026,
+            "row_max": 5671,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 298,
+            "content": "همستر کامیت",
+            "column_min": 456,
+            "row_min": 5688,
+            "column_max": 537,
+            "row_max": 5704,
+            "width": 81,
+            "height": 16
+        },
+        {
+            "id": 299,
+            "content": "عمراه اول",
+            "column_min": 563,
+            "row_min": 5688,
+            "column_max": 621,
+            "row_max": 5708,
+            "width": 58,
+            "height": 20
+        },
+        {
+            "id": 300,
+            "content": "مایکروسافت",
+            "column_min": 707,
+            "row_min": 5688,
+            "column_max": 779,
+            "row_max": 5708,
+            "width": 72,
+            "height": 20
+        },
+        {
+            "id": 301,
+            "content": "لپ تاپ گیمینگ",
+            "column_min": 885,
+            "row_min": 5688,
+            "column_max": 975,
+            "row_max": 5708,
+            "width": 90,
+            "height": 20
+        },
+        {
+            "id": 302,
+            "content": "Facebook 3",
+            "column_min": 185,
+            "row_min": 5884,
+            "column_max": 285,
+            "row_max": 5904,
+            "width": 100,
+            "height": 20
+        },
+        {
+            "id": 303,
+            "content": "Twitter L",
+            "column_min": 292,
+            "row_min": 5884,
+            "column_max": 369,
+            "row_max": 5900,
+            "width": 77,
+            "height": 16
+        },
+        {
+            "id": 304,
+            "content": "Instagram 0",
+            "column_min": 381,
+            "row_min": 5884,
+            "column_max": 481,
+            "row_max": 5904,
+            "width": 100,
+            "height": 20
+        },
+        {
+            "id": 305,
+            "content": "مطلب مجاز می",
+            "column_min": 766,
+            "row_min": 5881,
+            "column_max": 860,
+            "row_max": 5907,
+            "width": 94,
+            "height": 26
+        },
+        {
+            "id": 306,
+            "content": "و Follow به  مستقيم ) 0 بازنشر مطالب تنها با كسب اجازه وهمچنين ذكر منبع ولينك",
+            "column_min": 897,
+            "row_min": 5879,
+            "column_max": 1399,
+            "row_max": 5906,
+            "width": 502,
+            "height": 27
+        },
+        {
+            "id": 307,
+            "content": "Noita",
+            "column_min": 667,
+            "row_min": 260,
+            "column_max": 798,
+            "row_max": 394,
+            "width": 131,
+            "height": 134
+        },
+        {
+            "id": 308,
+            "content": "٥ دیدکان",
+            "column_min": 1022,
+            "row_min": 302,
+            "column_max": 1075,
+            "row_max": 331,
+            "width": 53,
+            "height": 29
+        },
+        {
+            "id": 309,
+            "content": "تاریخ",
+            "column_min": 462,
+            "row_min": 1530,
+            "column_max": 507,
+            "row_max": 1560,
+            "width": 45,
+            "height": 30
+        },
+        {
+            "id": 310,
+            "content": "کمترین",
+            "column_min": 551,
+            "row_min": 1531,
+            "column_max": 608,
+            "row_max": 1559,
+            "width": 57,
+            "height": 28
+        },
+        {
+            "id": 311,
+            "content": "M٤ درِ اپل با تراشه :",
+            "column_min": 401,
+            "row_min": 1593,
+            "column_max": 510,
+            "row_max": 1623,
+            "width": 109,
+            "height": 30
+        },
+        {
+            "id": 312,
+            "content": "نک ازا",
+            "column_min": 629,
+            "row_min": 2354,
+            "column_max": 675,
+            "row_max": 2381,
+            "width": 46,
+            "height": 27
+        },
+        {
+            "id": 313,
+            "content": "به پمپ  الكتريكى .",
+            "column_min": 285,
+            "row_min": 2603,
+            "column_max": 367,
+            "row_max": 2652,
+            "width": 82,
+            "height": 49
+        },
+        {
+            "id": 314,
+            "content": "مری کی به  نمادین",
+            "column_min": 607,
+            "row_min": 2600,
+            "column_max": 715,
+            "row_max": 2629,
+            "width": 108,
+            "height": 29
+        },
+        {
+            "id": 315,
+            "content": "فرایدی",
+            "column_min": 369,
+            "row_min": 3346,
+            "column_max": 423,
+            "row_max": 3373,
+            "width": 54,
+            "height": 27
+        },
+        {
+            "id": 316,
+            "content": "درران است",
+            "column_min": 285,
+            "row_min": 3660,
+            "column_max": 352,
+            "row_max": 3688,
+            "width": 67,
+            "height": 28
+        },
+        {
+            "id": 317,
+            "content": "صرفه که العاده مقرون",
+            "column_min": 494,
+            "row_min": 3660,
+            "column_max": 632,
+            "row_max": 3688,
+            "width": 138,
+            "height": 28
+        },
+        {
+            "id": 318,
+            "content": "گلكسی کلیدی",
+            "column_min": 671,
+            "row_min": 3865,
+            "column_max": 777,
+            "row_max": 3896,
+            "width": 106,
+            "height": 31
+        },
+        {
+            "id": 319,
+            "content": "دیگری '",
+            "column_min": 807,
+            "row_min": 3959,
+            "column_max": 861,
+            "row_max": 3985,
+            "width": 54,
+            "height": 26
+        },
+        {
+            "id": 320,
+            "content": "میا کند",
+            "column_min": 760,
+            "row_min": 4191,
+            "column_max": 810,
+            "row_max": 4220,
+            "width": 50,
+            "height": 29
+        },
+        {
+            "id": 321,
+            "content": "تخصصی",
+            "column_min": 1230,
+            "row_min": 4494,
+            "column_max": 1323,
+            "row_max": 4530,
+            "width": 93,
+            "height": 36
+        },
+        {
+            "id": 322,
+            "content": "01:43:34",
+            "column_min": 890,
+            "row_min": 4746,
+            "column_max": 1066,
+            "row_max": 4897,
+            "width": 176,
+            "height": 151
+        },
+        {
+            "id": 323,
+            "content": "لينكدين .",
+            "column_min": 802,
+            "row_min": 5684,
+            "column_max": 856,
+            "row_max": 5710,
+            "width": 54,
+            "height": 26
+        }
+    ]
+}

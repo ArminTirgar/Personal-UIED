@@ -1,0 +1,3109 @@
+{
+    "img_shape": [
+        4385,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "رداد ١٤٠٤ ٥٥",
+            "column_min": 15,
+            "row_min": 1,
+            "column_max": 149,
+            "row_max": 32,
+            "width": 134,
+            "height": 31
+        },
+        {
+            "id": 1,
+            "content": "ينحشنيه ٠٩",
+            "column_min": 156,
+            "row_min": 9,
+            "column_max": 223,
+            "row_max": 24,
+            "width": 67,
+            "height": 15
+        },
+        {
+            "id": 2,
+            "content": "ماره گذاری,",
+            "column_min": 341,
+            "row_min": 9,
+            "column_max": 401,
+            "row_max": 24,
+            "width": 60,
+            "height": 15
+        },
+        {
+            "id": 3,
+            "content": "رارداء .",
+            "column_min": 1341,
+            "row_min": 9,
+            "column_max": 1381,
+            "row_max": 24,
+            "width": 40,
+            "height": 15
+        },
+        {
+            "id": 4,
+            "content": "سوری اسلای ابران",
+            "column_min": 1292,
+            "row_min": 87,
+            "column_max": 1382,
+            "row_max": 111,
+            "width": 90,
+            "height": 24
+        },
+        {
+            "id": 5,
+            "content": " درمان وآموز",
+            "column_min": 1289,
+            "row_min": 117,
+            "column_max": 1355,
+            "row_max": 142,
+            "width": 66,
+            "height": 25
+        },
+        {
+            "id": 6,
+            "content": "ورراءت ررات",
+            "column_min": 1362,
+            "row_min": 115,
+            "column_max": 1426,
+            "row_max": 134,
+            "width": 64,
+            "height": 19
+        },
+        {
+            "id": 7,
+            "content": "مو شمنه",
+            "column_min": 64,
+            "row_min": 166,
+            "column_max": 96,
+            "row_max": 179,
+            "width": 32,
+            "height": 13
+        },
+        {
+            "id": 8,
+            "content": "غذمات نجرة ملی",
+            "column_min": 125,
+            "row_min": 166,
+            "column_max": 206,
+            "row_max": 179,
+            "width": 81,
+            "height": 13
+        },
+        {
+            "id": 9,
+            "content": "سایر",
+            "column_min": 492,
+            "row_min": 163,
+            "column_max": 521,
+            "row_max": 179,
+            "width": 29,
+            "height": 16
+        },
+        {
+            "id": 10,
+            "content": "مقاومت ميكروبى",
+            "column_min": 547,
+            "row_min": 163,
+            "column_max": 641,
+            "row_max": 179,
+            "width": 94,
+            "height": 16
+        },
+        {
+            "id": 11,
+            "content": "رنامه",
+            "column_min": 684,
+            "row_min": 163,
+            "column_max": 716,
+            "row_max": 179,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 12,
+            "content": "سیاست",
+            "column_min": 745,
+            "row_min": 163,
+            "column_max": 788,
+            "row_max": 179,
+            "width": 43,
+            "height": 16
+        },
+        {
+            "id": 13,
+            "content": "قوانين وآيين نامه ها",
+            "column_min": 831,
+            "row_min": 163,
+            "column_max": 949,
+            "row_max": 182,
+            "width": 118,
+            "height": 19
+        },
+        {
+            "id": 14,
+            "content": "سامانه مذافرت",
+            "column_min": 989,
+            "row_min": 163,
+            "column_max": 1073,
+            "row_max": 175,
+            "width": 84,
+            "height": 12
+        },
+        {
+            "id": 15,
+            "content": "وزارتخانه آشنایی",
+            "column_min": 1115,
+            "row_min": 163,
+            "column_max": 1217,
+            "row_max": 182,
+            "width": 102,
+            "height": 19
+        },
+        {
+            "id": 16,
+            "content": "ارتباط",
+            "column_min": 1283,
+            "row_min": 163,
+            "column_max": 1319,
+            "row_max": 182,
+            "width": 36,
+            "height": 19
+        },
+        {
+            "id": 17,
+            "content": "مرفعء أخست",
+            "column_min": 1345,
+            "row_min": 163,
+            "column_max": 1422,
+            "row_max": 175,
+            "width": 77,
+            "height": 12
+        },
+        {
+            "id": 18,
+            "content": "بیماری سارکوین",
+            "column_min": 40,
+            "row_min": 207,
+            "column_max": 124,
+            "row_max": 223,
+            "width": 84,
+            "height": 16
+        },
+        {
+            "id": 19,
+            "content": "٤٠٠٤٠٦٥ ٠",
+            "column_min": 132,
+            "row_min": 207,
+            "column_max": 185,
+            "row_max": 220,
+            "width": 53,
+            "height": 13
+        },
+        {
+            "id": 20,
+            "content": "دستباران",
+            "column_min": 249,
+            "row_min": 207,
+            "column_max": 299,
+            "row_max": 223,
+            "width": 50,
+            "height": 16
+        },
+        {
+            "id": 21,
+            "content": "اتدادُ تممدمات",
+            "column_min": 368,
+            "row_min": 207,
+            "column_max": 453,
+            "row_max": 220,
+            "width": 85,
+            "height": 13
+        },
+        {
+            "id": 22,
+            "content": "وزارت دعداشت",
+            "column_min": 519,
+            "row_min": 207,
+            "column_max": 600,
+            "row_max": 223,
+            "width": 81,
+            "height": 16
+        },
+        {
+            "id": 23,
+            "content": "اطلاعیه معاونّت",
+            "column_min": 646,
+            "row_min": 207,
+            "column_max": 734,
+            "row_max": 223,
+            "width": 88,
+            "height": 16
+        },
+        {
+            "id": 24,
+            "content": "٤٠٢ ١",
+            "column_min": 810,
+            "row_min": 207,
+            "column_max": 836,
+            "row_max": 220,
+            "width": 26,
+            "height": 13
+        },
+        {
+            "id": 25,
+            "content": "قدبربور",
+            "column_min": 841,
+            "row_min": 207,
+            "column_max": 881,
+            "row_max": 223,
+            "width": 40,
+            "height": 16
+        },
+        {
+            "id": 26,
+            "content": "گوق تحصصی / برگزاری این آزمون درِ تاریح نشنامه تحصصی",
+            "column_min": 893,
+            "row_min": 206,
+            "column_max": 1213,
+            "row_max": 227,
+            "width": 320,
+            "height": 21
+        },
+        {
+            "id": 27,
+            "content": "نزارى آزمون کواهینامه",
+            "column_min": 1232,
+            "row_min": 207,
+            "column_max": 1354,
+            "row_max": 227,
+            "width": 122,
+            "height": 20
+        },
+        {
+            "id": 28,
+            "content": "اطلاعیه",
+            "column_min": 1383,
+            "row_min": 207,
+            "column_max": 1426,
+            "row_max": 220,
+            "width": 43,
+            "height": 13
+        },
+        {
+            "id": 29,
+            "content": "آرام بمان: آگاد بمان",
+            "column_min": 122,
+            "row_min": 307,
+            "column_max": 251,
+            "row_max": 326,
+            "width": 129,
+            "height": 19
+        },
+        {
+            "id": 30,
+            "content": "ستاد اطلاع رسانی بحران دروبدا",
+            "column_min": 305,
+            "row_min": 404,
+            "column_max": 554,
+            "row_max": 464,
+            "width": 249,
+            "height": 60
+        },
+        {
+            "id": 31,
+            "content": "آن ذترت",
+            "column_min": 988,
+            "row_min": 447,
+            "column_max": 1066,
+            "row_max": 467,
+            "width": 78,
+            "height": 20
+        },
+        {
+            "id": 32,
+            "content": "نشست هم اندیسی .",
+            "column_min": 995,
+            "row_min": 492,
+            "column_max": 1141,
+            "row_max": 511,
+            "width": 146,
+            "height": 19
+        },
+        {
+            "id": 33,
+            "content": "وزیر بهداشت , درمان وامورش ! ویئ بُرنیسه وقد یران داننوگاه علوم پرشکی تپریز",
+            "column_min": 960,
+            "row_min": 512,
+            "column_max": 1163,
+            "row_max": 543,
+            "width": 203,
+            "height": 31
+        },
+        {
+            "id": 34,
+            "content": "اطلاعیة",
+            "column_min": 70,
+            "row_min": 526,
+            "column_max": 120,
+            "row_max": 542,
+            "width": 50,
+            "height": 16
+        },
+        {
+            "id": 35,
+            "content": "فرداد١٤٠٤",
+            "column_min": 1023,
+            "row_min": 543,
+            "column_max": 1073,
+            "row_max": 559,
+            "width": 50,
+            "height": 16
+        },
+        {
+            "id": 36,
+            "content": "رر.",
+            "column_min": 1078,
+            "row_min": 547,
+            "column_max": 1107,
+            "row_max": 559,
+            "width": 29,
+            "height": 12
+        },
+        {
+            "id": 37,
+            "content": "طلاعرد مداءزت",
+            "column_min": 22,
+            "row_min": 564,
+            "column_max": 114,
+            "row_max": 579,
+            "width": 92,
+            "height": 15
+        },
+        {
+            "id": 38,
+            "content": "کوامینامه آزمون",
+            "column_min": 166,
+            "row_min": 561,
+            "column_max": 277,
+            "row_max": 586,
+            "width": 111,
+            "height": 25
+        },
+        {
+            "id": 39,
+            "content": "خصوص",
+            "column_min": 39,
+            "row_min": 587,
+            "column_max": 94,
+            "row_max": 608,
+            "width": 55,
+            "height": 21
+        },
+        {
+            "id": 40,
+            "content": "توق تخصمی /",
+            "column_min": 146,
+            "row_min": 588,
+            "column_max": 230,
+            "row_max": 607,
+            "width": 84,
+            "height": 19
+        },
+        {
+            "id": 41,
+            "content": "براى دستياران",
+            "column_min": 33,
+            "row_min": 612,
+            "column_max": 117,
+            "row_max": 631,
+            "width": 84,
+            "height": 19
+        },
+        {
+            "id": 42,
+            "content": "تاریخ",
+            "column_min": 213,
+            "row_min": 611,
+            "column_max": 252,
+            "row_max": 635,
+            "width": 39,
+            "height": 24
+        },
+        {
+            "id": 43,
+            "content": "مدیران دانشگاه علوم پزشکی تبریز",
+            "column_min": 878,
+            "row_min": 607,
+            "column_max": 1091,
+            "row_max": 632,
+            "width": 213,
+            "height": 25
+        },
+        {
+            "id": 44,
+            "content": "هيات رئیسه",
+            "column_min": 1102,
+            "row_min": 608,
+            "column_max": 1179,
+            "row_max": 627,
+            "width": 77,
+            "height": 19
+        },
+        {
+            "id": 45,
+            "content": "نشست همانديشى وزير بهداشت",
+            "column_min": 1192,
+            "row_min": 604,
+            "column_max": 1396,
+            "row_max": 632,
+            "width": 204,
+            "height": 28
+        },
+        {
+            "id": 46,
+            "content": "اخبار فرهنگ سازی",
+            "column_min": 388,
+            "row_min": 618,
+            "column_max": 512,
+            "row_max": 642,
+            "width": 124,
+            "height": 24
+        },
+        {
+            "id": 47,
+            "content": "ثىد :",
+            "column_min": 1331,
+            "row_min": 632,
+            "column_max": 1357,
+            "row_max": 648,
+            "width": 26,
+            "height": 16
+        },
+        {
+            "id": 48,
+            "content": "برگزار",
+            "column_min": 1361,
+            "row_min": 631,
+            "column_max": 1399,
+            "row_max": 656,
+            "width": 38,
+            "height": 25
+        },
+        {
+            "id": 49,
+            "content": "روزه كادر سلامت آذربایجان شرفى | دستور كار وزارت ماههای آخدن , دکتر ظفرقندی از عملكرد ' دستیاران ٣٠ درصدی , قدردانی حقوق افزایش ",
+            "column_min": 898,
+            "row_min": 654,
+            "column_max": 1401,
+            "row_max": 708,
+            "width": 503,
+            "height": 54
+        },
+        {
+            "id": 50,
+            "content": "سلامت",
+            "column_min": 118,
+            "row_min": 828,
+            "column_max": 165,
+            "row_max": 843,
+            "width": 47,
+            "height": 15
+        },
+        {
+            "id": 51,
+            "content": "پربازدیدها",
+            "column_min": 220,
+            "row_min": 823,
+            "column_max": 287,
+            "row_max": 848,
+            "width": 67,
+            "height": 25
+        },
+        {
+            "id": 52,
+            "content": "اخبار آخرین",
+            "column_min": 357,
+            "row_min": 822,
+            "column_max": 438,
+            "row_max": 852,
+            "width": 81,
+            "height": 30
+        },
+        {
+            "id": 53,
+            "content": "٦) RSS",
+            "column_min": 598,
+            "row_min": 838,
+            "column_max": 641,
+            "row_max": 854,
+            "width": 43,
+            "height": 16
+        },
+        {
+            "id": 54,
+            "content": "اختصاصی",
+            "column_min": 1297,
+            "row_min": 834,
+            "column_max": 1361,
+            "row_max": 854,
+            "width": 64,
+            "height": 20
+        },
+        {
+            "id": 55,
+            "content": "مرزبندیها ازبین رفُت",
+            "column_min": 266,
+            "row_min": 882,
+            "column_max": 401,
+            "row_max": 901,
+            "width": 135,
+            "height": 19
+        },
+        {
+            "id": 56,
+            "content": "لتانه",
+            "column_min": 670,
+            "row_min": 896,
+            "column_max": 706,
+            "row_max": 908,
+            "width": 36,
+            "height": 12
+        },
+        {
+            "id": 57,
+            "content": "تاريح شفاهى سلائمت دردفاع ملى / ١٧",
+            "column_min": 995,
+            "row_min": 889,
+            "column_max": 1206,
+            "row_max": 908,
+            "width": 211,
+            "height": 19
+        },
+        {
+            "id": 58,
+            "content": "وزارت درمان معاون",
+            "column_min": 523,
+            "row_min": 896,
+            "column_max": 658,
+            "row_max": 915,
+            "width": 135,
+            "height": 19
+        },
+        {
+            "id": 59,
+            "content": "بازدید",
+            "column_min": 718,
+            "row_min": 896,
+            "column_max": 758,
+            "row_max": 915,
+            "width": 40,
+            "height": 19
+        },
+        {
+            "id": 60,
+            "content": "_ مراکرُ درمانی شبانه معاون درمان وزارت بهداشت سنندج",
+            "column_min": 40,
+            "row_min": 912,
+            "column_max": 395,
+            "row_max": 940,
+            "width": 355,
+            "height": 28
+        },
+        {
+            "id": 61,
+            "content": "دا ; درد",
+            "column_min": 399,
+            "row_min": 917,
+            "column_max": 436,
+            "row_max": 932,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 62,
+            "content": "سنندج",
+            "column_min": 540,
+            "row_min": 920,
+            "column_max": 583,
+            "row_max": 936,
+            "width": 43,
+            "height": 16
+        },
+        {
+            "id": 63,
+            "content": "مراکز   درمانی بهداشت",
+            "column_min": 590,
+            "row_min": 913,
+            "column_max": 757,
+            "row_max": 940,
+            "width": 167,
+            "height": 27
+        },
+        {
+            "id": 64,
+            "content": "وقت",
+            "column_min": 1033,
+            "row_min": 917,
+            "column_max": 1062,
+            "row_max": 932,
+            "width": 29,
+            "height": 15
+        },
+        {
+            "id": 65,
+            "content": "وقتى مرزبندی ها از بین",
+            "column_min": 1062,
+            "row_min": 912,
+            "column_max": 1207,
+            "row_max": 937,
+            "width": 145,
+            "height": 25
+        },
+        {
+            "id": 66,
+            "content": "لىدو ٠٠٠٠ مصدوما  نر حادثه",
+            "column_min": 214,
+            "row_min": 941,
+            "column_max": 367,
+            "row_max": 956,
+            "width": 153,
+            "height": 15
+        },
+        {
+            "id": 67,
+            "content": "عیادت",
+            "column_min": 382,
+            "row_min": 941,
+            "column_max": 429,
+            "row_max": 960,
+            "width": 47,
+            "height": 19
+        },
+        {
+            "id": 68,
+            "content": "عیادت از...",
+            "column_min": 684,
+            "row_min": 941,
+            "column_max": 758,
+            "row_max": 960,
+            "width": 74,
+            "height": 19
+        },
+        {
+            "id": 69,
+            "content": "پرُشک معالج جنث حصور",
+            "column_min": 61,
+            "row_min": 971,
+            "column_max": 231,
+            "row_max": 998,
+            "width": 170,
+            "height": 27
+        },
+        {
+            "id": 70,
+            "content": "ضرورت مشورت بیماران دیابتی",
+            "column_min": 242,
+            "row_min": 975,
+            "column_max": 436,
+            "row_max": 994,
+            "width": 194,
+            "height": 19
+        },
+        {
+            "id": 71,
+            "content": "پیاده روی اربعین",
+            "column_min": 332,
+            "row_min": 998,
+            "column_max": 436,
+            "row_max": 1018,
+            "width": 104,
+            "height": 20
+        },
+        {
+            "id": 72,
+            "content": "هفْته جهانى ترویج تغذیه باشير",
+            "column_min": 42,
+            "row_min": 1032,
+            "column_max": 238,
+            "row_max": 1057,
+            "width": 196,
+            "height": 25
+        },
+        {
+            "id": 73,
+            "content": "مناسدت",
+            "column_min": 242,
+            "row_min": 1033,
+            "column_max": 292,
+            "row_max": 1049,
+            "width": 50,
+            "height": 16
+        },
+        {
+            "id": 74,
+            "content": "بهداشتی رورشمار هاء ه ' تم مادرا",
+            "column_min": 290,
+            "row_min": 1032,
+            "column_max": 439,
+            "row_max": 1077,
+            "width": 149,
+            "height": 45
+        },
+        {
+            "id": 75,
+            "content": "دهداشت ستاد شىکه درمان بستانآباد تبريز افتتاح ساختمان حصور وزير",
+            "column_min": 523,
+            "row_min": 1041,
+            "column_max": 760,
+            "row_max": 1091,
+            "width": 237,
+            "height": 50
+        },
+        {
+            "id": 76,
+            "content": "بيماران   ديابتى",
+            "column_min": 995,
+            "row_min": 1047,
+            "column_max": 1093,
+            "row_max": 1066,
+            "width": 98,
+            "height": 19
+        },
+        {
+            "id": 77,
+            "content": "مشورت ضرووت",
+            "column_min": 1098,
+            "row_min": 1047,
+            "column_max": 1203,
+            "row_max": 1062,
+            "width": 105,
+            "height": 15
+        },
+        {
+            "id": 78,
+            "content": "پیاده",
+            "column_min": 971,
+            "row_min": 1071,
+            "column_max": 1008,
+            "row_max": 1090,
+            "width": 37,
+            "height": 19
+        },
+        {
+            "id": 79,
+            "content": "حصور جهت",
+            "column_min": 1033,
+            "row_min": 1071,
+            "column_max": 1110,
+            "row_max": 1086,
+            "width": 77,
+            "height": 15
+        },
+        {
+            "id": 80,
+            "content": "پذشک  معالج دوی اربعین",
+            "column_min": 1118,
+            "row_min": 1066,
+            "column_max": 1211,
+            "row_max": 1115,
+            "width": 93,
+            "height": 49
+        },
+        {
+            "id": 81,
+            "content": "درمان بستانآباد تبریزْ با شدكه دمداشت سناد فتتاح ساختمان",
+            "column_min": 42,
+            "row_min": 1087,
+            "column_max": 432,
+            "row_max": 1111,
+            "width": 390,
+            "height": 24
+        },
+        {
+            "id": 82,
+            "content": "دمداشت",
+            "column_min": 701,
+            "row_min": 1091,
+            "column_max": 754,
+            "row_max": 1107,
+            "width": 53,
+            "height": 16
+        },
+        {
+            "id": 83,
+            "content": "حضور وزیر بهداشت",
+            "column_min": 314,
+            "row_min": 1115,
+            "column_max": 436,
+            "row_max": 1134,
+            "width": 122,
+            "height": 19
+        },
+        {
+            "id": 84,
+            "content": "مادر : شبر",
+            "column_min": 43,
+            "row_min": 1150,
+            "column_max": 107,
+            "row_max": 1165,
+            "width": 64,
+            "height": 15
+        },
+        {
+            "id": 85,
+            "content": "لاتغذده ثددار",
+            "column_min": 129,
+            "row_min": 1150,
+            "column_max": 209,
+            "row_max": 1165,
+            "width": 80,
+            "height": 15
+        },
+        {
+            "id": 86,
+            "content": "مادر ` تنذیه جهانی اولویت امروز ن تد سلامت فرداا برکزار نمبر",
+            "column_min": 231,
+            "row_min": 1147,
+            "column_max": 436,
+            "row_max": 1195,
+            "width": 205,
+            "height": 48
+        },
+        {
+            "id": 87,
+            "content": "مرداد مان !",
+            "column_min": 1105,
+            "row_min": 1191,
+            "column_max": 1162,
+            "row_max": 1206,
+            "width": 57,
+            "height": 15
+        },
+        {
+            "id": 88,
+            "content": "١ ٠5 ٦",
+            "column_min": 1177,
+            "row_min": 1191,
+            "column_max": 1203,
+            "row_max": 1203,
+            "width": 26,
+            "height": 12
+        },
+        {
+            "id": 89,
+            "content": "سومين",
+            "column_min": 523,
+            "row_min": 1201,
+            "column_max": 569,
+            "row_max": 1217,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 90,
+            "content": "آغاز   ثبت",
+            "column_min": 604,
+            "row_min": 1193,
+            "column_max": 673,
+            "row_max": 1218,
+            "width": 69,
+            "height": 25
+        },
+        {
+            "id": 91,
+            "content": "موداد",
+            "column_min": 691,
+            "row_min": 1198,
+            "column_max": 727,
+            "row_max": 1213,
+            "width": 36,
+            "height": 15
+        },
+        {
+            "id": 92,
+            "content": "مجازی  ورزش های",
+            "column_min": 42,
+            "row_min": 1207,
+            "column_max": 156,
+            "row_max": 1231,
+            "width": 114,
+            "height": 24
+        },
+        {
+            "id": 93,
+            "content": "بشنواره سومين",
+            "column_min": 160,
+            "row_min": 1208,
+            "column_max": 264,
+            "row_max": 1227,
+            "width": 104,
+            "height": 19
+        },
+        {
+            "id": 94,
+            "content": "نبت",
+            "column_min": 297,
+            "row_min": 1208,
+            "column_max": 323,
+            "row_max": 1224,
+            "width": 26,
+            "height": 16
+        },
+        {
+            "id": 95,
+            "content": "آغاز",
+            "column_min": 330,
+            "row_min": 1203,
+            "column_max": 361,
+            "row_max": 1228,
+            "width": 31,
+            "height": 25
+        },
+        {
+            "id": 96,
+            "content": "مرداد",
+            "column_min": 375,
+            "row_min": 1208,
+            "column_max": 408,
+            "row_max": 1224,
+            "width": 33,
+            "height": 16
+        },
+        {
+            "id": 97,
+            "content": "مانی ئ",
+            "column_min": 803,
+            "row_min": 1203,
+            "column_max": 843,
+            "row_max": 1237,
+            "width": 40,
+            "height": 34
+        },
+        {
+            "id": 98,
+            "content": "دازئ گامها .",
+            "column_min": 163,
+            "row_min": 1228,
+            "column_max": 240,
+            "row_max": 1244,
+            "width": 77,
+            "height": 16
+        },
+        {
+            "id": 99,
+            "content": "دازت",
+            "column_min": 351,
+            "row_min": 1232,
+            "column_max": 384,
+            "row_max": 1244,
+            "width": 33,
+            "height": 12
+        },
+        {
+            "id": 100,
+            "content": "همگاز ,",
+            "column_min": 386,
+            "row_min": 1228,
+            "column_max": 436,
+            "row_max": 1247,
+            "width": 50,
+            "height": 19
+        },
+        {
+            "id": 101,
+            "content": "جشنواره مجازی ورزش های",
+            "column_min": 595,
+            "row_min": 1222,
+            "column_max": 758,
+            "row_max": 1241,
+            "width": 163,
+            "height": 19
+        },
+        {
+            "id": 102,
+            "content": "شعار هفته جهانى تغذيه »تغذیه شير مادر: اولویت امروز ٠٠٠ شير مادر .",
+            "column_min": 970,
+            "row_min": 1217,
+            "column_max": 1211,
+            "row_max": 1262,
+            "width": 241,
+            "height": 45
+        },
+        {
+            "id": 103,
+            "content": "جويان دختر وپسر",
+            "column_min": 242,
+            "row_min": 1232,
+            "column_max": 353,
+            "row_max": 1251,
+            "width": 111,
+            "height": 19
+        },
+        {
+            "id": 104,
+            "content": " آذربایجان رراذ ممت گادر",
+            "column_min": 42,
+            "row_min": 1259,
+            "column_max": 185,
+            "row_max": 1286,
+            "width": 143,
+            "height": 27
+        },
+        {
+            "id": 105,
+            "content": "روز0",
+            "column_min": 183,
+            "row_min": 1266,
+            "column_max": 209,
+            "row_max": 1282,
+            "width": 26,
+            "height": 16
+        },
+        {
+            "id": 106,
+            "content": "عملکرد",
+            "column_min": 231,
+            "row_min": 1266,
+            "column_max": 278,
+            "row_max": 1282,
+            "width": 47,
+            "height": 16
+        },
+        {
+            "id": 107,
+            "content": "رقندی",
+            "column_min": 296,
+            "row_min": 1262,
+            "column_max": 334,
+            "row_max": 1286,
+            "width": 38,
+            "height": 24
+        },
+        {
+            "id": 108,
+            "content": "دستیاران . تقوق درصدی",
+            "column_min": 173,
+            "row_min": 1290,
+            "column_max": 323,
+            "row_max": 1306,
+            "width": 150,
+            "height": 16
+        },
+        {
+            "id": 109,
+            "content": "شرقی / افرایش",
+            "column_min": 344,
+            "row_min": 1286,
+            "column_max": 440,
+            "row_max": 1310,
+            "width": 96,
+            "height": 24
+        },
+        {
+            "id": 110,
+            "content": "سرداد `",
+            "column_min": 882,
+            "row_min": 1290,
+            "column_max": 912,
+            "row_max": 1302,
+            "width": 30,
+            "height": 12
+        },
+        {
+            "id": 111,
+            "content": "بهره بردارى",
+            "column_min": 105,
+            "row_min": 1324,
+            "column_max": 175,
+            "row_max": 1340,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 112,
+            "content": "سال آیندن",
+            "column_min": 197,
+            "row_min": 1321,
+            "column_max": 264,
+            "row_max": 1340,
+            "width": 67,
+            "height": 19
+        },
+        {
+            "id": 113,
+            "content": "تبریز جامع سرطان مرکر",
+            "column_min": 286,
+            "row_min": 1324,
+            "column_max": 436,
+            "row_max": 1343,
+            "width": 150,
+            "height": 19
+        },
+        {
+            "id": 114,
+            "content": "نوس زی .٠٠",
+            "column_min": 146,
+            "row_min": 1348,
+            "column_max": 203,
+            "row_max": 1364,
+            "width": 57,
+            "height": 16
+        },
+        {
+            "id": 115,
+            "content": "ایمن سازو",
+            "column_min": 218,
+            "row_min": 1348,
+            "column_max": 281,
+            "row_max": 1364,
+            "width": 63,
+            "height": 16
+        },
+        {
+            "id": 116,
+            "content": "حمايت وزارت بهداشت",
+            "column_min": 295,
+            "row_min": 1341,
+            "column_max": 433,
+            "row_max": 1366,
+            "width": 138,
+            "height": 25
+        },
+        {
+            "id": 117,
+            "content": "وزبر دمداشت در تبربز !",
+            "column_min": 632,
+            "row_min": 1341,
+            "column_max": 754,
+            "row_max": 1357,
+            "width": 122,
+            "height": 16
+        },
+        {
+            "id": 118,
+            "content": "هیات",
+            "column_min": 971,
+            "row_min": 1341,
+            "column_max": 1004,
+            "row_max": 1361,
+            "width": 33,
+            "height": 20
+        },
+        {
+            "id": 119,
+            "content": "مداشت",
+            "column_min": 1023,
+            "row_min": 1341,
+            "column_max": 1066,
+            "row_max": 1357,
+            "width": 43,
+            "height": 16
+        },
+        {
+            "id": 120,
+            "content": "نىشىست",
+            "column_min": 1163,
+            "row_min": 1341,
+            "column_max": 1206,
+            "row_max": 1357,
+            "width": 43,
+            "height": 16
+        },
+        {
+            "id": 121,
+            "content": "سال آینده تبریز مركز جامع سرطان",
+            "column_min": 522,
+            "row_min": 1364,
+            "column_max": 759,
+            "row_max": 1392,
+            "width": 237,
+            "height": 28
+        },
+        {
+            "id": 122,
+            "content": "ندسه ب مدبران ء٠",
+            "column_min": 1108,
+            "row_min": 1362,
+            "column_max": 1203,
+            "row_max": 1378,
+            "width": 95,
+            "height": 16
+        },
+        {
+            "id": 123,
+            "content": "جامع سرطان تبریز",
+            "column_min": 204,
+            "row_min": 1383,
+            "column_max": 316,
+            "row_max": 1402,
+            "width": 112,
+            "height": 19
+        },
+        {
+            "id": 124,
+            "content": "بیدا رستان",
+            "column_min": 321,
+            "row_min": 1383,
+            "column_max": 381,
+            "row_max": 1398,
+            "width": 60,
+            "height": 15
+        },
+        {
+            "id": 125,
+            "content": "بازدید",
+            "column_min": 396,
+            "row_min": 1383,
+            "column_max": 436,
+            "row_max": 1398,
+            "width": 40,
+            "height": 15
+        },
+        {
+            "id": 126,
+            "content": "عملکرد ظفرقندی آذربایجان   شرقی / سلامت دکتر` كادر قدردانی وقز0",
+            "column_min": 970,
+            "row_min": 1384,
+            "column_max": 1208,
+            "row_max": 1433,
+            "width": 238,
+            "height": 49
+        },
+        {
+            "id": 127,
+            "content": "رسد احمایت",
+            "column_min": 523,
+            "row_min": 1393,
+            "column_max": 600,
+            "row_max": 1408,
+            "width": 77,
+            "height": 15
+        },
+        {
+            "id": 128,
+            "content": "برداری",
+            "column_min": 646,
+            "row_min": 1393,
+            "column_max": 693,
+            "row_max": 1412,
+            "width": 47,
+            "height": 19
+        },
+        {
+            "id": 129,
+            "content": "فراموش نخواهد",
+            "column_min": 76,
+            "row_min": 1412,
+            "column_max": 183,
+            "row_max": 1437,
+            "width": 107,
+            "height": 25
+        },
+        {
+            "id": 130,
+            "content": "غ'٥",
+            "column_min": 190,
+            "row_min": 1413,
+            "column_max": 213,
+            "row_max": 1429,
+            "width": 23,
+            "height": 16
+        },
+        {
+            "id": 131,
+            "content": "_ برابر نسل کشی",
+            "column_min": 215,
+            "row_min": 1411,
+            "column_max": 313,
+            "row_max": 1437,
+            "width": 98,
+            "height": 26
+        },
+        {
+            "id": 132,
+            "content": "تدما `",
+            "column_min": 324,
+            "row_min": 1417,
+            "column_max": 353,
+            "row_max": 1429,
+            "width": 29,
+            "height": 12
+        },
+        {
+            "id": 133,
+            "content": "تاریخ سکوت",
+            "column_min": 357,
+            "row_min": 1412,
+            "column_max": 440,
+            "row_max": 1437,
+            "width": 83,
+            "height": 25
+        },
+        {
+            "id": 134,
+            "content": "وزارت . ..",
+            "column_min": 703,
+            "row_min": 1412,
+            "column_max": 759,
+            "row_max": 1437,
+            "width": 56,
+            "height": 25
+        },
+        {
+            "id": 135,
+            "content": "افزایش .",
+            "column_min": 1155,
+            "row_min": 1433,
+            "column_max": 1207,
+            "row_max": 1457,
+            "width": 52,
+            "height": 24
+        },
+        {
+            "id": 136,
+            "content": "لیشتر",
+            "column_min": 53,
+            "row_min": 1458,
+            "column_max": 90,
+            "row_max": 1474,
+            "width": 37,
+            "height": 16
+        },
+        {
+            "id": 137,
+            "content": "زائران",
+            "column_min": 179,
+            "row_min": 1447,
+            "column_max": 224,
+            "row_max": 1471,
+            "width": 45,
+            "height": 24
+        },
+        {
+            "id": 138,
+            "content": "ر 0گ",
+            "column_min": 283,
+            "row_min": 1451,
+            "column_max": 343,
+            "row_max": 1467,
+            "width": 60,
+            "height": 16
+        },
+        {
+            "id": 139,
+            "content": "وسانه",
+            "column_min": 57,
+            "row_min": 1557,
+            "column_max": 96,
+            "row_max": 1573,
+            "width": 39,
+            "height": 16
+        },
+        {
+            "id": 140,
+            "content": "سلامت",
+            "column_min": 118,
+            "row_min": 1557,
+            "column_max": 172,
+            "row_max": 1573,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 141,
+            "content": "بولتن",
+            "column_min": 172,
+            "row_min": 1556,
+            "column_max": 217,
+            "row_max": 1581,
+            "width": 45,
+            "height": 25
+        },
+        {
+            "id": 142,
+            "content": "اینفوگرافیک",
+            "column_min": 453,
+            "row_min": 1553,
+            "column_max": 539,
+            "row_max": 1577,
+            "width": 86,
+            "height": 24
+        },
+        {
+            "id": 143,
+            "content": "سلامت های",
+            "column_min": 790,
+            "row_min": 1557,
+            "column_max": 874,
+            "row_max": 1573,
+            "width": 84,
+            "height": 16
+        },
+        {
+            "id": 144,
+            "content": "پویش",
+            "column_min": 875,
+            "row_min": 1556,
+            "column_max": 923,
+            "row_max": 1581,
+            "width": 48,
+            "height": 25
+        },
+        {
+            "id": 145,
+            "content": "گاه شمار سلامت",
+            "column_min": 1155,
+            "row_min": 1553,
+            "column_max": 1276,
+            "row_max": 1577,
+            "width": 121,
+            "height": 24
+        },
+        {
+            "id": 146,
+            "content": "آرشبو تصوير",
+            "column_min": 26,
+            "row_min": 1674,
+            "column_max": 86,
+            "row_max": 1689,
+            "width": 60,
+            "height": 15
+        },
+        {
+            "id": 147,
+            "content": "آرشيو فيلم",
+            "column_min": 115,
+            "row_min": 1674,
+            "column_max": 168,
+            "row_max": 1689,
+            "width": 53,
+            "height": 15
+        },
+        {
+            "id": 148,
+            "content": "جند , سانه آع",
+            "column_min": 1345,
+            "row_min": 1684,
+            "column_max": 1408,
+            "row_max": 1696,
+            "width": 63,
+            "height": 12
+        },
+        {
+            "id": 149,
+            "content": "هدآت ممتحنه دانشنامه",
+            "column_min": 60,
+            "row_min": 1979,
+            "column_max": 206,
+            "row_max": 1994,
+            "width": 146,
+            "height": 15
+        },
+        {
+            "id": 150,
+            "content": "نشست دبيران",
+            "column_min": 206,
+            "row_min": 1978,
+            "column_max": 300,
+            "row_max": 2002,
+            "width": 94,
+            "height": 24
+        },
+        {
+            "id": 151,
+            "content": "رییس ... حضور تحصصی",
+            "column_min": 53,
+            "row_min": 2002,
+            "column_max": 218,
+            "row_max": 2027,
+            "width": 165,
+            "height": 25
+        },
+        {
+            "id": 152,
+            "content": "رشتههاي فوق",
+            "column_min": 221,
+            "row_min": 2006,
+            "column_max": 305,
+            "row_max": 2022,
+            "width": 84,
+            "height": 16
+        },
+        {
+            "id": 153,
+            "content": "دای",
+            "column_min": 531,
+            "row_min": 1977,
+            "column_max": 602,
+            "row_max": 2020,
+            "width": 71,
+            "height": 43
+        },
+        {
+            "id": 154,
+            "content": "ا٥",
+            "column_min": 593,
+            "row_min": 2021,
+            "column_max": 633,
+            "row_max": 2058,
+            "width": 40,
+            "height": 37
+        },
+        {
+            "id": 155,
+            "content": "أغاؤنيم قدن دوع خدمت بىوقفه وارزشمند ٩ مرداد.  سالرد; تان-",
+            "column_min": 449,
+            "row_min": 2066,
+            "column_max": 628,
+            "row_max": 2115,
+            "width": 179,
+            "height": 49
+        },
+        {
+            "id": 156,
+            "content": "سانمان انتقال خون إيران كرامى باد",
+            "column_min": 451,
+            "row_min": 2116,
+            "column_max": 624,
+            "row_max": 2131,
+            "width": 173,
+            "height": 15
+        },
+        {
+            "id": 157,
+            "content": "آيين امضاى تفاهمنامه همكارى وزارت بهداشت",
+            "column_min": 35,
+            "row_min": 2327,
+            "column_max": 320,
+            "row_max": 2352,
+            "width": 285,
+            "height": 25
+        },
+        {
+            "id": 158,
+            "content": "شركت مخابرات ايران",
+            "column_min": 107,
+            "row_min": 2354,
+            "column_max": 241,
+            "row_max": 2379,
+            "width": 134,
+            "height": 25
+        },
+        {
+            "id": 159,
+            "content": "آرشیو",
+            "column_min": 410,
+            "row_min": 2506,
+            "column_max": 439,
+            "row_max": 2518,
+            "width": 29,
+            "height": 12
+        },
+        {
+            "id": 160,
+            "content": "دىدگاد / مقاله",
+            "column_min": 728,
+            "row_min": 2499,
+            "column_max": 809,
+            "row_max": 2518,
+            "width": 81,
+            "height": 19
+        },
+        {
+            "id": 161,
+            "content": "نظرسنجی",
+            "column_min": 254,
+            "row_min": 2515,
+            "column_max": 317,
+            "row_max": 2536,
+            "width": 63,
+            "height": 21
+        },
+        {
+            "id": 162,
+            "content": "ارشیو ا",
+            "column_min": 899,
+            "row_min": 2523,
+            "column_max": 943,
+            "row_max": 2542,
+            "width": 44,
+            "height": 19
+        },
+        {
+            "id": 163,
+            "content": "رویدادها",
+            "column_min": 1013,
+            "row_min": 2523,
+            "column_max": 1066,
+            "row_max": 2539,
+            "width": 53,
+            "height": 16
+        },
+        {
+            "id": 164,
+            "content": "C پیش به سوی حذف هپاتیت",
+            "column_min": 1166,
+            "row_min": 2539,
+            "column_max": 1365,
+            "row_max": 2567,
+            "width": 199,
+            "height": 28
+        },
+        {
+            "id": 165,
+            "content": "سلامت عملکرد تیم ملی",
+            "column_min": 64,
+            "row_min": 2561,
+            "column_max": 223,
+            "row_max": 2580,
+            "width": 159,
+            "height": 19
+        },
+        {
+            "id": 166,
+            "content": "ارزیابی شما",
+            "column_min": 241,
+            "row_min": 2560,
+            "column_max": 317,
+            "row_max": 2585,
+            "width": 76,
+            "height": 25
+        },
+        {
+            "id": 167,
+            "content": "روزه چیست ؟",
+            "column_min": 129,
+            "row_min": 2585,
+            "column_max": 213,
+            "row_max": 2604,
+            "width": 84,
+            "height": 19
+        },
+        {
+            "id": 168,
+            "content": "طی دفاع ملی",
+            "column_min": 230,
+            "row_min": 2584,
+            "column_max": 317,
+            "row_max": 2609,
+            "width": 87,
+            "height": 25
+        },
+        {
+            "id": 169,
+            "content": "پیشگیری كليد اصلاح سبک زندگی شاه '",
+            "column_min": 400,
+            "row_min": 2585,
+            "column_max": 642,
+            "row_max": 2616,
+            "width": 242,
+            "height": 31
+        },
+        {
+            "id": 170,
+            "content": "روز جهانی هپاتیت",
+            "column_min": 999,
+            "row_min": 2578,
+            "column_max": 1114,
+            "row_max": 2597,
+            "width": 115,
+            "height": 19
+        },
+        {
+            "id": 171,
+            "content": "از میگرن",
+            "column_min": 580,
+            "row_min": 2618,
+            "column_max": 646,
+            "row_max": 2643,
+            "width": 66,
+            "height": 25
+        },
+        {
+            "id": 172,
+            "content": "متوسط",
+            "column_min": 259,
+            "row_min": 2681,
+            "column_max": 299,
+            "row_max": 2697,
+            "width": 40,
+            "height": 16
+        },
+        {
+            "id": 173,
+            "content": "Hepatltla : Lcis BroakIt Uoa",
+            "column_min": 1228,
+            "row_min": 2701,
+            "column_max": 1343,
+            "row_max": 2714,
+            "width": 115,
+            "height": 13
+        },
+        {
+            "id": 174,
+            "content": "فدفً",
+            "column_min": 259,
+            "row_min": 2708,
+            "column_max": 299,
+            "row_max": 2721,
+            "width": 40,
+            "height": 13
+        },
+        {
+            "id": 175,
+            "content": "مناسب حذف هپاتیت سی با پوشش )",
+            "column_min": 1180,
+            "row_min": 2721,
+            "column_max": 1389,
+            "row_max": 2749,
+            "width": 209,
+            "height": 28
+        },
+        {
+            "id": 176,
+            "content": "نبت نظر",
+            "column_min": 255,
+            "row_min": 2743,
+            "column_max": 305,
+            "row_max": 2758,
+            "width": 50,
+            "height": 15
+        },
+        {
+            "id": 177,
+            "content": "براى حمايت روانى در بحران .. کاربردی راهنمای",
+            "column_min": 484,
+            "row_min": 2735,
+            "column_max": 772,
+            "row_max": 2759,
+            "width": 288,
+            "height": 24
+        },
+        {
+            "id": 178,
+            "content": "خدعات يبشكبرى. تشخبص , مراقبت و درمان",
+            "column_min": 1174,
+            "row_min": 2749,
+            "column_max": 1388,
+            "row_max": 2765,
+            "width": 214,
+            "height": 16
+        },
+        {
+            "id": 179,
+            "content": "اجل ...",
+            "column_min": 482,
+            "row_min": 2770,
+            "column_max": 528,
+            "row_max": 2789,
+            "width": 46,
+            "height": 19
+        },
+        {
+            "id": 180,
+            "content": "جانباختگان وبا آرزوى شفاى",
+            "column_min": 532,
+            "row_min": 2766,
+            "column_max": 711,
+            "row_max": 2790,
+            "width": 179,
+            "height": 24
+        },
+        {
+            "id": 181,
+            "content": "با احترام",
+            "column_min": 727,
+            "row_min": 2769,
+            "column_max": 786,
+            "row_max": 2794,
+            "width": 59,
+            "height": 25
+        },
+        {
+            "id": 182,
+            "content": "زور بوائى مباتمت .",
+            "column_min": 1287,
+            "row_min": 2780,
+            "column_max": 1350,
+            "row_max": 2793,
+            "width": 63,
+            "height": 13
+        },
+        {
+            "id": 183,
+            "content": "روزه ايران واسرائيل براى٠٠٠",
+            "column_min": 477,
+            "row_min": 2803,
+            "column_max": 642,
+            "row_max": 2828,
+            "width": 165,
+            "height": 25
+        },
+        {
+            "id": 184,
+            "content": "جنک هايی درس",
+            "column_min": 663,
+            "row_min": 2802,
+            "column_max": 780,
+            "row_max": 2825,
+            "width": 117,
+            "height": 23
+        },
+        {
+            "id": 185,
+            "content": "نحبره بيشكبرىء.",
+            "column_min": 485,
+            "row_min": 2838,
+            "column_max": 590,
+            "row_max": 2854,
+            "width": 105,
+            "height": 16
+        },
+        {
+            "id": 186,
+            "content": "حلقه مفقوده سواد سلامت ",
+            "column_min": 612,
+            "row_min": 2838,
+            "column_max": 778,
+            "row_max": 2854,
+            "width": 166,
+            "height": 16
+        },
+        {
+            "id": 187,
+            "content": "معاونت",
+            "column_min": 896,
+            "row_min": 2972,
+            "column_max": 946,
+            "row_max": 2988,
+            "width": 50,
+            "height": 16
+        },
+        {
+            "id": 188,
+            "content": "فناوری",
+            "column_min": 169,
+            "row_min": 3129,
+            "column_max": 217,
+            "row_max": 3153,
+            "width": 48,
+            "height": 24
+        },
+        {
+            "id": 189,
+            "content": "معاونت تحقيقات",
+            "column_min": 225,
+            "row_min": 3130,
+            "column_max": 333,
+            "row_max": 3149,
+            "width": 108,
+            "height": 19
+        },
+        {
+            "id": 190,
+            "content": "توسعه مديريت منابع و برنامه اپزکا",
+            "column_min": 391,
+            "row_min": 3129,
+            "column_max": 529,
+            "row_max": 3169,
+            "width": 138,
+            "height": 40
+        },
+        {
+            "id": 191,
+            "content": "معاونت درمان",
+            "column_min": 673,
+            "row_min": 3130,
+            "column_max": 764,
+            "row_max": 3149,
+            "width": 91,
+            "height": 19
+        },
+        {
+            "id": 192,
+            "content": "دانشجویی معاونت فرهنگی",
+            "column_min": 864,
+            "row_min": 3129,
+            "column_max": 1046,
+            "row_max": 3153,
+            "width": 182,
+            "height": 24
+        },
+        {
+            "id": 193,
+            "content": "سازمان غذا ودارو",
+            "column_min": 1128,
+            "row_min": 3129,
+            "column_max": 1245,
+            "row_max": 3153,
+            "width": 117,
+            "height": 24
+        },
+        {
+            "id": 194,
+            "content": "امور مجلس معاونت حقوقی,",
+            "column_min": 392,
+            "row_min": 3288,
+            "column_max": 576,
+            "row_max": 3310,
+            "width": 184,
+            "height": 22
+        },
+        {
+            "id": 195,
+            "content": "معاونت آموزشی",
+            "column_min": 670,
+            "row_min": 3291,
+            "column_max": 771,
+            "row_max": 3310,
+            "width": 101,
+            "height": 19
+        },
+        {
+            "id": 196,
+            "content": "معاونت بهداشت",
+            "column_min": 903,
+            "row_min": 3291,
+            "column_max": 1008,
+            "row_max": 3310,
+            "width": 105,
+            "height": 19
+        },
+        {
+            "id": 197,
+            "content": "معاونت پرستارى",
+            "column_min": 1136,
+            "row_min": 3291,
+            "column_max": 1241,
+            "row_max": 3310,
+            "width": 105,
+            "height": 19
+        },
+        {
+            "id": 198,
+            "content": "استانها",
+            "column_min": 464,
+            "row_min": 3311,
+            "column_max": 508,
+            "row_max": 3327,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 199,
+            "content": "آرشیو استان",
+            "column_min": 32,
+            "row_min": 3420,
+            "column_max": 115,
+            "row_max": 3444,
+            "width": 83,
+            "height": 24
+        },
+        {
+            "id": 200,
+            "content": "آ انا",
+            "column_min": 142,
+            "row_min": 3424,
+            "column_max": 175,
+            "row_max": 3437,
+            "width": 33,
+            "height": 13
+        },
+        {
+            "id": 201,
+            "content": "زم ان",
+            "column_min": 197,
+            "row_min": 3424,
+            "column_max": 230,
+            "row_max": 3437,
+            "width": 33,
+            "height": 13
+        },
+        {
+            "id": 202,
+            "content": "سلامت",
+            "column_min": 413,
+            "row_min": 3421,
+            "column_max": 460,
+            "row_max": 3437,
+            "width": 47,
+            "height": 16
+        },
+        {
+            "id": 203,
+            "content": "علوم توانبخشى ,",
+            "column_min": 469,
+            "row_min": 3417,
+            "column_max": 567,
+            "row_max": 3442,
+            "width": 98,
+            "height": 25
+        },
+        {
+            "id": 204,
+            "content": "اخبار سلامت استان",
+            "column_min": 1303,
+            "row_min": 3420,
+            "column_max": 1430,
+            "row_max": 3444,
+            "width": 127,
+            "height": 24
+        },
+        {
+            "id": 205,
+            "content": "مؤثرتر",
+            "column_min": 11,
+            "row_min": 3471,
+            "column_max": 56,
+            "row_max": 3496,
+            "width": 45,
+            "height": 25
+        },
+        {
+            "id": 206,
+            "content": "برای",
+            "column_min": 94,
+            "row_min": 3476,
+            "column_max": 124,
+            "row_max": 3495,
+            "width": 30,
+            "height": 19
+        },
+        {
+            "id": 207,
+            "content": "عملیٰ",
+            "column_min": 129,
+            "row_min": 3476,
+            "column_max": 162,
+            "row_max": 3491,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 208,
+            "content": "راهکارهای بهداشت برولىى نظام",
+            "column_min": 165,
+            "row_min": 3471,
+            "column_max": 275,
+            "row_max": 3517,
+            "width": 110,
+            "height": 46
+        },
+        {
+            "id": 209,
+            "content": "فناوری وزارت",
+            "column_min": 491,
+            "row_min": 3471,
+            "column_max": 577,
+            "row_max": 3496,
+            "width": 86,
+            "height": 25
+        },
+        {
+            "id": 210,
+            "content": "معاون تحقيقات",
+            "column_min": 591,
+            "row_min": 3472,
+            "column_max": 689,
+            "row_max": 3491,
+            "width": 98,
+            "height": 19
+        },
+        {
+            "id": 211,
+            "content": "گفت وگوی بهداشت",
+            "column_min": 690,
+            "row_min": 3471,
+            "column_max": 759,
+            "row_max": 3517,
+            "width": 69,
+            "height": 46
+        },
+        {
+            "id": 212,
+            "content": "علوم آموزش   دانشگاه",
+            "column_min": 11,
+            "row_min": 3495,
+            "column_max": 163,
+            "row_max": 3520,
+            "width": 152,
+            "height": 25
+        },
+        {
+            "id": 213,
+            "content": "تلويزيون اينترنتى دانشكاه علوم",
+            "column_min": 491,
+            "row_min": 3495,
+            "column_max": 690,
+            "row_max": 3520,
+            "width": 199,
+            "height": 25
+        },
+        {
+            "id": 214,
+            "content": "دریاي",
+            "column_min": 1136,
+            "row_min": 3517,
+            "column_max": 1165,
+            "row_max": 3529,
+            "width": 29,
+            "height": 12
+        },
+        {
+            "id": 215,
+            "content": "پزشکی تهران",
+            "column_min": 193,
+            "row_min": 3519,
+            "column_max": 279,
+            "row_max": 3544,
+            "width": 86,
+            "height": 25
+        },
+        {
+            "id": 216,
+            "content": "تذشک ٠٠٠",
+            "column_min": 697,
+            "row_min": 3520,
+            "column_max": 754,
+            "row_max": 3536,
+            "width": 57,
+            "height": 16
+        },
+        {
+            "id": 217,
+            "content": "مرداد",
+            "column_min": 207,
+            "row_min": 3568,
+            "column_max": 237,
+            "row_max": 3584,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 218,
+            "content": "مرداد",
+            "column_min": 687,
+            "row_min": 3568,
+            "column_max": 720,
+            "row_max": 3584,
+            "width": 33,
+            "height": 16
+        },
+        {
+            "id": 219,
+            "content": "خراسان رضوی",
+            "column_min": 1276,
+            "row_min": 3589,
+            "column_max": 1333,
+            "row_max": 3604,
+            "width": 57,
+            "height": 15
+        },
+        {
+            "id": 220,
+            "content": "غدد علوم دانشگاه علوم پزشکی بوشهر پژوهشگاه عمکاری",
+            "column_min": 11,
+            "row_min": 3617,
+            "column_max": 206,
+            "row_max": 3671,
+            "width": 195,
+            "height": 54
+        },
+        {
+            "id": 221,
+            "content": "تفاهم نامه",
+            "column_min": 214,
+            "row_min": 3626,
+            "column_max": 275,
+            "row_max": 3642,
+            "width": 61,
+            "height": 16
+        },
+        {
+            "id": 222,
+            "content": "توتال",
+            "column_min": 571,
+            "row_min": 3626,
+            "column_max": 607,
+            "row_max": 3646,
+            "width": 36,
+            "height": 20
+        },
+        {
+            "id": 223,
+            "content": "گاستركتومى جراحی",
+            "column_min": 620,
+            "row_min": 3621,
+            "column_max": 755,
+            "row_max": 3647,
+            "width": 135,
+            "height": 26
+        },
+        {
+            "id": 224,
+            "content": "متابولیسم",
+            "column_min": 210,
+            "row_min": 3646,
+            "column_max": 279,
+            "row_max": 3671,
+            "width": 69,
+            "height": 25
+        },
+        {
+            "id": 225,
+            "content": "نخستین",
+            "column_min": 588,
+            "row_min": 3650,
+            "column_max": 641,
+            "row_max": 3666,
+            "width": 53,
+            "height": 16
+        },
+        {
+            "id": 226,
+            "content": "لاپاراسكوپى   براى",
+            "column_min": 648,
+            "row_min": 3646,
+            "column_max": 759,
+            "row_max": 3671,
+            "width": 111,
+            "height": 25
+        },
+        {
+            "id": 227,
+            "content": "امضا رسید",
+            "column_min": 190,
+            "row_min": 3671,
+            "column_max": 261,
+            "row_max": 3690,
+            "width": 71,
+            "height": 19
+        },
+        {
+            "id": 228,
+            "content": "بيمارستانى امام خمینی .*",
+            "column_min": 599,
+            "row_min": 3669,
+            "column_max": 755,
+            "row_max": 3694,
+            "width": 156,
+            "height": 25
+        },
+        {
+            "id": 229,
+            "content": "مرداد ١٤٠٣",
+            "column_min": 173,
+            "row_min": 3719,
+            "column_max": 237,
+            "row_max": 3735,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 230,
+            "content": "مرداد ١٤٠٣",
+            "column_min": 656,
+            "row_min": 3719,
+            "column_max": 720,
+            "row_max": 3735,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 231,
+            "content": "نظام",
+            "column_min": 12,
+            "row_min": 3777,
+            "column_max": 42,
+            "row_max": 3793,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 232,
+            "content": "تاب آوری",
+            "column_min": 52,
+            "row_min": 3776,
+            "column_max": 111,
+            "row_max": 3801,
+            "width": 59,
+            "height": 25
+        },
+        {
+            "id": 233,
+            "content": "نشست",
+            "column_min": 228,
+            "row_min": 3777,
+            "column_max": 275,
+            "row_max": 3793,
+            "width": 47,
+            "height": 16
+        },
+        {
+            "id": 234,
+            "content": "اضط ار کاهش",
+            "column_min": 519,
+            "row_min": 3777,
+            "column_max": 624,
+            "row_max": 3796,
+            "width": 105,
+            "height": 19
+        },
+        {
+            "id": 235,
+            "content": "کارگاه   »تن آرامی گامی بحران «؛",
+            "column_min": 652,
+            "row_min": 3776,
+            "column_max": 759,
+            "row_max": 3827,
+            "width": 107,
+            "height": 51
+        },
+        {
+            "id": 236,
+            "content": "حضور",
+            "column_min": 56,
+            "row_min": 3800,
+            "column_max": 97,
+            "row_max": 3825,
+            "width": 41,
+            "height": 25
+        },
+        {
+            "id": 237,
+            "content": "شرايط بحران",
+            "column_min": 118,
+            "row_min": 3801,
+            "column_max": 203,
+            "row_max": 3820,
+            "width": 85,
+            "height": 19
+        },
+        {
+            "id": 238,
+            "content": "سلامت",
+            "column_min": 228,
+            "row_min": 3801,
+            "column_max": 275,
+            "row_max": 3817,
+            "width": 47,
+            "height": 16
+        },
+        {
+            "id": 239,
+            "content": "سلامت روان كاركنان",
+            "column_min": 511,
+            "row_min": 3800,
+            "column_max": 639,
+            "row_max": 3825,
+            "width": 128,
+            "height": 25
+        },
+        {
+            "id": 240,
+            "content": "دانشگاه  علوم .",
+            "column_min": 190,
+            "row_min": 3822,
+            "column_max": 278,
+            "row_max": 3841,
+            "width": 88,
+            "height": 19
+        },
+        {
+            "id": 241,
+            "content": "مرداد ١٤٠٤",
+            "column_min": 173,
+            "row_min": 3870,
+            "column_max": 240,
+            "row_max": 3889,
+            "width": 67,
+            "height": 19
+        },
+        {
+            "id": 242,
+            "content": "مرداد ١٤٠٤",
+            "column_min": 653,
+            "row_min": 3870,
+            "column_max": 716,
+            "row_max": 3889,
+            "width": 63,
+            "height": 19
+        },
+        {
+            "id": 243,
+            "content": "بازدیل",
+            "column_min": 639,
+            "row_min": 3959,
+            "column_max": 679,
+            "row_max": 3974,
+            "width": 40,
+            "height": 15
+        },
+        {
+            "id": 244,
+            "content": "آمار",
+            "column_min": 679,
+            "row_min": 3954,
+            "column_max": 711,
+            "row_max": 3979,
+            "width": 32,
+            "height": 25
+        },
+        {
+            "id": 245,
+            "content": "ارتباط با ما",
+            "column_min": 1354,
+            "row_min": 3954,
+            "column_max": 1430,
+            "row_max": 3979,
+            "width": 76,
+            "height": 25
+        },
+        {
+            "id": 246,
+            "content": "١٧٢٤ ٤٧٤٠ ١",
+            "column_min": 543,
+            "row_min": 3990,
+            "column_max": 603,
+            "row_max": 4005,
+            "width": 60,
+            "height": 15
+        },
+        {
+            "id": 247,
+            "content": "روّتو",
+            "column_min": 612,
+            "row_min": 3993,
+            "column_max": 648,
+            "row_max": 4005,
+            "width": 36,
+            "height": 12
+        },
+        {
+            "id": 248,
+            "content": "بازدید",
+            "column_min": 670,
+            "row_min": 3993,
+            "column_max": 706,
+            "row_max": 4009,
+            "width": 36,
+            "height": 16
+        },
+        {
+            "id": 249,
+            "content": "ی اسامح ( حرقه سامانه سلامت الكترونيك معيط",
+            "column_min": 773,
+            "row_min": 3993,
+            "column_max": 1045,
+            "row_max": 4009,
+            "width": 272,
+            "height": 16
+        },
+        {
+            "id": 250,
+            "content": "بازدید امروز",
+            "column_min": 639,
+            "row_min": 4017,
+            "column_max": 706,
+            "row_max": 4033,
+            "width": 67,
+            "height": 16
+        },
+        {
+            "id": 251,
+            "content": "معرفی سامانه",
+            "column_min": 968,
+            "row_min": 4017,
+            "column_max": 1045,
+            "row_max": 4033,
+            "width": 77,
+            "height": 16
+        },
+        {
+            "id": 252,
+            "content": "٦٢٧٨٢١٠١٢",
+            "column_min": 577,
+            "row_min": 4041,
+            "column_max": 641,
+            "row_max": 4057,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 253,
+            "content": "باز دید",
+            "column_min": 653,
+            "row_min": 4044,
+            "column_max": 686,
+            "row_max": 4057,
+            "width": 33,
+            "height": 13
+        },
+        {
+            "id": 254,
+            "content": "ارتقای آموزش",
+            "column_min": 961,
+            "row_min": 4040,
+            "column_max": 1047,
+            "row_max": 4060,
+            "width": 86,
+            "height": 20
+        },
+        {
+            "id": 255,
+            "content": "بازديدكنندگان آنلاين",
+            "column_min": 595,
+            "row_min": 4068,
+            "column_max": 706,
+            "row_max": 4084,
+            "width": 111,
+            "height": 16
+        },
+        {
+            "id": 256,
+            "content": "طلاعات موسسات مدیریت",
+            "column_min": 765,
+            "row_min": 4065,
+            "column_max": 912,
+            "row_max": 4085,
+            "width": 147,
+            "height": 20
+        },
+        {
+            "id": 257,
+            "content": "بدور بروان",
+            "column_min": 947,
+            "row_min": 4068,
+            "column_max": 1004,
+            "row_max": 4084,
+            "width": 57,
+            "height": 16
+        },
+        {
+            "id": 258,
+            "content": "نجمن اهداى عضو ايرانيان",
+            "column_min": 903,
+            "row_min": 4092,
+            "column_max": 1042,
+            "row_max": 4108,
+            "width": 139,
+            "height": 16
+        },
+        {
+            "id": 259,
+            "content": "٠، ٠٨ ٧٤،٢٤ ١ ٢،٢٢ ١",
+            "column_min": 499,
+            "row_min": 4113,
+            "column_max": 593,
+            "row_max": 4125,
+            "width": 94,
+            "height": 12
+        },
+        {
+            "id": 260,
+            "content": "آخرین بروز رسانى",
+            "column_min": 608,
+            "row_min": 4113,
+            "column_max": 706,
+            "row_max": 4129,
+            "width": 98,
+            "height": 16
+        },
+        {
+            "id": 261,
+            "content": "سامانه ثبت وپیگیری مکاتبات مردمی",
+            "column_min": 841,
+            "row_min": 4116,
+            "column_max": 1045,
+            "row_max": 4135,
+            "width": 204,
+            "height": 19
+        },
+        {
+            "id": 262,
+            "content": " تراطات",
+            "column_min": 951,
+            "row_min": 4140,
+            "column_max": 997,
+            "row_max": 4156,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 263,
+            "content": "راشنمای",
+            "column_min": 1002,
+            "row_min": 4144,
+            "column_max": 1045,
+            "row_max": 4159,
+            "width": 43,
+            "height": 15
+        },
+        {
+            "id": 264,
+            "content": "مشخصات بازديد كننده",
+            "column_min": 560,
+            "row_min": 4151,
+            "column_max": 706,
+            "row_max": 4170,
+            "width": 146,
+            "height": 19
+        },
+        {
+            "id": 265,
+            "content": "پیشنهادات کارکنان",
+            "column_min": 876,
+            "row_min": 4164,
+            "column_max": 978,
+            "row_max": 4184,
+            "width": 102,
+            "height": 20
+        },
+        {
+            "id": 266,
+            "content": "سامانه تعرره مدبربتى .",
+            "column_min": 923,
+            "row_min": 4192,
+            "column_max": 1045,
+            "row_max": 4207,
+            "width": 122,
+            "height": 15
+        },
+        {
+            "id": 267,
+            "content": "ايران, بين فلامك",
+            "column_min": 1094,
+            "row_min": 4184,
+            "column_max": 1187,
+            "row_max": 4208,
+            "width": 93,
+            "height": 24
+        },
+        {
+            "id": 268,
+            "content": "سیمای",
+            "column_min": 1191,
+            "row_min": 4188,
+            "column_max": 1227,
+            "row_max": 4204,
+            "width": 36,
+            "height": 16
+        },
+        {
+            "id": 269,
+            "content": "ثىمرك",
+            "column_min": 1307,
+            "row_min": 4185,
+            "column_max": 1343,
+            "row_max": 4201,
+            "width": 36,
+            "height": 16
+        },
+        {
+            "id": 270,
+            "content": ": تمران , آدرس",
+            "column_min": 1348,
+            "row_min": 4183,
+            "column_max": 1427,
+            "row_max": 4205,
+            "width": 79,
+            "height": 22
+        },
+        {
+            "id": 271,
+            "content": "آدرس pأ كاربر: ١٨٥،١٩٩،٢١١،٢٧",
+            "column_min": 533,
+            "row_min": 4205,
+            "column_max": 706,
+            "row_max": 4224,
+            "width": 173,
+            "height": 19
+        },
+        {
+            "id": 272,
+            "content": "آموزش",
+            "column_min": 1091,
+            "row_min": 4209,
+            "column_max": 1134,
+            "row_max": 4228,
+            "width": 43,
+            "height": 19
+        },
+        {
+            "id": 273,
+            "content": "درمان داشت ,",
+            "column_min": 1150,
+            "row_min": 4209,
+            "column_max": 1241,
+            "row_max": 4224,
+            "width": 91,
+            "height": 15
+        },
+        {
+            "id": 274,
+            "content": "وزارت",
+            "column_min": 1249,
+            "row_min": 4209,
+            "column_max": 1282,
+            "row_max": 4228,
+            "width": 33,
+            "height": 19
+        },
+        {
+            "id": 275,
+            "content": "مرکزی",
+            "column_min": 1287,
+            "row_min": 4209,
+            "column_max": 1323,
+            "row_max": 4224,
+            "width": 36,
+            "height": 15
+        },
+        {
+            "id": 276,
+            "content": "ستاد",
+            "column_min": 1328,
+            "row_min": 4209,
+            "column_max": 1357,
+            "row_max": 4221,
+            "width": 29,
+            "height": 12
+        },
+        {
+            "id": 277,
+            "content": "زرافشان ,",
+            "column_min": 1362,
+            "row_min": 4209,
+            "column_max": 1412,
+            "row_max": 4224,
+            "width": 50,
+            "height": 15
+        },
+        {
+            "id": 278,
+            "content": ", تماطات اسامانه",
+            "column_min": 732,
+            "row_min": 4216,
+            "column_max": 830,
+            "row_max": 4231,
+            "width": 98,
+            "height": 15
+        },
+        {
+            "id": 279,
+            "content": "ثرکارات",
+            "column_min": 858,
+            "row_min": 4216,
+            "column_max": 901,
+            "row_max": 4231,
+            "width": 43,
+            "height": 15
+        },
+        {
+            "id": 280,
+            "content": "پاسخْگویی",
+            "column_min": 925,
+            "row_min": 4212,
+            "column_max": 986,
+            "row_max": 4237,
+            "width": 61,
+            "height": 25
+        },
+        {
+            "id": 281,
+            "content": "مرکز",
+            "column_min": 1018,
+            "row_min": 4215,
+            "column_max": 1050,
+            "row_max": 4239,
+            "width": 32,
+            "height": 24
+        },
+        {
+            "id": 282,
+            "content": " ٠٢١٠٨٨٣٤٣٦٠٠",
+            "column_min": 1256,
+            "row_min": 4229,
+            "column_max": 1343,
+            "row_max": 4242,
+            "width": 87,
+            "height": 13
+        },
+        {
+            "id": 283,
+            "content": "يزشكى . تلفن",
+            "column_min": 1352,
+            "row_min": 4229,
+            "column_max": 1426,
+            "row_max": 4245,
+            "width": 74,
+            "height": 16
+        },
+        {
+            "id": 284,
+            "content": "مر ذؤ ران",
+            "column_min": 1002,
+            "row_min": 4240,
+            "column_max": 1042,
+            "row_max": 4252,
+            "width": 40,
+            "height": 12
+        },
+        {
+            "id": 285,
+            "content": "مروركر وسيستم عامل :",
+            "column_min": 581,
+            "row_min": 4249,
+            "column_max": 706,
+            "row_max": 4266,
+            "width": 125,
+            "height": 17
+        },
+        {
+            "id": 286,
+            "content": "hn4h",
+            "column_min": 49,
+            "row_min": 4297,
+            "column_max": 132,
+            "row_max": 4321,
+            "width": 83,
+            "height": 24
+        },
+        {
+            "id": 287,
+            "content": "|lozilla/٥ (Macintoshi Inte Mat",
+            "column_min": 372,
+            "row_min": 4312,
+            "column_max": 600,
+            "row_max": 4327,
+            "width": 228,
+            "height": 15
+        },
+        {
+            "id": 288,
+            "content": "05",
+            "column_min": 608,
+            "row_min": 4312,
+            "column_max": 631,
+            "row_max": 4331,
+            "width": 23,
+            "height": 19
+        },
+        {
+            "id": 289,
+            "content": "١٥ ١٠",
+            "column_min": 653,
+            "row_min": 4312,
+            "column_max": 686,
+            "row_max": 4327,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 290,
+            "content": "ADuleiebKi٧٥٣٧،٣٢",
+            "column_min": 372,
+            "row_min": 4332,
+            "column_max": 504,
+            "row_max": 4348,
+            "width": 132,
+            "height": 16
+        },
+        {
+            "id": 291,
+            "content": "(KHTM",
+            "column_min": 529,
+            "row_min": 4332,
+            "column_max": 579,
+            "row_max": 4348,
+            "width": 50,
+            "height": 16
+        },
+        {
+            "id": 292,
+            "content": "Getko)",
+            "column_min": 660,
+            "row_min": 4332,
+            "column_max": 706,
+            "row_max": 4348,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 293,
+            "content": "Hea٥١٥s5٣٨ ٤٨٢٥١٨٥ ،٧٢٠٢،٢٣ Sa٢٤٢i ٥٣٧،٣٤",
+            "column_min": 413,
+            "row_min": 4353,
+            "column_max": 706,
+            "row_max": 4368,
+            "width": 293,
+            "height": 15
+        },
+        {
+            "id": 294,
+            "content": "اطلاع خبری",
+            "column_min": 1255,
+            "row_min": 5,
+            "column_max": 1342,
+            "row_max": 30,
+            "width": 87,
+            "height": 25
+        },
+        {
+            "id": 295,
+            "content": "شهریور",
+            "column_min": 144,
+            "row_min": 611,
+            "column_max": 194,
+            "row_max": 632,
+            "width": 50,
+            "height": 21
+        },
+        {
+            "id": 296,
+            "content": "در رسانه",
+            "column_min": 61,
+            "row_min": 824,
+            "column_max": 118,
+            "row_max": 850,
+            "width": 57,
+            "height": 26
+        },
+        {
+            "id": 297,
+            "content": "می شود",
+            "column_min": 178,
+            "row_min": 1169,
+            "column_max": 231,
+            "row_max": 1195,
+            "width": 53,
+            "height": 26
+        },
+        {
+            "id": 298,
+            "content": "همکانی .ء ٠",
+            "column_min": 527,
+            "row_min": 1215,
+            "column_max": 591,
+            "row_max": 1239,
+            "width": 64,
+            "height": 24
+        },
+        {
+            "id": 299,
+            "content": "قدردانی",
+            "column_min": 383,
+            "row_min": 1262,
+            "column_max": 437,
+            "row_max": 1284,
+            "width": 54,
+            "height": 22
+        },
+        {
+            "id": 300,
+            "content": "هم اندیشی",
+            "column_min": 1096,
+            "row_min": 1337,
+            "column_max": 1159,
+            "row_max": 1360,
+            "width": 63,
+            "height": 23
+        },
+        {
+            "id": 301,
+            "content": "پبوندها -",
+            "column_min": 698,
+            "row_min": 2966,
+            "column_max": 752,
+            "row_max": 2991,
+            "width": 54,
+            "height": 25
+        },
+        {
+            "id": 302,
+            "content": "معاونت",
+            "column_min": 527,
+            "row_min": 3128,
+            "column_max": 577,
+            "row_max": 3151,
+            "width": 50,
+            "height": 23
+        },
+        {
+            "id": 303,
+            "content": "دهستی",
+            "column_min": 250,
+            "row_min": 3419,
+            "column_max": 296,
+            "row_max": 3440,
+            "width": 46,
+            "height": 21
+        },
+        {
+            "id": 304,
+            "content": "روش",
+            "column_min": 490,
+            "row_min": 3623,
+            "column_max": 526,
+            "row_max": 3647,
+            "width": 36,
+            "height": 24
+        },
+        {
+            "id": 305,
+            "content": "مجتمع",
+            "column_min": 490,
+            "row_min": 3648,
+            "column_max": 539,
+            "row_max": 3669,
+            "width": 49,
+            "height": 21
+        },
+        {
+            "id": 306,
+            "content": "تخصصی",
+            "column_min": 162,
+            "row_min": 3775,
+            "column_max": 220,
+            "row_max": 3797,
+            "width": 58,
+            "height": 22
+        },
+        {
+            "id": 307,
+            "content": "رئیس",
+            "column_min": 10,
+            "row_min": 3799,
+            "column_max": 53,
+            "row_max": 3820,
+            "width": 43,
+            "height": 21
+        },
+        {
+            "id": 308,
+            "content": "پیوندها ",
+            "column_min": 1014,
+            "row_min": 3953,
+            "column_max": 1067,
+            "row_max": 3976,
+            "width": 53,
+            "height": 23
+        },
+        {
+            "id": 309,
+            "content": "خيابان ١ قدسء",
+            "column_min": 1226,
+            "row_min": 4182,
+            "column_max": 1308,
+            "row_max": 4207,
+            "width": 82,
+            "height": 25
+        }
+    ]
+}

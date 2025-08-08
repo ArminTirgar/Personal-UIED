@@ -1,0 +1,279 @@
+{
+    "img_shape": [
+        776,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "دیوار",
+            "column_min": 689,
+            "row_min": 53,
+            "column_max": 755,
+            "row_max": 93,
+            "width": 66,
+            "height": 40
+        },
+        {
+            "id": 1,
+            "content": "پسنییائی",
+            "column_min": 475,
+            "row_min": 133,
+            "column_max": 521,
+            "row_max": 149,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 2,
+            "content": "اتاق حبر",
+            "column_min": 577,
+            "row_min": 133,
+            "column_max": 617,
+            "row_max": 149,
+            "width": 40,
+            "height": 16
+        },
+        {
+            "id": 3,
+            "content": "بردامه دررا9ت",
+            "column_min": 677,
+            "row_min": 131,
+            "column_max": 746,
+            "row_max": 149,
+            "width": 69,
+            "height": 18
+        },
+        {
+            "id": 4,
+            "content": "درباره دیوار",
+            "column_min": 801,
+            "row_min": 133,
+            "column_max": 859,
+            "row_max": 149,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 5,
+            "content": "ثبت آکهی",
+            "column_min": 915,
+            "row_min": 133,
+            "column_max": 967,
+            "row_max": 149,
+            "width": 52,
+            "height": 16
+        },
+        {
+            "id": 6,
+            "content": "فروش بیواسطه !",
+            "column_min": 617,
+            "row_min": 199,
+            "column_max": 713,
+            "row_max": 217,
+            "width": 96,
+            "height": 18
+        },
+        {
+            "id": 7,
+            "content": "حرید بایکان",
+            "column_min": 725,
+            "row_min": 195,
+            "column_max": 792,
+            "row_max": 218,
+            "width": 67,
+            "height": 23
+        },
+        {
+            "id": 8,
+            "content": "دیوار",
+            "column_min": 793,
+            "row_min": 201,
+            "column_max": 825,
+            "row_max": 217,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 9,
+            "content": "تو دستهبندی ها به دئبالش بگرد  اگرهم میخوای چیزی اكه دئبال چیزی عستی شهرت رو انتحاب کن",
+            "column_min": 437,
+            "row_min": 225,
+            "column_max": 1005,
+            "row_max": 245,
+            "width": 568,
+            "height": 20
+        },
+        {
+            "id": 10,
+            "content": "دیوار",
+            "column_min": 531,
+            "row_min": 257,
+            "column_max": 565,
+            "row_max": 273,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 11,
+            "content": "ر9 بجسبون",
+            "column_min": 581,
+            "row_min": 259,
+            "column_max": 645,
+            "row_max": 273,
+            "width": 64,
+            "height": 14
+        },
+        {
+            "id": 12,
+            "content": "خُوب ازش بگیر آکهیت عکس",
+            "column_min": 644,
+            "row_min": 251,
+            "column_max": 822,
+            "row_max": 276,
+            "width": 178,
+            "height": 25
+        },
+        {
+            "id": 13,
+            "content": "بفروشی چند ئا",
+            "column_min": 821,
+            "row_min": 255,
+            "column_max": 911,
+            "row_max": 273,
+            "width": 90,
+            "height": 18
+        },
+        {
+            "id": 14,
+            "content": "شهرهای پربازدید",
+            "column_min": 894,
+            "row_min": 378,
+            "column_max": 1006,
+            "row_max": 402,
+            "width": 112,
+            "height": 24
+        },
+        {
+            "id": 15,
+            "content": "اصفهان",
+            "column_min": 473,
+            "row_min": 449,
+            "column_max": 517,
+            "row_max": 467,
+            "width": 44,
+            "height": 18
+        },
+        {
+            "id": 16,
+            "content": "شیراز",
+            "column_min": 591,
+            "row_min": 449,
+            "column_max": 623,
+            "row_max": 467,
+            "width": 32,
+            "height": 18
+        },
+        {
+            "id": 17,
+            "content": "مشهد",
+            "column_min": 817,
+            "row_min": 451,
+            "column_max": 853,
+            "row_max": 465,
+            "width": 36,
+            "height": 14
+        },
+        {
+            "id": 18,
+            "content": "تهران",
+            "column_min": 931,
+            "row_min": 449,
+            "column_max": 965,
+            "row_max": 467,
+            "width": 34,
+            "height": 18
+        },
+        {
+            "id": 19,
+            "content": "رشت",
+            "column_min": 479,
+            "row_min": 533,
+            "column_max": 509,
+            "row_max": 545,
+            "width": 30,
+            "height": 12
+        },
+        {
+            "id": 20,
+            "content": "کرمانشاه",
+            "column_min": 694,
+            "row_min": 529,
+            "column_max": 747,
+            "row_max": 549,
+            "width": 53,
+            "height": 20
+        },
+        {
+            "id": 21,
+            "content": "تبریز",
+            "column_min": 819,
+            "row_min": 533,
+            "column_max": 849,
+            "row_max": 549,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 22,
+            "content": "اهواز",
+            "column_min": 931,
+            "row_min": 533,
+            "column_max": 963,
+            "row_max": 549,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 23,
+            "content": "C70٥r",
+            "column_min": 766,
+            "row_min": 650,
+            "column_max": 802,
+            "row_max": 656,
+            "width": 36,
+            "height": 6
+        },
+        {
+            "id": 24,
+            "content": "م اتدط نتال",
+            "column_min": 694,
+            "row_min": 658,
+            "column_max": 742,
+            "row_max": 664,
+            "width": 48,
+            "height": 6
+        },
+        {
+            "id": 25,
+            "content": "نو ذامار مما-",
+            "column_min": 694,
+            "row_min": 668,
+            "column_max": 744,
+            "row_max": 674,
+            "width": 50,
+            "height": 6
+        },
+        {
+            "id": 26,
+            "content": "جستجوی",
+            "column_min": 896,
+            "row_min": 317,
+            "column_max": 965,
+            "row_max": 341,
+            "width": 69,
+            "height": 24
+        }
+    ]
+}

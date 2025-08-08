@@ -1,0 +1,219 @@
+{
+    "img_shape": [
+        720,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "٦٠٢ ٥٩",
+            "column_min": 63,
+            "row_min": 7,
+            "column_max": 107,
+            "row_max": 25,
+            "width": 44,
+            "height": 18
+        },
+        {
+            "id": 1,
+            "content": "جستجو کنیل",
+            "column_min": 185,
+            "row_min": 9,
+            "column_max": 249,
+            "row_max": 25,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 2,
+            "content": "اینترنت بانک سپهر",
+            "column_min": 63,
+            "row_min": 39,
+            "column_max": 163,
+            "row_max": 57,
+            "width": 100,
+            "height": 18
+        },
+        {
+            "id": 3,
+            "content": "باشكاه مشتريان",
+            "column_min": 65,
+            "row_min": 65,
+            "column_max": 149,
+            "row_max": 83,
+            "width": 84,
+            "height": 18
+        },
+        {
+            "id": 4,
+            "content": "ارتباط با ما",
+            "column_min": 753,
+            "row_min": 77,
+            "column_max": 819,
+            "row_max": 97,
+            "width": 66,
+            "height": 20
+        },
+        {
+            "id": 5,
+            "content": "اطلاعات شعب",
+            "column_min": 843,
+            "row_min": 78,
+            "column_max": 933,
+            "row_max": 97,
+            "width": 90,
+            "height": 19
+        },
+        {
+            "id": 6,
+            "content": "خدمات بانكى",
+            "column_min": 954,
+            "row_min": 76,
+            "column_max": 1040,
+            "row_max": 100,
+            "width": 86,
+            "height": 24
+        },
+        {
+            "id": 7,
+            "content": "بانكدارى الكترونيك",
+            "column_min": 1064,
+            "row_min": 76,
+            "column_max": 1184,
+            "row_max": 100,
+            "width": 120,
+            "height": 24
+        },
+        {
+            "id": 8,
+            "content": "درباره بانک",
+            "column_min": 1206,
+            "row_min": 76,
+            "column_max": 1276,
+            "row_max": 100,
+            "width": 70,
+            "height": 24
+        },
+        {
+            "id": 9,
+            "content": "اد رمت رام اما بم ْاوَرَات ياُنَ",
+            "column_min": 1303,
+            "row_min": 87,
+            "column_max": 1401,
+            "row_max": 117,
+            "width": 98,
+            "height": 30
+        },
+        {
+            "id": 10,
+            "content": "نرم افزارهای همراه",
+            "column_min": 65,
+            "row_min": 91,
+            "column_max": 159,
+            "row_max": 109,
+            "width": 94,
+            "height": 18
+        },
+        {
+            "id": 11,
+            "content": "پیشخوان سمس",
+            "column_min": 67,
+            "row_min": 117,
+            "column_max": 157,
+            "row_max": 135,
+            "width": 90,
+            "height": 18
+        },
+        {
+            "id": 12,
+            "content": "81",
+            "column_min": 461,
+            "row_min": 291,
+            "column_max": 505,
+            "row_max": 305,
+            "width": 44,
+            "height": 14
+        },
+        {
+            "id": 13,
+            "content": "اعتباربا دارایی",
+            "column_min": 919,
+            "row_min": 311,
+            "column_max": 1233,
+            "row_max": 377,
+            "width": 314,
+            "height": 66
+        },
+        {
+            "id": 14,
+            "content": "یت قد!",
+            "column_min": 867,
+            "row_min": 407,
+            "column_max": 1283,
+            "row_max": 521,
+            "width": 416,
+            "height": 114
+        },
+        {
+            "id": 15,
+            "content": "أعتدرنا دارس",
+            "column_min": 945,
+            "row_min": 659,
+            "column_max": 997,
+            "row_max": 673,
+            "width": 52,
+            "height": 14
+        },
+        {
+            "id": 16,
+            "content": "ّ5",
+            "column_min": 317,
+            "row_min": 655,
+            "column_max": 337,
+            "row_max": 715,
+            "width": 20,
+            "height": 60
+        },
+        {
+            "id": 17,
+            "content": "ست شلا",
+            "column_min": 928,
+            "row_min": 676,
+            "column_max": 1008,
+            "row_max": 700,
+            "width": 80,
+            "height": 24
+        },
+        {
+            "id": 18,
+            "content": "9 @",
+            "column_min": 1023,
+            "row_min": 659,
+            "column_max": 1043,
+            "row_max": 720,
+            "width": 20,
+            "height": 61
+        },
+        {
+            "id": 19,
+            "content": "روزملی ننجما",
+            "column_min": 1130,
+            "row_min": 662,
+            "column_max": 1219,
+            "row_max": 701,
+            "width": 89,
+            "height": 39
+        },
+        {
+            "id": 20,
+            "content": "ورإدهر فمغ هما دلان سمن رذك",
+            "column_min": 1128,
+            "row_min": 700,
+            "column_max": 1238,
+            "row_max": 708,
+            "width": 110,
+            "height": 8
+        }
+    ]
+}

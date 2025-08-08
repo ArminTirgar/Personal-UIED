@@ -1,0 +1,579 @@
+{
+    "img_shape": [
+        1627,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Subscribe",
+            "column_min": 19,
+            "row_min": 13,
+            "column_max": 101,
+            "row_max": 29,
+            "width": 82,
+            "height": 16
+        },
+        {
+            "id": 1,
+            "content": "Past Issues",
+            "column_min": 139,
+            "row_min": 13,
+            "column_max": 229,
+            "row_max": 29,
+            "width": 90,
+            "height": 16
+        },
+        {
+            "id": 2,
+            "content": "Tanslate",
+            "column_min": 1725,
+            "row_min": 13,
+            "column_max": 1801,
+            "row_max": 29,
+            "width": 76,
+            "height": 16
+        },
+        {
+            "id": 3,
+            "content": "RSS 5)",
+            "column_min": 1849,
+            "row_min": 13,
+            "column_max": 1899,
+            "row_max": 29,
+            "width": 50,
+            "height": 16
+        },
+        {
+            "id": 4,
+            "content": "Men this email inyDUI",
+            "column_min": 1067,
+            "row_min": 69,
+            "column_max": 1209,
+            "row_max": 85,
+            "width": 142,
+            "height": 16
+        },
+        {
+            "id": 5,
+            "content": "http: openbudgets eu",
+            "column_min": 676,
+            "row_min": 77,
+            "column_max": 817,
+            "row_max": 97,
+            "width": 141,
+            "height": 20
+        },
+        {
+            "id": 6,
+            "content": "DICSE",
+            "column_min": 1069,
+            "row_min": 89,
+            "column_max": 1121,
+            "row_max": 103,
+            "width": 52,
+            "height": 14
+        },
+        {
+            "id": 7,
+            "content": "Open Budgets .eu",
+            "column_min": 799,
+            "row_min": 149,
+            "column_max": 1240,
+            "row_max": 237,
+            "width": 441,
+            "height": 88
+        },
+        {
+            "id": 8,
+            "content": "CpenBudgets eL to advance fiscal transparency in Europe",
+            "column_min": 677,
+            "row_min": 279,
+            "column_max": 1125,
+            "row_max": 300,
+            "width": 448,
+            "height": 21
+        },
+        {
+            "id": 9,
+            "content": "Beriin November 10 2015 OpenBuCg٤ts e new project promoting",
+            "column_min": 679,
+            "row_min": 315,
+            "column_max": 1183,
+            "row_max": 333,
+            "width": 504,
+            "height": 18
+        },
+        {
+            "id": 10,
+            "content": "transparency and",
+            "column_min": 676,
+            "row_min": 338,
+            "column_max": 805,
+            "row_max": 357,
+            "width": 129,
+            "height": 19
+        },
+        {
+            "id": 11,
+            "content": "ccountal ability in the domain of public spending, is launched",
+            "column_min": 815,
+            "row_min": 332,
+            "column_max": 1238,
+            "row_max": 358,
+            "width": 423,
+            "height": 26
+        },
+        {
+            "id": 12,
+            "content": "The Horizon2020 funded project provides journalists, civil society",
+            "column_min": 675,
+            "row_min": 361,
+            "column_max": 1143,
+            "row_max": 381,
+            "width": 468,
+            "height": 20
+        },
+        {
+            "id": 13,
+            "content": "organisations, NGOs citizens and",
+            "column_min": 676,
+            "row_min": 385,
+            "column_max": 915,
+            "row_max": 406,
+            "width": 239,
+            "height": 21
+        },
+        {
+            "id": 14,
+            "content": "public",
+            "column_min": 913,
+            "row_min": 380,
+            "column_max": 964,
+            "row_max": 406,
+            "width": 51,
+            "height": 26
+        },
+        {
+            "id": 15,
+            "content": "dministrations with the tools, data",
+            "column_min": 973,
+            "row_min": 387,
+            "column_max": 1213,
+            "row_max": 403,
+            "width": 240,
+            "height": 16
+        },
+        {
+            "id": 16,
+            "content": "and stories they need to advocate and fight for fiscal transparency",
+            "column_min": 676,
+            "row_min": 406,
+            "column_max": 1154,
+            "row_max": 430,
+            "width": 478,
+            "height": 24
+        },
+        {
+            "id": 17,
+            "content": "Democratic political Iife as we know itis inconceivable without pubiic access to",
+            "column_min": 679,
+            "row_min": 443,
+            "column_max": 1245,
+            "row_max": 463,
+            "width": 566,
+            "height": 20
+        },
+        {
+            "id": 18,
+            "content": "information about public moneyac says Jonathan Gray, director of Policy and",
+            "column_min": 676,
+            "row_min": 464,
+            "column_max": 1234,
+            "row_max": 488,
+            "width": 558,
+            "height": 24
+        },
+        {
+            "id": 19,
+            "content": "Research at Open Knowledge ",
+            "column_min": 677,
+            "row_min": 493,
+            "column_max": 889,
+            "row_max": 511,
+            "width": 212,
+            "height": 18
+        },
+        {
+            "id": 20,
+            "content": "While an increasing amount of budget and transaction Jata is made publicly",
+            "column_min": 677,
+            "row_min": 527,
+            "column_max": 1221,
+            "row_max": 545,
+            "width": 544,
+            "height": 18
+        },
+        {
+            "id": 21,
+            "content": "available in Europe different data standards and accounting models restrict its",
+            "column_min": 677,
+            "row_min": 549,
+            "column_max": 1241,
+            "row_max": 569,
+            "width": 564,
+            "height": 20
+        },
+        {
+            "id": 22,
+            "content": "utility SAfren Auer, professor in Enterprise Information Systems at Fraunhofer",
+            "column_min": 676,
+            "row_min": 570,
+            "column_max": 1236,
+            "row_max": 594,
+            "width": 560,
+            "height": 24
+        },
+        {
+            "id": 23,
+            "content": "and Bonn University and coordinator of CpenBudgets eu aeoeThe",
+            "column_min": 677,
+            "row_min": 597,
+            "column_max": 1149,
+            "row_max": 617,
+            "width": 472,
+            "height": 20
+        },
+        {
+            "id": 24,
+            "content": "heterogeneity and lack of standardization of Open Spending and Budget data",
+            "column_min": 677,
+            "row_min": 623,
+            "column_max": 1229,
+            "row_max": 641,
+            "width": 552,
+            "height": 18
+        },
+        {
+            "id": 25,
+            "content": "prevents many interesting applications from being realizedaeD such as",
+            "column_min": 675,
+            "row_min": 642,
+            "column_max": 1188,
+            "row_max": 666,
+            "width": 513,
+            "height": 24
+        },
+        {
+            "id": 26,
+            "content": "aeoethe comparative analysis between different cities or regions  to improve",
+            "column_min": 677,
+            "row_min": 669,
+            "column_max": 1223,
+            "row_max": 690,
+            "width": 546,
+            "height": 21
+        },
+        {
+            "id": 27,
+            "content": "the efficiency and effectiveness of public spendingaeD",
+            "column_min": 677,
+            "row_min": 692,
+            "column_max": 1067,
+            "row_max": 713,
+            "width": 390,
+            "height": 21
+        },
+        {
+            "id": 28,
+            "content": "CpenBudgets eL aims to solve this issue by developing platform that will be",
+            "column_min": 677,
+            "row_min": 727,
+            "column_max": 1227,
+            "row_max": 747,
+            "width": 550,
+            "height": 20
+        },
+        {
+            "id": 29,
+            "content": "easy to-use flexible  and capable of interpreting previously incompatible types",
+            "column_min": 676,
+            "row_min": 753,
+            "column_max": 1241,
+            "row_max": 771,
+            "width": 565,
+            "height": 18
+        },
+        {
+            "id": 30,
+            "content": "of budget and spending data The platformae",
+            "column_min": 677,
+            "row_min": 777,
+            "column_max": 1003,
+            "row_max": 795,
+            "width": 326,
+            "height": 18
+        },
+        {
+            "id": 31,
+            "content": "users will be able to simply",
+            "column_min": 1025,
+            "row_min": 776,
+            "column_max": 1219,
+            "row_max": 796,
+            "width": 194,
+            "height": 20
+        },
+        {
+            "id": 32,
+            "content": "upload visualise, and analyse public budget and spending data to explore and",
+            "column_min": 677,
+            "row_min": 799,
+            "column_max": 1237,
+            "row_max": 820,
+            "width": 560,
+            "height": 21
+        },
+        {
+            "id": 33,
+            "content": "learn stories behind it",
+            "column_min": 675,
+            "row_min": 823,
+            "column_max": 837,
+            "row_max": 841,
+            "width": 162,
+            "height": 18
+        },
+        {
+            "id": 34,
+            "content": "this year the project started and the first milestones have already been May",
+            "column_min": 692,
+            "row_min": 856,
+            "column_max": 1233,
+            "row_max": 878,
+            "width": 541,
+            "height": 22
+        },
+        {
+            "id": 35,
+            "content": "reached Ie are currently seeking the input from its future user groups by",
+            "column_min": 677,
+            "row_min": 881,
+            "column_max": 1205,
+            "row_max": 901,
+            "width": 528,
+            "height": 20
+        },
+        {
+            "id": 36,
+            "content": "actively involving them The first stakeholder workshop will take place at the",
+            "column_min": 677,
+            "row_min": 905,
+            "column_max": 1221,
+            "row_max": 925,
+            "width": 544,
+            "height": 20
+        },
+        {
+            "id": 37,
+            "content": "end of November in Berlin. The CpenBuعgets eL team invites those who are",
+            "column_min": 677,
+            "row_min": 931,
+            "column_max": 1219,
+            "row_max": 949,
+            "width": 542,
+            "height": 18
+        },
+        {
+            "id": 38,
+            "content": "interested in giving input to get in touch with them",
+            "column_min": 675,
+            "row_min": 953,
+            "column_max": 1041,
+            "row_max": 973,
+            "width": 366,
+            "height": 20
+        },
+        {
+            "id": 39,
+            "content": "CpenBudgets eu is a 3omonth project run by an international consortium of",
+            "column_min": 677,
+            "row_min": 987,
+            "column_max": 1223,
+            "row_max": 1007,
+            "width": 546,
+            "height": 20
+        },
+        {
+            "id": 40,
+            "content": "nine partners: Open Knowledge International  Journalism++ Open Knowledge",
+            "column_min": 677,
+            "row_min": 1013,
+            "column_max": 1235,
+            "row_max": 1031,
+            "width": 558,
+            "height": 18
+        },
+        {
+            "id": 41,
+            "content": "Greece Bonn University , Fraunhofer IAIS  Open Knowledge Foundation",
+            "column_min": 677,
+            "row_min": 1035,
+            "column_max": 1181,
+            "row_max": 1055,
+            "width": 504,
+            "height": 20
+        },
+        {
+            "id": 42,
+            "content": "Deutschland  FundaciAsn Civio, Transparency International EU and University",
+            "column_min": 676,
+            "row_min": 1056,
+            "column_max": 1230,
+            "row_max": 1080,
+            "width": 554,
+            "height": 24
+        },
+        {
+            "id": 43,
+            "content": "of Economics  Prague",
+            "column_min": 677,
+            "row_min": 1084,
+            "column_max": 833,
+            "row_max": 1104,
+            "width": 156,
+            "height": 20
+        },
+        {
+            "id": 44,
+            "content": "Mlore information:",
+            "column_min": 677,
+            "row_min": 1118,
+            "column_max": 808,
+            "row_max": 1135,
+            "width": 131,
+            "height": 17
+        },
+        {
+            "id": 45,
+            "content": "httpagpentudgets eu",
+            "column_min": 677,
+            "row_min": 1153,
+            "column_max": 839,
+            "row_max": 1171,
+            "width": 162,
+            "height": 18
+        },
+        {
+            "id": 46,
+            "content": "Press contact",
+            "column_min": 677,
+            "row_min": 1187,
+            "column_max": 779,
+            "row_max": 1203,
+            "width": 102,
+            "height": 16
+        },
+        {
+            "id": 47,
+            "content": "Anna Alberts Open Knowledge Foundation Germany",
+            "column_min": 677,
+            "row_min": 1220,
+            "column_max": 1059,
+            "row_max": 1239,
+            "width": 382,
+            "height": 19
+        },
+        {
+            "id": 48,
+            "content": "gpentudgets eu @Cp0BUC9ELSEL",
+            "column_min": 677,
+            "row_min": 1245,
+            "column_max": 939,
+            "row_max": 1263,
+            "width": 262,
+            "height": 18
+        },
+        {
+            "id": 49,
+            "content": "anna albertscokfn de قلد@ Aطet٤",
+            "column_min": 677,
+            "row_min": 1269,
+            "column_max": 959,
+            "row_max": 1285,
+            "width": 282,
+            "height": 16
+        },
+        {
+            "id": 50,
+            "content": "Office: +49 30 57703666 0",
+            "column_min": 677,
+            "row_min": 1289,
+            "column_max": 873,
+            "row_max": 1309,
+            "width": 196,
+            "height": 20
+        },
+        {
+            "id": 51,
+            "content": "Mobile: +49 176 21370998",
+            "column_min": 677,
+            "row_min": 1317,
+            "column_max": 873,
+            "row_max": 1333,
+            "width": 196,
+            "height": 16
+        },
+        {
+            "id": 52,
+            "content": "Copyright AO 2O15 Open Knowleuge Founidation Deutschianu",
+            "column_min": 696,
+            "row_min": 1492,
+            "column_max": 1077,
+            "row_max": 1510,
+            "width": 381,
+            "height": 18
+        },
+        {
+            "id": 53,
+            "content": "٧، A nights ٢٤s٤rv٤u",
+            "column_min": 1093,
+            "row_min": 1493,
+            "column_max": 1227,
+            "row_max": 1509,
+            "width": 134,
+            "height": 16
+        },
+        {
+            "id": 54,
+            "content": "Want to change how yOU receive these emails?",
+            "column_min": 817,
+            "row_min": 1547,
+            "column_max": 1105,
+            "row_max": 1563,
+            "width": 288,
+            "height": 16
+        },
+        {
+            "id": 55,
+            "content": "70٧ can",
+            "column_min": 773,
+            "row_min": 1565,
+            "column_max": 823,
+            "row_max": 1579,
+            "width": 50,
+            "height": 14
+        },
+        {
+            "id": 56,
+            "content": "LpdateyLpefeences or nsubscribe fon thنs ناst",
+            "column_min": 822,
+            "row_min": 1563,
+            "column_max": 1149,
+            "row_max": 1582,
+            "width": 327,
+            "height": 19
+        }
+    ]
+}

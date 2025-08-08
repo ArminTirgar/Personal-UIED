@@ -1,0 +1,1573 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 98,
+            "width": 358,
+            "position": {
+                "column_min": 42,
+                "row_min": 35,
+                "column_max": 400,
+                "row_max": 133
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 30,
+            "width": 56,
+            "position": {
+                "column_min": 403,
+                "row_min": 38,
+                "column_max": 459,
+                "row_max": 68
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 30,
+            "width": 57,
+            "position": {
+                "column_min": 462,
+                "row_min": 38,
+                "column_max": 519,
+                "row_max": 68
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 62,
+            "width": 56,
+            "position": {
+                "column_min": 403,
+                "row_min": 71,
+                "column_max": 459,
+                "row_max": 133
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 62,
+            "width": 57,
+            "position": {
+                "column_min": 462,
+                "row_min": 71,
+                "column_max": 519,
+                "row_max": 133
+            }
+        },
+        {
+            "id": 5,
+            "class": "Block",
+            "height": 130,
+            "width": 117,
+            "position": {
+                "column_min": 43,
+                "row_min": 143,
+                "column_max": 160,
+                "row_max": 273
+            },
+            "children": [
+                11,
+                49,
+                51
+            ]
+        },
+        {
+            "id": 6,
+            "class": "Block",
+            "height": 130,
+            "width": 117,
+            "position": {
+                "column_min": 163,
+                "row_min": 143,
+                "column_max": 280,
+                "row_max": 273
+            },
+            "children": [
+                10,
+                47,
+                56
+            ]
+        },
+        {
+            "id": 7,
+            "class": "Block",
+            "height": 130,
+            "width": 117,
+            "position": {
+                "column_min": 282,
+                "row_min": 143,
+                "column_max": 399,
+                "row_max": 273
+            },
+            "children": [
+                12,
+                50,
+                52
+            ]
+        },
+        {
+            "id": 8,
+            "class": "Block",
+            "height": 130,
+            "width": 117,
+            "position": {
+                "column_min": 402,
+                "row_min": 143,
+                "column_max": 519,
+                "row_max": 273
+            },
+            "children": [
+                9,
+                13,
+                48,
+                53,
+                54,
+                55,
+                57,
+                106
+            ]
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 54,
+            "width": 69,
+            "position": {
+                "column_min": 426,
+                "row_min": 147,
+                "column_max": 495,
+                "row_max": 201
+            },
+            "parent": 48
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 55,
+            "width": 68,
+            "position": {
+                "column_min": 187,
+                "row_min": 161,
+                "column_max": 255,
+                "row_max": 216
+            },
+            "parent": 47
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "height": 55,
+            "width": 81,
+            "position": {
+                "column_min": 61,
+                "row_min": 205,
+                "column_max": 142,
+                "row_max": 260
+            },
+            "parent": 5
+        },
+        {
+            "id": 12,
+            "class": "Compo",
+            "height": 55,
+            "width": 82,
+            "position": {
+                "column_min": 300,
+                "row_min": 205,
+                "column_max": 382,
+                "row_max": 260
+            },
+            "parent": 7
+        },
+        {
+            "id": 13,
+            "class": "Compo",
+            "height": 7,
+            "width": 8,
+            "position": {
+                "column_min": 468,
+                "row_min": 231,
+                "column_max": 476,
+                "row_max": 238
+            },
+            "parent": 8
+        },
+        {
+            "id": 14,
+            "class": "Block",
+            "height": 171,
+            "width": 156,
+            "position": {
+                "column_min": 43,
+                "row_min": 289,
+                "column_max": 199,
+                "row_max": 460
+            },
+            "children": [
+                16,
+                19,
+                24,
+                58,
+                59,
+                62,
+                79,
+                80,
+                83,
+                90
+            ]
+        },
+        {
+            "id": 15,
+            "class": "Block",
+            "height": 172,
+            "width": 155,
+            "position": {
+                "column_min": 204,
+                "row_min": 287,
+                "column_max": 359,
+                "row_max": 459
+            },
+            "children": [
+                17,
+                20,
+                22,
+                60,
+                63,
+                64,
+                65,
+                67,
+                68,
+                71,
+                74,
+                75,
+                76,
+                77,
+                78,
+                81,
+                85,
+                86,
+                88,
+                107,
+                108,
+                109
+            ]
+        },
+        {
+            "id": 16,
+            "class": "Compo",
+            "height": 29,
+            "width": 30,
+            "position": {
+                "column_min": 165,
+                "row_min": 305,
+                "column_max": 195,
+                "row_max": 334
+            },
+            "parent": 14
+        },
+        {
+            "id": 17,
+            "class": "Compo",
+            "height": 30,
+            "width": 29,
+            "position": {
+                "column_min": 325,
+                "row_min": 312,
+                "column_max": 354,
+                "row_max": 342
+            },
+            "parent": 15
+        },
+        {
+            "id": 18,
+            "class": "Compo",
+            "height": 30,
+            "width": 30,
+            "position": {
+                "column_min": 484,
+                "row_min": 317,
+                "column_max": 514,
+                "row_max": 347
+            }
+        },
+        {
+            "id": 19,
+            "class": "Compo",
+            "height": 29,
+            "width": 30,
+            "position": {
+                "column_min": 165,
+                "row_min": 368,
+                "column_max": 195,
+                "row_max": 397
+            },
+            "parent": 14
+        },
+        {
+            "id": 20,
+            "class": "Compo",
+            "height": 29,
+            "width": 29,
+            "position": {
+                "column_min": 325,
+                "row_min": 366,
+                "column_max": 354,
+                "row_max": 395
+            },
+            "parent": 15
+        },
+        {
+            "id": 21,
+            "class": "Compo",
+            "height": 30,
+            "width": 30,
+            "position": {
+                "column_min": 484,
+                "row_min": 370,
+                "column_max": 514,
+                "row_max": 400
+            }
+        },
+        {
+            "id": 22,
+            "class": "Compo",
+            "height": 29,
+            "width": 29,
+            "position": {
+                "column_min": 325,
+                "row_min": 419,
+                "column_max": 354,
+                "row_max": 448
+            },
+            "parent": 15
+        },
+        {
+            "id": 23,
+            "class": "Compo",
+            "height": 29,
+            "width": 30,
+            "position": {
+                "column_min": 484,
+                "row_min": 419,
+                "column_max": 514,
+                "row_max": 448
+            }
+        },
+        {
+            "id": 24,
+            "class": "Compo",
+            "height": 12,
+            "width": 105,
+            "position": {
+                "column_min": 53,
+                "row_min": 442,
+                "column_max": 158,
+                "row_max": 454
+            },
+            "parent": 14
+        },
+        {
+            "id": 25,
+            "class": "Compo",
+            "height": 152,
+            "width": 229,
+            "position": {
+                "column_min": 223,
+                "row_min": 470,
+                "column_max": 452,
+                "row_max": 622
+            },
+            "children": [
+                29,
+                35,
+                40
+            ]
+        },
+        {
+            "id": 26,
+            "class": "Block",
+            "height": 152,
+            "width": 176,
+            "position": {
+                "column_min": 43,
+                "row_min": 473,
+                "column_max": 219,
+                "row_max": 625
+            },
+            "children": [
+                30,
+                34,
+                36,
+                39,
+                92,
+                93,
+                94,
+                95,
+                96
+            ]
+        },
+        {
+            "id": 27,
+            "class": "Compo",
+            "height": 16,
+            "width": 13,
+            "position": {
+                "column_min": 463,
+                "row_min": 478,
+                "column_max": 476,
+                "row_max": 494
+            }
+        },
+        {
+            "id": 28,
+            "class": "Compo",
+            "height": 13,
+            "width": 16,
+            "position": {
+                "column_min": 495,
+                "row_min": 480,
+                "column_max": 511,
+                "row_max": 493
+            }
+        },
+        {
+            "id": 29,
+            "class": "Compo",
+            "height": 38,
+            "width": 38,
+            "position": {
+                "column_min": 400,
+                "row_min": 490,
+                "column_max": 438,
+                "row_max": 528
+            },
+            "parent": 25
+        },
+        {
+            "id": 30,
+            "class": "Compo",
+            "height": 25,
+            "width": 37,
+            "position": {
+                "column_min": 179,
+                "row_min": 494,
+                "column_max": 216,
+                "row_max": 519
+            },
+            "parent": 26
+        },
+        {
+            "id": 31,
+            "class": "Compo",
+            "height": 6,
+            "width": 18,
+            "position": {
+                "column_min": 494,
+                "row_min": 505,
+                "column_max": 512,
+                "row_max": 511
+            }
+        },
+        {
+            "id": 32,
+            "class": "Compo",
+            "height": 13,
+            "width": 16,
+            "position": {
+                "column_min": 461,
+                "row_min": 529,
+                "column_max": 477,
+                "row_max": 542
+            }
+        },
+        {
+            "id": 33,
+            "class": "Compo",
+            "height": 14,
+            "width": 15,
+            "position": {
+                "column_min": 496,
+                "row_min": 529,
+                "column_max": 511,
+                "row_max": 543
+            }
+        },
+        {
+            "id": 34,
+            "class": "Compo",
+            "height": 25,
+            "width": 37,
+            "position": {
+                "column_min": 179,
+                "row_min": 538,
+                "column_max": 216,
+                "row_max": 563
+            },
+            "parent": 26
+        },
+        {
+            "id": 35,
+            "class": "Compo",
+            "height": 37,
+            "width": 38,
+            "position": {
+                "column_min": 400,
+                "row_min": 538,
+                "column_max": 438,
+                "row_max": 575
+            },
+            "parent": 25
+        },
+        {
+            "id": 36,
+            "class": "Compo",
+            "height": 24,
+            "width": 125,
+            "position": {
+                "column_min": 48,
+                "row_min": 543,
+                "column_max": 173,
+                "row_max": 567
+            },
+            "parent": 26
+        },
+        {
+            "id": 37,
+            "class": "Compo",
+            "height": 14,
+            "width": 16,
+            "position": {
+                "column_min": 461,
+                "row_min": 584,
+                "column_max": 477,
+                "row_max": 598
+            }
+        },
+        {
+            "id": 38,
+            "class": "Compo",
+            "height": 14,
+            "width": 13,
+            "position": {
+                "column_min": 497,
+                "row_min": 583,
+                "column_max": 510,
+                "row_max": 597
+            }
+        },
+        {
+            "id": 39,
+            "class": "Compo",
+            "height": 26,
+            "width": 37,
+            "position": {
+                "column_min": 179,
+                "row_min": 586,
+                "column_max": 216,
+                "row_max": 612
+            },
+            "parent": 26
+        },
+        {
+            "id": 40,
+            "class": "Compo",
+            "height": 25,
+            "width": 37,
+            "position": {
+                "column_min": 401,
+                "row_min": 591,
+                "column_max": 438,
+                "row_max": 616
+            },
+            "parent": 25
+        },
+        {
+            "id": 41,
+            "class": "Compo",
+            "height": 107,
+            "width": 156,
+            "position": {
+                "column_min": 43,
+                "row_min": 638,
+                "column_max": 199,
+                "row_max": 745
+            }
+        },
+        {
+            "id": 42,
+            "class": "Compo",
+            "height": 108,
+            "width": 155,
+            "position": {
+                "column_min": 204,
+                "row_min": 637,
+                "column_max": 359,
+                "row_max": 745
+            }
+        },
+        {
+            "id": 43,
+            "class": "Compo",
+            "height": 108,
+            "width": 154,
+            "position": {
+                "column_min": 365,
+                "row_min": 636,
+                "column_max": 519,
+                "row_max": 744
+            }
+        },
+        {
+            "id": 44,
+            "class": "Compo",
+            "height": 6,
+            "width": 21,
+            "position": {
+                "column_min": 232,
+                "row_min": 764,
+                "column_max": 253,
+                "row_max": 770
+            }
+        },
+        {
+            "id": 45,
+            "class": "Compo",
+            "height": 26,
+            "width": 91,
+            "position": {
+                "column_min": 472,
+                "row_min": 763,
+                "column_max": 563,
+                "row_max": 789
+            }
+        },
+        {
+            "id": 46,
+            "class": "Compo",
+            "height": 10,
+            "width": 27,
+            "position": {
+                "column_min": 444,
+                "row_min": 782,
+                "column_max": 471,
+                "row_max": 792
+            }
+        },
+        {
+            "id": 47,
+            "class": "Compo",
+            "height": 54,
+            "width": 67,
+            "position": {
+                "column_min": 188,
+                "row_min": 161,
+                "column_max": 255,
+                "row_max": 215
+            },
+            "children": [
+                10
+            ],
+            "parent": 6
+        },
+        {
+            "id": 48,
+            "class": "Compo",
+            "height": 54,
+            "width": 70,
+            "position": {
+                "column_min": 426,
+                "row_min": 147,
+                "column_max": 496,
+                "row_max": 201
+            },
+            "children": [
+                9
+            ],
+            "parent": 8
+        },
+        {
+            "id": 49,
+            "class": "Text",
+            "height": 7,
+            "width": 89,
+            "position": {
+                "column_min": 69,
+                "row_min": 148,
+                "column_max": 158,
+                "row_max": 155
+            },
+            "text_content": ")به مناسبت ویژه نامه غزهء نماد مقا ومت",
+            "parent": 5
+        },
+        {
+            "id": 50,
+            "class": "Text",
+            "height": 9,
+            "width": 109,
+            "position": {
+                "column_min": 289,
+                "row_min": 147,
+                "column_max": 398,
+                "row_max": 156
+            },
+            "text_content": "در سراسر جهان دانشجویی خروش فطرت ) جنبش",
+            "parent": 7
+        },
+        {
+            "id": 51,
+            "class": "Text",
+            "height": 8,
+            "width": 43,
+            "position": {
+                "column_min": 115,
+                "row_min": 157,
+                "column_max": 158,
+                "row_max": 165
+            },
+            "text_content": "بزرگداشت روز غزه (",
+            "parent": 5
+        },
+        {
+            "id": 52,
+            "class": "Text",
+            "height": 9,
+            "width": 67,
+            "position": {
+                "column_min": 325,
+                "row_min": 156,
+                "column_max": 392,
+                "row_max": 165
+            },
+            "text_content": "کشی در غزه ( نسل _ اعتراض به",
+            "parent": 7
+        },
+        {
+            "id": 53,
+            "class": "Text",
+            "height": 7,
+            "width": 108,
+            "position": {
+                "column_min": 410,
+                "row_min": 203,
+                "column_max": 518,
+                "row_max": 210
+            },
+            "text_content": "ويژه نامه هفت تكليف راهبردى ) پيام مقام معظم",
+            "parent": 8
+        },
+        {
+            "id": 54,
+            "class": "Text",
+            "height": 8,
+            "width": 105,
+            "position": {
+                "column_min": 413,
+                "row_min": 212,
+                "column_max": 518,
+                "row_max": 220
+            },
+            "text_content": "رهبری خطاب به ملت ایران به مناسبت چهلمین",
+            "parent": 8
+        },
+        {
+            "id": 55,
+            "class": "Text",
+            "height": 7,
+            "width": 91,
+            "position": {
+                "column_min": 427,
+                "row_min": 222,
+                "column_max": 518,
+                "row_max": 229
+            },
+            "text_content": "روز شهادت جمعى ازهم ميهنان  سرداران",
+            "parent": 8
+        },
+        {
+            "id": 56,
+            "class": "Text",
+            "height": 8,
+            "width": 98,
+            "position": {
+                "column_min": 180,
+                "row_min": 230,
+                "column_max": 278,
+                "row_max": 238
+            },
+            "text_content": "ویژه نامه شهادت حضرت رقيه سلام اللّه عليها",
+            "parent": 6
+        },
+        {
+            "id": 57,
+            "class": "Text",
+            "height": 7,
+            "width": 25,
+            "position": {
+                "column_min": 493,
+                "row_min": 231,
+                "column_max": 518,
+                "row_max": 238
+            },
+            "text_content": "دانشمندان",
+            "parent": 8
+        },
+        {
+            "id": 58,
+            "class": "Text",
+            "height": 5,
+            "width": 24,
+            "position": {
+                "column_min": 156,
+                "row_min": 291,
+                "column_max": 180,
+                "row_max": 296
+            },
+            "text_content": "استفتائات",
+            "parent": 14
+        },
+        {
+            "id": 59,
+            "class": "Text",
+            "height": 7,
+            "width": 14,
+            "position": {
+                "column_min": 184,
+                "row_min": 291,
+                "column_max": 198,
+                "row_max": 298
+            },
+            "text_content": "احکام",
+            "parent": 14
+        },
+        {
+            "id": 60,
+            "class": "Text",
+            "height": 9,
+            "width": 32,
+            "position": {
+                "column_min": 327,
+                "row_min": 289,
+                "column_max": 359,
+                "row_max": 298
+            },
+            "text_content": "معارف گنجینه",
+            "parent": 15
+        },
+        {
+            "id": 61,
+            "class": "Text",
+            "height": 7,
+            "width": 38,
+            "position": {
+                "column_min": 480,
+                "row_min": 291,
+                "column_max": 518,
+                "row_max": 298
+            },
+            "text_content": "روضه سخنرانی"
+        },
+        {
+            "id": 62,
+            "class": "Text",
+            "height": 8,
+            "width": 64,
+            "position": {
+                "column_min": 96,
+                "row_min": 304,
+                "column_max": 160,
+                "row_max": 312
+            },
+            "text_content": "درِ عزاداری الناس رعایت حق",
+            "parent": 14
+        },
+        {
+            "id": 63,
+            "class": "Text",
+            "height": 7,
+            "width": 52,
+            "position": {
+                "column_min": 220,
+                "row_min": 305,
+                "column_max": 272,
+                "row_max": 312
+            },
+            "text_content": "تاریخی درباره رقیه بنت",
+            "parent": 15
+        },
+        {
+            "id": 64,
+            "class": "Text",
+            "height": 7,
+            "width": 15,
+            "position": {
+                "column_min": 285,
+                "row_min": 305,
+                "column_max": 300,
+                "row_max": 312
+            },
+            "text_content": "تحلیل",
+            "parent": 15
+        },
+        {
+            "id": 65,
+            "class": "Text",
+            "height": 5,
+            "width": 16,
+            "position": {
+                "column_min": 304,
+                "row_min": 307,
+                "column_max": 320,
+                "row_max": 312
+            },
+            "text_content": "بررسر",
+            "parent": 15
+        },
+        {
+            "id": 66,
+            "class": "Text",
+            "height": 8,
+            "width": 104,
+            "position": {
+                "column_min": 376,
+                "row_min": 304,
+                "column_max": 480,
+                "row_max": 312
+            },
+            "text_content": "سخذرانى حجت الاسلام ميرباقرى دستور عبادى"
+        },
+        {
+            "id": 67,
+            "class": "Text",
+            "height": 6,
+            "width": 16,
+            "position": {
+                "column_min": 228,
+                "row_min": 315,
+                "column_max": 244,
+                "row_max": 321
+            },
+            "text_content": "فجری",
+            "parent": 15
+        },
+        {
+            "id": 68,
+            "class": "Text",
+            "height": 7,
+            "width": 76,
+            "position": {
+                "column_min": 244,
+                "row_min": 314,
+                "column_max": 320,
+                "row_max": 321
+            },
+            "text_content": "إس (؛ از آغازتا قرن ق قتم الخدن",
+            "parent": 15
+        },
+        {
+            "id": 69,
+            "class": "Text",
+            "height": 7,
+            "width": 77,
+            "position": {
+                "column_min": 376,
+                "row_min": 314,
+                "column_max": 453,
+                "row_max": 321
+            },
+            "text_content": "رسیده به رزق سلوک درماه مخرم"
+        },
+        {
+            "id": 70,
+            "class": "Text",
+            "height": 7,
+            "width": 20,
+            "position": {
+                "column_min": 460,
+                "row_min": 314,
+                "column_max": 480,
+                "row_max": 321
+            },
+            "text_content": "امام رفا"
+        },
+        {
+            "id": 71,
+            "class": "Text",
+            "height": 20,
+            "width": 112,
+            "position": {
+                "column_min": 208,
+                "row_min": 323,
+                "column_max": 320,
+                "row_max": 343
+            },
+            "text_content": "واقعه جانسور شهادت رقیه 5,٢  اذیر اسارت اهل بیت امام حسین )ع( کربلانت رس( درخرابه شام از مصاذب بنت برخی ارنويسندگان دسنا در دوره های آن دليل واقسه الحمرن",
+            "parent": 15
+        },
+        {
+            "id": 72,
+            "class": "Text",
+            "height": 8,
+            "width": 21,
+            "position": {
+                "column_min": 431,
+                "row_min": 323,
+                "column_max": 452,
+                "row_max": 331
+            },
+            "text_content": "اول  سب"
+        },
+        {
+            "id": 73,
+            "class": "Text",
+            "height": 6,
+            "width": 23,
+            "position": {
+                "column_min": 456,
+                "row_min": 325,
+                "column_max": 479,
+                "row_max": 331
+            },
+            "text_content": "های مخرم"
+        },
+        {
+            "id": 74,
+            "class": "Text",
+            "height": 5,
+            "width": 11,
+            "position": {
+                "column_min": 267,
+                "row_min": 344,
+                "column_max": 278,
+                "row_max": 349
+            },
+            "text_content": "اوساله",
+            "parent": 15
+        },
+        {
+            "id": 75,
+            "class": "Text",
+            "height": 6,
+            "width": 38,
+            "position": {
+                "column_min": 282,
+                "row_min": 344,
+                "column_max": 320,
+                "row_max": 350
+            },
+            "text_content": "شكل ادبيات داستانى",
+            "parent": 15
+        },
+        {
+            "id": 76,
+            "class": "Text",
+            "height": 7,
+            "width": 32,
+            "position": {
+                "column_min": 215,
+                "row_min": 358,
+                "column_max": 247,
+                "row_max": 365
+            },
+            "text_content": "ارتقای سلامت",
+            "parent": 15
+        },
+        {
+            "id": 77,
+            "class": "Text",
+            "height": 6,
+            "width": 11,
+            "position": {
+                "column_min": 252,
+                "row_min": 358,
+                "column_max": 263,
+                "row_max": 364
+            },
+            "text_content": "خفظ",
+            "parent": 15
+        },
+        {
+            "id": 78,
+            "class": "Text",
+            "height": 7,
+            "width": 50,
+            "position": {
+                "column_min": 270,
+                "row_min": 358,
+                "column_max": 320,
+                "row_max": 365
+            },
+            "text_content": "راغبرد های نماز جمعه",
+            "parent": 15
+        },
+        {
+            "id": 79,
+            "class": "Text",
+            "height": 9,
+            "width": 35,
+            "position": {
+                "column_min": 63,
+                "row_min": 369,
+                "column_max": 98,
+                "row_max": 378
+            },
+            "text_content": "نماز صبح ندن",
+            "parent": 14
+        },
+        {
+            "id": 80,
+            "class": "Text",
+            "height": 10,
+            "width": 51,
+            "position": {
+                "column_min": 110,
+                "row_min": 368,
+                "column_max": 161,
+                "row_max": 378
+            },
+            "text_content": "عزاداری  ندن طولانی",
+            "parent": 14
+        },
+        {
+            "id": 81,
+            "class": "Text",
+            "height": 5,
+            "width": 14,
+            "position": {
+                "column_min": 305,
+                "row_min": 369,
+                "column_max": 319,
+                "row_max": 374
+            },
+            "text_content": "جامد",
+            "parent": 15
+        },
+        {
+            "id": 82,
+            "class": "Text",
+            "height": 9,
+            "width": 112,
+            "position": {
+                "column_min": 368,
+                "row_min": 372,
+                "column_max": 480,
+                "row_max": 381
+            },
+            "text_content": "حسين عليه السلام برويم؟ امام چه کار کنیم زیرِ چتر"
+        },
+        {
+            "id": 83,
+            "class": "Text",
+            "height": 7,
+            "width": 83,
+            "position": {
+                "column_min": 60,
+                "row_min": 380,
+                "column_max": 143,
+                "row_max": 387
+            },
+            "text_content": "ها مجالس عزادارى آن قدر طولانى مى شود غیمبا",
+            "parent": 14
+        },
+        {
+            "id": 84,
+            "class": "Text",
+            "height": 7,
+            "width": 31,
+            "position": {
+                "column_min": 445,
+                "row_min": 383,
+                "column_max": 476,
+                "row_max": 390
+            },
+            "text_content": "حجت الاسلام"
+        },
+        {
+            "id": 85,
+            "class": "Text",
+            "height": 9,
+            "width": 62,
+            "position": {
+                "column_min": 207,
+                "row_min": 410,
+                "column_max": 269,
+                "row_max": 419
+            },
+            "text_content": "های شکست عملیات فروغ",
+            "parent": 15
+        },
+        {
+            "id": 86,
+            "class": "Text",
+            "height": 9,
+            "width": 40,
+            "position": {
+                "column_min": 281,
+                "row_min": 410,
+                "column_max": 321,
+                "row_max": 419
+            },
+            "text_content": "تحلیل جفرافیایی",
+            "parent": 15
+        },
+        {
+            "id": 87,
+            "class": "Text",
+            "height": 8,
+            "width": 100,
+            "position": {
+                "column_min": 380,
+                "row_min": 411,
+                "column_max": 480,
+                "row_max": 419
+            },
+            "text_content": "سخذرانى آيت الله جاودان  محرم فرصتى براى"
+        },
+        {
+            "id": 88,
+            "class": "Text",
+            "height": 8,
+            "width": 75,
+            "position": {
+                "column_min": 245,
+                "row_min": 420,
+                "column_max": 320,
+                "row_max": 428
+            },
+            "text_content": "پیروزی عملیات جاويدان مرماد",
+            "parent": 15
+        },
+        {
+            "id": 89,
+            "class": "Text",
+            "height": 7,
+            "width": 26,
+            "position": {
+                "column_min": 454,
+                "row_min": 421,
+                "column_max": 480,
+                "row_max": 428
+            },
+            "text_content": "ظهارت روح"
+        },
+        {
+            "id": 90,
+            "class": "Text",
+            "height": 11,
+            "width": 94,
+            "position": {
+                "column_min": 55,
+                "row_min": 429,
+                "column_max": 149,
+                "row_max": 440
+            },
+            "text_content": "عزاداری شدن درمراسم سينه زنى برلن ",
+            "parent": 14
+        },
+        {
+            "id": 91,
+            "class": "Text",
+            "height": 26,
+            "width": 111,
+            "position": {
+                "column_min": 369,
+                "row_min": 430,
+                "column_max": 480,
+                "row_max": 456
+            },
+            "text_content": "مجموعه آيين هاى شيعيان ) وكاه غير شيسيان ( سوك کماترا البئین پرداحته حص ت امام سجاداع ( لمدثتا شهيدان کربلا سوکواری اولين رینب ) س (ء ام برای امام حسیرع ( محرم بزده الد سوکواری مان محرم"
+        },
+        {
+            "id": 92,
+            "class": "Text",
+            "height": 9,
+            "width": 35,
+            "position": {
+                "column_min": 183,
+                "row_min": 474,
+                "column_max": 218,
+                "row_max": 483
+            },
+            "text_content": "پاسخ پرسش",
+            "parent": 26
+        },
+        {
+            "id": 93,
+            "class": "Text",
+            "height": 7,
+            "width": 44,
+            "position": {
+                "column_min": 131,
+                "row_min": 489,
+                "column_max": 175,
+                "row_max": 496
+            },
+            "text_content": "موسیقی درِ عزاداری",
+            "parent": 26
+        },
+        {
+            "id": 94,
+            "class": "Text",
+            "height": 9,
+            "width": 84,
+            "position": {
+                "column_min": 92,
+                "row_min": 532,
+                "column_max": 176,
+                "row_max": 541
+            },
+            "text_content": "تاریخچه پیدایش هیات های عزاداری",
+            "parent": 26
+        },
+        {
+            "id": 95,
+            "class": "Text",
+            "height": 8,
+            "width": 125,
+            "position": {
+                "column_min": 51,
+                "row_min": 576,
+                "column_max": 176,
+                "row_max": 584
+            },
+            "text_content": "تشكيل مجالس عزادارى براى امام حسين اهمیت گریه",
+            "parent": 26
+        },
+        {
+            "id": 96,
+            "class": "Text",
+            "height": 7,
+            "width": 26,
+            "position": {
+                "column_min": 149,
+                "row_min": 586,
+                "column_max": 175,
+                "row_max": 593
+            },
+            "text_content": "عليه السلام",
+            "parent": 26
+        },
+        {
+            "id": 97,
+            "class": "Text",
+            "height": 6,
+            "width": 25,
+            "position": {
+                "column_min": 492,
+                "row_min": 609,
+                "column_max": 517,
+                "row_max": 615
+            },
+            "text_content": "مفاخر علها"
+        },
+        {
+            "id": 98,
+            "class": "Text",
+            "height": 8,
+            "width": 47,
+            "position": {
+                "column_min": 170,
+                "row_min": 762,
+                "column_max": 217,
+                "row_max": 770
+            },
+            "text_content": "آن پیکرد  فانولر محتوی"
+        },
+        {
+            "id": 99,
+            "class": "Text",
+            "height": 6,
+            "width": 24,
+            "position": {
+                "column_min": 217,
+                "row_min": 764,
+                "column_max": 241,
+                "row_max": 770
+            },
+            "text_content": "لشر غیرمجاز"
+        },
+        {
+            "id": 100,
+            "class": "Text",
+            "height": 9,
+            "width": 25,
+            "position": {
+                "column_min": 331,
+                "row_min": 761,
+                "column_max": 356,
+                "row_max": 770
+            },
+            "text_content": "مقعلق بابکاه"
+        },
+        {
+            "id": 101,
+            "class": "Text",
+            "height": 5,
+            "width": 21,
+            "position": {
+                "column_min": 355,
+                "row_min": 765,
+                "column_max": 376,
+                "row_max": 770
+            },
+            "text_content": "معتوی این"
+        },
+        {
+            "id": 102,
+            "class": "Text",
+            "height": 7,
+            "width": 23,
+            "position": {
+                "column_min": 380,
+                "row_min": 763,
+                "column_max": 403,
+                "row_max": 770
+            },
+            "text_content": "حقوق مادیا"
+        },
+        {
+            "id": 103,
+            "class": "Text",
+            "height": 7,
+            "width": 32,
+            "position": {
+                "column_min": 223,
+                "row_min": 787,
+                "column_max": 255,
+                "row_max": 794
+            },
+            "text_content": "مقررات قوالين"
+        },
+        {
+            "id": 104,
+            "class": "Text",
+            "height": 6,
+            "width": 12,
+            "position": {
+                "column_min": 267,
+                "row_min": 787,
+                "column_max": 279,
+                "row_max": 793
+            },
+            "text_content": "دربارن"
+        },
+        {
+            "id": 105,
+            "class": "Text",
+            "height": 7,
+            "width": 23,
+            "position": {
+                "column_min": 317,
+                "row_min": 787,
+                "column_max": 340,
+                "row_max": 794
+            },
+            "text_content": "صفحه اصلى"
+        },
+        {
+            "id": 106,
+            "class": "Text",
+            "height": 9,
+            "width": 18,
+            "position": {
+                "column_min": 410,
+                "row_min": 220,
+                "column_max": 428,
+                "row_max": 229
+            },
+            "text_content": "نظامی",
+            "parent": 8
+        },
+        {
+            "id": 107,
+            "class": "Text",
+            "height": 10,
+            "width": 15,
+            "position": {
+                "column_min": 271,
+                "row_min": 303,
+                "column_max": 286,
+                "row_max": 313
+            },
+            "text_content": "منابع",
+            "parent": 15
+        },
+        {
+            "id": 108,
+            "class": "Text",
+            "height": 8,
+            "width": 14,
+            "position": {
+                "column_min": 214,
+                "row_min": 314,
+                "column_max": 228,
+                "row_max": 322
+            },
+            "text_content": "قمری",
+            "parent": 15
+        },
+        {
+            "id": 109,
+            "class": "Text",
+            "height": 7,
+            "width": 13,
+            "position": {
+                "column_min": 268,
+                "row_min": 411,
+                "column_max": 281,
+                "row_max": 418
+            },
+            "text_content": "زمینه",
+            "parent": 15
+        },
+        {
+            "id": 110,
+            "class": "Text",
+            "height": 7,
+            "width": 11,
+            "position": {
+                "column_min": 464,
+                "row_min": 505,
+                "column_max": 475,
+                "row_max": 512
+            },
+            "text_content": "احبار"
+        },
+        {
+            "id": 111,
+            "class": "Text",
+            "height": 5,
+            "width": 13,
+            "position": {
+                "column_min": 463,
+                "row_min": 609,
+                "column_max": 476,
+                "row_max": 614
+            },
+            "text_content": "حددث"
+        },
+        {
+            "id": 112,
+            "class": "Text",
+            "height": 8,
+            "width": 13,
+            "position": {
+                "column_min": 296,
+                "row_min": 786,
+                "column_max": 309,
+                "row_max": 794
+            },
+            "text_content": "تماس"
+        }
+    ],
+    "img_shape": [
+        800,
+        564,
+        3
+    ]
+}

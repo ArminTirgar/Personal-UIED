@@ -1,0 +1,459 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 42,
+            "width": 107,
+            "position": {
+                "column_min": 204,
+                "row_min": 10,
+                "column_max": 311,
+                "row_max": 52
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 24,
+            "width": 286,
+            "position": {
+                "column_min": 311,
+                "row_min": 14,
+                "column_max": 597,
+                "row_max": 38
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 13,
+            "width": 13,
+            "position": {
+                "column_min": 541,
+                "row_min": 40,
+                "column_max": 554,
+                "row_max": 53
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 13,
+            "width": 28,
+            "position": {
+                "column_min": 556,
+                "row_min": 40,
+                "column_max": 584,
+                "row_max": 53
+            }
+        },
+        {
+            "id": 4,
+            "class": "Block",
+            "height": 213,
+            "width": 415,
+            "position": {
+                "column_min": 191,
+                "row_min": 71,
+                "column_max": 606,
+                "row_max": 284
+            },
+            "children": [
+                5,
+                6,
+                7,
+                10,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24
+            ]
+        },
+        {
+            "id": 5,
+            "class": "Block",
+            "height": 166,
+            "width": 236,
+            "position": {
+                "column_min": 335,
+                "row_min": 98,
+                "column_max": 571,
+                "row_max": 264
+            },
+            "children": [
+                6,
+                7,
+                10
+            ],
+            "parent": 4
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 5,
+            "width": 19,
+            "position": {
+                "column_min": 356,
+                "row_min": 113,
+                "column_max": 375,
+                "row_max": 118
+            },
+            "parent": 10
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 5,
+            "width": 20,
+            "position": {
+                "column_min": 435,
+                "row_min": 117,
+                "column_max": 455,
+                "row_max": 122
+            },
+            "parent": 10
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 15,
+            "width": 11,
+            "position": {
+                "column_min": 703,
+                "row_min": 182,
+                "column_max": 714,
+                "row_max": 197
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 39,
+            "width": 83,
+            "position": {
+                "column_min": 506,
+                "row_min": 309,
+                "column_max": 589,
+                "row_max": 348
+            }
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 162,
+            "width": 233,
+            "position": {
+                "column_min": 337,
+                "row_min": 100,
+                "column_max": 570,
+                "row_max": 262
+            },
+            "children": [
+                6,
+                7
+            ],
+            "parent": 5
+        },
+        {
+            "id": 11,
+            "class": "Text",
+            "height": 8,
+            "width": 126,
+            "position": {
+                "column_min": 250,
+                "row_min": 44,
+                "column_max": 376,
+                "row_max": 52
+            },
+            "text_content": "INTERNET CAFE & GAME CENTER"
+        },
+        {
+            "id": 12,
+            "class": "Text",
+            "height": 11,
+            "width": 97,
+            "position": {
+                "column_min": 207,
+                "row_min": 89,
+                "column_max": 304,
+                "row_max": 100
+            },
+            "text_content": "GAMES WE PLAY",
+            "parent": 4
+        },
+        {
+            "id": 13,
+            "class": "Text",
+            "height": 8,
+            "width": 75,
+            "position": {
+                "column_min": 207,
+                "row_min": 107,
+                "column_max": 282,
+                "row_max": 115
+            },
+            "text_content": "Kings Bames specializes in",
+            "parent": 4
+        },
+        {
+            "id": 14,
+            "class": "Text",
+            "height": 5,
+            "width": 51,
+            "position": {
+                "column_min": 228,
+                "row_min": 117,
+                "column_max": 279,
+                "row_max": 122
+            },
+            "text_content": "٨١٨١٥ ٥٨٥ ٥٥٢٥t٧٢٤",
+            "parent": 4
+        },
+        {
+            "id": 15,
+            "class": "Text",
+            "height": 7,
+            "width": 73,
+            "position": {
+                "column_min": 207,
+                "row_min": 125,
+                "column_max": 280,
+                "row_max": 132
+            },
+            "text_content": "games  Currentty ٥Ur m٥st",
+            "parent": 4
+        },
+        {
+            "id": 16,
+            "class": "Text",
+            "height": 8,
+            "width": 48,
+            "position": {
+                "column_min": 207,
+                "row_min": 132,
+                "column_max": 255,
+                "row_max": 140
+            },
+            "text_content": "P٥pul٥r titles 5re",
+            "parent": 4
+        },
+        {
+            "id": 17,
+            "class": "Text",
+            "height": 8,
+            "width": 60,
+            "position": {
+                "column_min": 212,
+                "row_min": 149,
+                "column_max": 272,
+                "row_max": 157
+            },
+            "text_content": "Magic: The Gathering",
+            "parent": 4
+        },
+        {
+            "id": 18,
+            "class": "Text",
+            "height": 6,
+            "width": 29,
+            "position": {
+                "column_min": 212,
+                "row_min": 157,
+                "column_max": 241,
+                "row_max": 163
+            },
+            "text_content": "٧u-Gi-0h!",
+            "parent": 4
+        },
+        {
+            "id": 19,
+            "class": "Text",
+            "height": 6,
+            "width": 25,
+            "position": {
+                "column_min": 212,
+                "row_min": 182,
+                "column_max": 237,
+                "row_max": 188
+            },
+            "text_content": "HeroClix",
+            "parent": 4
+        },
+        {
+            "id": 20,
+            "class": "Text",
+            "height": 8,
+            "width": 80,
+            "position": {
+                "column_min": 207,
+                "row_min": 198,
+                "column_max": 287,
+                "row_max": 206
+            },
+            "text_content": "٥ ٧٤r٤ alwags ٥٥٤٨ t٥ trging",
+            "parent": 4
+        },
+        {
+            "id": 21,
+            "class": "Text",
+            "height": 7,
+            "width": 70,
+            "position": {
+                "column_min": 207,
+                "row_min": 206,
+                "column_max": 277,
+                "row_max": 213
+            },
+            "text_content": "٥٧t ٨٤٧ g٥٨٤٤  ٥٣٤ ٧٥٧",
+            "parent": 4
+        },
+        {
+            "id": 22,
+            "class": "Text",
+            "height": 7,
+            "width": 49,
+            "position": {
+                "column_min": 207,
+                "row_min": 215,
+                "column_max": 256,
+                "row_max": 222
+            },
+            "text_content": "g٥٤٤١ ٥٨٤g٥٣ ٨٤٣",
+            "parent": 4
+        },
+        {
+            "id": 23,
+            "class": "Text",
+            "height": 7,
+            "width": 71,
+            "position": {
+                "column_min": 207,
+                "row_min": 222,
+                "column_max": 278,
+                "row_max": 229
+            },
+            "text_content": "٨٥٨ufactur٤r ٥٨٥ wanit t٥",
+            "parent": 4
+        },
+        {
+            "id": 24,
+            "class": "Text",
+            "height": 6,
+            "width": 73,
+            "position": {
+                "column_min": 207,
+                "row_min": 231,
+                "column_max": 280,
+                "row_max": 237
+            },
+            "text_content": "٢٧٨ ٥٨٥ ١٨ ٥٥٨٤ ٥٤ ٥٤٨٥",
+            "parent": 4
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 9,
+            "width": 52,
+            "position": {
+                "column_min": 207,
+                "row_min": 312,
+                "column_max": 259,
+                "row_max": 321
+            },
+            "text_content": "INFU & LINKS"
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 9,
+            "width": 45,
+            "position": {
+                "column_min": 322,
+                "row_min": 312,
+                "column_max": 367,
+                "row_max": 321
+            },
+            "text_content": "DCK LIST5"
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 7,
+            "width": 88,
+            "position": {
+                "column_min": 322,
+                "row_min": 332,
+                "column_max": 410,
+                "row_max": 339
+            },
+            "text_content": "YU-Gi-٥h! Constructed Deck List"
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 6,
+            "width": 73,
+            "position": {
+                "column_min": 322,
+                "row_min": 341,
+                "column_max": 395,
+                "row_max": 347
+            },
+            "text_content": "MTG Constructed Deck List"
+        },
+        {
+            "id": 29,
+            "class": "Text",
+            "height": 8,
+            "width": 97,
+            "position": {
+                "column_min": 207,
+                "row_min": 349,
+                "column_max": 304,
+                "row_max": 357
+            },
+            "text_content": "Cardfightll Vanguard rganized Flag"
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 7,
+            "width": 86,
+            "position": {
+                "column_min": 322,
+                "row_min": 350,
+                "column_max": 408,
+                "row_max": 357
+            },
+            "text_content": "Pokem٥n Constructed Deck List"
+        },
+        {
+            "id": 31,
+            "class": "Text",
+            "height": 9,
+            "width": 68,
+            "position": {
+                "column_min": 207,
+                "row_min": 357,
+                "column_max": 275,
+                "row_max": 366
+            },
+            "text_content": "P٥kem٥ ٥٨rga٨iz٤d Pl٥٧"
+        }
+    ],
+    "img_shape": [
+        450,
+        800,
+        3
+    ]
+}

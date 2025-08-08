@@ -1,0 +1,919 @@
+{
+    "img_shape": [
+        8541,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": " ٥",
+            "column_min": 158,
+            "row_min": 58,
+            "column_max": 235,
+            "row_max": 88,
+            "width": 77,
+            "height": 30
+        },
+        {
+            "id": 1,
+            "content": "آخرین اخبار",
+            "column_min": 644,
+            "row_min": 717,
+            "column_max": 790,
+            "row_max": 757,
+            "width": 146,
+            "height": 40
+        },
+        {
+            "id": 2,
+            "content": "شيوع كمشنوایی شنوایی شناسی : ميان نوجوانان ايرانى نگرانكننده است ا/ ١١ هشداء ىک",
+            "column_min": 872,
+            "row_min": 872,
+            "column_max": 1256,
+            "row_max": 936,
+            "width": 384,
+            "height": 64
+        },
+        {
+            "id": 3,
+            "content": "مختلف درجاتى ازكمشنوايى",
+            "column_min": 952,
+            "row_min": 945,
+            "column_max": 1149,
+            "row_max": 969,
+            "width": 197,
+            "height": 24
+        },
+        {
+            "id": 4,
+            "content": "در کشور",
+            "column_min": 912,
+            "row_min": 1038,
+            "column_max": 976,
+            "row_max": 1062,
+            "width": 64,
+            "height": 24
+        },
+        {
+            "id": 5,
+            "content": "اين   اختلال",
+            "column_min": 1078,
+            "row_min": 1065,
+            "column_max": 1149,
+            "row_max": 1089,
+            "width": 71,
+            "height": 24
+        },
+        {
+            "id": 6,
+            "content": "اطلاعیدها",
+            "column_min": 518,
+            "row_min": 1405,
+            "column_max": 602,
+            "row_max": 1429,
+            "width": 84,
+            "height": 24
+        },
+        {
+            "id": 7,
+            "content": "آرشيو",
+            "column_min": 264,
+            "row_min": 1412,
+            "column_max": 308,
+            "row_max": 1443,
+            "width": 44,
+            "height": 31
+        },
+        {
+            "id": 8,
+            "content": "دغدغههای كارکنان",
+            "column_min": 458,
+            "row_min": 1506,
+            "column_max": 575,
+            "row_max": 1530,
+            "width": 117,
+            "height": 24
+        },
+        {
+            "id": 9,
+            "content": "/ اطلاعیه /",
+            "column_min": 519,
+            "row_min": 1553,
+            "column_max": 594,
+            "row_max": 1569,
+            "width": 75,
+            "height": 16
+        },
+        {
+            "id": 10,
+            "content": "< اطلاعیه ويژه براى",
+            "column_min": 465,
+            "row_min": 1619,
+            "column_max": 595,
+            "row_max": 1650,
+            "width": 130,
+            "height": 31
+        },
+        {
+            "id": 11,
+            "content": "-اطلاع ,",
+            "column_min": 948,
+            "row_min": 1635,
+            "column_max": 1073,
+            "row_max": 1707,
+            "width": 125,
+            "height": 72
+        },
+        {
+            "id": 12,
+            "content": "< اولویتهای یژوهشی",
+            "column_min": 445,
+            "row_min": 1739,
+            "column_max": 595,
+            "row_max": 1763,
+            "width": 150,
+            "height": 24
+        },
+        {
+            "id": 13,
+            "content": "برگزاری",
+            "column_min": 525,
+            "row_min": 1779,
+            "column_max": 575,
+            "row_max": 1810,
+            "width": 50,
+            "height": 31
+        },
+        {
+            "id": 14,
+            "content": "رویدادها",
+            "column_min": 665,
+            "row_min": 1959,
+            "column_max": 769,
+            "row_max": 1990,
+            "width": 104,
+            "height": 31
+        },
+        {
+            "id": 15,
+            "content": "آرشیو عکس",
+            "column_min": 124,
+            "row_min": 2700,
+            "column_max": 222,
+            "row_max": 2731,
+            "width": 98,
+            "height": 31
+        },
+        {
+            "id": 16,
+            "content": "آرشيو فيلم",
+            "column_min": 1259,
+            "row_min": 2700,
+            "column_max": 1349,
+            "row_max": 2731,
+            "width": 90,
+            "height": 31
+        },
+        {
+            "id": 17,
+            "content": "پايان امتحانات -",
+            "column_min": 211,
+            "row_min": 3921,
+            "column_max": 308,
+            "row_max": 3945,
+            "width": 97,
+            "height": 24
+        },
+        {
+            "id": 18,
+            "content": "حذف اضط اءعر",
+            "column_min": 659,
+            "row_min": 3922,
+            "column_max": 755,
+            "row_max": 3937,
+            "width": 96,
+            "height": 15
+        },
+        {
+            "id": 19,
+            "content": "گروههای آموزشی",
+            "column_min": 1157,
+            "row_min": 4139,
+            "column_max": 1371,
+            "row_max": 4187,
+            "width": 214,
+            "height": 48
+        },
+        {
+            "id": 20,
+            "content": "ديريت سلامت ايمنى 9",
+            "column_min": 178,
+            "row_min": 4235,
+            "column_max": 315,
+            "row_max": 4259,
+            "width": 137,
+            "height": 24
+        },
+        {
+            "id": 21,
+            "content": "08",
+            "column_min": 120,
+            "row_min": 4331,
+            "column_max": 206,
+            "row_max": 4403,
+            "width": 86,
+            "height": 72
+        },
+        {
+            "id": 22,
+            "content": "مديريت رفاه اجتماعى",
+            "column_min": 98,
+            "row_min": 4408,
+            "column_max": 222,
+            "row_max": 4432,
+            "width": 124,
+            "height": 24
+        },
+        {
+            "id": 23,
+            "content": "مار زیستی و اپیدمیولوژی",
+            "column_min": 264,
+            "row_min": 4408,
+            "column_max": 402,
+            "row_max": 4439,
+            "width": 138,
+            "height": 31
+        },
+        {
+            "id": 24,
+            "content": "روانشناسى كودكان استثنايى",
+            "column_min": 605,
+            "row_min": 4408,
+            "column_max": 762,
+            "row_max": 4432,
+            "width": 157,
+            "height": 24
+        },
+        {
+            "id": 25,
+            "content": "شنوايى شناسى",
+            "column_min": 638,
+            "row_min": 4715,
+            "column_max": 729,
+            "row_max": 4739,
+            "width": 91,
+            "height": 24
+        },
+        {
+            "id": 26,
+            "content": "کارکنان",
+            "column_min": 558,
+            "row_min": 4935,
+            "column_max": 622,
+            "row_max": 4959,
+            "width": 64,
+            "height": 24
+        },
+        {
+            "id": 27,
+            "content": "دانشجویان",
+            "column_min": 785,
+            "row_min": 4935,
+            "column_max": 876,
+            "row_max": 4959,
+            "width": 91,
+            "height": 24
+        },
+        {
+            "id": 28,
+            "content": "سامانه  مدیریت آموزش ) هم آوا(",
+            "column_min": 1098,
+            "row_min": 5042,
+            "column_max": 1296,
+            "row_max": 5066,
+            "width": 198,
+            "height": 24
+        },
+        {
+            "id": 29,
+            "content": "تحانات فرادرا",
+            "column_min": 512,
+            "row_min": 5083,
+            "column_max": 601,
+            "row_max": 5098,
+            "width": 89,
+            "height": 15
+        },
+        {
+            "id": 30,
+            "content": "سامانه دانش آموختگان",
+            "column_min": 832,
+            "row_min": 5082,
+            "column_max": 969,
+            "row_max": 5106,
+            "width": 137,
+            "height": 24
+        },
+        {
+            "id": 31,
+            "content": "سامانه نقل و|",
+            "column_min": 1205,
+            "row_min": 5082,
+            "column_max": 1296,
+            "row_max": 5106,
+            "width": 91,
+            "height": 24
+        },
+        {
+            "id": 32,
+            "content": "دانشجویی -",
+            "column_min": 158,
+            "row_min": 5122,
+            "column_max": 235,
+            "row_max": 5146,
+            "width": 77,
+            "height": 24
+        },
+        {
+            "id": 33,
+            "content": "کمرته تحة ةار",
+            "column_min": 245,
+            "row_min": 5123,
+            "column_max": 334,
+            "row_max": 5138,
+            "width": 89,
+            "height": 15
+        },
+        {
+            "id": 34,
+            "content": "مرکز مشاوره دانشجوئی",
+            "column_min": 505,
+            "row_min": 5122,
+            "column_max": 655,
+            "row_max": 5146,
+            "width": 150,
+            "height": 24
+        },
+        {
+            "id": 35,
+            "content": "صيلات تكميلى",
+            "column_min": 772,
+            "row_min": 5122,
+            "column_max": 862,
+            "row_max": 5146,
+            "width": 90,
+            "height": 24
+        },
+        {
+            "id": 36,
+            "content": "داره آموزش",
+            "column_min": 898,
+            "row_min": 5115,
+            "column_max": 969,
+            "row_max": 5146,
+            "width": 71,
+            "height": 31
+        },
+        {
+            "id": 37,
+            "content": "سامانه تغذيه دانشجو",
+            "column_min": 1165,
+            "row_min": 5122,
+            "column_max": 1296,
+            "row_max": 5146,
+            "width": 131,
+            "height": 24
+        },
+        {
+            "id": 38,
+            "content": "< سلام دانشجو",
+            "column_min": 244,
+            "row_min": 5162,
+            "column_max": 355,
+            "row_max": 5186,
+            "width": 111,
+            "height": 24
+        },
+        {
+            "id": 39,
+            "content": "فرم های /",
+            "column_min": 598,
+            "row_min": 5162,
+            "column_max": 655,
+            "row_max": 5186,
+            "width": 57,
+            "height": 24
+        },
+        {
+            "id": 40,
+            "content": "الكترونيك دانشج",
+            "column_min": 1152,
+            "row_min": 5162,
+            "column_max": 1256,
+            "row_max": 5186,
+            "width": 104,
+            "height": 24
+        },
+        {
+            "id": 41,
+            "content": "ازمهای نشر",
+            "column_min": 1212,
+            "row_min": 5376,
+            "column_max": 1363,
+            "row_max": 5406,
+            "width": 151,
+            "height": 30
+        },
+        {
+            "id": 42,
+            "content": "هاى يوشيدنى",
+            "column_min": 44,
+            "row_min": 5436,
+            "column_max": 135,
+            "row_max": 5460,
+            "width": 91,
+            "height": 24
+        },
+        {
+            "id": 43,
+            "content": "بازى درمانى دركودكان با آسيب بينايى",
+            "column_min": 471,
+            "row_min": 5436,
+            "column_max": 715,
+            "row_max": 5460,
+            "width": 244,
+            "height": 24
+        },
+        {
+            "id": 44,
+            "content": "مدف از نكارش كتاب",
+            "column_min": 599,
+            "row_min": 5497,
+            "column_max": 708,
+            "row_max": 5512,
+            "width": 109,
+            "height": 15
+        },
+        {
+            "id": 45,
+            "content": "موا شُنَاَهای مُثَاد ا",
+            "column_min": 1162,
+            "row_min": 5466,
+            "column_max": 1286,
+            "row_max": 5529,
+            "width": 124,
+            "height": 63
+        },
+        {
+            "id": 46,
+            "content": "يب بينايى ١",
+            "column_min": 538,
+            "row_min": 5536,
+            "column_max": 602,
+            "row_max": 5560,
+            "width": 64,
+            "height": 24
+        },
+        {
+            "id": 47,
+            "content": "مطالعنماً یاعُتُیا",
+            "column_min": 1257,
+            "row_min": 5527,
+            "column_max": 1331,
+            "row_max": 5575,
+            "width": 74,
+            "height": 48
+        },
+        {
+            "id": 48,
+            "content": "معرف  ربات هاءر",
+            "column_min": 72,
+            "row_min": 5584,
+            "column_max": 167,
+            "row_max": 5599,
+            "width": 95,
+            "height": 15
+        },
+        {
+            "id": 49,
+            "content": "پيامدهای تأخیر",
+            "column_min": 478,
+            "row_min": 5583,
+            "column_max": 562,
+            "row_max": 5607,
+            "width": 84,
+            "height": 24
+        },
+        {
+            "id": 50,
+            "content": "آرشیو`",
+            "column_min": 1299,
+            "row_min": 5636,
+            "column_max": 1349,
+            "row_max": 5660,
+            "width": 50,
+            "height": 24
+        },
+        {
+            "id": 51,
+            "content": "نشریات",
+            "column_min": 671,
+            "row_min": 5809,
+            "column_max": 769,
+            "row_max": 5840,
+            "width": 98,
+            "height": 31
+        },
+        {
+            "id": 52,
+            "content": "سالمند: مجله سالمندى",
+            "column_min": 224,
+            "row_min": 6523,
+            "column_max": 368,
+            "row_max": 6547,
+            "width": 144,
+            "height": 24
+        },
+        {
+            "id": 53,
+            "content": "  Practice in Clinical Psychology",
+            "column_min": 598,
+            "row_min": 6523,
+            "column_max": 836,
+            "row_max": 6547,
+            "width": 238,
+            "height": 24
+        },
+        {
+            "id": 54,
+            "content": "فصلنامه توانبخشى",
+            "column_min": 1105,
+            "row_min": 6523,
+            "column_max": 1223,
+            "row_max": 6547,
+            "width": 118,
+            "height": 24
+        },
+        {
+            "id": 55,
+            "content": "خدمت الكترونيك",
+            "column_min": 591,
+            "row_min": 6750,
+            "column_max": 796,
+            "row_max": 6781,
+            "width": 205,
+            "height": 31
+        },
+        {
+            "id": 56,
+            "content": "دانش آموختگان `",
+            "column_min": 638,
+            "row_min": 7024,
+            "column_max": 749,
+            "row_max": 7048,
+            "width": 111,
+            "height": 24
+        },
+        {
+            "id": 57,
+            "content": "مدیریت آموزش ) هم آوا ( -",
+            "column_min": 1132,
+            "row_min": 7024,
+            "column_max": 1289,
+            "row_max": 7048,
+            "width": 157,
+            "height": 24
+        },
+        {
+            "id": 58,
+            "content": "يمارى هاى نورولوژى",
+            "column_min": 371,
+            "row_min": 7558,
+            "column_max": 482,
+            "row_max": 7582,
+            "width": 111,
+            "height": 24
+        },
+        {
+            "id": 59,
+            "content": "هم گرايی علوم",
+            "column_min": 731,
+            "row_min": 7558,
+            "column_max": 816,
+            "row_max": 7582,
+            "width": 85,
+            "height": 24
+        },
+        {
+            "id": 60,
+            "content": "بازی درمانی در",
+            "column_min": 906,
+            "row_min": 7565,
+            "column_max": 988,
+            "row_max": 7581,
+            "width": 82,
+            "height": 16
+        },
+        {
+            "id": 61,
+            "content": "ولنجكء بلوارد",
+            "column_min": 1179,
+            "row_min": 7805,
+            "column_max": 1269,
+            "row_max": 7829,
+            "width": 90,
+            "height": 24
+        },
+        {
+            "id": 62,
+            "content": " علوم توانب",
+            "column_min": 1192,
+            "row_min": 7831,
+            "column_max": 1263,
+            "row_max": 7855,
+            "width": 71,
+            "height": 24
+        },
+        {
+            "id": 63,
+            "content": "بازديد اين صفحه : ٧٩٤٩٢٤",
+            "column_min": 204,
+            "row_min": 7845,
+            "column_max": 375,
+            "row_max": 7869,
+            "width": 171,
+            "height": 24
+        },
+        {
+            "id": 64,
+            "content": "سايت قدیم",
+            "column_min": 611,
+            "row_min": 7838,
+            "column_max": 689,
+            "row_max": 7869,
+            "width": 78,
+            "height": 31
+        },
+        {
+            "id": 65,
+            "content": "بازديد امروز: ١٥٥٣",
+            "column_min": 256,
+            "row_min": 7876,
+            "column_max": 378,
+            "row_max": 7915,
+            "width": 122,
+            "height": 39
+        },
+        {
+            "id": 66,
+            "content": "< بنياد ملى نخبگان",
+            "column_min": 905,
+            "row_min": 7878,
+            "column_max": 1036,
+            "row_max": 7909,
+            "width": 131,
+            "height": 31
+        },
+        {
+            "id": 67,
+            "content": "٢٧Fبازديد : ٨٢٨٨",
+            "column_min": 238,
+            "row_min": 7925,
+            "column_max": 355,
+            "row_max": 7949,
+            "width": 117,
+            "height": 24
+        },
+        {
+            "id": 68,
+            "content": "انتشارات",
+            "column_min": 625,
+            "row_min": 7918,
+            "column_max": 689,
+            "row_max": 7949,
+            "width": 64,
+            "height": 31
+        },
+        {
+            "id": 69,
+            "content": "ىندوق رفاه دانشجويان",
+            "column_min": 865,
+            "row_min": 7925,
+            "column_max": 1009,
+            "row_max": 7949,
+            "width": 144,
+            "height": 24
+        },
+        {
+            "id": 70,
+            "content": "نمابر : ٢٢١٨٥١٥٩ ٥٢١  ",
+            "column_min": 1225,
+            "row_min": 7918,
+            "column_max": 1363,
+            "row_max": 7949,
+            "width": 138,
+            "height": 31
+        },
+        {
+            "id": 71,
+            "content": "کاوران آثلال ن :ال",
+            "column_min": 271,
+            "row_min": 7958,
+            "column_max": 375,
+            "row_max": 7982,
+            "width": 104,
+            "height": 24
+        },
+        {
+            "id": 72,
+            "content": "وابط عمومى",
+            "column_min": 605,
+            "row_min": 7965,
+            "column_max": 682,
+            "row_max": 7989,
+            "width": 77,
+            "height": 24
+        },
+        {
+            "id": 73,
+            "content": "< سازمان بهزيستى كشور",
+            "column_min": 852,
+            "row_min": 7965,
+            "column_max": 1036,
+            "row_max": 7989,
+            "width": 184,
+            "height": 24
+        },
+        {
+            "id": 74,
+            "content": "كديستى : ١٩٨٥٧١٣٨٧١",
+            "column_min": 1199,
+            "row_min": 7951,
+            "column_max": 1369,
+            "row_max": 7982,
+            "width": 170,
+            "height": 31
+        },
+        {
+            "id": 75,
+            "content": "الكترونيك",
+            "column_min": 1252,
+            "row_min": 7991,
+            "column_max": 1323,
+            "row_max": 8015,
+            "width": 71,
+            "height": 24
+        },
+        {
+            "id": 76,
+            "content": "كتابخانه مركزى",
+            "column_min": 585,
+            "row_min": 7998,
+            "column_max": 689,
+            "row_max": 8029,
+            "width": 104,
+            "height": 31
+        },
+        {
+            "id": 77,
+            "content": "< وزارت علومء تحقيقات و فناورى",
+            "column_min": 818,
+            "row_min": 8005,
+            "column_max": 1036,
+            "row_max": 8029,
+            "width": 218,
+            "height": 24
+        },
+        {
+            "id": 78,
+            "content": "ستاد شاهدوایثارگر",
+            "column_min": 565,
+            "row_min": 8038,
+            "column_max": 689,
+            "row_max": 8069,
+            "width": 124,
+            "height": 31
+        },
+        {
+            "id": 79,
+            "content": "< دانشگاه هاى علوم",
+            "column_min": 898,
+            "row_min": 8038,
+            "column_max": 1036,
+            "row_max": 8069,
+            "width": 138,
+            "height": 31
+        },
+        {
+            "id": 80,
+            "content": "بسیج جامعه پزشکی",
+            "column_min": 558,
+            "row_min": 8078,
+            "column_max": 689,
+            "row_max": 8109,
+            "width": 131,
+            "height": 31
+        },
+        {
+            "id": 81,
+            "content": "< آموزش مداوم جامعه پزشکی کشور",
+            "column_min": 797,
+            "row_min": 8075,
+            "column_max": 1038,
+            "row_max": 8113,
+            "width": 241,
+            "height": 38
+        },
+        {
+            "id": 82,
+            "content": "< اداره آمار و فناورى اطلاعات",
+            "column_min": 518,
+            "row_min": 8118,
+            "column_max": 709,
+            "row_max": 8149,
+            "width": 191,
+            "height": 31
+        },
+        {
+            "id": 83,
+            "content": "پژوهشگاه علوم و فناورى اطلاعات ايران )ایرانداک ( -",
+            "column_min": 765,
+            "row_min": 8118,
+            "column_max": 1016,
+            "row_max": 8169,
+            "width": 251,
+            "height": 51
+        },
+        {
+            "id": 84,
+            "content": "< انتشارو دسترسى آزاد به اطلاعات",
+            "column_min": 478,
+            "row_min": 8158,
+            "column_max": 709,
+            "row_max": 8189,
+            "width": 231,
+            "height": 31
+        },
+        {
+            "id": 85,
+            "content": "بهداشت درمان وآموزش يزشكى.",
+            "column_min": 758,
+            "row_min": 8185,
+            "column_max": 976,
+            "row_max": 8209,
+            "width": 218,
+            "height": 24
+        },
+        {
+            "id": 86,
+            "content": "00@",
+            "column_min": 683,
+            "row_min": 8263,
+            "column_max": 798,
+            "row_max": 8311,
+            "width": 115,
+            "height": 48
+        },
+        {
+            "id": 87,
+            "content": "علوم توانبخشى و سلامت اجتماعى مى",
+            "column_min": 470,
+            "row_min": 8324,
+            "column_max": 717,
+            "row_max": 8364,
+            "width": 247,
+            "height": 40
+        },
+        {
+            "id": 88,
+            "content": "كليه حقوق اين وب سايت ,",
+            "column_min": 825,
+            "row_min": 8332,
+            "column_max": 989,
+            "row_max": 8356,
+            "width": 164,
+            "height": 24
+        },
+        {
+            "id": 89,
+            "content": "پرتال سازمانی ;",
+            "column_min": 691,
+            "row_min": 8372,
+            "column_max": 782,
+            "row_max": 8396,
+            "width": 91,
+            "height": 24
+        },
+        {
+            "id": 90,
+            "content": "گالری",
+            "column_min": 678,
+            "row_min": 2647,
+            "column_max": 761,
+            "row_max": 2701,
+            "width": 83,
+            "height": 54
+        }
+    ]
+}

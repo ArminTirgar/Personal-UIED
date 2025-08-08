@@ -1,0 +1,179 @@
+{
+    "img_shape": [
+        1120,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Open Journals",
+            "column_min": 507,
+            "row_min": 42,
+            "column_max": 744,
+            "row_max": 83,
+            "width": 237,
+            "height": 41
+        },
+        {
+            "id": 1,
+            "content": "Open Journals is a collection of open source open access journals We currently have four main publications:",
+            "column_min": 506,
+            "row_min": 96,
+            "column_max": 1383,
+            "row_max": 120,
+            "width": 877,
+            "height": 24
+        },
+        {
+            "id": 2,
+            "content": "Journal of Open Source Software https llioss theci org",
+            "column_min": 544,
+            "row_min": 134,
+            "column_max": 994,
+            "row_max": 158,
+            "width": 450,
+            "height": 24
+        },
+        {
+            "id": 3,
+            "content": "Journal of Open Source Education Proceedings of the JuliaCon Conferences Journal of Brief Ideas ` https llbriefideas org The httرs liose theci org https lproceedings iuliacon crg",
+            "column_min": 544,
+            "row_min": 157,
+            "column_max": 1144,
+            "row_max": 222,
+            "width": 600,
+            "height": 65
+        },
+        {
+            "id": 4,
+            "content": "Open Source",
+            "column_min": 508,
+            "row_min": 244,
+            "column_max": 652,
+            "row_max": 270,
+            "width": 144,
+            "height": 26
+        },
+        {
+            "id": 5,
+            "content": "All of our journals run on open source software which is available under our GitHub",
+            "column_min": 509,
+            "row_min": 285,
+            "column_max": 1175,
+            "row_max": 305,
+            "width": 666,
+            "height": 20
+        },
+        {
+            "id": 6,
+            "content": "organization profile :",
+            "column_min": 1175,
+            "row_min": 282,
+            "column_max": 1342,
+            "row_max": 309,
+            "width": 167,
+            "height": 27
+        },
+        {
+            "id": 7,
+            "content": "https llgithub comcpeniounals",
+            "column_min": 506,
+            "row_min": 304,
+            "column_max": 766,
+            "row_max": 328,
+            "width": 260,
+            "height": 24
+        },
+        {
+            "id": 8,
+            "content": "Open Access",
+            "column_min": 508,
+            "row_min": 352,
+            "column_max": 648,
+            "row_max": 378,
+            "width": 140,
+            "height": 26
+        },
+        {
+            "id": 9,
+            "content": "All of our journals are open access publications with content licensed under",
+            "column_min": 592,
+            "row_min": 390,
+            "column_max": 1200,
+            "row_max": 414,
+            "width": 608,
+            "height": 24
+        },
+        {
+            "id": 10,
+            "content": "Creative Commons",
+            "column_min": 1217,
+            "row_min": 394,
+            "column_max": 1373,
+            "row_max": 413,
+            "width": 156,
+            "height": 19
+        },
+        {
+            "id": 11,
+            "content": "Attribution 4 Cnternational License. Copyright remains with the submitting authors",
+            "column_min": 508,
+            "row_min": 412,
+            "column_max": 1180,
+            "row_max": 436,
+            "width": 672,
+            "height": 24
+        },
+        {
+            "id": 12,
+            "content": "Ownership & Governance",
+            "column_min": 507,
+            "row_min": 458,
+            "column_max": 790,
+            "row_max": 486,
+            "width": 283,
+            "height": 28
+        },
+        {
+            "id": 13,
+            "content": "Open Journals and each of its journals are communityorganized and volunteer led  with an editor-in chief who leads each journal Open Journals is fiscally sponsored by NumFOCUS and has a documentedgovernance",
+            "column_min": 507,
+            "row_min": 501,
+            "column_max": 1395,
+            "row_max": 543,
+            "width": 888,
+            "height": 42
+        },
+        {
+            "id": 14,
+            "content": "structue",
+            "column_min": 507,
+            "row_min": 543,
+            "column_max": 585,
+            "row_max": 563,
+            "width": 78,
+            "height": 20
+        },
+        {
+            "id": 15,
+            "content": "Contact",
+            "column_min": 506,
+            "row_min": 588,
+            "column_max": 598,
+            "row_max": 612,
+            "width": 92,
+            "height": 24
+        },
+        {
+            "id": 16,
+            "content": "Iike to get in touch then post an issue on GitHub you'd",
+            "column_min": 520,
+            "row_min": 626,
+            "column_max": 959,
+            "row_max": 652,
+            "width": 439,
+            "height": 26
+        }
+    ]
+}

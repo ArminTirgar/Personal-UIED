@@ -1,0 +1,209 @@
+{
+    "img_shape": [
+        3524,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "٥١٥",
+            "column_min": 643,
+            "row_min": 43,
+            "column_max": 732,
+            "row_max": 118,
+            "width": 89,
+            "height": 75
+        },
+        {
+            "id": 1,
+            "content": "PixelArt",
+            "column_min": 646,
+            "row_min": 131,
+            "column_max": 798,
+            "row_max": 168,
+            "width": 152,
+            "height": 37
+        },
+        {
+            "id": 2,
+            "content": "01. Zip-Z=p",
+            "column_min": 648,
+            "row_min": 191,
+            "column_max": 727,
+            "row_max": 210,
+            "width": 79,
+            "height": 19
+        },
+        {
+            "id": 3,
+            "content": "04",
+            "column_min": 954,
+            "row_min": 191,
+            "column_max": 975,
+            "row_max": 204,
+            "width": 21,
+            "height": 13
+        },
+        {
+            "id": 4,
+            "content": "ااعنا",
+            "column_min": 976,
+            "row_min": 191,
+            "column_max": 1016,
+            "row_max": 210,
+            "width": 40,
+            "height": 19
+        },
+        {
+            "id": 5,
+            "content": "02.",
+            "column_min": 648,
+            "row_min": 210,
+            "column_max": 670,
+            "row_max": 226,
+            "width": 22,
+            "height": 16
+        },
+        {
+            "id": 6,
+            "content": "05",
+            "column_min": 954,
+            "row_min": 210,
+            "column_max": 975,
+            "row_max": 226,
+            "width": 21,
+            "height": 16
+        },
+        {
+            "id": 7,
+            "content": "Fac",
+            "column_min": 979,
+            "row_min": 213,
+            "column_max": 1008,
+            "row_max": 226,
+            "width": 29,
+            "height": 13
+        },
+        {
+            "id": 8,
+            "content": "03. C٤٤",
+            "column_min": 648,
+            "row_min": 233,
+            "column_max": 727,
+            "row_max": 248,
+            "width": 79,
+            "height": 15
+        },
+        {
+            "id": 9,
+            "content": "06 Rce",
+            "column_min": 954,
+            "row_min": 233,
+            "column_max": 1014,
+            "row_max": 248,
+            "width": 60,
+            "height": 15
+        },
+        {
+            "id": 10,
+            "content": "Z|P-ZAP",
+            "column_min": 913,
+            "row_min": 285,
+            "column_max": 989,
+            "row_max": 303,
+            "width": 76,
+            "height": 18
+        },
+        {
+            "id": 11,
+            "content": "CORNERS",
+            "column_min": 907,
+            "row_min": 1012,
+            "column_max": 994,
+            "row_max": 1033,
+            "width": 87,
+            "height": 21
+        },
+        {
+            "id": 12,
+            "content": "VINYL",
+            "column_min": 921,
+            "row_min": 1502,
+            "column_max": 978,
+            "row_max": 1520,
+            "width": 57,
+            "height": 18
+        },
+        {
+            "id": 13,
+            "content": "٠٠٦٠ ٦٤٠٠",
+            "column_min": 858,
+            "row_min": 1615,
+            "column_max": 1049,
+            "row_max": 1660,
+            "width": 191,
+            "height": 45
+        },
+        {
+            "id": 14,
+            "content": "FACE",
+            "column_min": 926,
+            "row_min": 2215,
+            "column_max": 975,
+            "row_max": 2236,
+            "width": 49,
+            "height": 21
+        },
+        {
+            "id": 15,
+            "content": "RIDE",
+            "column_min": 926,
+            "row_min": 2730,
+            "column_max": 972,
+            "row_max": 2748,
+            "width": 46,
+            "height": 18
+        },
+        {
+            "id": 16,
+            "content": "٥٧٥٥ Abstractxan 0 2022",
+            "column_min": 647,
+            "row_min": 3253,
+            "column_max": 839,
+            "row_max": 3314,
+            "width": 192,
+            "height": 61
+        },
+        {
+            "id": 17,
+            "content": "BY-NC-SA 4.0",
+            "column_min": 856,
+            "row_min": 3290,
+            "column_max": 982,
+            "row_max": 3314,
+            "width": 126,
+            "height": 24
+        },
+        {
+            "id": 18,
+            "content": "emailoaddr٤ss.c0١7",
+            "column_min": 665,
+            "row_min": 3330,
+            "column_max": 832,
+            "row_max": 3348,
+            "width": 167,
+            "height": 18
+        },
+        {
+            "id": 19,
+            "content": "Subscribe",
+            "column_min": 874,
+            "row_min": 3330,
+            "column_max": 967,
+            "row_max": 3348,
+            "width": 93,
+            "height": 18
+        }
+    ]
+}

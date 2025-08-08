@@ -1,0 +1,1749 @@
+{
+    "img_shape": [
+        3433,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "؛٣٠١،",
+            "column_min": 1182,
+            "row_min": 8,
+            "column_max": 1209,
+            "row_max": 16,
+            "width": 27,
+            "height": 8
+        },
+        {
+            "id": 1,
+            "content": "مرداد ١٢٥١ لنجشند",
+            "column_min": 1219,
+            "row_min": 7,
+            "column_max": 1342,
+            "row_max": 19,
+            "width": 123,
+            "height": 12
+        },
+        {
+            "id": 2,
+            "content": "ييشخوان آرباب رجوع يرسشهاى متداول میز خدمت",
+            "column_min": 377,
+            "row_min": 165,
+            "column_max": 687,
+            "row_max": 183,
+            "width": 310,
+            "height": 18
+        },
+        {
+            "id": 3,
+            "content": "سامانه شفافيت",
+            "column_min": 699,
+            "row_min": 165,
+            "column_max": 786,
+            "row_max": 180,
+            "width": 87,
+            "height": 15
+        },
+        {
+            "id": 4,
+            "content": "مراکز سازمان ها چندرسانهای فرمانداری ها استانها",
+            "column_min": 800,
+            "row_min": 165,
+            "column_max": 1116,
+            "row_max": 183,
+            "width": 316,
+            "height": 18
+        },
+        {
+            "id": 5,
+            "content": "ستاد انتخابات",
+            "column_min": 1125,
+            "row_min": 165,
+            "column_max": 1205,
+            "row_max": 180,
+            "width": 80,
+            "height": 15
+        },
+        {
+            "id": 6,
+            "content": "اخبار ستادى",
+            "column_min": 1219,
+            "row_min": 165,
+            "column_max": 1291,
+            "row_max": 183,
+            "width": 72,
+            "height": 18
+        },
+        {
+            "id": 7,
+            "content": "خانه",
+            "column_min": 1299,
+            "row_min": 165,
+            "column_max": 1325,
+            "row_max": 178,
+            "width": 26,
+            "height": 13
+        },
+        {
+            "id": 8,
+            "content": "٣٢o٥ موكب ايرانى ميزبان زوار",
+            "column_min": 173,
+            "row_min": 235,
+            "column_max": 365,
+            "row_max": 255,
+            "width": 192,
+            "height": 20
+        },
+        {
+            "id": 9,
+            "content": "اخبار وزير",
+            "column_min": 382,
+            "row_min": 235,
+            "column_max": 446,
+            "row_max": 255,
+            "width": 64,
+            "height": 20
+        },
+        {
+            "id": 10,
+            "content": "خواهد بود",
+            "column_min": 264,
+            "row_min": 256,
+            "column_max": 328,
+            "row_max": 274,
+            "width": 64,
+            "height": 18
+        },
+        {
+            "id": 11,
+            "content": "یا ربعپن راهپیماب",
+            "column_min": 334,
+            "row_min": 254,
+            "column_max": 448,
+            "row_max": 280,
+            "width": 114,
+            "height": 26
+        },
+        {
+            "id": 12,
+            "content": "اتصال اطلاعات هويتى شهروندانء ثبت احوال",
+            "column_min": 142,
+            "row_min": 351,
+            "column_max": 446,
+            "row_max": 375,
+            "width": 304,
+            "height": 24
+        },
+        {
+            "id": 13,
+            "content": "مسیر حکمرانی پاسخگو",
+            "column_min": 165,
+            "row_min": 374,
+            "column_max": 312,
+            "row_max": 395,
+            "width": 147,
+            "height": 21
+        },
+        {
+            "id": 14,
+            "content": "اولويت هاى دولت",
+            "column_min": 331,
+            "row_min": 377,
+            "column_max": 446,
+            "row_max": 395,
+            "width": 115,
+            "height": 18
+        },
+        {
+            "id": 15,
+            "content": "خانوادههای",
+            "column_min": 163,
+            "row_min": 470,
+            "column_max": 241,
+            "row_max": 496,
+            "width": 78,
+            "height": 26
+        },
+        {
+            "id": 16,
+            "content": "تجليل وزير كشور شهيدان حاجیزاده عكس کاظمی",
+            "column_min": 252,
+            "row_min": 471,
+            "column_max": 448,
+            "row_max": 519,
+            "width": 196,
+            "height": 48
+        },
+        {
+            "id": 17,
+            "content": "سىدور گواهى الكترونيك روند",
+            "column_min": 154,
+            "row_min": 591,
+            "column_max": 336,
+            "row_max": 612,
+            "width": 182,
+            "height": 21
+        },
+        {
+            "id": 18,
+            "content": "ثبت احوال",
+            "column_min": 374,
+            "row_min": 591,
+            "column_max": 446,
+            "row_max": 612,
+            "width": 72,
+            "height": 21
+        },
+        {
+            "id": 19,
+            "content": "انحصار وراثت در سازمان ثبت احوال کشور",
+            "column_min": 175,
+            "row_min": 610,
+            "column_max": 443,
+            "row_max": 636,
+            "width": 268,
+            "height": 26
+        },
+        {
+            "id": 20,
+            "content": "محرابی ربانی شادمانی . تكريم شهيدان",
+            "column_min": 114,
+            "row_min": 708,
+            "column_max": 365,
+            "row_max": 733,
+            "width": 251,
+            "height": 25
+        },
+        {
+            "id": 21,
+            "content": "به رياست وزير کشور کشور برگزارى جلسه شوراى اجتماعى",
+            "column_min": 837,
+            "row_min": 715,
+            "column_max": 1346,
+            "row_max": 752,
+            "width": 509,
+            "height": 37
+        },
+        {
+            "id": 22,
+            "content": "پا حضور اعضا بركزار شد. دومين جلسه شوراى اجتماعى كشوربه رياست وزير كشور هفتاد",
+            "column_min": 672,
+            "row_min": 755,
+            "column_max": 1285,
+            "row_max": 776,
+            "width": 613,
+            "height": 21
+        },
+        {
+            "id": 23,
+            "content": "کصد",
+            "column_min": 1299,
+            "row_min": 755,
+            "column_max": 1339,
+            "row_max": 770,
+            "width": 40,
+            "height": 15
+        },
+        {
+            "id": 24,
+            "content": "رسمی",
+            "column_min": 245,
+            "row_min": 884,
+            "column_max": 285,
+            "row_max": 899,
+            "width": 40,
+            "height": 15
+        },
+        {
+            "id": 25,
+            "content": "انتشار",
+            "column_min": 310,
+            "row_min": 881,
+            "column_max": 352,
+            "row_max": 899,
+            "width": 42,
+            "height": 18
+        },
+        {
+            "id": 26,
+            "content": "خدمات",
+            "column_min": 554,
+            "row_min": 881,
+            "column_max": 596,
+            "row_max": 894,
+            "width": 42,
+            "height": 13
+        },
+        {
+            "id": 27,
+            "content": "واحد",
+            "column_min": 599,
+            "row_min": 884,
+            "column_max": 631,
+            "row_max": 896,
+            "width": 32,
+            "height": 12
+        },
+        {
+            "id": 28,
+            "content": "پنجره",
+            "column_min": 631,
+            "row_min": 884,
+            "column_max": 668,
+            "row_max": 902,
+            "width": 37,
+            "height": 18
+        },
+        {
+            "id": 29,
+            "content": "حقوق شهروندى",
+            "column_min": 889,
+            "row_min": 881,
+            "column_max": 985,
+            "row_max": 899,
+            "width": 96,
+            "height": 18
+        },
+        {
+            "id": 30,
+            "content": "كارکنان سنجش رضايت مردم دولت",
+            "column_min": 1081,
+            "row_min": 879,
+            "column_max": 1304,
+            "row_max": 899,
+            "width": 223,
+            "height": 20
+        },
+        {
+            "id": 31,
+            "content": "0 بين الملل",
+            "column_min": 417,
+            "row_min": 975,
+            "column_max": 499,
+            "row_max": 996,
+            "width": 82,
+            "height": 21
+        },
+        {
+            "id": 32,
+            "content": "0 گزارش - يادداشت",
+            "column_min": 777,
+            "row_min": 970,
+            "column_max": 924,
+            "row_max": 997,
+            "width": 147,
+            "height": 27
+        },
+        {
+            "id": 33,
+            "content": "0 سفرهاى استانى",
+            "column_min": 1216,
+            "row_min": 975,
+            "column_max": 1347,
+            "row_max": 996,
+            "width": 131,
+            "height": 21
+        },
+        {
+            "id": 34,
+            "content": "M2",
+            "column_min": 1076,
+            "row_min": 1001,
+            "column_max": 1160,
+            "row_max": 1031,
+            "width": 84,
+            "height": 30
+        },
+        {
+            "id": 35,
+            "content": "ژن ذود6اؤ د نادبی ایی ا: ال",
+            "column_min": 207,
+            "row_min": 1052,
+            "column_max": 358,
+            "row_max": 1090,
+            "width": 151,
+            "height": 38
+        },
+        {
+            "id": 36,
+            "content": "ادارول رودامای انان آدءیییننری",
+            "column_min": 199,
+            "row_min": 1092,
+            "column_max": 361,
+            "row_max": 1117,
+            "width": 162,
+            "height": 25
+        },
+        {
+            "id": 37,
+            "content": "استاندار آذربايجان شرقىء",
+            "column_min": 358,
+            "row_min": 1283,
+            "column_max": 494,
+            "row_max": 1301,
+            "width": 136,
+            "height": 18
+        },
+        {
+            "id": 38,
+            "content": "صدر جدول",
+            "column_min": 572,
+            "row_min": 1286,
+            "column_max": 639,
+            "row_max": 1304,
+            "width": 67,
+            "height": 18
+        },
+        {
+            "id": 39,
+            "content": "يخبندان بيكارى در خراسان جنوبى; استان",
+            "column_min": 658,
+            "row_min": 1286,
+            "column_max": 920,
+            "row_max": 1304,
+            "width": 262,
+            "height": 18
+        },
+        {
+            "id": 40,
+            "content": " 1؛",
+            "column_min": 1126,
+            "row_min": 1287,
+            "column_max": 1150,
+            "row_max": 1295,
+            "width": 24,
+            "height": 8
+        },
+        {
+            "id": 41,
+            "content": "ممبستگی  نقش محورى مازندران , تقدیر بازرس ويزه رنيسجمهور",
+            "column_min": 1149,
+            "row_min": 1281,
+            "column_max": 1347,
+            "row_max": 1327,
+            "width": 198,
+            "height": 46
+        },
+        {
+            "id": 42,
+            "content": "رتت",
+            "column_min": 134,
+            "row_min": 1306,
+            "column_max": 160,
+            "row_max": 1314,
+            "width": 26,
+            "height": 8
+        },
+        {
+            "id": 43,
+            "content": "مرزی",
+            "column_min": 170,
+            "row_min": 1305,
+            "column_max": 204,
+            "row_max": 1323,
+            "width": 34,
+            "height": 18
+        },
+        {
+            "id": 44,
+            "content": "دیپلماسی فعال",
+            "column_min": 202,
+            "row_min": 1300,
+            "column_max": 304,
+            "row_max": 1324,
+            "width": 102,
+            "height": 24
+        },
+        {
+            "id": 45,
+            "content": "برقراری پرواز تبریز - باکو",
+            "column_min": 347,
+            "row_min": 1302,
+            "column_max": 497,
+            "row_max": 1323,
+            "width": 150,
+            "height": 21
+        },
+        {
+            "id": 46,
+            "content": "اشتغال كشور ايستاد",
+            "column_min": 782,
+            "row_min": 1303,
+            "column_max": 923,
+            "row_max": 1327,
+            "width": 141,
+            "height": 24
+        },
+        {
+            "id": 47,
+            "content": "میدانی حصور",
+            "column_min": 1047,
+            "row_min": 1303,
+            "column_max": 1130,
+            "row_max": 1323,
+            "width": 83,
+            "height": 20
+        },
+        {
+            "id": 48,
+            "content": "مازندران در بحران اخير",
+            "column_min": 1200,
+            "row_min": 1326,
+            "column_max": 1344,
+            "row_max": 1344,
+            "width": 144,
+            "height": 18
+        },
+        {
+            "id": 49,
+            "content": "_ گسترش روابط",
+            "column_min": 116,
+            "row_min": 1375,
+            "column_max": 212,
+            "row_max": 1400,
+            "width": 96,
+            "height": 25
+        },
+        {
+            "id": 50,
+            "content": "استاندار خوزستان",
+            "column_min": 224,
+            "row_min": 1380,
+            "column_max": 341,
+            "row_max": 1398,
+            "width": 117,
+            "height": 18
+        },
+        {
+            "id": 51,
+            "content": "شوك اعتبارى دولت; پايان انتظار",
+            "column_min": 554,
+            "row_min": 1377,
+            "column_max": 762,
+            "row_max": 1398,
+            "width": 208,
+            "height": 21
+        },
+        {
+            "id": 52,
+            "content": "مطالبه استاندار آذربايجان شرقی",
+            "column_min": 977,
+            "row_min": 1374,
+            "column_max": 1186,
+            "row_max": 1401,
+            "width": 209,
+            "height": 27
+        },
+        {
+            "id": 53,
+            "content": "عراق تاكيد کرد تجاری",
+            "column_min": 189,
+            "row_min": 1397,
+            "column_max": 342,
+            "row_max": 1420,
+            "width": 153,
+            "height": 23
+        },
+        {
+            "id": 54,
+            "content": "فراه ماهیرود",
+            "column_min": 618,
+            "row_min": 1401,
+            "column_max": 711,
+            "row_max": 1419,
+            "width": 93,
+            "height": 18
+        },
+        {
+            "id": 55,
+            "content": "ساله",
+            "column_min": 728,
+            "row_min": 1401,
+            "column_max": 760,
+            "row_max": 1414,
+            "width": 32,
+            "height": 13
+        },
+        {
+            "id": 56,
+            "content": "دستور وزير اقتصاد براى پيكيری",
+            "column_min": 983,
+            "row_min": 1399,
+            "column_max": 1186,
+            "row_max": 1419,
+            "width": 203,
+            "height": 20
+        },
+        {
+            "id": 57,
+            "content": "نوسعه همكارىهاى مرزى سیستان بلوچستان",
+            "column_min": 125,
+            "row_min": 1498,
+            "column_max": 282,
+            "row_max": 1540,
+            "width": 157,
+            "height": 42
+        },
+        {
+            "id": 58,
+            "content": "تاکید",
+            "column_min": 302,
+            "row_min": 1498,
+            "column_max": 341,
+            "row_max": 1516,
+            "width": 39,
+            "height": 18
+        },
+        {
+            "id": 59,
+            "content": "استاندار زنجان :",
+            "column_min": 581,
+            "row_min": 1498,
+            "column_max": 682,
+            "row_max": 1516,
+            "width": 101,
+            "height": 18
+        },
+        {
+            "id": 60,
+            "content": "جمعه امام",
+            "column_min": 693,
+            "row_min": 1498,
+            "column_max": 762,
+            "row_max": 1513,
+            "width": 69,
+            "height": 15
+        },
+        {
+            "id": 61,
+            "content": "معاون رئيس جمهور: تعهد دولت چهاردهم ارتقای جايگاه زنان موو",
+            "column_min": 962,
+            "row_min": 1495,
+            "column_max": 1187,
+            "row_max": 1542,
+            "width": 225,
+            "height": 47
+        },
+        {
+            "id": 62,
+            "content": "سرافرازى زنجانء سرافرازى ايران",
+            "column_min": 567,
+            "row_min": 1519,
+            "column_max": 762,
+            "row_max": 1540,
+            "width": 195,
+            "height": 21
+        },
+        {
+            "id": 63,
+            "content": "افغانستان",
+            "column_min": 272,
+            "row_min": 1541,
+            "column_max": 336,
+            "row_max": 1559,
+            "width": 64,
+            "height": 18
+        },
+        {
+            "id": 64,
+            "content": "عرمنه هاست",
+            "column_min": 1106,
+            "row_min": 1543,
+            "column_max": 1183,
+            "row_max": 1556,
+            "width": 77,
+            "height": 13
+        },
+        {
+            "id": 65,
+            "content": "پيشنهادات استاندار براى توسعه روابط اقتصادی اففانستان :",
+            "column_min": 133,
+            "row_min": 1616,
+            "column_max": 341,
+            "row_max": 1650,
+            "width": 208,
+            "height": 34
+        },
+        {
+            "id": 66,
+            "content": "پيام تبریک استاندار قم براى دانش آموز قمى افتخار  آفرین المپیاد",
+            "column_min": 539,
+            "row_min": 1615,
+            "column_max": 766,
+            "row_max": 1662,
+            "width": 227,
+            "height": 47
+        },
+        {
+            "id": 67,
+            "content": "معاون استاندار . علمرا",
+            "column_min": 1011,
+            "row_min": 1613,
+            "column_max": 1138,
+            "row_max": 1634,
+            "width": 127,
+            "height": 21
+        },
+        {
+            "id": 68,
+            "content": "رئیس جمهور :",
+            "column_min": 1111,
+            "row_min": 1634,
+            "column_max": 1184,
+            "row_max": 1652,
+            "width": 73,
+            "height": 18
+        },
+        {
+            "id": 69,
+            "content": "توسعه مرز دوغارونء تشكيل كنسرسيومهاى مشترك تقویت",
+            "column_min": 133,
+            "row_min": 1650,
+            "column_max": 339,
+            "row_max": 1693,
+            "width": 206,
+            "height": 43
+        },
+        {
+            "id": 70,
+            "content": "جهانی",
+            "column_min": 723,
+            "row_min": 1661,
+            "column_max": 762,
+            "row_max": 1679,
+            "width": 39,
+            "height": 18
+        },
+        {
+            "id": 71,
+            "content": "بررسی راداندازی يكى از بزرگترين",
+            "column_min": 979,
+            "row_min": 1650,
+            "column_max": 1187,
+            "row_max": 1675,
+            "width": 208,
+            "height": 25
+        },
+        {
+            "id": 72,
+            "content": "فناوری يستبومهاى نوآ ورى",
+            "column_min": 988,
+            "row_min": 1675,
+            "column_max": 1183,
+            "row_max": 1696,
+            "width": 195,
+            "height": 21
+        },
+        {
+            "id": 73,
+            "content": "همكارىهاى اقتصادى",
+            "column_min": 202,
+            "row_min": 1696,
+            "column_max": 338,
+            "row_max": 1714,
+            "width": 136,
+            "height": 18
+        },
+        {
+            "id": 74,
+            "content": "كشور دركرمان",
+            "column_min": 1087,
+            "row_min": 1696,
+            "column_max": 1186,
+            "row_max": 1714,
+            "width": 99,
+            "height": 18
+        },
+        {
+            "id": 75,
+            "content": "0 اقتصادى - عمرانى",
+            "column_min": 252,
+            "row_min": 1748,
+            "column_max": 396,
+            "row_max": 1773,
+            "width": 144,
+            "height": 25
+        },
+        {
+            "id": 76,
+            "content": "امنیتی",
+            "column_min": 573,
+            "row_min": 1748,
+            "column_max": 630,
+            "row_max": 1774,
+            "width": 57,
+            "height": 26
+        },
+        {
+            "id": 77,
+            "content": "سپاسی",
+            "column_min": 637,
+            "row_min": 1753,
+            "column_max": 687,
+            "row_max": 1768,
+            "width": 50,
+            "height": 15
+        },
+        {
+            "id": 78,
+            "content": "اجتماعی 0 فرهنگی",
+            "column_min": 884,
+            "row_min": 1750,
+            "column_max": 1028,
+            "row_max": 1771,
+            "width": 144,
+            "height": 21
+        },
+        {
+            "id": 79,
+            "content": "0 اربعین",
+            "column_min": 1278,
+            "row_min": 1753,
+            "column_max": 1344,
+            "row_max": 1771,
+            "width": 66,
+            "height": 18
+        },
+        {
+            "id": 80,
+            "content": "اراناسانا",
+            "column_min": 835,
+            "row_min": 1822,
+            "column_max": 902,
+            "row_max": 1843,
+            "width": 67,
+            "height": 21
+        },
+        {
+            "id": 81,
+            "content": "فلاکت شاخص خراسان جنوبی",
+            "column_min": 175,
+            "row_min": 1982,
+            "column_max": 389,
+            "row_max": 2007,
+            "width": 214,
+            "height": 25
+        },
+        {
+            "id": 82,
+            "content": "لزوم در نظرگرفتن تكميل زيرساختها در جايگزینى پل مرزی گیلان",
+            "column_min": 483,
+            "row_min": 1981,
+            "column_max": 711,
+            "row_max": 2029,
+            "width": 228,
+            "height": 48
+        },
+        {
+            "id": 83,
+            "content": "بام خرم آباد را با سرمايه گذاری خارجى اجرا مى كنيم لرستان",
+            "column_min": 746,
+            "row_min": 1980,
+            "column_max": 1025,
+            "row_max": 2028,
+            "width": 279,
+            "height": 48
+        },
+        {
+            "id": 84,
+            "content": "٣٢o٥ موكب ايرانى ميزبان",
+            "column_min": 1082,
+            "row_min": 1986,
+            "column_max": 1258,
+            "row_max": 2007,
+            "width": 176,
+            "height": 21
+        },
+        {
+            "id": 85,
+            "content": "اخبار وزير",
+            "column_min": 1275,
+            "row_min": 1986,
+            "column_max": 1344,
+            "row_max": 2007,
+            "width": 69,
+            "height": 21
+        },
+        {
+            "id": 86,
+            "content": "ست",
+            "column_min": 173,
+            "row_min": 2010,
+            "column_max": 204,
+            "row_max": 2023,
+            "width": 31,
+            "height": 13
+        },
+        {
+            "id": 87,
+            "content": "خراسان جنوبى بهبود يافته",
+            "column_min": 212,
+            "row_min": 2005,
+            "column_max": 391,
+            "row_max": 2030,
+            "width": 179,
+            "height": 25
+        },
+        {
+            "id": 88,
+            "content": "زوار راهپيمايی اربعین خواهد بود",
+            "column_min": 1121,
+            "row_min": 2006,
+            "column_max": 1345,
+            "row_max": 2032,
+            "width": 224,
+            "height": 26
+        },
+        {
+            "id": 89,
+            "content": "آستاراچای",
+            "column_min": 635,
+            "row_min": 2027,
+            "column_max": 711,
+            "row_max": 2055,
+            "width": 76,
+            "height": 28
+        },
+        {
+            "id": 90,
+            "content": "تاكيد استاندار خراسان رفوی",
+            "column_min": 121,
+            "row_min": 2045,
+            "column_max": 301,
+            "row_max": 2066,
+            "width": 180,
+            "height": 21
+        },
+        {
+            "id": 91,
+            "content": "خراسان رضوى",
+            "column_min": 315,
+            "row_min": 2050,
+            "column_max": 400,
+            "row_max": 2068,
+            "width": 85,
+            "height": 18
+        },
+        {
+            "id": 92,
+            "content": "علم مسائل ععذربت",
+            "column_min": 768,
+            "row_min": 2048,
+            "column_max": 896,
+            "row_max": 2063,
+            "width": 128,
+            "height": 15
+        },
+        {
+            "id": 93,
+            "content": "زنجان  پایلوت",
+            "column_min": 897,
+            "row_min": 2043,
+            "column_max": 985,
+            "row_max": 2070,
+            "width": 88,
+            "height": 27
+        },
+        {
+            "id": 94,
+            "content": "زنجان",
+            "column_min": 996,
+            "row_min": 2048,
+            "column_max": 1036,
+            "row_max": 2066,
+            "width": 40,
+            "height": 18
+        },
+        {
+            "id": 95,
+            "content": "٣٩ موكب شلمج ٣٥٥ موكب خوزستان",
+            "column_min": 1063,
+            "row_min": 2046,
+            "column_max": 1350,
+            "row_max": 2066,
+            "width": 287,
+            "height": 20
+        },
+        {
+            "id": 96,
+            "content": "ساماندهى منطقه آزاد",
+            "column_min": 151,
+            "row_min": 2066,
+            "column_max": 283,
+            "row_max": 2087,
+            "width": 132,
+            "height": 21
+        },
+        {
+            "id": 97,
+            "content": "توسعه",
+            "column_min": 296,
+            "row_min": 2069,
+            "column_max": 338,
+            "row_max": 2082,
+            "width": 42,
+            "height": 13
+        },
+        {
+            "id": 98,
+            "content": "تسریع دوغارون",
+            "column_min": 347,
+            "row_min": 2067,
+            "column_max": 403,
+            "row_max": 2106,
+            "width": 56,
+            "height": 39
+        },
+        {
+            "id": 99,
+            "content": "والى هرات اففانستان وارد رفبوی خراسان",
+            "column_min": 457,
+            "row_min": 2069,
+            "column_max": 717,
+            "row_max": 2090,
+            "width": 260,
+            "height": 21
+        },
+        {
+            "id": 100,
+            "content": "اجتماعى كشور مىشود",
+            "column_min": 894,
+            "row_min": 2069,
+            "column_max": 1036,
+            "row_max": 2087,
+            "width": 142,
+            "height": 18
+        },
+        {
+            "id": 101,
+            "content": "چذابه براى زائران اربعين برپا شد",
+            "column_min": 1137,
+            "row_min": 2065,
+            "column_max": 1337,
+            "row_max": 2090,
+            "width": 200,
+            "height": 25
+        },
+        {
+            "id": 102,
+            "content": "شد",
+            "column_min": 521,
+            "row_min": 2090,
+            "column_max": 545,
+            "row_max": 2103,
+            "width": 24,
+            "height": 13
+        },
+        {
+            "id": 103,
+            "content": "گذرگاه رسمى دوغارون تايباد",
+            "column_min": 546,
+            "row_min": 2088,
+            "column_max": 719,
+            "row_max": 2109,
+            "width": 173,
+            "height": 21
+        },
+        {
+            "id": 104,
+            "content": "استفاده ازظرفيت نخبكان درشوراى مجازى  استان /فضای کنیم فضای اصفهان بايدباور مجازی",
+            "column_min": 732,
+            "row_min": 2104,
+            "column_max": 1037,
+            "row_max": 2149,
+            "width": 305,
+            "height": 45
+        },
+        {
+            "id": 105,
+            "content": "بین فرودکاه مشخص پرواز   اربعینی المللى شهيد كاوه بیرجند خراسان جنوبى",
+            "column_min": 1090,
+            "row_min": 2101,
+            "column_max": 1352,
+            "row_max": 2146,
+            "width": 262,
+            "height": 45
+        },
+        {
+            "id": 106,
+            "content": "رونق بازارچههاى مرزى براى",
+            "column_min": 130,
+            "row_min": 2128,
+            "column_max": 293,
+            "row_max": 2146,
+            "width": 163,
+            "height": 18
+        },
+        {
+            "id": 107,
+            "content": "آذربایجان غربی",
+            "column_min": 304,
+            "row_min": 2123,
+            "column_max": 405,
+            "row_max": 2149,
+            "width": 101,
+            "height": 26
+        },
+        {
+            "id": 108,
+            "content": "سامانه مشترك »سجاء",
+            "column_min": 428,
+            "row_min": 2128,
+            "column_max": 561,
+            "row_max": 2146,
+            "width": 133,
+            "height": 18
+        },
+        {
+            "id": 109,
+            "content": "رسم",
+            "column_min": 564,
+            "row_min": 2131,
+            "column_max": 604,
+            "row_max": 2143,
+            "width": 40,
+            "height": 12
+        },
+        {
+            "id": 110,
+            "content": "آغاز به كار",
+            "column_min": 602,
+            "row_min": 2128,
+            "column_max": 674,
+            "row_max": 2146,
+            "width": 72,
+            "height": 18
+        },
+        {
+            "id": 111,
+            "content": "ايلام",
+            "column_min": 688,
+            "row_min": 2128,
+            "column_max": 714,
+            "row_max": 2146,
+            "width": 26,
+            "height": 18
+        },
+        {
+            "id": 112,
+            "content": "دستوركار دولت چهاردهم بهبود معیشت مردم",
+            "column_min": 111,
+            "row_min": 2147,
+            "column_max": 403,
+            "row_max": 2165,
+            "width": 292,
+            "height": 18
+        },
+        {
+            "id": 113,
+            "content": "عراق",
+            "column_min": 530,
+            "row_min": 2149,
+            "column_max": 558,
+            "row_max": 2168,
+            "width": 28,
+            "height": 19
+        },
+        {
+            "id": 114,
+            "content": "پايانههاى مرزی  ايران",
+            "column_min": 572,
+            "row_min": 2149,
+            "column_max": 703,
+            "row_max": 2168,
+            "width": 131,
+            "height": 19
+        },
+        {
+            "id": 115,
+            "content": "است",
+            "column_min": 366,
+            "row_min": 2168,
+            "column_max": 400,
+            "row_max": 2181,
+            "width": 34,
+            "height": 13
+        },
+        {
+            "id": 116,
+            "content": "ديجيتال نيازمند نقش آفرینی جوانان فعال نخبكان حوزههاى علميه حکمرانی اصفهان",
+            "column_min": 744,
+            "row_min": 2161,
+            "column_max": 1036,
+            "row_max": 2207,
+            "width": 292,
+            "height": 46
+        },
+        {
+            "id": 117,
+            "content": "٢٥٥",
+            "column_min": 1063,
+            "row_min": 2163,
+            "column_max": 1087,
+            "row_max": 2176,
+            "width": 24,
+            "height": 13
+        },
+        {
+            "id": 118,
+            "content": "قم آغاز عرضه ارز اربعين پرداخت",
+            "column_min": 1088,
+            "row_min": 2159,
+            "column_max": 1317,
+            "row_max": 2186,
+            "width": 229,
+            "height": 27
+        },
+        {
+            "id": 119,
+            "content": "اصلى بازگشت دوغارون كانون خراسان رضوى اتباع غيرمجاز افغانستانى كشورشان",
+            "column_min": 431,
+            "row_min": 2181,
+            "column_max": 722,
+            "row_max": 2228,
+            "width": 291,
+            "height": 47
+        },
+        {
+            "id": 120,
+            "content": "هزار دينار به هر زائر",
+            "column_min": 1230,
+            "row_min": 2184,
+            "column_max": 1352,
+            "row_max": 2202,
+            "width": 122,
+            "height": 18
+        },
+        {
+            "id": 121,
+            "content": "سنگین جزو دامم",
+            "column_min": 141,
+            "row_min": 2203,
+            "column_max": 240,
+            "row_max": 2224,
+            "width": 99,
+            "height": 21
+        },
+        {
+            "id": 122,
+            "content": "ایران در پرورش كشور برتر جهان اصفهان امر ن",
+            "column_min": 238,
+            "row_min": 2203,
+            "column_max": 403,
+            "row_max": 2243,
+            "width": 165,
+            "height": 40
+        },
+        {
+            "id": 123,
+            "content": "مناسبت ها",
+            "column_min": 296,
+            "row_min": 2259,
+            "column_max": 371,
+            "row_max": 2275,
+            "width": 75,
+            "height": 16
+        },
+        {
+            "id": 124,
+            "content": "برکزیده چندرسانه",
+            "column_min": 1205,
+            "row_min": 2257,
+            "column_max": 1325,
+            "row_max": 2278,
+            "width": 120,
+            "height": 21
+        },
+        {
+            "id": 125,
+            "content": "بازديد وزير میراث فرهنگی",
+            "column_min": 171,
+            "row_min": 2494,
+            "column_max": 374,
+            "row_max": 2526,
+            "width": 203,
+            "height": 32
+        },
+        {
+            "id": 126,
+            "content": "معاونین سه جانبه وزير كشور عراق",
+            "column_min": 749,
+            "row_min": 2501,
+            "column_max": 963,
+            "row_max": 2519,
+            "width": 214,
+            "height": 18
+        },
+        {
+            "id": 127,
+            "content": "نلست",
+            "column_min": 967,
+            "row_min": 2501,
+            "column_max": 1012,
+            "row_max": 2514,
+            "width": 45,
+            "height": 13
+        },
+        {
+            "id": 128,
+            "content": "خانوادههاى شهيدان تجليل وزير كشور",
+            "column_min": 1090,
+            "row_min": 2501,
+            "column_max": 1331,
+            "row_max": 2519,
+            "width": 241,
+            "height": 18
+        },
+        {
+            "id": 129,
+            "content": "پاكستان وزراى كشور ايران",
+            "column_min": 865,
+            "row_min": 2520,
+            "column_max": 1036,
+            "row_max": 2538,
+            "width": 171,
+            "height": 18
+        },
+        {
+            "id": 130,
+            "content": "حاجی زاد0 کاظمی",
+            "column_min": 1238,
+            "row_min": 2517,
+            "column_max": 1352,
+            "row_max": 2538,
+            "width": 114,
+            "height": 21
+        },
+        {
+            "id": 131,
+            "content": "ستار",
+            "column_min": 119,
+            "row_min": 2528,
+            "column_max": 167,
+            "row_max": 2548,
+            "width": 48,
+            "height": 20
+        },
+        {
+            "id": 132,
+            "content": "استاندار البرز از پروژه هتل",
+            "column_min": 188,
+            "row_min": 2524,
+            "column_max": 404,
+            "row_max": 2552,
+            "width": 216,
+            "height": 28
+        },
+        {
+            "id": 133,
+            "content": "رز کرج",
+            "column_min": 341,
+            "row_min": 2551,
+            "column_max": 404,
+            "row_max": 2579,
+            "width": 63,
+            "height": 28
+        },
+        {
+            "id": 134,
+            "content": "استان",
+            "column_min": 1281,
+            "row_min": 2624,
+            "column_max": 1325,
+            "row_max": 2645,
+            "width": 44,
+            "height": 21
+        },
+        {
+            "id": 135,
+            "content": "دستور",
+            "column_min": 527,
+            "row_min": 2678,
+            "column_max": 569,
+            "row_max": 2693,
+            "width": 42,
+            "height": 15
+        },
+        {
+            "id": 136,
+            "content": "مطالبه استاندار آذربايجان شرقى قتصاد براى پيكيری وزير اقدام",
+            "column_min": 575,
+            "row_min": 2674,
+            "column_max": 778,
+            "row_max": 2717,
+            "width": 203,
+            "height": 43
+        },
+        {
+            "id": 137,
+            "content": "معاون اقتصادى استاندار آذربايجان شرقی : توسعه هنرستانهاى جوار صنعتء کمک",
+            "column_min": 540,
+            "row_min": 2788,
+            "column_max": 778,
+            "row_max": 2830,
+            "width": 238,
+            "height": 42
+        },
+        {
+            "id": 138,
+            "content": "است",
+            "column_min": 581,
+            "row_min": 2831,
+            "column_max": 615,
+            "row_max": 2843,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 139,
+            "content": "مهارت آموزی اشتفال زاپی",
+            "column_min": 615,
+            "row_min": 2831,
+            "column_max": 778,
+            "row_max": 2849,
+            "width": 163,
+            "height": 18
+        },
+        {
+            "id": 140,
+            "content": "حضور سرگیرى پروازهاى تبريز- باكو",
+            "column_min": 538,
+            "row_min": 2906,
+            "column_max": 765,
+            "row_max": 2927,
+            "width": 227,
+            "height": 21
+        },
+        {
+            "id": 141,
+            "content": "استاندار آذربايجان شرقى",
+            "column_min": 626,
+            "row_min": 2927,
+            "column_max": 776,
+            "row_max": 2945,
+            "width": 150,
+            "height": 18
+        },
+        {
+            "id": 142,
+            "content": "کاز برای سوخت",
+            "column_min": 991,
+            "row_min": 2934,
+            "column_max": 1101,
+            "row_max": 2961,
+            "width": 110,
+            "height": 27
+        },
+        {
+            "id": 143,
+            "content": "تاكيد استانداربر تخصيص حداكثرى نيروگاه هاى آذربایجان شرقى",
+            "column_min": 1100,
+            "row_min": 2935,
+            "column_max": 1340,
+            "row_max": 2984,
+            "width": 240,
+            "height": 49
+        },
+        {
+            "id": 144,
+            "content": "٥ ٥ ٥ 8 ٥ ٥ » ؛",
+            "column_min": 102,
+            "row_min": 3093,
+            "column_max": 337,
+            "row_max": 3123,
+            "width": 235,
+            "height": 30
+        },
+        {
+            "id": 145,
+            "content": "میدان",
+            "column_min": 420,
+            "row_min": 3110,
+            "column_max": 459,
+            "row_max": 3125,
+            "width": 39,
+            "height": 15
+        },
+        {
+            "id": 146,
+            "content": "تهران خيابان فاطمىء قبل نشانی :",
+            "column_min": 468,
+            "row_min": 3105,
+            "column_max": 648,
+            "row_max": 3126,
+            "width": 180,
+            "height": 21
+        },
+        {
+            "id": 147,
+            "content": "جهاد",
+            "column_min": 615,
+            "row_min": 3128,
+            "column_max": 644,
+            "row_max": 3144,
+            "width": 29,
+            "height": 16
+        },
+        {
+            "id": 148,
+            "content": "وظایف",
+            "column_min": 926,
+            "row_min": 3126,
+            "column_max": 966,
+            "row_max": 3144,
+            "width": 40,
+            "height": 18
+        },
+        {
+            "id": 149,
+            "content": "آمداف",
+            "column_min": 975,
+            "row_min": 3126,
+            "column_max": 1014,
+            "row_max": 3138,
+            "width": 39,
+            "height": 12
+        },
+        {
+            "id": 150,
+            "content": "حانه",
+            "column_min": 1305,
+            "row_min": 3126,
+            "column_max": 1331,
+            "row_max": 3138,
+            "width": 26,
+            "height": 12
+        },
+        {
+            "id": 151,
+            "content": "٨FAFIIII : تلفن",
+            "column_min": 562,
+            "row_min": 3171,
+            "column_max": 644,
+            "row_max": 3187,
+            "width": 82,
+            "height": 16
+        },
+        {
+            "id": 152,
+            "content": "آرشيو اخبار",
+            "column_min": 951,
+            "row_min": 3190,
+            "column_max": 1017,
+            "row_max": 3208,
+            "width": 66,
+            "height": 18
+        },
+        {
+            "id": 153,
+            "content": "ساختار سازمانی",
+            "column_min": 1246,
+            "row_min": 3188,
+            "column_max": 1331,
+            "row_max": 3208,
+            "width": 85,
+            "height": 20
+        },
+        {
+            "id": 154,
+            "content": "IFIFVVYIF@ :كديستى",
+            "column_min": 521,
+            "row_min": 3238,
+            "column_max": 645,
+            "row_max": 3256,
+            "width": 124,
+            "height": 18
+        },
+        {
+            "id": 155,
+            "content": "تماس با ما",
+            "column_min": 953,
+            "row_min": 3254,
+            "column_max": 1015,
+            "row_max": 3272,
+            "width": 62,
+            "height": 18
+        },
+        {
+            "id": 156,
+            "content": "درباره",
+            "column_min": 1299,
+            "row_min": 3257,
+            "column_max": 1333,
+            "row_max": 3273,
+            "width": 34,
+            "height": 16
+        },
+        {
+            "id": 157,
+            "content": "info @moi ir",
+            "column_min": 572,
+            "row_min": 3305,
+            "column_max": 647,
+            "row_max": 3321,
+            "width": 75,
+            "height": 16
+        },
+        {
+            "id": 158,
+            "content": "چ٥",
+            "column_min": 671,
+            "row_min": 3312,
+            "column_max": 704,
+            "row_max": 3346,
+            "width": 33,
+            "height": 34
+        },
+        {
+            "id": 159,
+            "content": "بيانیه حفظ حريم خصومی",
+            "column_min": 869,
+            "row_min": 3321,
+            "column_max": 1017,
+            "row_max": 3340,
+            "width": 148,
+            "height": 19
+        },
+        {
+            "id": 160,
+            "content": "نظرسنجی",
+            "column_min": 1277,
+            "row_min": 3320,
+            "column_max": 1335,
+            "row_max": 3341,
+            "width": 58,
+            "height": 21
+        },
+        {
+            "id": 161,
+            "content": "Mac 05 :شما",
+            "column_min": 141,
+            "row_min": 3418,
+            "column_max": 218,
+            "row_max": 3431,
+            "width": 77,
+            "height": 13
+        },
+        {
+            "id": 162,
+            "content": "٥٨٨٠٥٥٠١١٥٤",
+            "column_min": 342,
+            "row_min": 3418,
+            "column_max": 408,
+            "row_max": 3431,
+            "width": 66,
+            "height": 13
+        },
+        {
+            "id": 163,
+            "content": "آخر ر",
+            "column_min": 468,
+            "row_min": 3418,
+            "column_max": 505,
+            "row_max": 3431,
+            "width": 37,
+            "height": 13
+        },
+        {
+            "id": 164,
+            "content": "١٣٨،٥،٧٢٥١٢٣",
+            "column_min": 564,
+            "row_min": 3418,
+            "column_max": 650,
+            "row_max": 3431,
+            "width": 86,
+            "height": 13
+        },
+        {
+            "id": 165,
+            "content": ": ٧٥ ",
+            "column_min": 654,
+            "row_min": 3422,
+            "column_max": 675,
+            "row_max": 3430,
+            "width": 21,
+            "height": 8
+        },
+        {
+            "id": 166,
+            "content": "١ ١٢١٥",
+            "column_min": 682,
+            "row_min": 3418,
+            "column_max": 709,
+            "row_max": 3431,
+            "width": 27,
+            "height": 13
+        },
+        {
+            "id": 167,
+            "content": "شما: ٢،١٩٥،٤١،٥٢",
+            "column_min": 803,
+            "row_min": 3418,
+            "column_max": 894,
+            "row_max": 3431,
+            "width": 91,
+            "height": 13
+        },
+        {
+            "id": 168,
+            "content": "?ررا",
+            "column_min": 898,
+            "row_min": 3422,
+            "column_max": 930,
+            "row_max": 3430,
+            "width": 32,
+            "height": 8
+        },
+        {
+            "id": 169,
+            "content": "عكس",
+            "column_min": 402,
+            "row_min": 709,
+            "column_max": 443,
+            "row_max": 730,
+            "width": 41,
+            "height": 21
+        },
+        {
+            "id": 170,
+            "content": "نتبجه",
+            "column_min": 304,
+            "row_min": 1301,
+            "column_max": 344,
+            "row_max": 1319,
+            "width": 40,
+            "height": 18
+        },
+        {
+            "id": 171,
+            "content": "استاندار",
+            "column_min": 988,
+            "row_min": 1298,
+            "column_max": 1048,
+            "row_max": 1323,
+            "width": 60,
+            "height": 25
+        },
+        {
+            "id": 172,
+            "content": "اقدام",
+            "column_min": 1144,
+            "row_min": 1419,
+            "column_max": 1188,
+            "row_max": 1441,
+            "width": 44,
+            "height": 22
+        },
+        {
+            "id": 173,
+            "content": "اقتصادى",
+            "column_min": 280,
+            "row_min": 1515,
+            "column_max": 338,
+            "row_max": 1540,
+            "width": 58,
+            "height": 25
+        }
+    ]
+}

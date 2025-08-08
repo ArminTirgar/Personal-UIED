@@ -1,0 +1,1153 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 69,
+            "width": 305,
+            "position": {
+                "column_min": 0,
+                "row_min": 42,
+                "column_max": 305,
+                "row_max": 111
+            },
+            "children": [
+                19
+            ]
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 64,
+            "width": 117,
+            "position": {
+                "column_min": 154,
+                "row_min": 130,
+                "column_max": 271,
+                "row_max": 194
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 11,
+            "width": 35,
+            "position": {
+                "column_min": 47,
+                "row_min": 231,
+                "column_max": 82,
+                "row_max": 242
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 11,
+            "width": 36,
+            "position": {
+                "column_min": 105,
+                "row_min": 231,
+                "column_max": 141,
+                "row_max": 242
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 11,
+            "width": 35,
+            "position": {
+                "column_min": 164,
+                "row_min": 231,
+                "column_max": 199,
+                "row_max": 242
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 11,
+            "width": 35,
+            "position": {
+                "column_min": 222,
+                "row_min": 231,
+                "column_max": 257,
+                "row_max": 242
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 15,
+            "width": 19,
+            "position": {
+                "column_min": 66,
+                "row_min": 294,
+                "column_max": 85,
+                "row_max": 309
+            }
+        },
+        {
+            "id": 7,
+            "class": "Compo",
+            "height": 21,
+            "width": 22,
+            "position": {
+                "column_min": 141,
+                "row_min": 294,
+                "column_max": 163,
+                "row_max": 315
+            }
+        },
+        {
+            "id": 8,
+            "class": "Compo",
+            "height": 103,
+            "width": 74,
+            "position": {
+                "column_min": 57,
+                "row_min": 380,
+                "column_max": 131,
+                "row_max": 483
+            }
+        },
+        {
+            "id": 9,
+            "class": "Compo",
+            "height": 97,
+            "width": 48,
+            "position": {
+                "column_min": 128,
+                "row_min": 539,
+                "column_max": 176,
+                "row_max": 636
+            },
+            "children": [
+                20
+            ]
+        },
+        {
+            "id": 10,
+            "class": "Compo",
+            "height": 11,
+            "width": 35,
+            "position": {
+                "column_min": 47,
+                "row_min": 686,
+                "column_max": 82,
+                "row_max": 697
+            }
+        },
+        {
+            "id": 11,
+            "class": "Compo",
+            "height": 11,
+            "width": 36,
+            "position": {
+                "column_min": 105,
+                "row_min": 686,
+                "column_max": 141,
+                "row_max": 697
+            }
+        },
+        {
+            "id": 12,
+            "class": "Compo",
+            "height": 11,
+            "width": 35,
+            "position": {
+                "column_min": 164,
+                "row_min": 686,
+                "column_max": 199,
+                "row_max": 697
+            }
+        },
+        {
+            "id": 13,
+            "class": "Compo",
+            "height": 11,
+            "width": 35,
+            "position": {
+                "column_min": 222,
+                "row_min": 686,
+                "column_max": 257,
+                "row_max": 697
+            }
+        },
+        {
+            "id": 14,
+            "class": "Compo",
+            "height": 10,
+            "width": 15,
+            "position": {
+                "column_min": 47,
+                "row_min": 721,
+                "column_max": 62,
+                "row_max": 731
+            }
+        },
+        {
+            "id": 15,
+            "class": "Compo",
+            "height": 10,
+            "width": 13,
+            "position": {
+                "column_min": 87,
+                "row_min": 721,
+                "column_max": 100,
+                "row_max": 731
+            }
+        },
+        {
+            "id": 16,
+            "class": "Compo",
+            "height": 11,
+            "width": 10,
+            "position": {
+                "column_min": 129,
+                "row_min": 720,
+                "column_max": 139,
+                "row_max": 731
+            }
+        },
+        {
+            "id": 17,
+            "class": "Compo",
+            "height": 11,
+            "width": 15,
+            "position": {
+                "column_min": 164,
+                "row_min": 721,
+                "column_max": 179,
+                "row_max": 732
+            }
+        },
+        {
+            "id": 18,
+            "class": "Compo",
+            "height": 5,
+            "width": 10,
+            "position": {
+                "column_min": 83,
+                "row_min": 790,
+                "column_max": 93,
+                "row_max": 795
+            }
+        },
+        {
+            "id": 19,
+            "class": "Compo",
+            "height": 58,
+            "width": 110,
+            "position": {
+                "column_min": 39,
+                "row_min": 50,
+                "column_max": 149,
+                "row_max": 108
+            },
+            "parent": 0
+        },
+        {
+            "id": 20,
+            "class": "Compo",
+            "height": 61,
+            "width": 41,
+            "position": {
+                "column_min": 132,
+                "row_min": 564,
+                "column_max": 173,
+                "row_max": 625
+            },
+            "parent": 9
+        },
+        {
+            "id": 21,
+            "class": "Text",
+            "height": 8,
+            "width": 61,
+            "position": {
+                "column_min": 38,
+                "row_min": 129,
+                "column_max": 99,
+                "row_max": 137
+            },
+            "text_content": "راحت ترین راه برای دریافت پول"
+        },
+        {
+            "id": 22,
+            "class": "Text",
+            "height": 6,
+            "width": 40,
+            "position": {
+                "column_min": 38,
+                "row_min": 148,
+                "column_max": 78,
+                "row_max": 154
+            },
+            "text_content": "ميليون تومان پول پرداخت كذبد"
+        },
+        {
+            "id": 23,
+            "class": "Text",
+            "height": 6,
+            "width": 24,
+            "position": {
+                "column_min": 118,
+                "row_min": 148,
+                "column_max": 142,
+                "row_max": 154
+            },
+            "text_content": "با آیدی پی همیشه"
+        },
+        {
+            "id": 24,
+            "class": "Text",
+            "height": 4,
+            "width": 23,
+            "position": {
+                "column_min": 39,
+                "row_min": 173,
+                "column_max": 62,
+                "row_max": 177
+            },
+            "text_content": "IDPay irmostafa"
+        },
+        {
+            "id": 25,
+            "class": "Text",
+            "height": 4,
+            "width": 16,
+            "position": {
+                "column_min": 39,
+                "row_min": 191,
+                "column_max": 55,
+                "row_max": 195
+            },
+            "text_content": "طلاعات بيشتر"
+        },
+        {
+            "id": 26,
+            "class": "Text",
+            "height": 5,
+            "width": 17,
+            "position": {
+                "column_min": 122,
+                "row_min": 218,
+                "column_max": 139,
+                "row_max": 223
+            },
+            "text_content": "نصب کنید :"
+        },
+        {
+            "id": 27,
+            "class": "Text",
+            "height": 6,
+            "width": 42,
+            "position": {
+                "column_min": 141,
+                "row_min": 218,
+                "column_max": 183,
+                "row_max": 224
+            },
+            "text_content": "اپلیکیشن آیدی پی را دریافت"
+        },
+        {
+            "id": 28,
+            "class": "Text",
+            "height": 8,
+            "width": 112,
+            "position": {
+                "column_min": 97,
+                "row_min": 268,
+                "column_max": 209,
+                "row_max": 276
+            },
+            "text_content": "تان را ايجاد كنيد! شخصی پرداخت در 3 شماره درگاه آسان"
+        },
+        {
+            "id": 29,
+            "class": "Text",
+            "height": 5,
+            "width": 26,
+            "position": {
+                "column_min": 133,
+                "row_min": 277,
+                "column_max": 159,
+                "row_max": 282
+            },
+            "text_content": "بسازید خودتان"
+        },
+        {
+            "id": 30,
+            "class": "Text",
+            "height": 7,
+            "width": 41,
+            "position": {
+                "column_min": 51,
+                "row_min": 317,
+                "column_max": 92,
+                "row_max": 324
+            },
+            "text_content": "ارسال لینک به ديگران"
+        },
+        {
+            "id": 31,
+            "class": "Text",
+            "height": 7,
+            "width": 28,
+            "position": {
+                "column_min": 129,
+                "row_min": 317,
+                "column_max": 157,
+                "row_max": 324
+            },
+            "text_content": "درگاه حساب"
+        },
+        {
+            "id": 32,
+            "class": "Text",
+            "height": 4,
+            "width": 13,
+            "position": {
+                "column_min": 158,
+                "row_min": 319,
+                "column_max": 171,
+                "row_max": 323
+            },
+            "text_content": "ساخت"
+        },
+        {
+            "id": 33,
+            "class": "Text",
+            "height": 6,
+            "width": 33,
+            "position": {
+                "column_min": 212,
+                "row_min": 318,
+                "column_max": 245,
+                "row_max": 324
+            },
+            "text_content": "ثبت نام در سايت"
+        },
+        {
+            "id": 34,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 228,
+                "row_min": 342,
+                "column_max": 234,
+                "row_max": 345
+            },
+            "text_content": "شود ."
+        },
+        {
+            "id": 35,
+            "class": "Text",
+            "height": 8,
+            "width": 36,
+            "position": {
+                "column_min": 232,
+                "row_min": 376,
+                "column_max": 268,
+                "row_max": 384
+            },
+            "text_content": "آیدی پی چیست ؟"
+        },
+        {
+            "id": 36,
+            "class": "Text",
+            "height": 3,
+            "width": 10,
+            "position": {
+                "column_min": 256,
+                "row_min": 405,
+                "column_max": 266,
+                "row_max": 408
+            },
+            "text_content": "غدمات ."
+        },
+        {
+            "id": 37,
+            "class": "Text",
+            "height": 5,
+            "width": 15,
+            "position": {
+                "column_min": 155,
+                "row_min": 435,
+                "column_max": 170,
+                "row_max": 440
+            },
+            "text_content": "خودم برای"
+        },
+        {
+            "id": 38,
+            "class": "Text",
+            "height": 5,
+            "width": 28,
+            "position": {
+                "column_min": 174,
+                "row_min": 435,
+                "column_max": 202,
+                "row_max": 440
+            },
+            "text_content": "mostafa نام كاربرى"
+        },
+        {
+            "id": 39,
+            "class": "Text",
+            "height": 6,
+            "width": 22,
+            "position": {
+                "column_min": 202,
+                "row_min": 434,
+                "column_max": 224,
+                "row_max": 440
+            },
+            "text_content": "IDPay ir سايت"
+        },
+        {
+            "id": 40,
+            "class": "Text",
+            "height": 4,
+            "width": 6,
+            "position": {
+                "column_min": 261,
+                "row_min": 435,
+                "column_max": 267,
+                "row_max": 439
+            },
+            "text_content": "مثلا"
+        },
+        {
+            "id": 41,
+            "class": "Text",
+            "height": 5,
+            "width": 22,
+            "position": {
+                "column_min": 245,
+                "row_min": 440,
+                "column_max": 267,
+                "row_max": 445
+            },
+            "text_content": "می کنم  انتخاب"
+        },
+        {
+            "id": 42,
+            "class": "Text",
+            "height": 17,
+            "width": 113,
+            "position": {
+                "column_min": 155,
+                "row_min": 447,
+                "column_max": 268,
+                "row_max": 464
+            },
+            "text_content": "يک فروشگاه IDPay ir mostafa من دارای یک درگاه  آدرس IDPay irmostafa shop الکترونیک کند . پرداخت مبلغ دلخواه مى تواند صفحه آدرس پرداخت سخصی حالا وارد شدن کسی مستم همين راحتى !إإ اين"
+        },
+        {
+            "id": 43,
+            "class": "Text",
+            "height": 4,
+            "width": 7,
+            "position": {
+                "column_min": 155,
+                "row_min": 466,
+                "column_max": 162,
+                "row_max": 470
+            },
+            "text_content": "برای"
+        },
+        {
+            "id": 44,
+            "class": "Text",
+            "height": 4,
+            "width": 54,
+            "position": {
+                "column_min": 169,
+                "row_min": 466,
+                "column_max": 223,
+                "row_max": 470
+            },
+            "text_content": "صفحه پرسش هاى متداول مراجعه کنید"
+        },
+        {
+            "id": 45,
+            "class": "Text",
+            "height": 4,
+            "width": 55,
+            "position": {
+                "column_min": 212,
+                "row_min": 471,
+                "column_max": 267,
+                "row_max": 475
+            },
+            "text_content": "ما تماس حاصل فرماييد . مشاوره  رايگان"
+        },
+        {
+            "id": 46,
+            "class": "Text",
+            "height": 8,
+            "width": 47,
+            "position": {
+                "column_min": 129,
+                "row_min": 513,
+                "column_max": 176,
+                "row_max": 521
+            },
+            "text_content": "مزايا وامكانات آيدى پى"
+        },
+        {
+            "id": 47,
+            "class": "Text",
+            "height": 5,
+            "width": 48,
+            "position": {
+                "column_min": 131,
+                "row_min": 522,
+                "column_max": 179,
+                "row_max": 527
+            },
+            "text_content": "آيدى پى استفاده ميكنيد وقتى"
+        },
+        {
+            "id": 48,
+            "class": "Text",
+            "height": 6,
+            "width": 43,
+            "position": {
+                "column_min": 53,
+                "row_min": 556,
+                "column_max": 96,
+                "row_max": 562
+            },
+            "text_content": "فايل ساخت فروشگاه كالا"
+        },
+        {
+            "id": 49,
+            "class": "Text",
+            "height": 6,
+            "width": 45,
+            "position": {
+                "column_min": 208,
+                "row_min": 556,
+                "column_max": 253,
+                "row_max": 562
+            },
+            "text_content": "کيف پول الكترونيک آيدی پى"
+        },
+        {
+            "id": 50,
+            "class": "Text",
+            "height": 13,
+            "width": 54,
+            "position": {
+                "column_min": 40,
+                "row_min": 565,
+                "column_max": 94,
+                "row_max": 578
+            },
+            "text_content": "بسازید  آيدى پى فروشگاه الكتروئيك خود مستقیم پرداخت كالايا فايل ايجاد كنيد. IDPay irmostafa/shop :مثلا"
+        },
+        {
+            "id": 51,
+            "class": "Text",
+            "height": 3,
+            "width": 12,
+            "position": {
+                "column_min": 96,
+                "row_min": 565,
+                "column_max": 108,
+                "row_max": 568
+            },
+            "text_content": "ا استفاده"
+        },
+        {
+            "id": 52,
+            "class": "Text",
+            "height": 4,
+            "width": 15,
+            "position": {
+                "column_min": 95,
+                "row_min": 570,
+                "column_max": 110,
+                "row_max": 574
+            },
+            "text_content": "ایتم بری"
+        },
+        {
+            "id": 53,
+            "class": "Text",
+            "height": 5,
+            "width": 34,
+            "position": {
+                "column_min": 58,
+                "row_min": 606,
+                "column_max": 92,
+                "row_max": 611
+            },
+            "text_content": "ساخت لینک پرداخت"
+        },
+        {
+            "id": 54,
+            "class": "Text",
+            "height": 6,
+            "width": 56,
+            "position": {
+                "column_min": 203,
+                "row_min": 605,
+                "column_max": 259,
+                "row_max": 611
+            },
+            "text_content": "جابه جايى وجه تا 50 ميليون تومان"
+        },
+        {
+            "id": 55,
+            "class": "Text",
+            "height": 4,
+            "width": 70,
+            "position": {
+                "column_min": 40,
+                "row_min": 614,
+                "column_max": 110,
+                "row_max": 618
+            },
+            "text_content": "مبلغ دلخواه بسازيد قابلیت پرداخت ميتوانيد يك ليئك"
+        },
+        {
+            "id": 56,
+            "class": "Text",
+            "height": 8,
+            "width": 52,
+            "position": {
+                "column_min": 127,
+                "row_min": 659,
+                "column_max": 179,
+                "row_max": 667
+            },
+            "text_content": "پی اپليكيشن موبايل آيدى ."
+        },
+        {
+            "id": 57,
+            "class": "Text",
+            "height": 6,
+            "width": 90,
+            "position": {
+                "column_min": 108,
+                "row_min": 668,
+                "column_max": 198,
+                "row_max": 674
+            },
+            "text_content": "پرداخت پول اپ موبایل آیدی پی راحت ترین راه  برای دریافت"
+        },
+        {
+            "id": 58,
+            "class": "Text",
+            "height": 4,
+            "width": 7,
+            "position": {
+                "column_min": 95,
+                "row_min": 739,
+                "column_max": 102,
+                "row_max": 743
+            },
+            "text_content": "بلاک"
+        },
+        {
+            "id": 59,
+            "class": "Text",
+            "height": 4,
+            "width": 16,
+            "position": {
+                "column_min": 164,
+                "row_min": 739,
+                "column_max": 180,
+                "row_max": 743
+            },
+            "text_content": "صفحه اصلی"
+        },
+        {
+            "id": 60,
+            "class": "Text",
+            "height": 4,
+            "width": 19,
+            "position": {
+                "column_min": 221,
+                "row_min": 739,
+                "column_max": 240,
+                "row_max": 743
+            },
+            "text_content": "واحد پشتیبانی :"
+        },
+        {
+            "id": 61,
+            "class": "Text",
+            "height": 4,
+            "width": 11,
+            "position": {
+                "column_min": 80,
+                "row_min": 745,
+                "column_max": 91,
+                "row_max": 749
+            },
+            "text_content": "چیست ؟"
+        },
+        {
+            "id": 62,
+            "class": "Text",
+            "height": 4,
+            "width": 8,
+            "position": {
+                "column_min": 95,
+                "row_min": 745,
+                "column_max": 103,
+                "row_max": 749
+            },
+            "text_content": "آیدی"
+        },
+        {
+            "id": 63,
+            "class": "Text",
+            "height": 2,
+            "width": 10,
+            "position": {
+                "column_min": 151,
+                "row_min": 746,
+                "column_max": 161,
+                "row_max": 748
+            },
+            "text_content": "٥7٧ ٥"
+        },
+        {
+            "id": 64,
+            "class": "Text",
+            "height": 4,
+            "width": 18,
+            "position": {
+                "column_min": 162,
+                "row_min": 745,
+                "column_max": 180,
+                "row_max": 749
+            },
+            "text_content": "شرایط قوانین"
+        },
+        {
+            "id": 65,
+            "class": "Text",
+            "height": 3,
+            "width": 15,
+            "position": {
+                "column_min": 221,
+                "row_min": 745,
+                "column_max": 236,
+                "row_max": 748
+            },
+            "text_content": "٥٥٥٥ ٤٣ ٥٢١"
+        },
+        {
+            "id": 66,
+            "class": "Text",
+            "height": 4,
+            "width": 21,
+            "position": {
+                "column_min": 80,
+                "row_min": 751,
+                "column_max": 101,
+                "row_max": 755
+            },
+            "text_content": "دريافت شماره شبا"
+        },
+        {
+            "id": 67,
+            "class": "Text",
+            "height": 4,
+            "width": 18,
+            "position": {
+                "column_min": 162,
+                "row_min": 751,
+                "column_max": 180,
+                "row_max": 755
+            },
+            "text_content": "حريم خصوصى"
+        },
+        {
+            "id": 68,
+            "class": "Text",
+            "height": 3,
+            "width": 14,
+            "position": {
+                "column_min": 77,
+                "row_min": 757,
+                "column_max": 91,
+                "row_max": 760
+            },
+            "text_content": "AP يرداخت"
+        },
+        {
+            "id": 69,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 92,
+                "row_min": 757,
+                "column_max": 101,
+                "row_max": 760
+            },
+            "text_content": "راهنمای"
+        },
+        {
+            "id": 70,
+            "class": "Text",
+            "height": 4,
+            "width": 8,
+            "position": {
+                "column_min": 172,
+                "row_min": 757,
+                "column_max": 180,
+                "row_max": 761
+            },
+            "text_content": "دربارن -"
+        },
+        {
+            "id": 71,
+            "class": "Text",
+            "height": 4,
+            "width": 24,
+            "position": {
+                "column_min": 78,
+                "row_min": 763,
+                "column_max": 102,
+                "row_max": 767
+            },
+            "text_content": "افزونه هاى يلاكين"
+        },
+        {
+            "id": 72,
+            "class": "Text",
+            "height": 4,
+            "width": 20,
+            "position": {
+                "column_min": 82,
+                "row_min": 769,
+                "column_max": 102,
+                "row_max": 773
+            },
+            "text_content": "دانلود اپلیکیشن"
+        },
+        {
+            "id": 73,
+            "class": "Text",
+            "height": 4,
+            "width": 24,
+            "position": {
+                "column_min": 156,
+                "row_min": 769,
+                "column_max": 180,
+                "row_max": 773
+            },
+            "text_content": "پرسش های متداول"
+        },
+        {
+            "id": 74,
+            "class": "Text",
+            "height": 4,
+            "width": 21,
+            "position": {
+                "column_min": 39,
+                "row_min": 790,
+                "column_max": 60,
+                "row_max": 794
+            },
+            "text_content": "شاپرک بائک مرکزی"
+        },
+        {
+            "id": 75,
+            "class": "Text",
+            "height": 3,
+            "width": 9,
+            "position": {
+                "column_min": 63,
+                "row_min": 790,
+                "column_max": 72,
+                "row_max": 793
+            },
+            "text_content": "يرداخت"
+        },
+        {
+            "id": 76,
+            "class": "Text",
+            "height": 4,
+            "width": 7,
+            "position": {
+                "column_min": 76,
+                "row_min": 790,
+                "column_max": 83,
+                "row_max": 794
+            },
+            "text_content": "آیدی"
+        },
+        {
+            "id": 77,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 165,
+                "row_min": 790,
+                "column_max": 172,
+                "row_max": 793
+            },
+            "text_content": "ناتید."
+        },
+        {
+            "id": 78,
+            "class": "Text",
+            "height": 3,
+            "width": 6,
+            "position": {
+                "column_min": 175,
+                "row_min": 790,
+                "column_max": 181,
+                "row_max": 793
+            },
+            "text_content": "ابدن"
+        },
+        {
+            "id": 79,
+            "class": "Text",
+            "height": 5,
+            "width": 23,
+            "position": {
+                "column_min": 182,
+                "row_min": 789,
+                "column_max": 205,
+                "row_max": 794
+            },
+            "text_content": "بنیان  وِب کاران دانش"
+        },
+        {
+            "id": 80,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 205,
+                "row_min": 790,
+                "column_max": 213,
+                "row_max": 793
+            },
+            "text_content": "ندکت"
+        },
+        {
+            "id": 81,
+            "class": "Text",
+            "height": 3,
+            "width": 7,
+            "position": {
+                "column_min": 216,
+                "row_min": 790,
+                "column_max": 223,
+                "row_max": 793
+            },
+            "text_content": "متعلق"
+        },
+        {
+            "id": 82,
+            "class": "Text",
+            "height": 3,
+            "width": 8,
+            "position": {
+                "column_min": 235,
+                "row_min": 790,
+                "column_max": 243,
+                "row_max": 793
+            },
+            "text_content": "معنوی"
+        },
+        {
+            "id": 83,
+            "class": "Text",
+            "height": 4,
+            "width": 14,
+            "position": {
+                "column_min": 245,
+                "row_min": 790,
+                "column_max": 259,
+                "row_max": 794
+            },
+            "text_content": "حقوق مادى"
+        },
+        {
+            "id": 84,
+            "class": "Text",
+            "height": 5,
+            "width": 10,
+            "position": {
+                "column_min": 163,
+                "row_min": 277,
+                "column_max": 173,
+                "row_max": 282
+            },
+            "text_content": "آپدی"
+        },
+        {
+            "id": 85,
+            "class": "Text",
+            "height": 15,
+            "width": 29,
+            "position": {
+                "column_min": 222,
+                "row_min": 718,
+                "column_max": 251,
+                "row_max": 733
+            },
+            "text_content": "IDPay"
+        },
+        {
+            "id": 86,
+            "class": "Text",
+            "height": 5,
+            "width": 10,
+            "position": {
+                "column_min": 68,
+                "row_min": 762,
+                "column_max": 78,
+                "row_max": 767
+            },
+            "text_content": "پرداخت"
+        },
+        {
+            "id": 87,
+            "class": "Text",
+            "height": 5,
+            "width": 9,
+            "position": {
+                "column_min": 171,
+                "row_min": 762,
+                "column_max": 180,
+                "row_max": 767
+            },
+            "text_content": "تماس"
+        },
+        {
+            "id": 88,
+            "class": "Text",
+            "height": 6,
+            "width": 9,
+            "position": {
+                "column_min": 259,
+                "row_min": 789,
+                "column_max": 268,
+                "row_max": 795
+            },
+            "text_content": "تمامی "
+        }
+    ],
+    "img_shape": [
+        800,
+        306,
+        3
+    ]
+}

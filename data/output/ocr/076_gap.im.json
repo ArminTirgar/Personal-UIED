@@ -1,0 +1,699 @@
+{
+    "img_shape": [
+        2640,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "و کار پرتال کسب",
+            "column_min": 128,
+            "row_min": 53,
+            "column_max": 241,
+            "row_max": 78,
+            "width": 113,
+            "height": 25
+        },
+        {
+            "id": 1,
+            "content": "دنيای بازی",
+            "column_min": 258,
+            "row_min": 54,
+            "column_max": 328,
+            "row_max": 75,
+            "width": 70,
+            "height": 21
+        },
+        {
+            "id": 2,
+            "content": "دنیای گپ",
+            "column_min": 346,
+            "row_min": 53,
+            "column_max": 414,
+            "row_max": 78,
+            "width": 68,
+            "height": 25
+        },
+        {
+            "id": 3,
+            "content": "پیام رسان گپ",
+            "column_min": 1136,
+            "row_min": 41,
+            "column_max": 1264,
+            "row_max": 72,
+            "width": 128,
+            "height": 31
+        },
+        {
+            "id": 4,
+            "content": "راتر از ارتباط",
+            "column_min": 1141,
+            "row_min": 71,
+            "column_max": 1234,
+            "row_max": 89,
+            "width": 93,
+            "height": 18
+        },
+        {
+            "id": 5,
+            "content": "Wallet",
+            "column_min": 349,
+            "row_min": 227,
+            "column_max": 390,
+            "row_max": 242,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 6,
+            "content": "Gapcy",
+            "column_min": 350,
+            "row_min": 276,
+            "column_max": 391,
+            "row_max": 295,
+            "width": 41,
+            "height": 19
+        },
+        {
+            "id": 7,
+            "content": "Add f٧٥",
+            "column_min": 474,
+            "row_min": 335,
+            "column_max": 514,
+            "row_max": 349,
+            "width": 40,
+            "height": 14
+        },
+        {
+            "id": 8,
+            "content": "0370",
+            "column_min": 346,
+            "row_min": 344,
+            "column_max": 371,
+            "row_max": 352,
+            "width": 25,
+            "height": 8
+        },
+        {
+            "id": 9,
+            "content": "پیام رسان گپ: فراتر از ارتباط",
+            "column_min": 907,
+            "row_min": 400,
+            "column_max": 1326,
+            "row_max": 457,
+            "width": 419,
+            "height": 57
+        },
+        {
+            "id": 10,
+            "content": "Serid Money",
+            "column_min": 370,
+            "row_min": 454,
+            "column_max": 427,
+            "row_max": 467,
+            "width": 57,
+            "height": 13
+        },
+        {
+            "id": 11,
+            "content": "Senid Inivolce",
+            "column_min": 491,
+            "row_min": 454,
+            "column_max": 553,
+            "row_max": 467,
+            "width": 62,
+            "height": 13
+        },
+        {
+            "id": 12,
+            "content": "گپ: پيام رسانى مطابق با بروزترين فناورىهاى جهان",
+            "column_min": 915,
+            "row_min": 455,
+            "column_max": 1324,
+            "row_max": 486,
+            "width": 409,
+            "height": 31
+        },
+        {
+            "id": 13,
+            "content": "دریافت گپ",
+            "column_min": 1161,
+            "row_min": 517,
+            "column_max": 1253,
+            "row_max": 544,
+            "width": 92,
+            "height": 27
+        },
+        {
+            "id": 14,
+            "content": "Mobile credit",
+            "column_min": 322,
+            "row_min": 580,
+            "column_max": 388,
+            "row_max": 595,
+            "width": 66,
+            "height": 15
+        },
+        {
+            "id": 15,
+            "content": "Internut",
+            "column_min": 419,
+            "row_min": 582,
+            "column_max": 463,
+            "row_max": 595,
+            "width": 44,
+            "height": 13
+        },
+        {
+            "id": 16,
+            "content": "ورود به گپ",
+            "column_min": 1163,
+            "row_min": 579,
+            "column_max": 1253,
+            "row_max": 606,
+            "width": 90,
+            "height": 27
+        },
+        {
+            "id": 17,
+            "content": "Charity",
+            "column_min": 335,
+            "row_min": 667,
+            "column_max": 374,
+            "row_max": 681,
+            "width": 39,
+            "height": 14
+        },
+        {
+            "id": 18,
+            "content": "Shahr Pay",
+            "column_min": 415,
+            "row_min": 667,
+            "column_max": 467,
+            "row_max": 681,
+            "width": 52,
+            "height": 14
+        },
+        {
+            "id": 19,
+            "content": "١٢٥٨ H٥m٥٤l",
+            "column_min": 496,
+            "row_min": 667,
+            "column_max": 557,
+            "row_max": 679,
+            "width": 61,
+            "height": 12
+        },
+        {
+            "id": 20,
+            "content": "دنیای گپ",
+            "column_min": 276,
+            "row_min": 1068,
+            "column_max": 352,
+            "row_max": 1095,
+            "width": 76,
+            "height": 27
+        },
+        {
+            "id": 21,
+            "content": "دو نفرهء ایجاد گروه وارسال محتوا",
+            "column_min": 583,
+            "row_min": 1066,
+            "column_max": 822,
+            "row_max": 1095,
+            "width": 239,
+            "height": 29
+        },
+        {
+            "id": 22,
+            "content": "کیف پول",
+            "column_min": 1091,
+            "row_min": 1070,
+            "column_max": 1161,
+            "row_max": 1095,
+            "width": 70,
+            "height": 25
+        },
+        {
+            "id": 23,
+            "content": "دنيايى ازكانالهاء سرويسهاء بازىء فروشكاهء",
+            "column_min": 180,
+            "row_min": 1106,
+            "column_max": 447,
+            "row_max": 1133,
+            "width": 267,
+            "height": 27
+        },
+        {
+            "id": 24,
+            "content": "کروه  ایجاد امکانات چت دو نفره كاملترین كانال",
+            "column_min": 575,
+            "row_min": 1104,
+            "column_max": 862,
+            "row_max": 1130,
+            "width": 287,
+            "height": 26
+        },
+        {
+            "id": 25,
+            "content": "شما مى تواثيد با",
+            "column_min": 993,
+            "row_min": 1110,
+            "column_max": 1092,
+            "row_max": 1129,
+            "width": 99,
+            "height": 19
+        },
+        {
+            "id": 26,
+            "content": "درخواست پول در بستر",
+            "column_min": 1123,
+            "row_min": 1110,
+            "column_max": 1259,
+            "row_max": 1129,
+            "width": 136,
+            "height": 19
+        },
+        {
+            "id": 27,
+            "content": "تلويزيون  يخش زنده استيكر وچندين امكان",
+            "column_min": 188,
+            "row_min": 1139,
+            "column_max": 452,
+            "row_max": 1160,
+            "width": 264,
+            "height": 21
+        },
+        {
+            "id": 28,
+            "content": "را درعين سادكى فراهم شده است",
+            "column_min": 621,
+            "row_min": 1139,
+            "column_max": 823,
+            "row_max": 1158,
+            "width": 202,
+            "height": 19
+        },
+        {
+            "id": 29,
+            "content": "استفاده ازاين امكان درگپ صورتحساب ايجاد",
+            "column_min": 990,
+            "row_min": 1136,
+            "column_max": 1264,
+            "row_max": 1161,
+            "width": 274,
+            "height": 25
+        },
+        {
+            "id": 30,
+            "content": "سرویس دیکر .",
+            "column_min": 271,
+            "row_min": 1170,
+            "column_max": 357,
+            "row_max": 1189,
+            "width": 86,
+            "height": 19
+        },
+        {
+            "id": 31,
+            "content": "کنید",
+            "column_min": 1125,
+            "row_min": 1170,
+            "column_max": 1156,
+            "row_max": 1189,
+            "width": 31,
+            "height": 19
+        },
+        {
+            "id": 32,
+            "content": "خدمات اطلاعات",
+            "column_min": 250,
+            "row_min": 1415,
+            "column_max": 380,
+            "row_max": 1434,
+            "width": 130,
+            "height": 19
+        },
+        {
+            "id": 33,
+            "content": "صوتى و تصويرى تماس",
+            "column_min": 634,
+            "row_min": 1414,
+            "column_max": 804,
+            "row_max": 1442,
+            "width": 170,
+            "height": 28
+        },
+        {
+            "id": 34,
+            "content": "کسب درآمد",
+            "column_min": 1080,
+            "row_min": 1412,
+            "column_max": 1172,
+            "row_max": 1438,
+            "width": 92,
+            "height": 26
+        },
+        {
+            "id": 35,
+            "content": "دنيايى از اطلاعات كاربردى خدمات مفيده بازى",
+            "column_min": 184,
+            "row_min": 1455,
+            "column_max": 454,
+            "row_max": 1473,
+            "width": 270,
+            "height": 18
+        },
+        {
+            "id": 36,
+            "content": "صوتى يا تصويرى تماس گپ امکان برقراری",
+            "column_min": 600,
+            "row_min": 1450,
+            "column_max": 853,
+            "row_max": 1475,
+            "width": 253,
+            "height": 25
+        },
+        {
+            "id": 37,
+            "content": "به راحتی مىتوانيد فروشگاه مجازى خود را راه",
+            "column_min": 992,
+            "row_min": 1450,
+            "column_max": 1260,
+            "row_max": 1476,
+            "width": 268,
+            "height": 26
+        },
+        {
+            "id": 38,
+            "content": "سرگرمی را در اختیار شما قرار می دهد .",
+            "column_min": 209,
+            "row_min": 1480,
+            "column_max": 435,
+            "row_max": 1506,
+            "width": 226,
+            "height": 26
+        },
+        {
+            "id": 39,
+            "content": "لیلدتا.",
+            "column_min": 631,
+            "row_min": 1489,
+            "column_max": 662,
+            "row_max": 1497,
+            "width": 31,
+            "height": 8
+        },
+        {
+            "id": 40,
+            "content": "نموده",
+            "column_min": 669,
+            "row_min": 1488,
+            "column_max": 704,
+            "row_max": 1502,
+            "width": 35,
+            "height": 14
+        },
+        {
+            "id": 41,
+            "content": "عزيزانتان را فراهم",
+            "column_min": 703,
+            "row_min": 1484,
+            "column_max": 811,
+            "row_max": 1505,
+            "width": 108,
+            "height": 21
+        },
+        {
+            "id": 42,
+            "content": "خدمات",
+            "column_min": 995,
+            "row_min": 1486,
+            "column_max": 1038,
+            "row_max": 1500,
+            "width": 43,
+            "height": 14
+        },
+        {
+            "id": 43,
+            "content": "شروع به فروش محصولات اندازی",
+            "column_min": 1052,
+            "row_min": 1485,
+            "column_max": 1261,
+            "row_max": 1505,
+            "width": 209,
+            "height": 20
+        },
+        {
+            "id": 44,
+            "content": "خود کنید .",
+            "column_min": 1096,
+            "row_min": 1514,
+            "column_max": 1156,
+            "row_max": 1533,
+            "width": 60,
+            "height": 19
+        },
+        {
+            "id": 45,
+            "content": "بازی 9 سرگرمی",
+            "column_min": 257,
+            "row_min": 1757,
+            "column_max": 369,
+            "row_max": 1784,
+            "width": 112,
+            "height": 27
+        },
+        {
+            "id": 46,
+            "content": "بات پلتفرم",
+            "column_min": 677,
+            "row_min": 1758,
+            "column_max": 761,
+            "row_max": 1786,
+            "width": 84,
+            "height": 28
+        },
+        {
+            "id": 47,
+            "content": "ارسال 9 درخواست وجه",
+            "column_min": 1043,
+            "row_min": 1759,
+            "column_max": 1210,
+            "row_max": 1784,
+            "width": 167,
+            "height": 25
+        },
+        {
+            "id": 48,
+            "content": "گپ با دوستان خود رقابت آنلاين در بازیهای",
+            "column_min": 183,
+            "row_min": 1795,
+            "column_max": 444,
+            "row_max": 1821,
+            "width": 261,
+            "height": 26
+        },
+        {
+            "id": 49,
+            "content": "بستر مدرن ارتباطى براى توسعه دهندگان در",
+            "column_min": 587,
+            "row_min": 1797,
+            "column_max": 851,
+            "row_max": 1821,
+            "width": 264,
+            "height": 24
+        },
+        {
+            "id": 50,
+            "content": "شما مى تواثيد با گپ درخواست پول در بستر",
+            "column_min": 993,
+            "row_min": 1796,
+            "column_max": 1259,
+            "row_max": 1820,
+            "width": 266,
+            "height": 24
+        },
+        {
+            "id": 51,
+            "content": "آنها را به چالش بکشید .",
+            "column_min": 220,
+            "row_min": 1825,
+            "column_max": 371,
+            "row_max": 1850,
+            "width": 151,
+            "height": 25
+        },
+        {
+            "id": 52,
+            "content": "کنید",
+            "column_min": 380,
+            "row_min": 1830,
+            "column_max": 409,
+            "row_max": 1846,
+            "width": 29,
+            "height": 16
+        },
+        {
+            "id": 53,
+            "content": "می دهد. قرار دهندگان",
+            "column_min": 613,
+            "row_min": 1824,
+            "column_max": 746,
+            "row_max": 1849,
+            "width": 133,
+            "height": 25
+        },
+        {
+            "id": 54,
+            "content": "اختيار توسعه",
+            "column_min": 747,
+            "row_min": 1830,
+            "column_max": 830,
+            "row_max": 1849,
+            "width": 83,
+            "height": 19
+        },
+        {
+            "id": 55,
+            "content": "استفاده ازاين امكان دركپ صورتحساب ایجاد",
+            "column_min": 989,
+            "row_min": 1828,
+            "column_max": 1263,
+            "row_max": 1849,
+            "width": 274,
+            "height": 21
+        },
+        {
+            "id": 56,
+            "content": "0:00",
+            "column_min": 326,
+            "row_min": 2412,
+            "column_max": 357,
+            "row_max": 2428,
+            "width": 31,
+            "height": 16
+        },
+        {
+            "id": 57,
+            "content": "هويت",
+            "column_min": 748,
+            "row_min": 2592,
+            "column_max": 785,
+            "row_max": 2611,
+            "width": 37,
+            "height": 19
+        },
+        {
+            "id": 58,
+            "content": "بلاگ",
+            "column_min": 813,
+            "row_min": 2591,
+            "column_max": 842,
+            "row_max": 2608,
+            "width": 29,
+            "height": 17
+        },
+        {
+            "id": 59,
+            "content": "شغا",
+            "column_min": 879,
+            "row_min": 2593,
+            "column_max": 906,
+            "row_max": 2605,
+            "width": 27,
+            "height": 12
+        },
+        {
+            "id": 60,
+            "content": "فرصت های",
+            "column_min": 908,
+            "row_min": 2593,
+            "column_max": 970,
+            "row_max": 2610,
+            "width": 62,
+            "height": 17
+        },
+        {
+            "id": 61,
+            "content": "با ما تماس",
+            "column_min": 997,
+            "row_min": 2590,
+            "column_max": 1061,
+            "row_max": 2610,
+            "width": 64,
+            "height": 20
+        },
+        {
+            "id": 62,
+            "content": "حريم خصوصی",
+            "column_min": 1087,
+            "row_min": 2592,
+            "column_max": 1170,
+            "row_max": 2612,
+            "width": 83,
+            "height": 20
+        },
+        {
+            "id": 63,
+            "content": "سوالات متداول",
+            "column_min": 1201,
+            "row_min": 2593,
+            "column_max": 1288,
+            "row_max": 2610,
+            "width": 87,
+            "height": 17
+        },
+        {
+            "id": 64,
+            "content": "چت",
+            "column_min": 821,
+            "row_min": 1071,
+            "column_max": 856,
+            "row_max": 1095,
+            "width": 35,
+            "height": 24
+        },
+        {
+            "id": 65,
+            "content": "گپء",
+            "column_min": 1090,
+            "row_min": 1105,
+            "column_max": 1124,
+            "row_max": 1132,
+            "width": 34,
+            "height": 27
+        },
+        {
+            "id": 66,
+            "content": "کذید",
+            "column_min": 1113,
+            "row_min": 1860,
+            "column_max": 1143,
+            "row_max": 1876,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 67,
+            "content": "فارسى",
+            "column_min": 225,
+            "row_min": 2590,
+            "column_max": 268,
+            "row_max": 2610,
+            "width": 43,
+            "height": 20
+        },
+        {
+            "id": 68,
+            "content": "رمرك",
+            "column_min": 711,
+            "row_min": 2594,
+            "column_max": 747,
+            "row_max": 2608,
+            "width": 36,
+            "height": 14
+        }
+    ]
+}

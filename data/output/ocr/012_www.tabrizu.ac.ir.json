@@ -1,0 +1,1119 @@
+{
+    "img_shape": [
+        3245,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Turkish",
+            "column_min": 171,
+            "row_min": 11,
+            "column_max": 219,
+            "row_max": 26,
+            "width": 48,
+            "height": 15
+        },
+        {
+            "id": 1,
+            "content": "Arabic",
+            "column_min": 237,
+            "row_min": 11,
+            "column_max": 279,
+            "row_max": 26,
+            "width": 42,
+            "height": 15
+        },
+        {
+            "id": 2,
+            "content": "English",
+            "column_min": 295,
+            "row_min": 11,
+            "column_max": 343,
+            "row_max": 28,
+            "width": 48,
+            "height": 17
+        },
+        {
+            "id": 3,
+            "content": "انثاز",
+            "column_min": 1205,
+            "row_min": 87,
+            "column_max": 1253,
+            "row_max": 104,
+            "width": 48,
+            "height": 17
+        },
+        {
+            "id": 4,
+            "content": "٥٩;٤ ١;٠٢ IF٠F عرداد",
+            "column_min": 184,
+            "row_min": 97,
+            "column_max": 302,
+            "row_max": 112,
+            "width": 118,
+            "height": 15
+        },
+        {
+            "id": 5,
+            "content": "ينجشنبه",
+            "column_min": 320,
+            "row_min": 96,
+            "column_max": 366,
+            "row_max": 113,
+            "width": 46,
+            "height": 17
+        },
+        {
+            "id": 6,
+            "content": "ترم تابستان IF٥F سال تخممی دوم آزمون نيمه متمركز دکتری مرحله سازمانى دانشكاه تبريز چارت",
+            "column_min": 178,
+            "row_min": 139,
+            "column_max": 755,
+            "row_max": 165,
+            "width": 577,
+            "height": 26
+        },
+        {
+            "id": 7,
+            "content": "آمور آموزشی",
+            "column_min": 782,
+            "row_min": 143,
+            "column_max": 860,
+            "row_max": 163,
+            "width": 78,
+            "height": 20
+        },
+        {
+            "id": 8,
+            "content": "دانشگاه",
+            "column_min": 871,
+            "row_min": 140,
+            "column_max": 921,
+            "row_max": 158,
+            "width": 50,
+            "height": 18
+        },
+        {
+            "id": 9,
+            "content": "خدمات كاربران",
+            "column_min": 997,
+            "row_min": 143,
+            "column_max": 1086,
+            "row_max": 163,
+            "width": 89,
+            "height": 20
+        },
+        {
+            "id": 10,
+            "content": "معاونت",
+            "column_min": 1132,
+            "row_min": 143,
+            "column_max": 1179,
+            "row_max": 163,
+            "width": 47,
+            "height": 20
+        },
+        {
+            "id": 11,
+            "content": "حوزه ریاست",
+            "column_min": 1210,
+            "row_min": 146,
+            "column_max": 1281,
+            "row_max": 163,
+            "width": 71,
+            "height": 17
+        },
+        {
+            "id": 12,
+            "content": "پرديس هاى خودكران دانشكاه تبريز",
+            "column_min": 1080,
+            "row_min": 190,
+            "column_max": 1284,
+            "row_max": 214,
+            "width": 204,
+            "height": 24
+        },
+        {
+            "id": 13,
+            "content": "تصویری",
+            "column_min": 1325,
+            "row_min": 283,
+            "column_max": 1387,
+            "row_max": 308,
+            "width": 62,
+            "height": 25
+        },
+        {
+            "id": 14,
+            "content": "گزارش تصویری ;",
+            "column_min": 1167,
+            "row_min": 540,
+            "column_max": 1305,
+            "row_max": 579,
+            "width": 138,
+            "height": 39
+        },
+        {
+            "id": 15,
+            "content": "بیا",
+            "column_min": 0,
+            "row_min": 581,
+            "column_max": 22,
+            "row_max": 605,
+            "width": 22,
+            "height": 24
+        },
+        {
+            "id": 16,
+            "content": "ورزش سهگانه ايران با رئيس دانشكاه فدراسیون",
+            "column_min": 818,
+            "row_min": 576,
+            "column_max": 1196,
+            "row_max": 610,
+            "width": 378,
+            "height": 34
+        },
+        {
+            "id": 17,
+            "content": "دیدار ریاست",
+            "column_min": 1194,
+            "row_min": 581,
+            "column_max": 1302,
+            "row_max": 605,
+            "width": 108,
+            "height": 24
+        },
+        {
+            "id": 18,
+            "content": "ته",
+            "column_min": 0,
+            "row_min": 612,
+            "column_max": 21,
+            "row_max": 629,
+            "width": 21,
+            "height": 17
+        },
+        {
+            "id": 19,
+            "content": "تبریز",
+            "column_min": 1255,
+            "row_min": 611,
+            "column_max": 1302,
+            "row_max": 635,
+            "width": 47,
+            "height": 24
+        },
+        {
+            "id": 20,
+            "content": "بين المللى مديريت همكارى هاى علمى",
+            "column_min": 100,
+            "row_min": 759,
+            "column_max": 333,
+            "row_max": 779,
+            "width": 233,
+            "height": 20
+        },
+        {
+            "id": 21,
+            "content": "علس",
+            "column_min": 655,
+            "row_min": 762,
+            "column_max": 690,
+            "row_max": 779,
+            "width": 35,
+            "height": 17
+        },
+        {
+            "id": 22,
+            "content": "كتابخانه مركزى",
+            "column_min": 962,
+            "row_min": 759,
+            "column_max": 1053,
+            "row_max": 779,
+            "width": 91,
+            "height": 20
+        },
+        {
+            "id": 23,
+            "content": "درباره دانشکاه",
+            "column_min": 1329,
+            "row_min": 759,
+            "column_max": 1410,
+            "row_max": 779,
+            "width": 81,
+            "height": 20
+        },
+        {
+            "id": 24,
+            "content": "كروه حمايت از استعدادهاى درخشان",
+            "column_min": 125,
+            "row_min": 779,
+            "column_max": 333,
+            "row_max": 799,
+            "width": 208,
+            "height": 20
+        },
+        {
+            "id": 25,
+            "content": "فیلم",
+            "column_min": 663,
+            "row_min": 782,
+            "column_max": 690,
+            "row_max": 799,
+            "width": 27,
+            "height": 17
+        },
+        {
+            "id": 26,
+            "content": "سامانه كتابخانه ديجيتال",
+            "column_min": 911,
+            "row_min": 779,
+            "column_max": 1050,
+            "row_max": 799,
+            "width": 139,
+            "height": 20
+        },
+        {
+            "id": 27,
+            "content": "اعضاى هيات علفى",
+            "column_min": 1302,
+            "row_min": 782,
+            "column_max": 1413,
+            "row_max": 799,
+            "width": 111,
+            "height": 17
+        },
+        {
+            "id": 28,
+            "content": "فناوری پارک علم",
+            "column_min": 227,
+            "row_min": 800,
+            "column_max": 330,
+            "row_max": 819,
+            "width": 103,
+            "height": 19
+        },
+        {
+            "id": 29,
+            "content": "موسیقی",
+            "column_min": 640,
+            "row_min": 802,
+            "column_max": 693,
+            "row_max": 819,
+            "width": 53,
+            "height": 17
+        },
+        {
+            "id": 30,
+            "content": "كتب الكترونيك انتشارات دانشكاه",
+            "column_min": 863,
+            "row_min": 800,
+            "column_max": 1053,
+            "row_max": 819,
+            "width": 190,
+            "height": 19
+        },
+        {
+            "id": 31,
+            "content": "دانشجویان",
+            "column_min": 1345,
+            "row_min": 800,
+            "column_max": 1410,
+            "row_max": 819,
+            "width": 65,
+            "height": 19
+        },
+        {
+            "id": 32,
+            "content": "پرديس هآى خود كردان دانشكاه تبريز",
+            "column_min": 118,
+            "row_min": 820,
+            "column_max": 330,
+            "row_max": 840,
+            "width": 212,
+            "height": 20
+        },
+        {
+            "id": 33,
+            "content": "موشن كرافى",
+            "column_min": 617,
+            "row_min": 820,
+            "column_max": 693,
+            "row_max": 840,
+            "width": 76,
+            "height": 20
+        },
+        {
+            "id": 34,
+            "content": "سامانه داورى انتشارات دانشكاه  دانشجوین  های نشریات انتشارات تازم خبرنامه دانشكاه",
+            "column_min": 872,
+            "row_min": 817,
+            "column_max": 1053,
+            "row_max": 898,
+            "width": 181,
+            "height": 81
+        },
+        {
+            "id": 35,
+            "content": "کارکنان",
+            "column_min": 1365,
+            "row_min": 817,
+            "column_max": 1413,
+            "row_max": 842,
+            "width": 48,
+            "height": 25
+        },
+        {
+            "id": 36,
+            "content": "مركز آموزشهاى الكترونيكى 9 آزاد آزمایشگاه مرکزی",
+            "column_min": 148,
+            "row_min": 840,
+            "column_max": 334,
+            "row_max": 881,
+            "width": 186,
+            "height": 41
+        },
+        {
+            "id": 37,
+            "content": "دانشکده ها",
+            "column_min": 1342,
+            "row_min": 840,
+            "column_max": 1410,
+            "row_max": 855,
+            "width": 68,
+            "height": 15
+        },
+        {
+            "id": 38,
+            "content": "تحقیقاتی نظام پیشنهادات مراکز پژوهشی",
+            "column_min": 1261,
+            "row_min": 860,
+            "column_max": 1411,
+            "row_max": 902,
+            "width": 150,
+            "height": 42
+        },
+        {
+            "id": 39,
+            "content": "مدیریت   اموراموزشی",
+            "column_min": 211,
+            "row_min": 881,
+            "column_max": 330,
+            "row_max": 900,
+            "width": 119,
+            "height": 19
+        },
+        {
+            "id": 40,
+            "content": "اداره دانشجويان بين المللى",
+            "column_min": 176,
+            "row_min": 901,
+            "column_max": 333,
+            "row_max": 921,
+            "width": 157,
+            "height": 20
+        },
+        {
+            "id": 41,
+            "content": "دامپزشکی",
+            "column_min": 725,
+            "row_min": 897,
+            "column_max": 787,
+            "row_max": 922,
+            "width": 62,
+            "height": 25
+        },
+        {
+            "id": 42,
+            "content": "دانشكاه درحوزه هاى كشاورزى علمی  نشريات علمى دانشكاه نشریات حوزه های علوم پایه",
+            "column_min": 795,
+            "row_min": 896,
+            "column_max": 1050,
+            "row_max": 939,
+            "width": 255,
+            "height": 43
+        },
+        {
+            "id": 43,
+            "content": "سامانه تداركات الكترونيكى دولت ) ستادا - پاسخگویی سامانه موزدهاى دانشكاه بازدید  شکايات",
+            "column_min": 1185,
+            "row_min": 901,
+            "column_max": 1413,
+            "row_max": 959,
+            "width": 228,
+            "height": 58
+        },
+        {
+            "id": 44,
+            "content": "حوزه هاى علوم انسانى",
+            "column_min": 777,
+            "row_min": 942,
+            "column_max": 908,
+            "row_max": 959,
+            "width": 131,
+            "height": 17
+        },
+        {
+            "id": 45,
+            "content": "نشريات علمى دانشكاه",
+            "column_min": 924,
+            "row_min": 939,
+            "column_max": 1050,
+            "row_max": 959,
+            "width": 126,
+            "height": 20
+        },
+        {
+            "id": 46,
+            "content": "نشريات علمى دانشكاه درحوزه هاى فنى- مهندسى",
+            "column_min": 768,
+            "row_min": 959,
+            "column_max": 1050,
+            "row_max": 979,
+            "width": 282,
+            "height": 20
+        },
+        {
+            "id": 47,
+            "content": "حصیل در دانشکاه",
+            "column_min": 161,
+            "row_min": 1038,
+            "column_max": 251,
+            "row_max": 1055,
+            "width": 90,
+            "height": 17
+        },
+        {
+            "id": 48,
+            "content": "چئدرسائه ای",
+            "column_min": 551,
+            "row_min": 1038,
+            "column_max": 614,
+            "row_max": 1055,
+            "width": 63,
+            "height": 17
+        },
+        {
+            "id": 49,
+            "content": "نشریات مجلات",
+            "column_min": 891,
+            "row_min": 1038,
+            "column_max": 977,
+            "row_max": 1055,
+            "width": 86,
+            "height": 17
+        },
+        {
+            "id": 50,
+            "content": "زئدکی در دانشکاه",
+            "column_min": 1248,
+            "row_min": 1038,
+            "column_max": 1337,
+            "row_max": 1055,
+            "width": 89,
+            "height": 17
+        },
+        {
+            "id": 51,
+            "content": "[0]",
+            "column_min": 624,
+            "row_min": 1027,
+            "column_max": 693,
+            "row_max": 1081,
+            "width": 69,
+            "height": 54
+        },
+        {
+            "id": 52,
+            "content": "مستفد تماه",
+            "column_min": 11,
+            "row_min": 1152,
+            "column_max": 79,
+            "row_max": 1167,
+            "width": 68,
+            "height": 15
+        },
+        {
+            "id": 53,
+            "content": "دانشجویان شیوه نامه پژوهش يارا حمایت ویژه",
+            "column_min": 78,
+            "row_min": 1147,
+            "column_max": 359,
+            "row_max": 1173,
+            "width": 281,
+            "height": 26
+        },
+        {
+            "id": 54,
+            "content": "دانشكاه تبريز IF٥F مرداد ماه Iو ٧ I٦ علوم ورزشى عملى تربيت بدنى  آزمون برگزادی `",
+            "column_min": 468,
+            "row_min": 1147,
+            "column_max": 956,
+            "row_max": 1175,
+            "width": 488,
+            "height": 28
+        },
+        {
+            "id": 55,
+            "content": "درطرح »يژوهشيار« بنياد ملى نخبكان تخصمی",
+            "column_min": 1006,
+            "row_min": 1148,
+            "column_max": 1282,
+            "row_max": 1173,
+            "width": 276,
+            "height": 25
+        },
+        {
+            "id": 56,
+            "content": "نعد تمام وقت دوره دكترى",
+            "column_min": 1281,
+            "row_min": 1152,
+            "column_max": 1428,
+            "row_max": 1172,
+            "width": 147,
+            "height": 20
+        },
+        {
+            "id": 57,
+            "content": "گاه تبریز",
+            "column_min": 247,
+            "row_min": 2514,
+            "column_max": 325,
+            "row_max": 2544,
+            "width": 78,
+            "height": 30
+        },
+        {
+            "id": 58,
+            "content": "دانش",
+            "column_min": 348,
+            "row_min": 2516,
+            "column_max": 388,
+            "row_max": 2536,
+            "width": 40,
+            "height": 20
+        },
+        {
+            "id": 59,
+            "content": "U7٤RSIT705.1A8٥!?",
+            "column_min": 247,
+            "row_min": 2544,
+            "column_max": 393,
+            "row_max": 2558,
+            "width": 146,
+            "height": 14
+        },
+        {
+            "id": 60,
+            "content": "پايگاه اطلاع رسانى دفتر مقام معظم رهبرى",
+            "column_min": 647,
+            "row_min": 2533,
+            "column_max": 919,
+            "row_max": 2559,
+            "width": 272,
+            "height": 26
+        },
+        {
+            "id": 61,
+            "content": "پايگاه اطلاع رسانی ریاست جمهوری",
+            "column_min": 1065,
+            "row_min": 2531,
+            "column_max": 1296,
+            "row_max": 2559,
+            "width": 231,
+            "height": 28
+        },
+        {
+            "id": 62,
+            "content": "دانتخاپرز",
+            "column_min": 422,
+            "row_min": 2567,
+            "column_max": 485,
+            "row_max": 2586,
+            "width": 63,
+            "height": 19
+        },
+        {
+            "id": 63,
+            "content": "حفاظت ازحريم خصوصى كاربران بيانيه صيانت ازداده ها",
+            "column_min": 537,
+            "row_min": 2566,
+            "column_max": 919,
+            "row_max": 2592,
+            "width": 382,
+            "height": 26
+        },
+        {
+            "id": 64,
+            "content": "فناوری وزارت علومء تحقيقات",
+            "column_min": 1095,
+            "row_min": 2566,
+            "column_max": 1294,
+            "row_max": 2590,
+            "width": 199,
+            "height": 24
+        },
+        {
+            "id": 65,
+            "content": "علوم جهان اسلام  استنادی پایگاه ,",
+            "column_min": 710,
+            "row_min": 2591,
+            "column_max": 922,
+            "row_max": 2624,
+            "width": 212,
+            "height": 33
+        },
+        {
+            "id": 66,
+            "content": "دانشگاه",
+            "column_min": 939,
+            "row_min": 2597,
+            "column_max": 992,
+            "row_max": 2617,
+            "width": 53,
+            "height": 20
+        },
+        {
+            "id": 67,
+            "content": "دانش آموختگان",
+            "column_min": 990,
+            "row_min": 2593,
+            "column_max": 1102,
+            "row_max": 2624,
+            "width": 112,
+            "height": 31
+        },
+        {
+            "id": 68,
+            "content": "سامانه افتخارات دانشجويان",
+            "column_min": 1113,
+            "row_min": 2599,
+            "column_max": 1294,
+            "row_max": 2623,
+            "width": 181,
+            "height": 24
+        },
+        {
+            "id": 69,
+            "content": ")ساتع ( فنا وری سامانه اجرائى تقاضا و عرضه پژوهش",
+            "column_min": 573,
+            "row_min": 2659,
+            "column_max": 919,
+            "row_max": 2689,
+            "width": 346,
+            "height": 30
+        },
+        {
+            "id": 70,
+            "content": "آرشیو اخبار دانشگاه",
+            "column_min": 1164,
+            "row_min": 2662,
+            "column_max": 1294,
+            "row_max": 2686,
+            "width": 130,
+            "height": 24
+        },
+        {
+            "id": 71,
+            "content": "دانشگاه ها و مراكز آموزش عالى",
+            "column_min": 712,
+            "row_min": 2692,
+            "column_max": 919,
+            "row_max": 2719,
+            "width": 207,
+            "height": 27
+        },
+        {
+            "id": 72,
+            "content": "كنفرانس هاى كشورى همایش ها",
+            "column_min": 1066,
+            "row_min": 2696,
+            "column_max": 1293,
+            "row_max": 2716,
+            "width": 227,
+            "height": 20
+        },
+        {
+            "id": 73,
+            "content": "4+++",
+            "column_min": 347,
+            "row_min": 2728,
+            "column_max": 430,
+            "row_max": 2755,
+            "width": 83,
+            "height": 27
+        },
+        {
+            "id": 74,
+            "content": "مناقصه ها",
+            "column_min": 772,
+            "row_min": 2726,
+            "column_max": 842,
+            "row_max": 2744,
+            "width": 70,
+            "height": 18
+        },
+        {
+            "id": 75,
+            "content": "مزایده ها",
+            "column_min": 855,
+            "row_min": 2729,
+            "column_max": 918,
+            "row_max": 2749,
+            "width": 63,
+            "height": 20
+        },
+        {
+            "id": 76,
+            "content": "ارسال نظرات پیشنهادات",
+            "column_min": 1125,
+            "row_min": 2723,
+            "column_max": 1294,
+            "row_max": 2750,
+            "width": 169,
+            "height": 27
+        },
+        {
+            "id": 77,
+            "content": "و اذثا كلبف ذباس",
+            "column_min": 342,
+            "row_min": 2755,
+            "column_max": 410,
+            "row_max": 2763,
+            "width": 68,
+            "height": 8
+        },
+        {
+            "id": 78,
+            "content": "صندوق رفاه دانشجويان",
+            "column_min": 753,
+            "row_min": 2758,
+            "column_max": 919,
+            "row_max": 2783,
+            "width": 166,
+            "height": 25
+        },
+        {
+            "id": 79,
+            "content": "عتف (",
+            "column_min": 954,
+            "row_min": 2759,
+            "column_max": 992,
+            "row_max": 2776,
+            "width": 38,
+            "height": 17
+        },
+        {
+            "id": 80,
+            "content": "سامانه الكترونيكى پاسخگويى به شكايات ) وزارت",
+            "column_min": 991,
+            "row_min": 2754,
+            "column_max": 1294,
+            "row_max": 2784,
+            "width": 303,
+            "height": 30
+        },
+        {
+            "id": 81,
+            "content": "پانزدهمین المپياد فرهنگى ورزشى دانشجويان كشور علوم وپایش استنادی",
+            "column_min": 591,
+            "row_min": 2788,
+            "column_max": 1069,
+            "row_max": 2816,
+            "width": 478,
+            "height": 28
+        },
+        {
+            "id": 82,
+            "content": "موسسه",
+            "column_min": 1068,
+            "row_min": 2795,
+            "column_max": 1116,
+            "row_max": 2809,
+            "width": 48,
+            "height": 14
+        },
+        {
+            "id": 83,
+            "content": "ماهنامه هاى خبرى تحليلى",
+            "column_min": 1119,
+            "row_min": 2792,
+            "column_max": 1293,
+            "row_max": 2812,
+            "width": 174,
+            "height": 20
+        },
+        {
+            "id": 84,
+            "content": "بازدیل آمار",
+            "column_min": 427,
+            "row_min": 2802,
+            "column_max": 507,
+            "row_max": 2828,
+            "width": 80,
+            "height": 26
+        },
+        {
+            "id": 85,
+            "content": "(ISC) جهان اسلام  فناوری",
+            "column_min": 1093,
+            "row_min": 2820,
+            "column_max": 1258,
+            "row_max": 2849,
+            "width": 165,
+            "height": 29
+        },
+        {
+            "id": 86,
+            "content": "علم",
+            "column_min": 1269,
+            "row_min": 2825,
+            "column_max": 1293,
+            "row_max": 2842,
+            "width": 24,
+            "height": 17
+        },
+        {
+            "id": 87,
+            "content": "٧٧٥١ بازدید کل",
+            "column_min": 407,
+            "row_min": 2853,
+            "column_max": 502,
+            "row_max": 2870,
+            "width": 95,
+            "height": 17
+        },
+        {
+            "id": 88,
+            "content": "دانشگاه های جهان اسلام",
+            "column_min": 614,
+            "row_min": 2852,
+            "column_max": 777,
+            "row_max": 2879,
+            "width": 163,
+            "height": 27
+        },
+        {
+            "id": 89,
+            "content": "قست",
+            "column_min": 779,
+            "row_min": 2858,
+            "column_max": 817,
+            "row_max": 2870,
+            "width": 38,
+            "height": 12
+        },
+        {
+            "id": 90,
+            "content": "معرفى نشريات",
+            "column_min": 819,
+            "row_min": 2855,
+            "column_max": 919,
+            "row_max": 2879,
+            "width": 100,
+            "height": 24
+        },
+        {
+            "id": 91,
+            "content": "كاربران آنلاين",
+            "column_min": 424,
+            "row_min": 2881,
+            "column_max": 502,
+            "row_max": 2901,
+            "width": 78,
+            "height": 20
+        },
+        {
+            "id": 92,
+            "content": "پیشنهادات سامانه شكايات",
+            "column_min": 736,
+            "row_min": 2886,
+            "column_max": 918,
+            "row_max": 2908,
+            "width": 182,
+            "height": 22
+        },
+        {
+            "id": 93,
+            "content": "٧٥٢٦",
+            "column_min": 361,
+            "row_min": 2909,
+            "column_max": 396,
+            "row_max": 2926,
+            "width": 35,
+            "height": 17
+        },
+        {
+            "id": 94,
+            "content": "ر٨ع٨",
+            "column_min": 405,
+            "row_min": 2912,
+            "column_max": 438,
+            "row_max": 2920,
+            "width": 33,
+            "height": 8
+        },
+        {
+            "id": 95,
+            "content": "بازديد اين",
+            "column_min": 442,
+            "row_min": 2909,
+            "column_max": 502,
+            "row_max": 2929,
+            "width": 60,
+            "height": 20
+        },
+        {
+            "id": 96,
+            "content": "بازديد امروز",
+            "column_min": 435,
+            "row_min": 2939,
+            "column_max": 502,
+            "row_max": 2956,
+            "width": 67,
+            "height": 17
+        },
+        {
+            "id": 97,
+            "content": "رائدرا",
+            "column_min": 468,
+            "row_min": 2965,
+            "column_max": 500,
+            "row_max": 2977,
+            "width": 32,
+            "height": 12
+        },
+        {
+            "id": 98,
+            "content": "نشانى: ايرانءآذربايجان شرقىءتبريزء بلوار ٢٩بهمنءدانشكاه تبريز",
+            "column_min": 177,
+            "row_min": 3010,
+            "column_max": 526,
+            "row_max": 3036,
+            "width": 349,
+            "height": 26
+        },
+        {
+            "id": 99,
+            "content": "041-33340081",
+            "column_min": 381,
+            "row_min": 3041,
+            "column_max": 477,
+            "row_max": 3058,
+            "width": 96,
+            "height": 17
+        },
+        {
+            "id": 100,
+            "content": "ما تلفن :",
+            "column_min": 486,
+            "row_min": 3038,
+            "column_max": 540,
+            "row_max": 3063,
+            "width": 54,
+            "height": 25
+        },
+        {
+            "id": 101,
+            "content": "؟ر دورنگار: 041-33344013",
+            "column_min": 379,
+            "row_min": 3069,
+            "column_max": 538,
+            "row_max": 3088,
+            "width": 159,
+            "height": 19
+        },
+        {
+            "id": 102,
+            "content": "کدیستی : 5166616471",
+            "column_min": 381,
+            "row_min": 3096,
+            "column_max": 520,
+            "row_max": 3116,
+            "width": 139,
+            "height": 20
+        },
+        {
+            "id": 103,
+            "content": "دانشكاه تبريز % وابأد",
+            "column_min": 264,
+            "row_min": 3183,
+            "column_max": 376,
+            "row_max": 3202,
+            "width": 112,
+            "height": 19
+        },
+        {
+            "id": 104,
+            "content": "0 كليه حقوق متعلق",
+            "column_min": 391,
+            "row_min": 3183,
+            "column_max": 500,
+            "row_max": 3202,
+            "width": 109,
+            "height": 19
+        },
+        {
+            "id": 105,
+            "content": "AC A CO : طراحى وب سايت",
+            "column_min": 1132,
+            "row_min": 3183,
+            "column_max": 1293,
+            "row_max": 3202,
+            "width": 161,
+            "height": 19
+        },
+        {
+            "id": 106,
+            "content": "ندرا تباط ممما ران وسعه ; طراح `",
+            "column_min": 648,
+            "row_min": 3226,
+            "column_max": 797,
+            "row_max": 3238,
+            "width": 149,
+            "height": 12
+        },
+        {
+            "id": 107,
+            "content": "تماس",
+            "column_min": 928,
+            "row_min": 138,
+            "column_max": 971,
+            "row_max": 165,
+            "width": 43,
+            "height": 27
+        },
+        {
+            "id": 108,
+            "content": "دسترسی",
+            "column_min": 1213,
+            "row_min": 2486,
+            "column_max": 1285,
+            "row_max": 2511,
+            "width": 72,
+            "height": 25
+        },
+        {
+            "id": 109,
+            "content": "تبریز",
+            "column_min": 1256,
+            "row_min": 2630,
+            "column_max": 1295,
+            "row_max": 2654,
+            "width": 39,
+            "height": 24
+        },
+        {
+            "id": 110,
+            "content": "پیوندها",
+            "column_min": 1238,
+            "row_min": 2850,
+            "column_max": 1296,
+            "row_max": 2879,
+            "width": 58,
+            "height": 29
+        }
+    ]
+}

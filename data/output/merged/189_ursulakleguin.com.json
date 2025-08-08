@@ -1,0 +1,83 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 103,
+            "width": 65,
+            "position": {
+                "column_min": 208,
+                "row_min": 94,
+                "column_max": 273,
+                "row_max": 197
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 103,
+            "width": 61,
+            "position": {
+                "column_min": 316,
+                "row_min": 94,
+                "column_max": 377,
+                "row_max": 197
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 104,
+            "width": 73,
+            "position": {
+                "column_min": 416,
+                "row_min": 93,
+                "column_max": 489,
+                "row_max": 197
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 103,
+            "width": 63,
+            "position": {
+                "column_min": 526,
+                "row_min": 94,
+                "column_max": 589,
+                "row_max": 197
+            }
+        },
+        {
+            "id": 4,
+            "class": "Text",
+            "height": 26,
+            "width": 90,
+            "position": {
+                "column_min": 353,
+                "row_min": 56,
+                "column_max": 443,
+                "row_max": 82
+            },
+            "text_content": "Anthologies"
+        },
+        {
+            "id": 5,
+            "class": "Text",
+            "height": 10,
+            "width": 165,
+            "position": {
+                "column_min": 318,
+                "row_min": 258,
+                "column_max": 483,
+                "row_max": 268
+            },
+            "text_content": "Copyright 2022 The Ursula K Le Guin Literary Trust"
+        }
+    ],
+    "img_shape": [
+        450,
+        800,
+        3
+    ]
+}

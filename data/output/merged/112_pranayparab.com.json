@@ -1,0 +1,228 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 20,
+            "width": 22,
+            "position": {
+                "column_min": 22,
+                "row_min": 10,
+                "column_max": 44,
+                "row_max": 30
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 111,
+            "width": 112,
+            "position": {
+                "column_min": 225,
+                "row_min": 117,
+                "column_max": 337,
+                "row_max": 228
+            }
+        },
+        {
+            "id": 2,
+            "class": "Text",
+            "height": 11,
+            "width": 56,
+            "position": {
+                "column_min": 54,
+                "row_min": 14,
+                "column_max": 110,
+                "row_max": 25
+            },
+            "text_content": "Pranay Parab"
+        },
+        {
+            "id": 3,
+            "class": "Text",
+            "height": 7,
+            "width": 115,
+            "position": {
+                "column_min": 662,
+                "row_min": 16,
+                "column_max": 777,
+                "row_max": 23
+            },
+            "text_content": "Homne About Work Contact"
+        },
+        {
+            "id": 4,
+            "class": "Text",
+            "height": 33,
+            "width": 250,
+            "position": {
+                "column_min": 275,
+                "row_min": 42,
+                "column_max": 525,
+                "row_max": 75
+            },
+            "text_content": "PRANAY PARAB"
+        },
+        {
+            "id": 5,
+            "class": "Text",
+            "height": 14,
+            "width": 188,
+            "position": {
+                "column_min": 306,
+                "row_min": 90,
+                "column_max": 494,
+                "row_max": 104
+            },
+            "text_content": "Content Strategist Wniter, and Video Anchor"
+        },
+        {
+            "id": 6,
+            "class": "Text",
+            "height": 11,
+            "width": 219,
+            "position": {
+                "column_min": 350,
+                "row_min": 119,
+                "column_max": 569,
+                "row_max": 130
+            },
+            "text_content": "Hi, Im Pranay an independent tech content strategist"
+        },
+        {
+            "id": 7,
+            "class": "Text",
+            "height": 12,
+            "width": 203,
+            "position": {
+                "column_min": 350,
+                "row_min": 133,
+                "column_max": 553,
+                "row_max": 145
+            },
+            "text_content": "with 11 years of experience specialize in building"
+        },
+        {
+            "id": 8,
+            "class": "Text",
+            "height": 11,
+            "width": 214,
+            "position": {
+                "column_min": 350,
+                "row_min": 149,
+                "column_max": 564,
+                "row_max": 160
+            },
+            "text_content": "sustainable content strategies to help you grow your"
+        },
+        {
+            "id": 9,
+            "class": "Text",
+            "height": 13,
+            "width": 210,
+            "position": {
+                "column_min": 350,
+                "row_min": 162,
+                "column_max": 560,
+                "row_max": 175
+            },
+            "text_content": "business  Im also open to writing, editing, and video"
+        },
+        {
+            "id": 10,
+            "class": "Text",
+            "height": 12,
+            "width": 192,
+            "position": {
+                "column_min": 349,
+                "row_min": 177,
+                "column_max": 541,
+                "row_max": 189
+            },
+            "text_content": "production assignments  Are you looking for an"
+        },
+        {
+            "id": 11,
+            "class": "Text",
+            "height": 12,
+            "width": 209,
+            "position": {
+                "column_min": 350,
+                "row_min": 192,
+                "column_max": 559,
+                "row_max": 204
+            },
+            "text_content": "experienced content strategist to add value to your"
+        },
+        {
+            "id": 12,
+            "class": "Text",
+            "height": 11,
+            "width": 75,
+            "position": {
+                "column_min": 350,
+                "row_min": 207,
+                "column_max": 425,
+                "row_max": 218
+            },
+            "text_content": "project? Lets chat"
+        },
+        {
+            "id": 13,
+            "class": "Text",
+            "height": 11,
+            "width": 55,
+            "position": {
+                "column_min": 22,
+                "row_min": 291,
+                "column_max": 77,
+                "row_max": 302
+            },
+            "text_content": "Pranay Parab"
+        },
+        {
+            "id": 14,
+            "class": "Text",
+            "height": 9,
+            "width": 68,
+            "position": {
+                "column_min": 88,
+                "row_min": 292,
+                "column_max": 156,
+                "row_max": 301
+            },
+            "text_content": "Powered by L Media"
+        },
+        {
+            "id": 15,
+            "class": "Text",
+            "height": 8,
+            "width": 57,
+            "position": {
+                "column_min": 686,
+                "row_min": 292,
+                "column_max": 743,
+                "row_max": 300
+            },
+            "text_content": "Email Linkedln"
+        },
+        {
+            "id": 16,
+            "class": "Text",
+            "height": 8,
+            "width": 25,
+            "position": {
+                "column_min": 752,
+                "row_min": 292,
+                "column_max": 777,
+                "row_max": 300
+            },
+            "text_content": "Twitter"
+        }
+    ],
+    "img_shape": [
+        450,
+        800,
+        3
+    ]
+}

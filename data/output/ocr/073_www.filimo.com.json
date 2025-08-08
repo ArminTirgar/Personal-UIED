@@ -1,0 +1,629 @@
+{
+    "img_shape": [
+        2523,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "9ر9د",
+            "column_min": 63,
+            "row_min": 29,
+            "column_max": 91,
+            "row_max": 43,
+            "width": 28,
+            "height": 14
+        },
+        {
+            "id": 1,
+            "content": "0 جستجو",
+            "column_min": 967,
+            "row_min": 27,
+            "column_max": 1031,
+            "row_max": 43,
+            "width": 64,
+            "height": 16
+        },
+        {
+            "id": 2,
+            "content": "? فیلیمومد رسه",
+            "column_min": 1060,
+            "row_min": 22,
+            "column_max": 1152,
+            "row_max": 46,
+            "width": 92,
+            "height": 24
+        },
+        {
+            "id": 3,
+            "content": "فیلیمو",
+            "column_min": 1322,
+            "row_min": 22,
+            "column_max": 1376,
+            "row_max": 46,
+            "width": 54,
+            "height": 24
+        },
+        {
+            "id": 4,
+            "content": "٥77",
+            "column_min": 58,
+            "row_min": 618,
+            "column_max": 80,
+            "row_max": 626,
+            "width": 22,
+            "height": 8
+        },
+        {
+            "id": 5,
+            "content": "مشاسده",
+            "column_min": 85,
+            "row_min": 615,
+            "column_max": 133,
+            "row_max": 629,
+            "width": 48,
+            "height": 14
+        },
+        {
+            "id": 6,
+            "content": "ویژه",
+            "column_min": 1369,
+            "row_min": 613,
+            "column_max": 1405,
+            "row_max": 633,
+            "width": 36,
+            "height": 20
+        },
+        {
+            "id": 7,
+            "content": "اکران",
+            "column_min": 913,
+            "row_min": 665,
+            "column_max": 941,
+            "row_max": 681,
+            "width": 28,
+            "height": 16
+        },
+        {
+            "id": 8,
+            "content": "H٤LL MOTEL",
+            "column_min": 185,
+            "row_min": 694,
+            "column_max": 313,
+            "row_max": 779,
+            "width": 128,
+            "height": 85
+        },
+        {
+            "id": 9,
+            "content": "بازدرلانلش",
+            "column_min": 443,
+            "row_min": 703,
+            "column_max": 575,
+            "row_max": 765,
+            "width": 132,
+            "height": 62
+        },
+        {
+            "id": 10,
+            "content": "اختصاصی فیلیمه",
+            "column_min": 403,
+            "row_min": 785,
+            "column_max": 507,
+            "row_max": 805,
+            "width": 104,
+            "height": 20
+        },
+        {
+            "id": 11,
+            "content": "میلیمه اختصاصی",
+            "column_min": 675,
+            "row_min": 783,
+            "column_max": 780,
+            "row_max": 805,
+            "width": 105,
+            "height": 22
+        },
+        {
+            "id": 12,
+            "content": "فیلیمو اختصاصی",
+            "column_min": 949,
+            "row_min": 783,
+            "column_max": 1054,
+            "row_max": 805,
+            "width": 105,
+            "height": 22
+        },
+        {
+            "id": 13,
+            "content": "7o6330",
+            "column_min": 53,
+            "row_min": 883,
+            "column_max": 150,
+            "row_max": 899,
+            "width": 97,
+            "height": 16
+        },
+        {
+            "id": 14,
+            "content": "هام ج",
+            "column_min": 646,
+            "row_min": 914,
+            "column_max": 801,
+            "row_max": 974,
+            "width": 155,
+            "height": 60
+        },
+        {
+            "id": 15,
+            "content": "٦FH7٤R5'٥٥٥RL٥٢ك",
+            "column_min": 902,
+            "row_min": 944,
+            "column_max": 1096,
+            "row_max": 968,
+            "width": 194,
+            "height": 24
+        },
+        {
+            "id": 16,
+            "content": "میلیمه",
+            "column_min": 1221,
+            "row_min": 961,
+            "column_max": 1267,
+            "row_max": 977,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 17,
+            "content": "اختهرامر",
+            "column_min": 1277,
+            "row_min": 961,
+            "column_max": 1323,
+            "row_max": 973,
+            "width": 46,
+            "height": 12
+        },
+        {
+            "id": 18,
+            "content": "اختصاصی فیلیم",
+            "column_min": 1220,
+            "row_min": 1128,
+            "column_max": 1327,
+            "row_max": 1152,
+            "width": 107,
+            "height": 24
+        },
+        {
+            "id": 19,
+            "content": "مشاهده بيشتر",
+            "column_min": 691,
+            "row_min": 1201,
+            "column_max": 775,
+            "row_max": 1217,
+            "width": 84,
+            "height": 16
+        },
+        {
+            "id": 20,
+            "content": "Hفقط ٥",
+            "column_min": 329,
+            "row_min": 1281,
+            "column_max": 377,
+            "row_max": 1295,
+            "width": 48,
+            "height": 14
+        },
+        {
+            "id": 21,
+            "content": "سال توليد:",
+            "column_min": 483,
+            "row_min": 1281,
+            "column_max": 543,
+            "row_max": 1299,
+            "width": 60,
+            "height": 18
+        },
+        {
+            "id": 22,
+            "content": "کشور سازند0 :",
+            "column_min": 801,
+            "row_min": 1281,
+            "column_max": 877,
+            "row_max": 1299,
+            "width": 76,
+            "height": 18
+        },
+        {
+            "id": 23,
+            "content": "زبان   فيلم :",
+            "column_min": 1153,
+            "row_min": 1281,
+            "column_max": 1209,
+            "row_max": 1299,
+            "width": 56,
+            "height": 18
+        },
+        {
+            "id": 24,
+            "content": "سریال : فيلم",
+            "column_min": 1299,
+            "row_min": 1281,
+            "column_max": 1377,
+            "row_max": 1299,
+            "width": 78,
+            "height": 18
+        },
+        {
+            "id": 25,
+            "content": "مشاقده همه",
+            "column_min": 57,
+            "row_min": 1379,
+            "column_max": 131,
+            "row_max": 1393,
+            "width": 74,
+            "height": 14
+        },
+        {
+            "id": 26,
+            "content": "تماشاى رايگان",
+            "column_min": 1296,
+            "row_min": 1372,
+            "column_max": 1408,
+            "row_max": 1400,
+            "width": 112,
+            "height": 28
+        },
+        {
+            "id": 27,
+            "content": "قسمت",
+            "column_min": 259,
+            "row_min": 1697,
+            "column_max": 301,
+            "row_max": 1711,
+            "width": 42,
+            "height": 14
+        },
+        {
+            "id": 28,
+            "content": "فصل تندرو",
+            "column_min": 309,
+            "row_min": 1694,
+            "column_max": 385,
+            "row_max": 1717,
+            "width": 76,
+            "height": 23
+        },
+        {
+            "id": 29,
+            "content": "لین",
+            "column_min": 383,
+            "row_min": 1699,
+            "column_max": 405,
+            "row_max": 1715,
+            "width": 22,
+            "height": 16
+        },
+        {
+            "id": 30,
+            "content": "قسمت",
+            "column_min": 427,
+            "row_min": 1697,
+            "column_max": 467,
+            "row_max": 1711,
+            "width": 40,
+            "height": 14
+        },
+        {
+            "id": 31,
+            "content": "فصل نیروی پادشاهی",
+            "column_min": 477,
+            "row_min": 1697,
+            "column_max": 605,
+            "row_max": 1715,
+            "width": 128,
+            "height": 18
+        },
+        {
+            "id": 32,
+            "content": "وضعيت آشفته پرنسس دوقلو",
+            "column_min": 633,
+            "row_min": 1695,
+            "column_max": 805,
+            "row_max": 1715,
+            "width": 172,
+            "height": 20
+        },
+        {
+            "id": 33,
+            "content": "قسمت",
+            "column_min": 895,
+            "row_min": 1697,
+            "column_max": 937,
+            "row_max": 1711,
+            "width": 42,
+            "height": 14
+        },
+        {
+            "id": 34,
+            "content": "تايم تیمی",
+            "column_min": 945,
+            "row_min": 1694,
+            "column_max": 1006,
+            "row_max": 1716,
+            "width": 61,
+            "height": 22
+        },
+        {
+            "id": 35,
+            "content": "موسيقى ادامه داره",
+            "column_min": 1047,
+            "row_min": 1697,
+            "column_max": 1151,
+            "row_max": 1715,
+            "width": 104,
+            "height": 18
+        },
+        {
+            "id": 36,
+            "content": "ترول",
+            "column_min": 1177,
+            "row_min": 1697,
+            "column_max": 1205,
+            "row_max": 1715,
+            "width": 28,
+            "height": 18
+        },
+        {
+            "id": 37,
+            "content": "قسمت",
+            "column_min": 1271,
+            "row_min": 1697,
+            "column_max": 1313,
+            "row_max": 1711,
+            "width": 42,
+            "height": 14
+        },
+        {
+            "id": 38,
+            "content": "پنگولن کوچولو",
+            "column_min": 1321,
+            "row_min": 1695,
+            "column_max": 1405,
+            "row_max": 1715,
+            "width": 84,
+            "height": 20
+        },
+        {
+            "id": 39,
+            "content": "4 ٨ ٠،",
+            "column_min": 58,
+            "row_min": 1786,
+            "column_max": 80,
+            "row_max": 1794,
+            "width": 22,
+            "height": 8
+        },
+        {
+            "id": 40,
+            "content": "مشاسده",
+            "column_min": 85,
+            "row_min": 1783,
+            "column_max": 131,
+            "row_max": 1797,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 41,
+            "content": "تازمها",
+            "column_min": 1356,
+            "row_min": 1778,
+            "column_max": 1406,
+            "row_max": 1804,
+            "width": 50,
+            "height": 26
+        },
+        {
+            "id": 42,
+            "content": "كناه نخستين تاكوپى",
+            "column_min": 291,
+            "row_min": 2099,
+            "column_max": 405,
+            "row_max": 2120,
+            "width": 114,
+            "height": 21
+        },
+        {
+            "id": 43,
+            "content": "ژندگی چاک",
+            "column_min": 738,
+            "row_min": 2096,
+            "column_max": 806,
+            "row_max": 2120,
+            "width": 68,
+            "height": 24
+        },
+        {
+            "id": 44,
+            "content": "بعل",
+            "column_min": 937,
+            "row_min": 2103,
+            "column_max": 959,
+            "row_max": 2115,
+            "width": 22,
+            "height": 12
+        },
+        {
+            "id": 45,
+            "content": "٢٨ سال",
+            "column_min": 961,
+            "row_min": 2101,
+            "column_max": 1005,
+            "row_max": 2119,
+            "width": 44,
+            "height": 18
+        },
+        {
+            "id": 46,
+            "content": "يار مناسب درزمان مناسب",
+            "column_min": 1059,
+            "row_min": 2103,
+            "column_max": 1205,
+            "row_max": 2119,
+            "width": 146,
+            "height": 16
+        },
+        {
+            "id": 47,
+            "content": "بچه های خوش تیپ",
+            "column_min": 1291,
+            "row_min": 2101,
+            "column_max": 1405,
+            "row_max": 2119,
+            "width": 114,
+            "height": 18
+        },
+        {
+            "id": 48,
+            "content": "مشاقده همه",
+            "column_min": 57,
+            "row_min": 2187,
+            "column_max": 131,
+            "row_max": 2201,
+            "width": 74,
+            "height": 14
+        },
+        {
+            "id": 49,
+            "content": "داغ ترینها",
+            "column_min": 1324,
+            "row_min": 2182,
+            "column_max": 1406,
+            "row_max": 2210,
+            "width": 82,
+            "height": 28
+        },
+        {
+            "id": 50,
+            "content": "بازكشت به نسخه",
+            "column_min": 81,
+            "row_min": 2481,
+            "column_max": 177,
+            "row_max": 2499,
+            "width": 96,
+            "height": 18
+        },
+        {
+            "id": 51,
+            "content": "شبکههای اجتماعی",
+            "column_min": 234,
+            "row_min": 2481,
+            "column_max": 323,
+            "row_max": 2499,
+            "width": 89,
+            "height": 18
+        },
+        {
+            "id": 52,
+            "content": "ساير لینکها",
+            "column_min": 945,
+            "row_min": 2483,
+            "column_max": 1005,
+            "row_max": 2499,
+            "width": 60,
+            "height": 16
+        },
+        {
+            "id": 53,
+            "content": "فروشکاه",
+            "column_min": 1031,
+            "row_min": 2483,
+            "column_max": 1073,
+            "row_max": 2499,
+            "width": 42,
+            "height": 16
+        },
+        {
+            "id": 54,
+            "content": "پشتیبانی",
+            "column_min": 1101,
+            "row_min": 2485,
+            "column_max": 1145,
+            "row_max": 2499,
+            "width": 44,
+            "height": 14
+        },
+        {
+            "id": 55,
+            "content": "ایلیکیشن ها",
+            "column_min": 1211,
+            "row_min": 2483,
+            "column_max": 1269,
+            "row_max": 2499,
+            "width": 58,
+            "height": 16
+        },
+        {
+            "id": 56,
+            "content": "تلویزیون تماشا",
+            "column_min": 1297,
+            "row_min": 2483,
+            "column_max": 1377,
+            "row_max": 2499,
+            "width": 80,
+            "height": 16
+        },
+        {
+            "id": 57,
+            "content": "تماشای طلابی",
+            "column_min": 1177,
+            "row_min": 21,
+            "column_max": 1264,
+            "row_max": 46,
+            "width": 87,
+            "height": 25
+        },
+        {
+            "id": 58,
+            "content": "آنلاین",
+            "column_min": 881,
+            "row_min": 661,
+            "column_max": 915,
+            "row_max": 681,
+            "width": 34,
+            "height": 20
+        },
+        {
+            "id": 59,
+            "content": "قاتل",
+            "column_min": 573,
+            "row_min": 2096,
+            "column_max": 607,
+            "row_max": 2120,
+            "width": 34,
+            "height": 24
+        },
+        {
+            "id": 60,
+            "content": "قدیم",
+            "column_min": 45,
+            "row_min": 2480,
+            "column_max": 81,
+            "row_max": 2503,
+            "width": 36,
+            "height": 23
+        },
+        {
+            "id": 61,
+            "content": "٦ما مرا",
+            "column_min": 1151,
+            "row_min": 2481,
+            "column_max": 1183,
+            "row_max": 2497,
+            "width": 32,
+            "height": 16
+        }
+    ]
+}

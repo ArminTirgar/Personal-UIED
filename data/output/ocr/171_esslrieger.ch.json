@@ -1,0 +1,1159 @@
+{
+    "img_shape": [
+        5597,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Kauf auf Rechnunu",
+            "column_min": 628,
+            "row_min": 12,
+            "column_max": 783,
+            "row_max": 31,
+            "width": 155,
+            "height": 19
+        },
+        {
+            "id": 1,
+            "content": "٤ Mail Versandkostenfrei innerhall",
+            "column_min": 812,
+            "row_min": 12,
+            "column_max": 1102,
+            "row_max": 31,
+            "width": 290,
+            "height": 19
+        },
+        {
+            "id": 2,
+            "content": "` Schweiz al",
+            "column_min": 1135,
+            "row_min": 12,
+            "column_max": 1229,
+            "row_max": 31,
+            "width": 94,
+            "height": 19
+        },
+        {
+            "id": 3,
+            "content": "٢٧٢",
+            "column_min": 1258,
+            "row_min": 12,
+            "column_max": 1290,
+            "row_max": 27,
+            "width": 32,
+            "height": 15
+        },
+        {
+            "id": 4,
+            "content": "ESSL|RIEGER",
+            "column_min": 490,
+            "row_min": 74,
+            "column_max": 729,
+            "row_max": 122,
+            "width": 239,
+            "height": 48
+        },
+        {
+            "id": 5,
+            "content": "Neuiqheit ٥",
+            "column_min": 952,
+            "row_min": 90,
+            "column_max": 1059,
+            "row_max": 105,
+            "width": 107,
+            "height": 15
+        },
+        {
+            "id": 6,
+            "content": "Uber",
+            "column_min": 1100,
+            "row_min": 86,
+            "column_max": 1146,
+            "row_max": 105,
+            "width": 46,
+            "height": 19
+        },
+        {
+            "id": 7,
+            "content": "Sho",
+            "column_min": 904,
+            "row_min": 532,
+            "column_max": 941,
+            "row_max": 547,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 8,
+            "content": "This website uses cookies",
+            "column_min": 25,
+            "row_min": 1030,
+            "column_max": 232,
+            "row_max": 1050,
+            "width": 207,
+            "height": 20
+        },
+        {
+            "id": 9,
+            "content": "٥٤t ٧٥٧ ٧١٤؟٤١",
+            "column_min": 256,
+            "row_min": 1035,
+            "column_max": 381,
+            "row_max": 1050,
+            "width": 125,
+            "height": 15
+        },
+        {
+            "id": 10,
+            "content": "٤x٥٤١١٤١٥٤ t؟٥٤",
+            "column_min": 410,
+            "row_min": 1035,
+            "column_max": 543,
+            "row_max": 1050,
+            "width": 133,
+            "height": 15
+        },
+        {
+            "id": 11,
+            "content": "w٤bsit٤.",
+            "column_min": 602,
+            "row_min": 1035,
+            "column_max": 670,
+            "row_max": 1050,
+            "width": 68,
+            "height": 15
+        },
+        {
+            "id": 12,
+            "content": "عع٧ فعا",
+            "column_min": 676,
+            "row_min": 1035,
+            "column_max": 770,
+            "row_max": 1054,
+            "width": 94,
+            "height": 19
+        },
+        {
+            "id": 13,
+            "content": "Rucksacke & Taschen",
+            "column_min": 774,
+            "row_min": 1189,
+            "column_max": 1149,
+            "row_max": 1237,
+            "width": 375,
+            "height": 48
+        },
+        {
+            "id": 14,
+            "content": "Rucksack",
+            "column_min": 506,
+            "row_min": 1551,
+            "column_max": 600,
+            "row_max": 1570,
+            "width": 94,
+            "height": 19
+        },
+        {
+            "id": 15,
+            "content": "Georg Rubin",
+            "column_min": 603,
+            "row_min": 1548,
+            "column_max": 736,
+            "row_max": 1581,
+            "width": 133,
+            "height": 33
+        },
+        {
+            "id": 16,
+            "content": "Rucksack",
+            "column_min": 829,
+            "row_min": 1551,
+            "column_max": 928,
+            "row_max": 1570,
+            "width": 99,
+            "height": 19
+        },
+        {
+            "id": 17,
+            "content": "Georg Schwarz",
+            "column_min": 931,
+            "row_min": 1548,
+            "column_max": 1086,
+            "row_max": 1581,
+            "width": 155,
+            "height": 33
+        },
+        {
+            "id": 18,
+            "content": "Rucksack Georg Navy",
+            "column_min": 1187,
+            "row_min": 1548,
+            "column_max": 1410,
+            "row_max": 1577,
+            "width": 223,
+            "height": 29
+        },
+        {
+            "id": 19,
+            "content": "CHF 135",
+            "column_min": 593,
+            "row_min": 1581,
+            "column_max": 670,
+            "row_max": 1601,
+            "width": 77,
+            "height": 20
+        },
+        {
+            "id": 20,
+            "content": "CHF 135",
+            "column_min": 1275,
+            "row_min": 1581,
+            "column_max": 1352,
+            "row_max": 1601,
+            "width": 77,
+            "height": 20
+        },
+        {
+            "id": 21,
+            "content": "Rucksack",
+            "column_min": 510,
+            "row_min": 1870,
+            "column_max": 604,
+            "row_max": 1889,
+            "width": 94,
+            "height": 19
+        },
+        {
+            "id": 22,
+            "content": "Sanc",
+            "column_min": 676,
+            "row_min": 1870,
+            "column_max": 726,
+            "row_max": 1889,
+            "width": 50,
+            "height": 19
+        },
+        {
+            "id": 23,
+            "content": "Rucksack",
+            "column_min": 856,
+            "row_min": 1870,
+            "column_max": 949,
+            "row_max": 1889,
+            "width": 93,
+            "height": 19
+        },
+        {
+            "id": 24,
+            "content": "Oliv",
+            "column_min": 1021,
+            "row_min": 1869,
+            "column_max": 1068,
+            "row_max": 1895,
+            "width": 47,
+            "height": 26
+        },
+        {
+            "id": 25,
+            "content": "Rucksack Georg Rot",
+            "column_min": 1196,
+            "row_min": 1868,
+            "column_max": 1405,
+            "row_max": 1896,
+            "width": 209,
+            "height": 28
+        },
+        {
+            "id": 26,
+            "content": "135",
+            "column_min": 978,
+            "row_min": 1901,
+            "column_max": 1011,
+            "row_max": 1916,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 27,
+            "content": "٢ ٢٧",
+            "column_min": 1271,
+            "row_min": 1901,
+            "column_max": 1308,
+            "row_max": 1916,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 28,
+            "content": "Rucksa",
+            "column_min": 484,
+            "row_min": 2189,
+            "column_max": 556,
+            "row_max": 2209,
+            "width": 72,
+            "height": 20
+        },
+        {
+            "id": 29,
+            "content": "Georg Mahagoni",
+            "column_min": 582,
+            "row_min": 2187,
+            "column_max": 754,
+            "row_max": 2215,
+            "width": 172,
+            "height": 28
+        },
+        {
+            "id": 30,
+            "content": "Shopper Sam Rot",
+            "column_min": 817,
+            "row_min": 2185,
+            "column_max": 1004,
+            "row_max": 2223,
+            "width": 187,
+            "height": 38
+        },
+        {
+            "id": 31,
+            "content": "CHF",
+            "column_min": 1030,
+            "row_min": 2194,
+            "column_max": 1067,
+            "row_max": 2209,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 32,
+            "content": "Shopper Sam Schwarz",
+            "column_min": 1186,
+            "row_min": 2187,
+            "column_max": 1414,
+            "row_max": 2217,
+            "width": 228,
+            "height": 30
+        },
+        {
+            "id": 33,
+            "content": "Shopper Sam Rubin",
+            "column_min": 470,
+            "row_min": 2507,
+            "column_max": 671,
+            "row_max": 2538,
+            "width": 201,
+            "height": 31
+        },
+        {
+            "id": 34,
+            "content": "CHF",
+            "column_min": 702,
+            "row_min": 2513,
+            "column_max": 735,
+            "row_max": 2528,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 35,
+            "content": "Shopper Sam Oliv",
+            "column_min": 813,
+            "row_min": 2505,
+            "column_max": 1004,
+            "row_max": 2542,
+            "width": 191,
+            "height": 37
+        },
+        {
+            "id": 36,
+            "content": "CHF",
+            "column_min": 1030,
+            "row_min": 2513,
+            "column_max": 1067,
+            "row_max": 2528,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 37,
+            "content": "Shoppe",
+            "column_min": 1177,
+            "row_min": 2506,
+            "column_max": 1258,
+            "row_max": 2536,
+            "width": 81,
+            "height": 30
+        },
+        {
+            "id": 38,
+            "content": "Sam",
+            "column_min": 1267,
+            "row_min": 2508,
+            "column_max": 1317,
+            "row_max": 2528,
+            "width": 50,
+            "height": 20
+        },
+        {
+            "id": 39,
+            "content": "Mahagoni",
+            "column_min": 1317,
+            "row_min": 2505,
+            "column_max": 1423,
+            "row_max": 2536,
+            "width": 106,
+            "height": 31
+        },
+        {
+            "id": 40,
+            "content": "٤ ٢٧",
+            "column_min": 1280,
+            "row_min": 2539,
+            "column_max": 1317,
+            "row_max": 2554,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 41,
+            "content": "Shoppes",
+            "column_min": 469,
+            "row_min": 2824,
+            "column_max": 554,
+            "row_max": 2855,
+            "width": 85,
+            "height": 31
+        },
+        {
+            "id": 42,
+            "content": "Sam Navu",
+            "column_min": 563,
+            "row_min": 2828,
+            "column_max": 665,
+            "row_max": 2847,
+            "width": 102,
+            "height": 19
+        },
+        {
+            "id": 43,
+            "content": "CHF",
+            "column_min": 698,
+            "row_min": 2832,
+            "column_max": 735,
+            "row_max": 2847,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 44,
+            "content": "Shopper Sam Sand",
+            "column_min": 811,
+            "row_min": 2827,
+            "column_max": 1012,
+            "row_max": 2857,
+            "width": 201,
+            "height": 30
+        },
+        {
+            "id": 45,
+            "content": "CHF",
+            "column_min": 1039,
+            "row_min": 2832,
+            "column_max": 1076,
+            "row_max": 2847,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 46,
+            "content": "Kinderrucksack Georgie Oliv",
+            "column_min": 1152,
+            "row_min": 2826,
+            "column_max": 1449,
+            "row_max": 2854,
+            "width": 297,
+            "height": 28
+        },
+        {
+            "id": 47,
+            "content": "٤ ٢٧",
+            "column_min": 1271,
+            "row_min": 2858,
+            "column_max": 1312,
+            "row_max": 2873,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 48,
+            "content": "،٧٦ ٧٤٧٤٢٦+",
+            "column_min": 1154,
+            "row_min": 2929,
+            "column_max": 1233,
+            "row_max": 2938,
+            "width": 79,
+            "height": 9
+        },
+        {
+            "id": 49,
+            "content": "Kinderrucksack Georgie Rot",
+            "column_min": 478,
+            "row_min": 3145,
+            "column_max": 767,
+            "row_max": 3174,
+            "width": 289,
+            "height": 29
+        },
+        {
+            "id": 50,
+            "content": "Kinderrucksack Georgie Navy",
+            "column_min": 806,
+            "row_min": 3146,
+            "column_max": 1108,
+            "row_max": 3172,
+            "width": 302,
+            "height": 26
+        },
+        {
+            "id": 51,
+            "content": "Kinderrucksack Georgie Sand",
+            "column_min": 1148,
+            "row_min": 3145,
+            "column_max": 1453,
+            "row_max": 3174,
+            "width": 305,
+            "height": 29
+        },
+        {
+            "id": 52,
+            "content": "CH",
+            "column_min": 593,
+            "row_min": 3177,
+            "column_max": 621,
+            "row_max": 3193,
+            "width": 28,
+            "height": 16
+        },
+        {
+            "id": 53,
+            "content": "CHF 115",
+            "column_min": 934,
+            "row_min": 3177,
+            "column_max": 1011,
+            "row_max": 3193,
+            "width": 77,
+            "height": 16
+        },
+        {
+            "id": 54,
+            "content": "CHF 115",
+            "column_min": 1271,
+            "row_min": 3177,
+            "column_max": 1352,
+            "row_max": 3193,
+            "width": 81,
+            "height": 16
+        },
+        {
+            "id": 55,
+            "content": "Kinderrucksack Georgie Rubin",
+            "column_min": 465,
+            "row_min": 3465,
+            "column_max": 775,
+            "row_max": 3491,
+            "width": 310,
+            "height": 26
+        },
+        {
+            "id": 56,
+            "content": "Clutch Charlie Sand",
+            "column_min": 806,
+            "row_min": 3465,
+            "column_max": 1016,
+            "row_max": 3491,
+            "width": 210,
+            "height": 26
+        },
+        {
+            "id": 57,
+            "content": "CHF",
+            "column_min": 1044,
+            "row_min": 3470,
+            "column_max": 1076,
+            "row_max": 3486,
+            "width": 32,
+            "height": 16
+        },
+        {
+            "id": 58,
+            "content": "Clutch Charlie Mahagoni",
+            "column_min": 1174,
+            "row_min": 3461,
+            "column_max": 1427,
+            "row_max": 3487,
+            "width": 253,
+            "height": 26
+        },
+        {
+            "id": 59,
+            "content": "CH",
+            "column_min": 593,
+            "row_min": 3497,
+            "column_max": 621,
+            "row_max": 3512,
+            "width": 28,
+            "height": 15
+        },
+        {
+            "id": 60,
+            "content": "Clutch Charlie Schwarz",
+            "column_min": 500,
+            "row_min": 3784,
+            "column_max": 736,
+            "row_max": 3810,
+            "width": 236,
+            "height": 26
+        },
+        {
+            "id": 61,
+            "content": "Clutch Charlie Navy",
+            "column_min": 806,
+            "row_min": 3778,
+            "column_max": 1012,
+            "row_max": 3806,
+            "width": 206,
+            "height": 28
+        },
+        {
+            "id": 62,
+            "content": "٢ ٢٧",
+            "column_min": 1039,
+            "row_min": 3785,
+            "column_max": 1076,
+            "row_max": 3800,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 63,
+            "content": "Clutch Charli Rubin",
+            "column_min": 1144,
+            "row_min": 3781,
+            "column_max": 1356,
+            "row_max": 3800,
+            "width": 212,
+            "height": 19
+        },
+        {
+            "id": 64,
+            "content": "٢٧٤",
+            "column_min": 1385,
+            "row_min": 3785,
+            "column_max": 1422,
+            "row_max": 3800,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 65,
+            "content": "CH",
+            "column_min": 602,
+            "row_min": 3816,
+            "column_max": 635,
+            "row_max": 3831,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 66,
+            "content": "Clutch Charlie Oliv",
+            "column_min": 474,
+            "row_min": 4099,
+            "column_max": 671,
+            "row_max": 4125,
+            "width": 197,
+            "height": 26
+        },
+        {
+            "id": 67,
+            "content": "CHF",
+            "column_min": 698,
+            "row_min": 4104,
+            "column_max": 731,
+            "row_max": 4120,
+            "width": 33,
+            "height": 16
+        },
+        {
+            "id": 68,
+            "content": "Clutch Charlie Rot",
+            "column_min": 816,
+            "row_min": 4104,
+            "column_max": 1002,
+            "row_max": 4124,
+            "width": 186,
+            "height": 20
+        },
+        {
+            "id": 69,
+            "content": "CHF",
+            "column_min": 1030,
+            "row_min": 4109,
+            "column_max": 1067,
+            "row_max": 4124,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 70,
+            "content": "Clutch Chelsea Leder Natur",
+            "column_min": 1162,
+            "row_min": 4104,
+            "column_max": 1439,
+            "row_max": 4124,
+            "width": 277,
+            "height": 20
+        },
+        {
+            "id": 71,
+            "content": "CHF",
+            "column_min": 1280,
+            "row_min": 4135,
+            "column_max": 1317,
+            "row_max": 4150,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 72,
+            "content": "Clutch Chelsea Leder Braun",
+            "column_min": 479,
+            "row_min": 4424,
+            "column_max": 757,
+            "row_max": 4443,
+            "width": 278,
+            "height": 19
+        },
+        {
+            "id": 73,
+            "content": "Ess/ Riege",
+            "column_min": 837,
+            "row_min": 4420,
+            "column_max": 964,
+            "row_max": 4450,
+            "width": 127,
+            "height": 30
+        },
+        {
+            "id": 74,
+            "content": "Gutschein",
+            "column_min": 978,
+            "row_min": 4424,
+            "column_max": 1081,
+            "row_max": 4443,
+            "width": 103,
+            "height": 19
+        },
+        {
+            "id": 75,
+            "content": "CH",
+            "column_min": 602,
+            "row_min": 4454,
+            "column_max": 635,
+            "row_max": 4469,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 76,
+            "content": "CHF",
+            "column_min": 930,
+            "row_min": 4454,
+            "column_max": 971,
+            "row_max": 4474,
+            "width": 41,
+            "height": 20
+        },
+        {
+            "id": 77,
+            "content": "Urban Lifestyle Meets Tradition",
+            "column_min": 708,
+            "row_min": 4614,
+            "column_max": 1215,
+            "row_max": 4663,
+            "width": 507,
+            "height": 49
+        },
+        {
+            "id": 78,
+            "content": "Designed In Switzerland Made In Europe",
+            "column_min": 625,
+            "row_min": 4665,
+            "column_max": 1301,
+            "row_max": 4713,
+            "width": 676,
+            "height": 48
+        },
+        {
+            "id": 79,
+            "content": "٧n٥ 7 ٥٣؟",
+            "column_min": 471,
+            "row_min": 4738,
+            "column_max": 551,
+            "row_max": 4754,
+            "width": 80,
+            "height": 16
+        },
+        {
+            "id": 80,
+            "content": "zeitlose",
+            "column_min": 602,
+            "row_min": 4738,
+            "column_max": 665,
+            "row_max": 4758,
+            "width": 63,
+            "height": 20
+        },
+        {
+            "id": 81,
+            "content": "funktiona١٤",
+            "column_min": 672,
+            "row_min": 4738,
+            "column_max": 766,
+            "row_max": 4754,
+            "width": 94,
+            "height": 16
+        },
+        {
+            "id": 82,
+            "content": "zugleich asthetische Rucksacke und Taschen zu entwickeln",
+            "column_min": 803,
+            "row_min": 4738,
+            "column_max": 1269,
+            "row_max": 4758,
+            "width": 466,
+            "height": 20
+        },
+        {
+            "id": 83,
+            "content": "dabei gegenuber",
+            "column_min": 1306,
+            "row_min": 4738,
+            "column_max": 1448,
+            "row_max": 4758,
+            "width": 142,
+            "height": 20
+        },
+        {
+            "id": 84,
+            "content": "Natur ١٠٤٨ ٧٨٥Sch",
+            "column_min": 462,
+            "row_min": 4765,
+            "column_max": 617,
+            "row_max": 4780,
+            "width": 155,
+            "height": 15
+        },
+        {
+            "id": 85,
+            "content": "AnIWOrtUIUSVO",
+            "column_min": 641,
+            "row_min": 4765,
+            "column_max": 766,
+            "row_max": 4780,
+            "width": 125,
+            "height": 15
+        },
+        {
+            "id": 86,
+            "content": "ha٨٢٤٨٥ة٧ ،٨٥٤١٨",
+            "column_min": 794,
+            "row_min": 4765,
+            "column_max": 945,
+            "row_max": 4780,
+            "width": 151,
+            "height": 15
+        },
+        {
+            "id": 87,
+            "content": "Rucksacke und Taschen",
+            "column_min": 978,
+            "row_min": 4765,
+            "column_max": 1168,
+            "row_max": 4780,
+            "width": 190,
+            "height": 15
+        },
+        {
+            "id": 88,
+            "content": "ESSI",
+            "column_min": 1201,
+            "row_min": 4765,
+            "column_max": 1234,
+            "row_max": 4780,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 89,
+            "content": "Ri٤u٤r",
+            "column_min": 1253,
+            "row_min": 4765,
+            "column_max": 1308,
+            "row_max": 4780,
+            "width": 55,
+            "height": 15
+        },
+        {
+            "id": 90,
+            "content": "t٤١١٤١ ٥٤٢٨",
+            "column_min": 1337,
+            "row_min": 4765,
+            "column_max": 1457,
+            "row_max": 4780,
+            "width": 120,
+            "height": 15
+        },
+        {
+            "id": 91,
+            "content": "desiunt w٤rdel ٤١f٥l٥t",
+            "column_min": 641,
+            "row_min": 4791,
+            "column_max": 831,
+            "row_max": 4806,
+            "width": 190,
+            "height": 15
+        },
+        {
+            "id": 92,
+            "content": "Herstellunu",
+            "column_min": 864,
+            "row_min": 4791,
+            "column_max": 958,
+            "row_max": 4806,
+            "width": 94,
+            "height": 15
+        },
+        {
+            "id": 93,
+            "content": "٤ ٤١٨٤١ami١i٤٨٥٤tri١١ ٤٥ Tschechien",
+            "column_min": 978,
+            "row_min": 4791,
+            "column_max": 1269,
+            "row_max": 4806,
+            "width": 291,
+            "height": 15
+        },
+        {
+            "id": 94,
+            "content": "Abonniere Unseren Newsletter",
+            "column_min": 700,
+            "row_min": 4981,
+            "column_max": 1227,
+            "row_max": 5018,
+            "width": 527,
+            "height": 37
+        },
+        {
+            "id": 95,
+            "content": " ٤rfahr٤",
+            "column_min": 807,
+            "row_min": 5040,
+            "column_max": 875,
+            "row_max": 5055,
+            "width": 68,
+            "height": 15
+        },
+        {
+            "id": 96,
+            "content": "N٤uiukeiten",
+            "column_min": 908,
+            "row_min": 5040,
+            "column_max": 1006,
+            "row_max": 5055,
+            "width": 98,
+            "height": 15
+        },
+        {
+            "id": 97,
+            "content": "Hand.",
+            "column_min": 1092,
+            "row_min": 5040,
+            "column_max": 1142,
+            "row_max": 5055,
+            "width": 50,
+            "height": 15
+        },
+        {
+            "id": 98,
+            "content": "Deine Email-Adresse",
+            "column_min": 720,
+            "row_min": 5154,
+            "column_max": 941,
+            "row_max": 5173,
+            "width": 221,
+            "height": 19
+        },
+        {
+            "id": 99,
+            "content": "` Abunnierg n",
+            "column_min": 1087,
+            "row_min": 5154,
+            "column_max": 1190,
+            "row_max": 5169,
+            "width": 103,
+            "height": 15
+        },
+        {
+            "id": 100,
+            "content": "V٤rsan( Ruckual٤",
+            "column_min": 462,
+            "row_min": 5421,
+            "column_max": 630,
+            "row_max": 5436,
+            "width": 168,
+            "height": 15
+        },
+        {
+            "id": 101,
+            "content": "Datenschutz",
+            "column_min": 716,
+            "row_min": 5421,
+            "column_max": 823,
+            "row_max": 5436,
+            "width": 107,
+            "height": 15
+        },
+        {
+            "id": 102,
+            "content": "Facebook",
+            "column_min": 995,
+            "row_min": 5421,
+            "column_max": 1076,
+            "row_max": 5436,
+            "width": 81,
+            "height": 15
+        },
+        {
+            "id": 103,
+            "content": "2022 Ess|",
+            "column_min": 1297,
+            "row_min": 5421,
+            "column_max": 1382,
+            "row_max": 5436,
+            "width": 85,
+            "height": 15
+        },
+        {
+            "id": 104,
+            "content": "Rieu٤l",
+            "column_min": 1402,
+            "row_min": 5421,
+            "column_max": 1452,
+            "row_max": 5436,
+            "width": 50,
+            "height": 15
+        },
+        {
+            "id": 105,
+            "content": "Zahlunu",
+            "column_min": 462,
+            "row_min": 5451,
+            "column_max": 530,
+            "row_max": 5466,
+            "width": 68,
+            "height": 15
+        },
+        {
+            "id": 106,
+            "content": "|Ur٤SSuI",
+            "column_min": 737,
+            "row_min": 5451,
+            "column_max": 809,
+            "row_max": 5466,
+            "width": 72,
+            "height": 15
+        },
+        {
+            "id": 107,
+            "content": "Pinterest",
+            "column_min": 995,
+            "row_min": 5451,
+            "column_max": 1072,
+            "row_max": 5466,
+            "width": 77,
+            "height": 15
+        },
+        {
+            "id": 108,
+            "content": "Powered bv Shonifv",
+            "column_min": 1293,
+            "row_min": 5442,
+            "column_max": 1457,
+            "row_max": 5462,
+            "width": 164,
+            "height": 20
+        },
+        {
+            "id": 109,
+            "content": "0(8",
+            "column_min": 462,
+            "row_min": 5477,
+            "column_max": 499,
+            "row_max": 5493,
+            "width": 37,
+            "height": 16
+        },
+        {
+            "id": 110,
+            "content": "Suche",
+            "column_min": 716,
+            "row_min": 5477,
+            "column_max": 770,
+            "row_max": 5493,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 111,
+            "content": "Instagram",
+            "column_min": 995,
+            "row_min": 5477,
+            "column_max": 1085,
+            "row_max": 5497,
+            "width": 90,
+            "height": 20
+        },
+        {
+            "id": 112,
+            "content": "PavPal VI4؟",
+            "column_min": 1332,
+            "row_min": 5534,
+            "column_max": 1448,
+            "row_max": 5549,
+            "width": 116,
+            "height": 15
+        },
+        {
+            "id": 113,
+            "content": "Georg",
+            "column_min": 608,
+            "row_min": 1868,
+            "column_max": 671,
+            "row_max": 1895,
+            "width": 63,
+            "height": 27
+        },
+        {
+            "id": 114,
+            "content": "Georg",
+            "column_min": 952,
+            "row_min": 1866,
+            "column_max": 1022,
+            "row_max": 1901,
+            "width": 70,
+            "height": 35
+        }
+    ]
+}

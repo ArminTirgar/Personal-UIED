@@ -1,0 +1,1829 @@
+{
+    "img_shape": [
+        4320,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "::: 0 @",
+            "column_min": 142,
+            "row_min": 81,
+            "column_max": 262,
+            "row_max": 121,
+            "width": 120,
+            "height": 40
+        },
+        {
+            "id": 1,
+            "content": "داستثاءشد باسنرکران",
+            "column_min": 1178,
+            "row_min": 125,
+            "column_max": 1295,
+            "row_max": 161,
+            "width": 117,
+            "height": 36
+        },
+        {
+            "id": 2,
+            "content": "اخبار آخرین",
+            "column_min": 1108,
+            "row_min": 773,
+            "column_max": 1222,
+            "row_max": 811,
+            "width": 114,
+            "height": 38
+        },
+        {
+            "id": 3,
+            "content": "٢٩ تبر ١٤٠٤",
+            "column_min": 306,
+            "row_min": 846,
+            "column_max": 368,
+            "row_max": 861,
+            "width": 62,
+            "height": 15
+        },
+        {
+            "id": 4,
+            "content": "٥٧ مرداد ١٤٠٤",
+            "column_min": 1170,
+            "row_min": 846,
+            "column_max": 1246,
+            "row_max": 861,
+            "width": 76,
+            "height": 15
+        },
+        {
+            "id": 5,
+            "content": "خدمت دكتر عباس قدردانى ازا حوزه سلامت روان دانشكاه رحمتى دقا",
+            "column_min": 186,
+            "row_min": 930,
+            "column_max": 401,
+            "row_max": 977,
+            "width": 215,
+            "height": 47
+        },
+        {
+            "id": 6,
+            "content": "تقويت همكارىهاى بائك تجارت",
+            "column_min": 1094,
+            "row_min": 930,
+            "column_max": 1274,
+            "row_max": 956,
+            "width": 180,
+            "height": 26
+        },
+        {
+            "id": 7,
+            "content": "دانشكاه شهيد باهنركرمان با هدف بهبو",
+            "column_min": 1055,
+            "row_min": 957,
+            "column_max": 1273,
+            "row_max": 973,
+            "width": 218,
+            "height": 16
+        },
+        {
+            "id": 8,
+            "content": "٢٤ تير ١٤٠٤",
+            "column_min": 306,
+            "row_min": 1038,
+            "column_max": 365,
+            "row_max": 1054,
+            "width": 59,
+            "height": 16
+        },
+        {
+            "id": 9,
+            "content": "٥٥ مرداد ١٤٠٤",
+            "column_min": 1170,
+            "row_min": 1038,
+            "column_max": 1243,
+            "row_max": 1054,
+            "width": 73,
+            "height": 16
+        },
+        {
+            "id": 10,
+            "content": "همانديشى در قراركاه علمالهدى براى طراحى نقشه فرهنكى ايثار و مقاومت دانشگاه ها",
+            "column_min": 507,
+            "row_min": 1078,
+            "column_max": 980,
+            "row_max": 1118,
+            "width": 473,
+            "height": 40
+        },
+        {
+            "id": 11,
+            "content": "رقابت بيش از ٣٥ هزار نفر داوطلب ١٣٠١ آستان . نوبت دوم آزمون سراسرى",
+            "column_min": 182,
+            "row_min": 1129,
+            "column_max": 395,
+            "row_max": 1168,
+            "width": 213,
+            "height": 39
+        },
+        {
+            "id": 12,
+            "content": "نشست قراركاه فرهنكى علمالهدى٠ برنامههاى دانشكاههاى كرمان ازآبين يياددروى اربعين تا اعزام",
+            "column_min": 474,
+            "row_min": 1124,
+            "column_max": 962,
+            "row_max": 1145,
+            "width": 488,
+            "height": 21
+        },
+        {
+            "id": 13,
+            "content": "ابن نشست با تأكيد برنقش دانشكاهها درخط مقدم جهاد فرهنكى٠٠٠٠",
+            "column_min": 461,
+            "row_min": 1144,
+            "column_max": 821,
+            "row_max": 1165,
+            "width": 360,
+            "height": 21
+        },
+        {
+            "id": 14,
+            "content": "كاروان هاى راهيان نور مرور",
+            "column_min": 841,
+            "row_min": 1145,
+            "column_max": 981,
+            "row_max": 1169,
+            "width": 140,
+            "height": 24
+        },
+        {
+            "id": 15,
+            "content": "بیشتر",
+            "column_min": 201,
+            "row_min": 1234,
+            "column_max": 237,
+            "row_max": 1249,
+            "width": 36,
+            "height": 15
+        },
+        {
+            "id": 16,
+            "content": "اطلاعیةها",
+            "column_min": 1091,
+            "row_min": 1229,
+            "column_max": 1186,
+            "row_max": 1257,
+            "width": 95,
+            "height": 28
+        },
+        {
+            "id": 17,
+            "content": "تقويم آموزش نبمسال دوم سال",
+            "column_min": 255,
+            "row_min": 1288,
+            "column_max": 439,
+            "row_max": 1303,
+            "width": 184,
+            "height": 15
+        },
+        {
+            "id": 18,
+            "content": "نقويم آموزشى نبمسال او سال",
+            "column_min": 626,
+            "row_min": 1288,
+            "column_max": 811,
+            "row_max": 1303,
+            "width": 185,
+            "height": 15
+        },
+        {
+            "id": 19,
+            "content": "نحصبلات مماونت آموزشن",
+            "column_min": 920,
+            "row_min": 1288,
+            "column_max": 1084,
+            "row_max": 1303,
+            "width": 164,
+            "height": 15
+        },
+        {
+            "id": 20,
+            "content": "اطلاعىه شماءه",
+            "column_min": 1095,
+            "row_min": 1288,
+            "column_max": 1178,
+            "row_max": 1300,
+            "width": 83,
+            "height": 12
+        },
+        {
+            "id": 21,
+            "content": "نحصيلى ٠١F٥٤ F٥٣ا)ئرم F٥٣٢( )اصلاحبه .",
+            "column_min": 197,
+            "row_min": 1303,
+            "column_max": 444,
+            "row_max": 1327,
+            "width": 247,
+            "height": 24
+        },
+        {
+            "id": 22,
+            "content": "٤٥٤١( )اصلاحیة.٠٠ ٤٥٤ ا)نرم",
+            "column_min": 559,
+            "row_min": 1302,
+            "column_max": 724,
+            "row_max": 1324,
+            "width": 165,
+            "height": 22
+        },
+        {
+            "id": 23,
+            "content": "نحصیلی١٢٥٥-",
+            "column_min": 724,
+            "row_min": 1308,
+            "column_max": 811,
+            "row_max": 1324,
+            "width": 87,
+            "height": 16
+        },
+        {
+            "id": 24,
+            "content": "تكمبلى دانشگاه شهبد باهنر كرمان ) زمان ٠٠٠",
+            "column_min": 940,
+            "row_min": 1304,
+            "column_max": 1180,
+            "row_max": 1325,
+            "width": 240,
+            "height": 21
+        },
+        {
+            "id": 25,
+            "content": "٣٠ نبر ١٤٠٤",
+            "column_min": 353,
+            "row_min": 1328,
+            "column_max": 416,
+            "row_max": 1344,
+            "width": 63,
+            "height": 16
+        },
+        {
+            "id": 26,
+            "content": "٣٠ تير ١٤٥٤",
+            "column_min": 724,
+            "row_min": 1328,
+            "column_max": 787,
+            "row_max": 1344,
+            "width": 63,
+            "height": 16
+        },
+        {
+            "id": 27,
+            "content": "٣٠ تبر ١٤٠٤",
+            "column_min": 1092,
+            "row_min": 1328,
+            "column_max": 1155,
+            "row_max": 1344,
+            "width": 63,
+            "height": 16
+        },
+        {
+            "id": 28,
+            "content": "دستا وردها",
+            "column_min": 335,
+            "row_min": 1472,
+            "column_max": 434,
+            "row_max": 1500,
+            "width": 99,
+            "height": 28
+        },
+        {
+            "id": 29,
+            "content": "رویدادهای دانشگاه",
+            "column_min": 1036,
+            "row_min": 1465,
+            "column_max": 1221,
+            "row_max": 1501,
+            "width": 185,
+            "height": 36
+        },
+        {
+            "id": 30,
+            "content": "دانش آموخت",
+            "column_min": 198,
+            "row_min": 1521,
+            "column_max": 277,
+            "row_max": 1536,
+            "width": 79,
+            "height": 15
+        },
+        {
+            "id": 31,
+            "content": "افتخارآفرينى ,",
+            "column_min": 276,
+            "row_min": 1513,
+            "column_max": 353,
+            "row_max": 1540,
+            "width": 77,
+            "height": 27
+        },
+        {
+            "id": 32,
+            "content": "دانشكاه شهيد باهنر كرمان",
+            "column_min": 198,
+            "row_min": 1538,
+            "column_max": 355,
+            "row_max": 1556,
+            "width": 157,
+            "height": 18
+        },
+        {
+            "id": 33,
+            "content": "زمان و نحوه ثبت",
+            "column_min": 1166,
+            "row_min": 1548,
+            "column_max": 1256,
+            "row_max": 1563,
+            "width": 90,
+            "height": 15
+        },
+        {
+            "id": 34,
+            "content": "١Fكنكور ارشد ٥٤",
+            "column_min": 252,
+            "row_min": 1561,
+            "column_max": 355,
+            "row_max": 1577,
+            "width": 103,
+            "height": 16
+        },
+        {
+            "id": 35,
+            "content": "نام ازيذيرفته",
+            "column_min": 1183,
+            "row_min": 1568,
+            "column_max": 1256,
+            "row_max": 1583,
+            "width": 73,
+            "height": 15
+        },
+        {
+            "id": 36,
+            "content": "١F٢٨ ت ٠٤",
+            "column_min": 272,
+            "row_min": 1588,
+            "column_max": 331,
+            "row_max": 1604,
+            "width": 59,
+            "height": 16
+        },
+        {
+            "id": 37,
+            "content": "شدكان مقطع .",
+            "column_min": 1183,
+            "row_min": 1588,
+            "column_max": 1256,
+            "row_max": 1604,
+            "width": 73,
+            "height": 16
+        },
+        {
+            "id": 38,
+            "content": "١F٢٧ بممرن ٠٢",
+            "column_min": 1166,
+            "row_min": 1612,
+            "column_max": 1236,
+            "row_max": 1627,
+            "width": 70,
+            "height": 15
+        },
+        {
+            "id": 39,
+            "content": "آقای على خواجوبىراد انتخاب",
+            "column_min": 177,
+            "row_min": 1632,
+            "column_max": 355,
+            "row_max": 1654,
+            "width": 178,
+            "height": 22
+        },
+        {
+            "id": 40,
+            "content": "وكلاى",
+            "column_min": 204,
+            "row_min": 1656,
+            "column_max": 240,
+            "row_max": 1675,
+            "width": 36,
+            "height": 19
+        },
+        {
+            "id": 41,
+            "content": "عنوان رئيس دادگسترى کرمان كانون",
+            "column_min": 239,
+            "row_min": 1653,
+            "column_max": 357,
+            "row_max": 1697,
+            "width": 118,
+            "height": 44
+        },
+        {
+            "id": 42,
+            "content": "زمان 9 ثخوة نبت",
+            "column_min": 1166,
+            "row_min": 1659,
+            "column_max": 1256,
+            "row_max": 1675,
+            "width": 90,
+            "height": 16
+        },
+        {
+            "id": 43,
+            "content": "نام ازيذ يرقته",
+            "column_min": 1183,
+            "row_min": 1679,
+            "column_max": 1256,
+            "row_max": 1695,
+            "width": 73,
+            "height": 16
+        },
+        {
+            "id": 44,
+            "content": "سدگات",
+            "column_min": 1217,
+            "row_min": 1696,
+            "column_max": 1256,
+            "row_max": 1712,
+            "width": 39,
+            "height": 16
+        },
+        {
+            "id": 45,
+            "content": "١F٢٢ تبر ٠٤",
+            "column_min": 272,
+            "row_min": 1706,
+            "column_max": 331,
+            "row_max": 1722,
+            "width": 59,
+            "height": 16
+        },
+        {
+            "id": 46,
+            "content": "١Fلثنا ٢٧ بهمن ٠٢",
+            "column_min": 1166,
+            "row_min": 1723,
+            "column_max": 1259,
+            "row_max": 1742,
+            "width": 93,
+            "height": 19
+        },
+        {
+            "id": 47,
+            "content": "جايگاه دانشگاه شهبد باهنر ارتقای  جمع دانشگا ههای تأثبدگذار جهان کرمان",
+            "column_min": 154,
+            "row_min": 1749,
+            "column_max": 359,
+            "row_max": 1814,
+            "width": 205,
+            "height": 65
+        },
+        {
+            "id": 48,
+            "content": "زمان 9 نحوه ثبت",
+            "column_min": 1166,
+            "row_min": 1767,
+            "column_max": 1256,
+            "row_max": 1786,
+            "width": 90,
+            "height": 19
+        },
+        {
+            "id": 49,
+            "content": "نام ازيذبرفته",
+            "column_min": 1183,
+            "row_min": 1787,
+            "column_max": 1256,
+            "row_max": 1803,
+            "width": 73,
+            "height": 16
+        },
+        {
+            "id": 50,
+            "content": "سدكان مقطع ٥٠٠",
+            "column_min": 1173,
+            "row_min": 1808,
+            "column_max": 1256,
+            "row_max": 1823,
+            "width": 83,
+            "height": 15
+        },
+        {
+            "id": 51,
+            "content": "٢١ تبر ١٤٠٤",
+            "column_min": 272,
+            "row_min": 1821,
+            "column_max": 331,
+            "row_max": 1837,
+            "width": 59,
+            "height": 16
+        },
+        {
+            "id": 52,
+            "content": "١٣٥٢ ٢٧ بهمن",
+            "column_min": 1163,
+            "row_min": 1830,
+            "column_max": 1237,
+            "row_max": 1850,
+            "width": 74,
+            "height": 20
+        },
+        {
+            "id": 53,
+            "content": "افتخارآفرينى دانشجوبيان دانشكاه",
+            "column_min": 156,
+            "row_min": 1863,
+            "column_max": 357,
+            "row_max": 1887,
+            "width": 201,
+            "height": 24
+        },
+        {
+            "id": 54,
+            "content": "نحوه ثبت زمان",
+            "column_min": 1166,
+            "row_min": 1878,
+            "column_max": 1256,
+            "row_max": 1894,
+            "width": 90,
+            "height": 16
+        },
+        {
+            "id": 55,
+            "content": "جشنوا ره قرآن ",
+            "column_min": 147,
+            "row_min": 1889,
+            "column_max": 230,
+            "row_max": 1904,
+            "width": 83,
+            "height": 15
+        },
+        {
+            "id": 56,
+            "content": "شهيد باهنر کرمان",
+            "column_min": 248,
+            "row_min": 1889,
+            "column_max": 355,
+            "row_max": 1904,
+            "width": 107,
+            "height": 15
+        },
+        {
+            "id": 57,
+            "content": "٥ ١؛٩ ٥",
+            "column_min": 633,
+            "row_min": 1889,
+            "column_max": 662,
+            "row_max": 1901,
+            "width": 29,
+            "height": 12
+        },
+        {
+            "id": 58,
+            "content": "ساعت بركزارى",
+            "column_min": 674,
+            "row_min": 1889,
+            "column_max": 740,
+            "row_max": 1904,
+            "width": 66,
+            "height": 15
+        },
+        {
+            "id": 59,
+            "content": "٢٧ بهمن ١٤٠٢",
+            "column_min": 775,
+            "row_min": 1889,
+            "column_max": 844,
+            "row_max": 1904,
+            "width": 69,
+            "height": 15
+        },
+        {
+            "id": 60,
+            "content": "٤٥ ناربخ بركزارى",
+            "column_min": 852,
+            "row_min": 1889,
+            "column_max": 942,
+            "row_max": 1907,
+            "width": 90,
+            "height": 18
+        },
+        {
+            "id": 61,
+            "content": "داذشگان ",
+            "column_min": 950,
+            "row_min": 1889,
+            "column_max": 993,
+            "row_max": 1901,
+            "width": 43,
+            "height": 12
+        },
+        {
+            "id": 62,
+            "content": "محل برکزاری",
+            "column_min": 1052,
+            "row_min": 1889,
+            "column_max": 1114,
+            "row_max": 1907,
+            "width": 62,
+            "height": 18
+        },
+        {
+            "id": 63,
+            "content": "نام ازيذيرفته شدکان  مقطع ٠٠٠",
+            "column_min": 1173,
+            "row_min": 1899,
+            "column_max": 1259,
+            "row_max": 1935,
+            "width": 86,
+            "height": 36
+        },
+        {
+            "id": 64,
+            "content": "تان",
+            "column_min": 309,
+            "row_min": 1912,
+            "column_max": 341,
+            "row_max": 1924,
+            "width": 32,
+            "height": 12
+        },
+        {
+            "id": 65,
+            "content": "١٤٥٢ نبت نام از بذيرفته شدكان مقطع كارشناسى ارشد آزمون سراسرى سال",
+            "column_min": 572,
+            "row_min": 1912,
+            "column_max": 1051,
+            "row_max": 1939,
+            "width": 479,
+            "height": 27
+        },
+        {
+            "id": 66,
+            "content": "زمان",
+            "column_min": 1098,
+            "row_min": 1915,
+            "column_max": 1139,
+            "row_max": 1939,
+            "width": 41,
+            "height": 24
+        },
+        {
+            "id": 67,
+            "content": "ا ",
+            "column_min": 282,
+            "row_min": 1939,
+            "column_max": 314,
+            "row_max": 1951,
+            "width": 32,
+            "height": 12
+        },
+        {
+            "id": 68,
+            "content": "تمورت",
+            "column_min": 552,
+            "row_min": 1949,
+            "column_max": 591,
+            "row_max": 1961,
+            "width": 39,
+            "height": 12
+        },
+        {
+            "id": 69,
+            "content": "نمودن برنامه هفتم",
+            "column_min": 643,
+            "row_min": 1946,
+            "column_max": 750,
+            "row_max": 1965,
+            "width": 107,
+            "height": 19
+        },
+        {
+            "id": 70,
+            "content": "ستای",
+            "column_min": 798,
+            "row_min": 1949,
+            "column_max": 831,
+            "row_max": 1965,
+            "width": 33,
+            "height": 16
+        },
+        {
+            "id": 71,
+            "content": "گزارش روابط عمومى دانشكاه شهيد باهنر کرمان .",
+            "column_min": 853,
+            "row_min": 1942,
+            "column_max": 1119,
+            "row_max": 1966,
+            "width": 266,
+            "height": 24
+        },
+        {
+            "id": 72,
+            "content": "٢٧ بشمن ١٣٥٢",
+            "column_min": 1163,
+            "row_min": 1943,
+            "column_max": 1236,
+            "row_max": 1958,
+            "width": 73,
+            "height": 15
+        },
+        {
+            "id": 73,
+            "content": "منابع فناورى بحش معادن نوآورى",
+            "column_min": 589,
+            "row_min": 1970,
+            "column_max": 800,
+            "row_max": 1985,
+            "width": 211,
+            "height": 15
+        },
+        {
+            "id": 74,
+            "content": "همجنبن توسعه زيست",
+            "column_min": 825,
+            "row_min": 1970,
+            "column_max": 952,
+            "row_max": 1985,
+            "width": 127,
+            "height": 15
+        },
+        {
+            "id": 75,
+            "content": "زنجبره ارزش صنمت",
+            "column_min": 1025,
+            "row_min": 1970,
+            "column_max": 1138,
+            "row_max": 1988,
+            "width": 113,
+            "height": 18
+        },
+        {
+            "id": 76,
+            "content": "زمان 9 نحوه ثبت",
+            "column_min": 1166,
+            "row_min": 1986,
+            "column_max": 1256,
+            "row_max": 2005,
+            "width": 90,
+            "height": 19
+        },
+        {
+            "id": 77,
+            "content": "٥a٥Iha",
+            "column_min": 431,
+            "row_min": 2064,
+            "column_max": 487,
+            "row_max": 2076,
+            "width": 56,
+            "height": 12
+        },
+        {
+            "id": 78,
+            "content": "ابمیل",
+            "column_min": 863,
+            "row_min": 2067,
+            "column_max": 902,
+            "row_max": 2083,
+            "width": 39,
+            "height": 16
+        },
+        {
+            "id": 79,
+            "content": "ارسال",
+            "column_min": 332,
+            "row_min": 2070,
+            "column_max": 386,
+            "row_max": 2097,
+            "width": 54,
+            "height": 27
+        },
+        {
+            "id": 80,
+            "content": "خبرنامه لر",
+            "column_min": 983,
+            "row_min": 2070,
+            "column_max": 1087,
+            "row_max": 2097,
+            "width": 104,
+            "height": 27
+        },
+        {
+            "id": 81,
+            "content": "عضویت",
+            "column_min": 1086,
+            "row_min": 2067,
+            "column_max": 1172,
+            "row_max": 2104,
+            "width": 86,
+            "height": 37
+        },
+        {
+            "id": 82,
+            "content": "ويدثوها",
+            "column_min": 963,
+            "row_min": 2222,
+            "column_max": 1021,
+            "row_max": 2246,
+            "width": 58,
+            "height": 24
+        },
+        {
+            "id": 83,
+            "content": "٠٧٥١٩ ١٤٥٤ 9 ٢٣",
+            "column_min": 535,
+            "row_min": 2300,
+            "column_max": 625,
+            "row_max": 2316,
+            "width": 90,
+            "height": 16
+        },
+        {
+            "id": 84,
+            "content": "٨ه ارد يبهشت ١٤٠٤",
+            "column_min": 184,
+            "row_min": 2715,
+            "column_max": 281,
+            "row_max": 2734,
+            "width": 97,
+            "height": 19
+        },
+        {
+            "id": 85,
+            "content": "خرنا مه",
+            "column_min": 323,
+            "row_min": 2719,
+            "column_max": 358,
+            "row_max": 2731,
+            "width": 35,
+            "height": 12
+        },
+        {
+            "id": 86,
+            "content": "١F٢٤ خرداد ٠٤",
+            "column_min": 596,
+            "row_min": 2719,
+            "column_max": 669,
+            "row_max": 2734,
+            "width": 73,
+            "height": 15
+        },
+        {
+            "id": 87,
+            "content": "خیرنامه",
+            "column_min": 711,
+            "row_min": 2719,
+            "column_max": 750,
+            "row_max": 2734,
+            "width": 39,
+            "height": 15
+        },
+        {
+            "id": 88,
+            "content": "IF٥f ٥ ٢١ تير",
+            "column_min": 999,
+            "row_min": 2713,
+            "column_max": 1088,
+            "row_max": 2742,
+            "width": 89,
+            "height": 29
+        },
+        {
+            "id": 89,
+            "content": "خیرنامه",
+            "column_min": 1102,
+            "row_min": 2719,
+            "column_max": 1145,
+            "row_max": 2738,
+            "width": 43,
+            "height": 19
+        },
+        {
+            "id": 90,
+            "content": "ماه ٢٥١|",
+            "column_min": 218,
+            "row_min": 2749,
+            "column_max": 274,
+            "row_max": 2765,
+            "width": 56,
+            "height": 16
+        },
+        {
+            "id": 91,
+            "content": "فرنامه",
+            "column_min": 326,
+            "row_min": 2749,
+            "column_max": 368,
+            "row_max": 2765,
+            "width": 42,
+            "height": 16
+        },
+        {
+            "id": 92,
+            "content": "خرنامه اردیبهشت ماه ١١٥٢",
+            "column_min": 596,
+            "row_min": 2749,
+            "column_max": 760,
+            "row_max": 2765,
+            "width": 164,
+            "height": 16
+        },
+        {
+            "id": 93,
+            "content": "فرنامه خردادماه ٥١ر|",
+            "column_min": 1014,
+            "row_min": 2749,
+            "column_max": 1148,
+            "row_max": 2765,
+            "width": 134,
+            "height": 16
+        },
+        {
+            "id": 94,
+            "content": "بذيرش دانشجوى خارجى",
+            "column_min": 439,
+            "row_min": 2953,
+            "column_max": 667,
+            "row_max": 2989,
+            "width": 228,
+            "height": 36
+        },
+        {
+            "id": 95,
+            "content": "اين دانشگاه دارای معتبر جنوبشرق ابران دانشكاه شهيد باهنركرمان يكي مجتمع آموزش عالىء يك يژوهشكاه دوازده دانشکد٥ . كروه آموزش چهار دانشگاه تحصبل هستند . مشفول  گرایش ٣٢٩ رشته در بیش دانشجوبان هاي موضوعي حوزه خول استادان برجسته رشته مهندسى دربيش از ٢٩٧  شمت گرایش دانشگاه هاي بزرگ ستفاد ه كامپيوتر. علوم فبزيكى علوم زبست. رباضی یذبرد . دكترى دانشجو ارشل دوره هاى کارشناسى",
+            "column_min": 149,
+            "row_min": 2996,
+            "column_max": 741,
+            "row_max": 3110,
+            "width": 592,
+            "height": 114
+        },
+        {
+            "id": 96,
+            "content": "جمع برترين دانشكاه",
+            "column_min": 154,
+            "row_min": 3110,
+            "column_max": 274,
+            "row_max": 3126,
+            "width": 120,
+            "height": 16
+        },
+        {
+            "id": 97,
+            "content": "ود0",
+            "column_min": 302,
+            "row_min": 3114,
+            "column_max": 331,
+            "row_max": 3126,
+            "width": 29,
+            "height": 12
+        },
+        {
+            "id": 98,
+            "content": "نظام رتبه بندى لايدن  تایمز",
+            "column_min": 330,
+            "row_min": 3108,
+            "column_max": 503,
+            "row_max": 3130,
+            "width": 173,
+            "height": 22
+        },
+        {
+            "id": 99,
+            "content": "دانشكاه شهيد باهنر كرمان داراى رتبه",
+            "column_min": 522,
+            "row_min": 3110,
+            "column_max": 740,
+            "row_max": 3129,
+            "width": 218,
+            "height": 19
+        },
+        {
+            "id": 100,
+            "content": "دارد .",
+            "column_min": 336,
+            "row_min": 3134,
+            "column_max": 365,
+            "row_max": 3149,
+            "width": 29,
+            "height": 15
+        },
+        {
+            "id": 101,
+            "content": " قرار دانشكاه هاى آسبا",
+            "column_min": 365,
+            "row_min": 3130,
+            "column_max": 500,
+            "row_max": 3154,
+            "width": 135,
+            "height": 24
+        },
+        {
+            "id": 102,
+            "content": " جهان اسلام",
+            "column_min": 512,
+            "row_min": 3134,
+            "column_max": 588,
+            "row_max": 3153,
+            "width": 76,
+            "height": 19
+        },
+        {
+            "id": 103,
+            "content": "ماى جوان دنيا 9 مطرح",
+            "column_min": 599,
+            "row_min": 3134,
+            "column_max": 736,
+            "row_max": 3149,
+            "width": 137,
+            "height": 15
+        },
+        {
+            "id": 104,
+            "content": "هدف مالست",
+            "column_min": 184,
+            "row_min": 3168,
+            "column_max": 257,
+            "row_max": 3180,
+            "width": 73,
+            "height": 12
+        },
+        {
+            "id": 105,
+            "content": "رشد و بالندكى انسانها",
+            "column_min": 262,
+            "row_min": 3168,
+            "column_max": 392,
+            "row_max": 3183,
+            "width": 130,
+            "height": 15
+        },
+        {
+            "id": 106,
+            "content": "نوآورى ٠ مآموربت ماست آموزش. تحقيق",
+            "column_min": 468,
+            "row_min": 3168,
+            "column_max": 699,
+            "row_max": 3183,
+            "width": 231,
+            "height": 15
+        },
+        {
+            "id": 107,
+            "content": "دانش امروز آست گرو",
+            "column_min": 198,
+            "row_min": 3200,
+            "column_max": 322,
+            "row_max": 3225,
+            "width": 124,
+            "height": 25
+        },
+        {
+            "id": 108,
+            "content": "مردم اس",
+            "column_min": 505,
+            "row_min": 3205,
+            "column_max": 568,
+            "row_max": 3217,
+            "width": 63,
+            "height": 12
+        },
+        {
+            "id": 109,
+            "content": "اممة خادم دانشکاه .",
+            "column_min": 579,
+            "row_min": 3201,
+            "column_max": 699,
+            "row_max": 3217,
+            "width": 120,
+            "height": 16
+        },
+        {
+            "id": 110,
+            "content": "بذيرش دانشجو",
+            "column_min": 622,
+            "row_min": 3265,
+            "column_max": 731,
+            "row_max": 3289,
+            "width": 109,
+            "height": 24
+        },
+        {
+            "id": 111,
+            "content": "لتحصبلان فارغ",
+            "column_min": 437,
+            "row_min": 3512,
+            "column_max": 534,
+            "row_max": 3527,
+            "width": 97,
+            "height": 15
+        },
+        {
+            "id": 112,
+            "content": "رشته و گرايش",
+            "column_min": 673,
+            "row_min": 3508,
+            "column_max": 764,
+            "row_max": 3532,
+            "width": 91,
+            "height": 24
+        },
+        {
+            "id": 113,
+            "content": "دانشجوی فمال",
+            "column_min": 906,
+            "row_min": 3512,
+            "column_max": 1000,
+            "row_max": 3527,
+            "width": 94,
+            "height": 15
+        },
+        {
+            "id": 114,
+            "content": "اعضا هيات علمو",
+            "column_min": 1136,
+            "row_min": 3512,
+            "column_max": 1239,
+            "row_max": 3527,
+            "width": 103,
+            "height": 15
+        },
+        {
+            "id": 115,
+            "content": "نظرات",
+            "column_min": 288,
+            "row_min": 3659,
+            "column_max": 342,
+            "row_max": 3684,
+            "width": 54,
+            "height": 25
+        },
+        {
+            "id": 116,
+            "content": "بيوندهاي مرتبط",
+            "column_min": 463,
+            "row_min": 3659,
+            "column_max": 589,
+            "row_max": 3687,
+            "width": 126,
+            "height": 28
+        },
+        {
+            "id": 117,
+            "content": "سریع دسترسی",
+            "column_min": 716,
+            "row_min": 3660,
+            "column_max": 825,
+            "row_max": 3687,
+            "width": 109,
+            "height": 27
+        },
+        {
+            "id": 118,
+            "content": "برای خول بدشنهادات",
+            "column_min": 184,
+            "row_min": 3714,
+            "column_max": 325,
+            "row_max": 3733,
+            "width": 141,
+            "height": 19
+        },
+        {
+            "id": 119,
+            "content": "انتةال",
+            "column_min": 360,
+            "row_min": 3714,
+            "column_max": 399,
+            "row_max": 3727,
+            "width": 39,
+            "height": 13
+        },
+        {
+            "id": 120,
+            "content": "فیری",
+            "column_min": 515,
+            "row_min": 3721,
+            "column_max": 544,
+            "row_max": 3733,
+            "width": 29,
+            "height": 12
+        },
+        {
+            "id": 121,
+            "content": "عظم . مفام",
+            "column_min": 549,
+            "row_min": 3718,
+            "column_max": 615,
+            "row_max": 3733,
+            "width": 66,
+            "height": 15
+        },
+        {
+            "id": 122,
+            "content": "موزشو نارنماء جامع",
+            "column_min": 761,
+            "row_min": 3718,
+            "column_max": 881,
+            "row_max": 3733,
+            "width": 120,
+            "height": 15
+        },
+        {
+            "id": 123,
+            "content": "ارسال کنیل",
+            "column_min": 329,
+            "row_min": 3731,
+            "column_max": 399,
+            "row_max": 3747,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 124,
+            "content": "جمهوری اسلامى ابران",
+            "column_min": 481,
+            "row_min": 3748,
+            "column_max": 598,
+            "row_max": 3767,
+            "width": 117,
+            "height": 19
+        },
+        {
+            "id": 125,
+            "content": "اطلاعات",
+            "column_min": 748,
+            "row_min": 3748,
+            "column_max": 794,
+            "row_max": 3764,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 126,
+            "content": "مل لررث",
+            "column_min": 836,
+            "row_min": 3752,
+            "column_max": 881,
+            "row_max": 3764,
+            "width": 45,
+            "height": 12
+        },
+        {
+            "id": 127,
+            "content": "ایمیل",
+            "column_min": 339,
+            "row_min": 3775,
+            "column_max": 379,
+            "row_max": 3794,
+            "width": 40,
+            "height": 19
+        },
+        {
+            "id": 128,
+            "content": "فناوری",
+            "column_min": 468,
+            "row_min": 3782,
+            "column_max": 507,
+            "row_max": 3797,
+            "width": 39,
+            "height": 15
+        },
+        {
+            "id": 129,
+            "content": "تممممات",
+            "column_min": 518,
+            "row_min": 3782,
+            "column_max": 571,
+            "row_max": 3794,
+            "width": 53,
+            "height": 12
+        },
+        {
+            "id": 130,
+            "content": "وزارت علوم ٠",
+            "column_min": 576,
+            "row_min": 3782,
+            "column_max": 642,
+            "row_max": 3797,
+            "width": 66,
+            "height": 15
+        },
+        {
+            "id": 131,
+            "content": "امنبت فضاع مجازى",
+            "column_min": 771,
+            "row_min": 3772,
+            "column_max": 885,
+            "row_max": 3787,
+            "width": 114,
+            "height": 15
+        },
+        {
+            "id": 132,
+            "content": "مبدان يزومش ٠",
+            "column_min": 967,
+            "row_min": 3779,
+            "column_max": 1057,
+            "row_max": 3791,
+            "width": 90,
+            "height": 12
+        },
+        {
+            "id": 133,
+            "content": "كرمان بزرگراه امام خمينى آدرس",
+            "column_min": 1062,
+            "row_min": 3775,
+            "column_max": 1246,
+            "row_max": 3794,
+            "width": 184,
+            "height": 19
+        },
+        {
+            "id": 134,
+            "content": "يبكبرى تحلفات ثبت",
+            "column_min": 758,
+            "row_min": 3802,
+            "column_max": 881,
+            "row_max": 3821,
+            "width": 123,
+            "height": 19
+        },
+        {
+            "id": 135,
+            "content": "دانشكاه شهيد باهنركرمان ",
+            "column_min": 1095,
+            "row_min": 3795,
+            "column_max": 1243,
+            "row_max": 3814,
+            "width": 148,
+            "height": 19
+        },
+        {
+            "id": 136,
+            "content": "ملٰی",
+            "column_min": 589,
+            "row_min": 3816,
+            "column_max": 615,
+            "row_max": 3831,
+            "width": 26,
+            "height": 15
+        },
+        {
+            "id": 137,
+            "content": "٦ ٢ا را رشا",
+            "column_min": 836,
+            "row_min": 3826,
+            "column_max": 881,
+            "row_max": 3838,
+            "width": 45,
+            "height": 12
+        },
+        {
+            "id": 138,
+            "content": "عنوان",
+            "column_min": 339,
+            "row_min": 3833,
+            "column_max": 375,
+            "row_max": 3851,
+            "width": 36,
+            "height": 18
+        },
+        {
+            "id": 139,
+            "content": "  ٤ ٥٣٤٠٣٣٢٥٧١",
+            "column_min": 1095,
+            "row_min": 3833,
+            "column_max": 1189,
+            "row_max": 3845,
+            "width": 94,
+            "height": 12
+        },
+        {
+            "id": 140,
+            "content": "تلفن",
+            "column_min": 1214,
+            "row_min": 3833,
+            "column_max": 1243,
+            "row_max": 3848,
+            "width": 29,
+            "height": 15
+        },
+        {
+            "id": 141,
+            "content": "دانشكاه هاى وزارت",
+            "column_min": 532,
+            "row_min": 3843,
+            "column_max": 642,
+            "row_max": 3862,
+            "width": 110,
+            "height": 19
+        },
+        {
+            "id": 142,
+            "content": "مای",
+            "column_min": 748,
+            "row_min": 3860,
+            "column_max": 770,
+            "row_max": 3875,
+            "width": 22,
+            "height": 15
+        },
+        {
+            "id": 143,
+            "content": "شماره تماس ,",
+            "column_min": 770,
+            "row_min": 3853,
+            "column_max": 846,
+            "row_max": 3877,
+            "width": 76,
+            "height": 24
+        },
+        {
+            "id": 144,
+            "content": "لىست",
+            "column_min": 846,
+            "row_min": 3860,
+            "column_max": 881,
+            "row_max": 3872,
+            "width": 35,
+            "height": 12
+        },
+        {
+            "id": 145,
+            "content": "٥؟٣٣٢٥٧١",
+            "column_min": 1133,
+            "row_min": 3870,
+            "column_max": 1202,
+            "row_max": 3882,
+            "width": 69,
+            "height": 12
+        },
+        {
+            "id": 146,
+            "content": "وارد نمابيد",
+            "column_min": 245,
+            "row_min": 3883,
+            "column_max": 308,
+            "row_max": 3899,
+            "width": 63,
+            "height": 16
+        },
+        {
+            "id": 147,
+            "content": "متن حون",
+            "column_min": 319,
+            "row_min": 3887,
+            "column_max": 372,
+            "row_max": 3899,
+            "width": 53,
+            "height": 12
+        },
+        {
+            "id": 148,
+            "content": "صندوق رفاه دانشجويان",
+            "column_min": 506,
+            "row_min": 3873,
+            "column_max": 643,
+            "row_max": 3899,
+            "width": 137,
+            "height": 26
+        },
+        {
+            "id": 149,
+            "content": "دانشکاه",
+            "column_min": 836,
+            "row_min": 3876,
+            "column_max": 881,
+            "row_max": 3892,
+            "width": 45,
+            "height": 16
+        },
+        {
+            "id": 150,
+            "content": "سازمان",
+            "column_min": 599,
+            "row_min": 3910,
+            "column_max": 642,
+            "row_max": 3926,
+            "width": 43,
+            "height": 16
+        },
+        {
+            "id": 151,
+            "content": "سامانه هاى الكترونيكى",
+            "column_min": 754,
+            "row_min": 3909,
+            "column_max": 882,
+            "row_max": 3933,
+            "width": 128,
+            "height": 24
+        },
+        {
+            "id": 152,
+            "content": "٣٤٣٩ ٩١؟٧٢١ کدیست",
+            "column_min": 1106,
+            "row_min": 3907,
+            "column_max": 1246,
+            "row_max": 3922,
+            "width": 140,
+            "height": 15
+        },
+        {
+            "id": 153,
+            "content": "کارمندان",
+            "column_min": 832,
+            "row_min": 3934,
+            "column_max": 881,
+            "row_max": 3949,
+            "width": 49,
+            "height": 15
+        },
+        {
+            "id": 154,
+            "content": "chancelloruk ac ir",
+            "column_min": 1018,
+            "row_min": 3944,
+            "column_max": 1145,
+            "row_max": 3959,
+            "width": 127,
+            "height": 15
+        },
+        {
+            "id": 155,
+            "content": "الكترونيک بست",
+            "column_min": 1153,
+            "row_min": 3944,
+            "column_max": 1246,
+            "row_max": 3963,
+            "width": 93,
+            "height": 19
+        },
+        {
+            "id": 156,
+            "content": "عرات بروفابل اعضاء علمی",
+            "column_min": 730,
+            "row_min": 3964,
+            "column_max": 881,
+            "row_max": 3984,
+            "width": 151,
+            "height": 20
+        },
+        {
+            "id": 157,
+            "content": "Captcha",
+            "column_min": 198,
+            "row_min": 4001,
+            "column_max": 254,
+            "row_max": 4017,
+            "width": 56,
+            "height": 16
+        },
+        {
+            "id": 158,
+            "content": "ارسال",
+            "column_min": 336,
+            "row_min": 4072,
+            "column_max": 379,
+            "row_max": 4088,
+            "width": 43,
+            "height": 16
+        },
+        {
+            "id": 159,
+            "content": "٧ وiر",
+            "column_min": 441,
+            "row_min": 4123,
+            "column_max": 473,
+            "row_max": 4135,
+            "width": 32,
+            "height": 12
+        },
+        {
+            "id": 160,
+            "content": "٠ ٦١ ،؛ ٨١٤ ،؛،",
+            "column_min": 498,
+            "row_min": 4119,
+            "column_max": 564,
+            "row_max": 4132,
+            "width": 66,
+            "height": 13
+        },
+        {
+            "id": 161,
+            "content": "عادیا",
+            "column_min": 778,
+            "row_min": 4123,
+            "column_max": 807,
+            "row_max": 4138,
+            "width": 29,
+            "height": 15
+        },
+        {
+            "id": 162,
+            "content": "اطلاعیه",
+            "column_min": 329,
+            "row_min": 4217,
+            "column_max": 382,
+            "row_max": 4233,
+            "width": 53,
+            "height": 16
+        },
+        {
+            "id": 163,
+            "content": "اخبار 9",
+            "column_min": 382,
+            "row_min": 4216,
+            "column_max": 434,
+            "row_max": 4241,
+            "width": 52,
+            "height": 25
+        },
+        {
+            "id": 164,
+            "content": "درباره دانشگاه",
+            "column_min": 500,
+            "row_min": 4213,
+            "column_max": 599,
+            "row_max": 4237,
+            "width": 99,
+            "height": 24
+        },
+        {
+            "id": 165,
+            "content": "اذذرل",
+            "column_min": 620,
+            "row_min": 4214,
+            "column_max": 649,
+            "row_max": 4226,
+            "width": 29,
+            "height": 12
+        },
+        {
+            "id": 166,
+            "content": "دانشگاه زندگی",
+            "column_min": 659,
+            "row_min": 4213,
+            "column_max": 781,
+            "row_max": 4241,
+            "width": 122,
+            "height": 28
+        },
+        {
+            "id": 167,
+            "content": "بژوهش",
+            "column_min": 858,
+            "row_min": 4216,
+            "column_max": 920,
+            "row_max": 4241,
+            "width": 62,
+            "height": 25
+        },
+        {
+            "id": 168,
+            "content": "زديد",
+            "column_min": 964,
+            "row_min": 4214,
+            "column_max": 989,
+            "row_max": 4229,
+            "width": 25,
+            "height": 15
+        },
+        {
+            "id": 169,
+            "content": "آموزش",
+            "column_min": 1034,
+            "row_min": 4216,
+            "column_max": 1088,
+            "row_max": 4241,
+            "width": 54,
+            "height": 25
+        },
+        {
+            "id": 170,
+            "content": "١٥C",
+            "column_min": 616,
+            "row_min": 4244,
+            "column_max": 645,
+            "row_max": 4256,
+            "width": 29,
+            "height": 12
+        },
+        {
+            "id": 171,
+            "content": "مفطع ..",
+            "column_min": 1177,
+            "row_min": 1693,
+            "column_max": 1217,
+            "row_max": 1717,
+            "width": 40,
+            "height": 24
+        },
+        {
+            "id": 172,
+            "content": "کشور",
+            "column_min": 269,
+            "row_min": 1904,
+            "column_max": 310,
+            "row_max": 1931,
+            "width": 41,
+            "height": 27
+        },
+        {
+            "id": 173,
+            "content": "نحوه ",
+            "column_min": 1049,
+            "row_min": 1915,
+            "column_max": 1089,
+            "row_max": 1935,
+            "width": 40,
+            "height": 20
+        },
+        {
+            "id": 174,
+            "content": "کشور |",
+            "column_min": 958,
+            "row_min": 1966,
+            "column_max": 997,
+            "row_max": 1987,
+            "width": 39,
+            "height": 21
+        },
+        {
+            "id": 175,
+            "content": "ggeavi",
+            "column_min": 575,
+            "row_min": 2044,
+            "column_max": 671,
+            "row_max": 2088,
+            "width": 96,
+            "height": 44
+        },
+        {
+            "id": 176,
+            "content": "فروردین",
+            "column_min": 273,
+            "row_min": 2748,
+            "column_max": 326,
+            "row_max": 2770,
+            "width": 53,
+            "height": 22
+        },
+        {
+            "id": 177,
+            "content": "آبندهی",
+            "column_min": 347,
+            "row_min": 3199,
+            "column_max": 394,
+            "row_max": 3221,
+            "width": 47,
+            "height": 22
+        },
+        {
+            "id": 178,
+            "content": "فناوری",
+            "column_min": 793,
+            "row_min": 3746,
+            "column_max": 836,
+            "row_max": 3770,
+            "width": 43,
+            "height": 24
+        },
+        {
+            "id": 179,
+            "content": "نخبکان ",
+            "column_min": 543,
+            "row_min": 3809,
+            "column_max": 589,
+            "row_max": 3831,
+            "width": 46,
+            "height": 22
+        },
+        {
+            "id": 180,
+            "content": "ولسر",
+            "column_min": 1208,
+            "row_min": 3867,
+            "column_max": 1243,
+            "row_max": 3886,
+            "width": 35,
+            "height": 19
+        },
+        {
+            "id": 181,
+            "content": "وظبمه",
+            "column_min": 531,
+            "row_min": 3907,
+            "column_max": 571,
+            "row_max": 3925,
+            "width": 40,
+            "height": 18
+        }
+    ]
+}

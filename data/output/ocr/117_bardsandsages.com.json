@@ -1,0 +1,639 @@
+{
+    "img_shape": [
+        1698,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "ards and Sages Publishing Everyning Iromi angels 20mbics sIIicc 2002",
+            "column_min": 687,
+            "row_min": 47,
+            "column_max": 915,
+            "row_max": 113,
+            "width": 228,
+            "height": 66
+        },
+        {
+            "id": 1,
+            "content": "HOME",
+            "column_min": 589,
+            "row_min": 153,
+            "column_max": 627,
+            "row_max": 167,
+            "width": 38,
+            "height": 14
+        },
+        {
+            "id": 2,
+            "content": "LITERARY OFFERINGS",
+            "column_min": 649,
+            "row_min": 153,
+            "column_max": 773,
+            "row_max": 167,
+            "width": 124,
+            "height": 14
+        },
+        {
+            "id": 3,
+            "content": "PATHFINDER 5YSTEM KARM RPG",
+            "column_min": 795,
+            "row_min": 153,
+            "column_max": 995,
+            "row_max": 167,
+            "width": 200,
+            "height": 14
+        },
+        {
+            "id": 4,
+            "content": "SOGL PRODUCTS",
+            "column_min": 1013,
+            "row_min": 153,
+            "column_max": 1119,
+            "row_max": 167,
+            "width": 106,
+            "height": 14
+        },
+        {
+            "id": 5,
+            "content": "CONTACT U5 ",
+            "column_min": 1141,
+            "row_min": 153,
+            "column_max": 1219,
+            "row_max": 167,
+            "width": 78,
+            "height": 14
+        },
+        {
+            "id": 6,
+            "content": "WRITING ADVICE",
+            "column_min": 1239,
+            "row_min": 151,
+            "column_max": 1339,
+            "row_max": 167,
+            "width": 100,
+            "height": 16
+        },
+        {
+            "id": 7,
+            "content": "Feel free to stalk us",
+            "column_min": 624,
+            "row_min": 194,
+            "column_max": 892,
+            "row_max": 222,
+            "width": 268,
+            "height": 28
+        },
+        {
+            "id": 8,
+            "content": "For information on submitting work to Bards and Sages Publishing Read our submissionguidelines ",
+            "column_min": 994,
+            "row_min": 191,
+            "column_max": 1302,
+            "row_max": 253,
+            "width": 308,
+            "height": 62
+        },
+        {
+            "id": 9,
+            "content": "online",
+            "column_min": 714,
+            "row_min": 224,
+            "column_max": 802,
+            "row_max": 250,
+            "width": 88,
+            "height": 26
+        },
+        {
+            "id": 10,
+            "content": "Just don't show up at my house, okay?",
+            "column_min": 600,
+            "row_min": 252,
+            "column_max": 913,
+            "row_max": 279,
+            "width": 313,
+            "height": 27
+        },
+        {
+            "id": 11,
+            "content": "Do not use this form to check the status",
+            "column_min": 989,
+            "row_min": 261,
+            "column_max": 1313,
+            "row_max": 281,
+            "width": 324,
+            "height": 20
+        },
+        {
+            "id": 12,
+            "content": "of submissions  Please check the",
+            "column_min": 1017,
+            "row_min": 281,
+            "column_max": 1281,
+            "row_max": 299,
+            "width": 264,
+            "height": 18
+        },
+        {
+            "id": 13,
+            "content": "Submission Queue Status page for",
+            "column_min": 1006,
+            "row_min": 298,
+            "column_max": 1290,
+            "row_max": 322,
+            "width": 284,
+            "height": 24
+        },
+        {
+            "id": 14,
+            "content": "information",
+            "column_min": 1098,
+            "row_min": 320,
+            "column_max": 1194,
+            "row_max": 336,
+            "width": 96,
+            "height": 16
+        },
+        {
+            "id": 15,
+            "content": "To withdraw a submission or to query about a submission please use the",
+            "column_min": 998,
+            "row_min": 346,
+            "column_max": 1300,
+            "row_max": 387,
+            "width": 302,
+            "height": 41
+        },
+        {
+            "id": 16,
+            "content": "address statusobardsandsages co",
+            "column_min": 999,
+            "row_min": 387,
+            "column_max": 1295,
+            "row_max": 407,
+            "width": 296,
+            "height": 20
+        },
+        {
+            "id": 17,
+            "content": "Do not use this form to join our mailing list. Click here tcjoin the mailing list",
+            "column_min": 991,
+            "row_min": 415,
+            "column_max": 1307,
+            "row_max": 456,
+            "width": 316,
+            "height": 41
+        },
+        {
+            "id": 18,
+            "content": "If you represent a Convention  Book Fair , or Other Event  please use the form on",
+            "column_min": 980,
+            "row_min": 460,
+            "column_max": 1314,
+            "row_max": 501,
+            "width": 334,
+            "height": 41
+        },
+        {
+            "id": 19,
+            "content": "Follow us on Twitter",
+            "column_min": 652,
+            "row_min": 484,
+            "column_max": 864,
+            "row_max": 508,
+            "width": 212,
+            "height": 24
+        },
+        {
+            "id": 20,
+            "content": "the Conention Page",
+            "column_min": 1063,
+            "row_min": 501,
+            "column_max": 1231,
+            "row_max": 521,
+            "width": 168,
+            "height": 20
+        },
+        {
+            "id": 21,
+            "content": "@bardsandsages",
+            "column_min": 665,
+            "row_min": 506,
+            "column_max": 844,
+            "row_max": 536,
+            "width": 179,
+            "height": 30
+        },
+        {
+            "id": 22,
+            "content": "If you have general questions, media queries comments, suggestions  please share them with us using the form",
+            "column_min": 980,
+            "row_min": 528,
+            "column_max": 1316,
+            "row_max": 590,
+            "width": 336,
+            "height": 62
+        },
+        {
+            "id": 23,
+            "content": "below",
+            "column_min": 1119,
+            "row_min": 589,
+            "column_max": 1173,
+            "row_max": 605,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 24,
+            "content": "We have a strict privacy policy that you",
+            "column_min": 988,
+            "row_min": 612,
+            "column_max": 1308,
+            "row_max": 638,
+            "width": 320,
+            "height": 26
+        },
+        {
+            "id": 25,
+            "content": "can read here",
+            "column_min": 1083,
+            "row_min": 637,
+            "column_max": 1209,
+            "row_max": 655,
+            "width": 126,
+            "height": 18
+        },
+        {
+            "id": 26,
+            "content": "If you are unable to use the form below, you can send general inquiries to",
+            "column_min": 986,
+            "row_min": 662,
+            "column_max": 1312,
+            "row_max": 703,
+            "width": 326,
+            "height": 41
+        },
+        {
+            "id": 27,
+            "content": "adminobardsandsages co",
+            "column_min": 1032,
+            "row_min": 704,
+            "column_max": 1263,
+            "row_max": 722,
+            "width": 231,
+            "height": 18
+        },
+        {
+            "id": 28,
+            "content": "First Name",
+            "column_min": 997,
+            "row_min": 751,
+            "column_max": 1067,
+            "row_max": 765,
+            "width": 70,
+            "height": 14
+        },
+        {
+            "id": 29,
+            "content": "Last Name:",
+            "column_min": 995,
+            "row_min": 821,
+            "column_max": 1069,
+            "row_max": 835,
+            "width": 74,
+            "height": 14
+        },
+        {
+            "id": 30,
+            "content": "Do not use this contact form to tell us",
+            "column_min": 607,
+            "row_min": 845,
+            "column_max": 911,
+            "row_max": 863,
+            "width": 304,
+            "height": 18
+        },
+        {
+            "id": 31,
+            "content": "about your search engine optimization",
+            "column_min": 603,
+            "row_min": 867,
+            "column_max": 915,
+            "row_max": 885,
+            "width": 312,
+            "height": 18
+        },
+        {
+            "id": 32,
+            "content": "services or web traffic services  ١٤",
+            "column_min": 613,
+            "row_min": 883,
+            "column_max": 903,
+            "row_max": 903,
+            "width": 290,
+            "height": 20
+        },
+        {
+            "id": 33,
+            "content": "Email:",
+            "column_min": 997,
+            "row_min": 889,
+            "column_max": 1039,
+            "row_max": 903,
+            "width": 42,
+            "height": 14
+        },
+        {
+            "id": 34,
+            "content": "aren't interested in such services and will",
+            "column_min": 591,
+            "row_min": 905,
+            "column_max": 925,
+            "row_max": 923,
+            "width": 334,
+            "height": 18
+        },
+        {
+            "id": 35,
+            "content": "simply blacklist your email address and",
+            "column_min": 595,
+            "row_min": 925,
+            "column_max": 919,
+            "row_max": 945,
+            "width": 324,
+            "height": 20
+        },
+        {
+            "id": 36,
+            "content": "report you for spam",
+            "column_min": 672,
+            "row_min": 945,
+            "column_max": 843,
+            "row_max": 966,
+            "width": 171,
+            "height": 21
+        },
+        {
+            "id": 37,
+            "content": "Feedback Topic:",
+            "column_min": 995,
+            "row_min": 959,
+            "column_max": 1101,
+            "row_max": 975,
+            "width": 106,
+            "height": 16
+        },
+        {
+            "id": 38,
+            "content": "Mecia Incuiries",
+            "column_min": 1001,
+            "row_min": 987,
+            "column_max": 1103,
+            "row_max": 1003,
+            "width": 102,
+            "height": 16
+        },
+        {
+            "id": 39,
+            "content": "Comments:",
+            "column_min": 997,
+            "row_min": 1019,
+            "column_max": 1069,
+            "row_max": 1033,
+            "width": 72,
+            "height": 14
+        },
+        {
+            "id": 40,
+            "content": "Please share your thoughts",
+            "column_min": 997,
+            "row_min": 1271,
+            "column_max": 1155,
+            "row_max": 1285,
+            "width": 158,
+            "height": 14
+        },
+        {
+            "id": 41,
+            "content": "questions",
+            "column_min": 1171,
+            "row_min": 1271,
+            "column_max": 1229,
+            "row_max": 1285,
+            "width": 58,
+            "height": 14
+        },
+        {
+            "id": 42,
+            "content": "Submit Your Message:",
+            "column_min": 997,
+            "row_min": 1303,
+            "column_max": 1139,
+            "row_max": 1317,
+            "width": 142,
+            "height": 14
+        },
+        {
+            "id": 43,
+            "content": "Subrnit",
+            "column_min": 1003,
+            "row_min": 1335,
+            "column_max": 1047,
+            "row_max": 1349,
+            "width": 44,
+            "height": 14
+        },
+        {
+            "id": 44,
+            "content": "Reset",
+            "column_min": 1083,
+            "row_min": 1335,
+            "column_max": 1121,
+            "row_max": 1349,
+            "width": 38,
+            "height": 14
+        },
+        {
+            "id": 45,
+            "content": "We usually respond within 24 hours ",
+            "column_min": 995,
+            "row_min": 1367,
+            "column_max": 1201,
+            "row_max": 1381,
+            "width": 206,
+            "height": 14
+        },
+        {
+            "id": 46,
+            "content": "Bards and Sages Publishing",
+            "column_min": 583,
+            "row_min": 1499,
+            "column_max": 745,
+            "row_max": 1515,
+            "width": 162,
+            "height": 16
+        },
+        {
+            "id": 47,
+            "content": "Copyright 2022 Bards and Sages Publishing All rights",
+            "column_min": 979,
+            "row_min": 1499,
+            "column_max": 1289,
+            "row_max": 1515,
+            "width": 310,
+            "height": 16
+        },
+        {
+            "id": 48,
+            "content": "٤ ٢5٤١٦٧٤٥",
+            "column_min": 979,
+            "row_min": 1513,
+            "column_max": 1033,
+            "row_max": 1525,
+            "width": 54,
+            "height": 12
+        },
+        {
+            "id": 49,
+            "content": "United States",
+            "column_min": 583,
+            "row_min": 1525,
+            "column_max": 663,
+            "row_max": 1539,
+            "width": 80,
+            "height": 14
+        },
+        {
+            "id": 50,
+            "content": "Follow L5:",
+            "column_min": 583,
+            "row_min": 1541,
+            "column_max": 643,
+            "row_max": 1555,
+            "width": 60,
+            "height": 14
+        },
+        {
+            "id": 51,
+            "content": "This site",
+            "column_min": 979,
+            "row_min": 1537,
+            "column_max": 1029,
+            "row_max": 1553,
+            "width": 50,
+            "height": 16
+        },
+        {
+            "id": 52,
+            "content": "an Indiebound org affiliate and included affiliate",
+            "column_min": 1043,
+            "row_min": 1537,
+            "column_max": 1317,
+            "row_max": 1553,
+            "width": 274,
+            "height": 16
+        },
+        {
+            "id": 53,
+            "content": "links",
+            "column_min": 979,
+            "row_min": 1551,
+            "column_max": 1007,
+            "row_max": 1565,
+            "width": 28,
+            "height": 14
+        },
+        {
+            "id": 54,
+            "content": "This site",
+            "column_min": 979,
+            "row_min": 1563,
+            "column_max": 1029,
+            "row_max": 1579,
+            "width": 50,
+            "height": 16
+        },
+        {
+            "id": 55,
+            "content": "4/1 4/11420/7",
+            "column_min": 1043,
+            "row_min": 1565,
+            "column_max": 1109,
+            "row_max": 1577,
+            "width": 66,
+            "height": 12
+        },
+        {
+            "id": 56,
+            "content": "١٦ ٥٥",
+            "column_min": 1112,
+            "row_min": 1566,
+            "column_max": 1136,
+            "row_max": 1574,
+            "width": 24,
+            "height": 8
+        },
+        {
+            "id": 57,
+            "content": "Affiliate anid inicludes afffiliate",
+            "column_min": 1139,
+            "row_min": 1563,
+            "column_max": 1307,
+            "row_max": 1577,
+            "width": 168,
+            "height": 14
+        },
+        {
+            "id": 58,
+            "content": "links",
+            "column_min": 979,
+            "row_min": 1577,
+            "column_max": 1007,
+            "row_max": 1591,
+            "width": 28,
+            "height": 14
+        },
+        {
+            "id": 59,
+            "content": "This site",
+            "column_min": 979,
+            "row_min": 1591,
+            "column_max": 1029,
+            "row_max": 1605,
+            "width": 50,
+            "height": 14
+        },
+        {
+            "id": 60,
+            "content": "Smashwords com Affiliate and includes affiliate",
+            "column_min": 1053,
+            "row_min": 1589,
+            "column_max": 1325,
+            "row_max": 1605,
+            "width": 272,
+            "height": 16
+        },
+        {
+            "id": 61,
+            "content": "links",
+            "column_min": 979,
+            "row_min": 1603,
+            "column_max": 1007,
+            "row_max": 1617,
+            "width": 28,
+            "height": 14
+        },
+        {
+            "id": 62,
+            "content": "This site includes affiliate links Drivethrurpg Erivethrufiction Affiliate and",
+            "column_min": 979,
+            "row_min": 1615,
+            "column_max": 1293,
+            "row_max": 1643,
+            "width": 314,
+            "height": 28
+        }
+    ]
+}

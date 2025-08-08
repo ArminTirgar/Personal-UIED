@@ -1,0 +1,1279 @@
+{
+    "img_shape": [
+        3526,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "تومان",
+            "column_min": 122,
+            "row_min": 43,
+            "column_max": 160,
+            "row_max": 56,
+            "width": 38,
+            "height": 13
+        },
+        {
+            "id": 1,
+            "content": "موسسه فرهنگى هنرى ;١٧ المللح وانتشارات بين",
+            "column_min": 1041,
+            "row_min": 16,
+            "column_max": 1306,
+            "row_max": 94,
+            "width": 265,
+            "height": 78
+        },
+        {
+            "id": 2,
+            "content": "جدتجو",
+            "column_min": 828,
+            "row_min": 45,
+            "column_max": 882,
+            "row_max": 61,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 3,
+            "content": "ورود / تبت",
+            "column_min": 142,
+            "row_min": 122,
+            "column_max": 202,
+            "row_max": 141,
+            "width": 60,
+            "height": 19
+        },
+        {
+            "id": 4,
+            "content": "زبان",
+            "column_min": 701,
+            "row_min": 122,
+            "column_max": 728,
+            "row_max": 138,
+            "width": 27,
+            "height": 16
+        },
+        {
+            "id": 5,
+            "content": "تماس با",
+            "column_min": 756,
+            "row_min": 120,
+            "column_max": 802,
+            "row_max": 135,
+            "width": 46,
+            "height": 15
+        },
+        {
+            "id": 6,
+            "content": "دربارد /",
+            "column_min": 830,
+            "row_min": 120,
+            "column_max": 865,
+            "row_max": 138,
+            "width": 35,
+            "height": 18
+        },
+        {
+            "id": 7,
+            "content": "اخبار فروشكاه",
+            "column_min": 891,
+            "row_min": 120,
+            "column_max": 984,
+            "row_max": 138,
+            "width": 93,
+            "height": 18
+        },
+        {
+            "id": 8,
+            "content": "خانه",
+            "column_min": 1001,
+            "row_min": 120,
+            "column_max": 1028,
+            "row_max": 135,
+            "width": 27,
+            "height": 15
+        },
+        {
+            "id": 9,
+            "content": "دسته بندى فروشكاه",
+            "column_min": 1166,
+            "row_min": 120,
+            "column_max": 1273,
+            "row_max": 138,
+            "width": 107,
+            "height": 18
+        },
+        {
+            "id": 10,
+            "content": "8OINN/غIINOK0اi80510[39",
+            "column_min": 200,
+            "row_min": 313,
+            "column_max": 356,
+            "row_max": 331,
+            "width": 156,
+            "height": 18
+        },
+        {
+            "id": 11,
+            "content": "01",
+            "column_min": 230,
+            "row_min": 337,
+            "column_max": 259,
+            "row_max": 350,
+            "width": 29,
+            "height": 13
+        },
+        {
+            "id": 12,
+            "content": "گفتگوی ادیان وفرهنگ",
+            "column_min": 991,
+            "row_min": 674,
+            "column_max": 1199,
+            "row_max": 707,
+            "width": 208,
+            "height": 33
+        },
+        {
+            "id": 13,
+            "content": "جدیدترین کتاب ها",
+            "column_min": 1149,
+            "row_min": 774,
+            "column_max": 1319,
+            "row_max": 807,
+            "width": 170,
+            "height": 33
+        },
+        {
+            "id": 14,
+            "content": "تس! لممورنی ذ :",
+            "column_min": 150,
+            "row_min": 841,
+            "column_max": 226,
+            "row_max": 857,
+            "width": 76,
+            "height": 16
+        },
+        {
+            "id": 15,
+            "content": "الافكارالحضارية للنخبالمماصرة العالم الاسلامي",
+            "column_min": 672,
+            "row_min": 922,
+            "column_max": 783,
+            "row_max": 994,
+            "width": 111,
+            "height": 72
+        },
+        {
+            "id": 16,
+            "content": "GIMUZATIONHI",
+            "column_min": 902,
+            "row_min": 938,
+            "column_max": 1011,
+            "row_max": 954,
+            "width": 109,
+            "height": 16
+        },
+        {
+            "id": 17,
+            "content": "پلیّ میّان دوتمّدّن باسّتانیّ ایرانویُوثان",
+            "column_min": 467,
+            "row_min": 952,
+            "column_max": 579,
+            "row_max": 1020,
+            "width": 112,
+            "height": 68
+        },
+        {
+            "id": 18,
+            "content": "IHOUGITS OF CUNTEMPORARY",
+            "column_min": 897,
+            "row_min": 952,
+            "column_max": 1017,
+            "row_max": 984,
+            "width": 120,
+            "height": 32
+        },
+        {
+            "id": 19,
+            "content": "SGHULRS UF THE",
+            "column_min": 891,
+            "row_min": 982,
+            "column_max": 1025,
+            "row_max": 998,
+            "width": 134,
+            "height": 16
+        },
+        {
+            "id": 20,
+            "content": "ISLAMIC WURL",
+            "column_min": 899,
+            "row_min": 996,
+            "column_max": 1017,
+            "row_max": 1014,
+            "width": 118,
+            "height": 18
+        },
+        {
+            "id": 21,
+            "content": "صنایعخلاق و فرهنگ درشرق آسیا",
+            "column_min": 1200,
+            "row_min": 1012,
+            "column_max": 1278,
+            "row_max": 1073,
+            "width": 78,
+            "height": 61
+        },
+        {
+            "id": 22,
+            "content": "بریان مورن",
+            "column_min": 1200,
+            "row_min": 1087,
+            "column_max": 1257,
+            "row_max": 1100,
+            "width": 57,
+            "height": 13
+        },
+        {
+            "id": 23,
+            "content": "فرهنگ ژاپن ) جلد دوم (",
+            "column_min": 147,
+            "row_min": 1125,
+            "column_max": 281,
+            "row_max": 1146,
+            "width": 134,
+            "height": 21
+        },
+        {
+            "id": 24,
+            "content": "جامعه",
+            "column_min": 290,
+            "row_min": 1128,
+            "column_max": 328,
+            "row_max": 1141,
+            "width": 38,
+            "height": 13
+        },
+        {
+            "id": 25,
+            "content": "روائت",
+            "column_min": 387,
+            "row_min": 1128,
+            "column_max": 422,
+            "row_max": 1141,
+            "width": 35,
+            "height": 13
+        },
+        {
+            "id": 26,
+            "content": "تمدن باستائى",
+            "column_min": 423,
+            "row_min": 1125,
+            "column_max": 502,
+            "row_max": 1146,
+            "width": 79,
+            "height": 21
+        },
+        {
+            "id": 27,
+            "content": "پلی ميان",
+            "column_min": 519,
+            "row_min": 1128,
+            "column_max": 576,
+            "row_max": 1146,
+            "width": 57,
+            "height": 18
+        },
+        {
+            "id": 28,
+            "content": "اندیشههای تمدنی صاحب نظران",
+            "column_min": 629,
+            "row_min": 1123,
+            "column_max": 811,
+            "row_max": 1144,
+            "width": 182,
+            "height": 21
+        },
+        {
+            "id": 29,
+            "content": "اندیشههای تمدنی صاحب نظران",
+            "column_min": 869,
+            "row_min": 1125,
+            "column_max": 1050,
+            "row_max": 1144,
+            "width": 181,
+            "height": 19
+        },
+        {
+            "id": 30,
+            "content": "فرهنگی صنایع خلاق درآمدی",
+            "column_min": 1117,
+            "row_min": 1125,
+            "column_max": 1301,
+            "row_max": 1146,
+            "width": 184,
+            "height": 21
+        },
+        {
+            "id": 31,
+            "content": "يونان های فرهنگی ایران",
+            "column_min": 406,
+            "row_min": 1144,
+            "column_max": 551,
+            "row_max": 1163,
+            "width": 145,
+            "height": 19
+        },
+        {
+            "id": 32,
+            "content": "معاصر جهان اسلام ) عربی (",
+            "column_min": 642,
+            "row_min": 1143,
+            "column_max": 795,
+            "row_max": 1167,
+            "width": 153,
+            "height": 24
+        },
+        {
+            "id": 33,
+            "content": "معاصر جهان اسلام ) ائكليسى (",
+            "column_min": 874,
+            "row_min": 1144,
+            "column_max": 1045,
+            "row_max": 1163,
+            "width": 171,
+            "height": 19
+        },
+        {
+            "id": 34,
+            "content": "شرق آلسیا",
+            "column_min": 1171,
+            "row_min": 1144,
+            "column_max": 1229,
+            "row_max": 1163,
+            "width": 58,
+            "height": 19
+        },
+        {
+            "id": 35,
+            "content": "ملل",
+            "column_min": 227,
+            "row_min": 1169,
+            "column_max": 251,
+            "row_max": 1182,
+            "width": 24,
+            "height": 13
+        },
+        {
+            "id": 36,
+            "content": "تاربح",
+            "column_min": 464,
+            "row_min": 1169,
+            "column_max": 496,
+            "row_max": 1188,
+            "width": 32,
+            "height": 19
+        },
+        {
+            "id": 37,
+            "content": "9رقذ",
+            "column_min": 701,
+            "row_min": 1169,
+            "column_max": 739,
+            "row_max": 1182,
+            "width": 38,
+            "height": 13
+        },
+        {
+            "id": 38,
+            "content": "فرظذ",
+            "column_min": 941,
+            "row_min": 1169,
+            "column_max": 978,
+            "row_max": 1182,
+            "width": 37,
+            "height": 13
+        },
+        {
+            "id": 39,
+            "content": "ی منک",
+            "column_min": 1180,
+            "row_min": 1166,
+            "column_max": 1218,
+            "row_max": 1180,
+            "width": 38,
+            "height": 14
+        },
+        {
+            "id": 40,
+            "content": "٣٥٠تومان , ٥ ٥ ٥",
+            "column_min": 194,
+            "row_min": 1188,
+            "column_max": 280,
+            "row_max": 1216,
+            "width": 86,
+            "height": 28
+        },
+        {
+            "id": 41,
+            "content": "٢٥٠٠تومان د ٥ د",
+            "column_min": 435,
+            "row_min": 1189,
+            "column_max": 520,
+            "row_max": 1214,
+            "width": 85,
+            "height": 25
+        },
+        {
+            "id": 42,
+            "content": "٢٥٠٠تومان",
+            "column_min": 674,
+            "row_min": 1189,
+            "column_max": 740,
+            "row_max": 1214,
+            "width": 66,
+            "height": 25
+        },
+        {
+            "id": 43,
+            "content": " ٢٥٠تومان و ٥ ٥ .",
+            "column_min": 917,
+            "row_min": 1189,
+            "column_max": 999,
+            "row_max": 1214,
+            "width": 82,
+            "height": 25
+        },
+        {
+            "id": 44,
+            "content": ".ه٤٠تومان",
+            "column_min": 1156,
+            "row_min": 1189,
+            "column_max": 1222,
+            "row_max": 1214,
+            "width": 66,
+            "height": 25
+        },
+        {
+            "id": 45,
+            "content": "آخرین نشريات",
+            "column_min": 1188,
+            "row_min": 1270,
+            "column_max": 1318,
+            "row_max": 1299,
+            "width": 130,
+            "height": 29
+        },
+        {
+            "id": 46,
+            "content": "جفل اللۀ الکفبةً البیت الغزام قناماأًللذّ الوحدة ٧٥z٥٤I8٥",
+            "column_min": 625,
+            "row_min": 1323,
+            "column_max": 1059,
+            "row_max": 1373,
+            "width": 434,
+            "height": 50
+        },
+        {
+            "id": 47,
+            "content": "|}000",
+            "column_min": 1109,
+            "row_min": 1337,
+            "column_max": 1155,
+            "row_max": 1353,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 48,
+            "content": "الکفْب البیت الحرام قیافًا للناسِ ل اللم",
+            "column_min": 1159,
+            "row_min": 1323,
+            "column_max": 1304,
+            "row_max": 1374,
+            "width": 145,
+            "height": 51
+        },
+        {
+            "id": 49,
+            "content": "٥0",
+            "column_min": 400,
+            "row_min": 1332,
+            "column_max": 554,
+            "row_max": 1384,
+            "width": 154,
+            "height": 52
+        },
+        {
+            "id": 50,
+            "content": "٦ جرر",
+            "column_min": 190,
+            "row_min": 1393,
+            "column_max": 212,
+            "row_max": 1402,
+            "width": 22,
+            "height": 9
+        },
+        {
+            "id": 51,
+            "content": "٥٤٥٥٥٥٥٥",
+            "column_min": 1106,
+            "row_min": 1384,
+            "column_max": 1237,
+            "row_max": 1403,
+            "width": 131,
+            "height": 19
+        },
+        {
+            "id": 52,
+            "content": "لش٥كتا P٥IIIEISISil",
+            "column_min": 1106,
+            "row_min": 1403,
+            "column_max": 1284,
+            "row_max": 1422,
+            "width": 178,
+            "height": 19
+        },
+        {
+            "id": 53,
+            "content": "٠،٢3 ٨٦٢",
+            "column_min": 526,
+            "row_min": 1418,
+            "column_max": 575,
+            "row_max": 1426,
+            "width": 49,
+            "height": 8
+        },
+        {
+            "id": 54,
+            "content": "اتا رساه",
+            "column_min": 767,
+            "row_min": 1414,
+            "column_max": 813,
+            "row_max": 1430,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 55,
+            "content": "IBfIZISDIHali",
+            "column_min": 1106,
+            "row_min": 1423,
+            "column_max": 1229,
+            "row_max": 1444,
+            "width": 123,
+            "height": 21
+        },
+        {
+            "id": 56,
+            "content": "البراءة من المش کیذبی 9 ذاقع الد",
+            "column_min": 882,
+            "row_min": 1502,
+            "column_max": 1054,
+            "row_max": 1540,
+            "width": 172,
+            "height": 38
+        },
+        {
+            "id": 57,
+            "content": "NUUI ٦١5",
+            "column_min": 251,
+            "row_min": 1526,
+            "column_max": 338,
+            "row_max": 1565,
+            "width": 87,
+            "height": 39
+        },
+        {
+            "id": 58,
+            "content": "Imomei٨l",
+            "column_min": 374,
+            "row_min": 1517,
+            "column_max": 471,
+            "row_max": 1562,
+            "width": 97,
+            "height": 45
+        },
+        {
+            "id": 59,
+            "content": "[P٥٢٥ S 0 نشريه آوای ايران",
+            "column_min": 619,
+            "row_min": 1528,
+            "column_max": 792,
+            "row_max": 1596,
+            "width": 173,
+            "height": 68
+        },
+        {
+            "id": 60,
+            "content": "حجوبه",
+            "column_min": 180,
+            "row_min": 1574,
+            "column_max": 235,
+            "row_max": 1595,
+            "width": 55,
+            "height": 21
+        },
+        {
+            "id": 61,
+            "content": "نشریه پیام اسلام 183٣",
+            "column_min": 378,
+            "row_min": 1570,
+            "column_max": 541,
+            "row_max": 1596,
+            "width": 163,
+            "height": 26
+        },
+        {
+            "id": 62,
+            "content": "نشریه الوحده",
+            "column_min": 909,
+            "row_min": 1570,
+            "column_max": 1012,
+            "row_max": 1594,
+            "width": 103,
+            "height": 24
+        },
+        {
+            "id": 63,
+            "content": "نشریه پیام اسلام",
+            "column_min": 1143,
+            "row_min": 1570,
+            "column_max": 1269,
+            "row_max": 1596,
+            "width": 126,
+            "height": 26
+        },
+        {
+            "id": 64,
+            "content": "زبان",
+            "column_min": 246,
+            "row_min": 1599,
+            "column_max": 276,
+            "row_max": 1615,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 65,
+            "content": "زبان انكلیسی",
+            "column_min": 439,
+            "row_min": 1596,
+            "column_max": 516,
+            "row_max": 1615,
+            "width": 77,
+            "height": 19
+        },
+        {
+            "id": 66,
+            "content": "زبان اسپانیایی",
+            "column_min": 679,
+            "row_min": 1596,
+            "column_max": 764,
+            "row_max": 1615,
+            "width": 85,
+            "height": 19
+        },
+        {
+            "id": 67,
+            "content": "زبان عربی",
+            "column_min": 932,
+            "row_min": 1599,
+            "column_max": 992,
+            "row_max": 1615,
+            "width": 60,
+            "height": 16
+        },
+        {
+            "id": 68,
+            "content": "زبان انکلیسی",
+            "column_min": 1166,
+            "row_min": 1596,
+            "column_max": 1243,
+            "row_max": 1615,
+            "width": 77,
+            "height": 19
+        },
+        {
+            "id": 69,
+            "content": "اخبار",
+            "column_min": 1267,
+            "row_min": 1700,
+            "column_max": 1318,
+            "row_max": 1731,
+            "width": 51,
+            "height": 31
+        },
+        {
+            "id": 70,
+            "content": "0٧",
+            "column_min": 1244,
+            "row_min": 1784,
+            "column_max": 1270,
+            "row_max": 1802,
+            "width": 26,
+            "height": 18
+        },
+        {
+            "id": 71,
+            "content": "مرداد",
+            "column_min": 1241,
+            "row_min": 1811,
+            "column_max": 1270,
+            "row_max": 1824,
+            "width": 29,
+            "height": 13
+        },
+        {
+            "id": 72,
+            "content": "اخیار   دستدلندی نشده",
+            "column_min": 379,
+            "row_min": 1850,
+            "column_max": 491,
+            "row_max": 1863,
+            "width": 112,
+            "height": 13
+        },
+        {
+            "id": 73,
+            "content": "نشریه اسپانیایی زبان »آوای ایران ( در اجلاس جهانی صلح",
+            "column_min": 189,
+            "row_min": 1881,
+            "column_max": 682,
+            "row_max": 1917,
+            "width": 493,
+            "height": 36
+        },
+        {
+            "id": 74,
+            "content": "٧٤٨٨٨ ٧",
+            "column_min": 1048,
+            "row_min": 1921,
+            "column_max": 1119,
+            "row_max": 1940,
+            "width": 71,
+            "height": 19
+        },
+        {
+            "id": 75,
+            "content": "كاراكاسء جولاى ٢٥٢٥ مؤلديددية فرهنكى _ اجلاس جهانی صلح نشریه اسپانیایی زبان »آوای ایران ",
+            "column_min": 167,
+            "row_min": 1957,
+            "column_max": 703,
+            "row_max": 1978,
+            "width": 536,
+            "height": 21
+        },
+        {
+            "id": 76,
+            "content": "جهانی ملح",
+            "column_min": 315,
+            "row_min": 1982,
+            "column_max": 383,
+            "row_max": 2000,
+            "width": 68,
+            "height": 18
+        },
+        {
+            "id": 77,
+            "content": "بينالمللى الهدىء در جريان احلاس",
+            "column_min": 381,
+            "row_min": 1976,
+            "column_max": 579,
+            "row_max": 2000,
+            "width": 198,
+            "height": 24
+        },
+        {
+            "id": 78,
+            "content": "ادامه مطلب",
+            "column_min": 401,
+            "row_min": 2012,
+            "column_max": 469,
+            "row_max": 2031,
+            "width": 68,
+            "height": 19
+        },
+        {
+            "id": 79,
+            "content": "هنری خلاق صنایع",
+            "column_min": 1143,
+            "row_min": 2238,
+            "column_max": 1311,
+            "row_max": 2273,
+            "width": 168,
+            "height": 35
+        },
+        {
+            "id": 80,
+            "content": "فیروزه کوبی",
+            "column_min": 289,
+            "row_min": 2469,
+            "column_max": 389,
+            "row_max": 2501,
+            "width": 100,
+            "height": 32
+        },
+        {
+            "id": 81,
+            "content": "چرم دوزی",
+            "column_min": 897,
+            "row_min": 2475,
+            "column_max": 973,
+            "row_max": 2496,
+            "width": 76,
+            "height": 21
+        },
+        {
+            "id": 82,
+            "content": "تراس الماس مرا",
+            "column_min": 569,
+            "row_min": 2706,
+            "column_max": 697,
+            "row_max": 2731,
+            "width": 128,
+            "height": 25
+        },
+        {
+            "id": 83,
+            "content": "خاتم کاری",
+            "column_min": 304,
+            "row_min": 2723,
+            "column_max": 381,
+            "row_max": 2744,
+            "width": 77,
+            "height": 21
+        },
+        {
+            "id": 84,
+            "content": "مينا کاری",
+            "column_min": 902,
+            "row_min": 2723,
+            "column_max": 973,
+            "row_max": 2744,
+            "width": 71,
+            "height": 21
+        },
+        {
+            "id": 85,
+            "content": "همکاران حوزه صادرات فرهنگی",
+            "column_min": 1053,
+            "row_min": 2810,
+            "column_max": 1318,
+            "row_max": 2839,
+            "width": 265,
+            "height": 29
+        },
+        {
+            "id": 86,
+            "content": "صنايع دستى إرديس",
+            "column_min": 197,
+            "row_min": 2910,
+            "column_max": 342,
+            "row_max": 2931,
+            "width": 145,
+            "height": 21
+        },
+        {
+            "id": 87,
+            "content": "تلفيق هنر",
+            "column_min": 521,
+            "row_min": 2904,
+            "column_max": 621,
+            "row_max": 2930,
+            "width": 100,
+            "height": 26
+        },
+        {
+            "id": 88,
+            "content": "نشان الماس",
+            "column_min": 810,
+            "row_min": 2903,
+            "column_max": 934,
+            "row_max": 2932,
+            "width": 124,
+            "height": 29
+        },
+        {
+            "id": 89,
+            "content": "سلام",
+            "column_min": 1091,
+            "row_min": 2904,
+            "column_max": 1145,
+            "row_max": 2930,
+            "width": 54,
+            "height": 26
+        },
+        {
+            "id": 90,
+            "content": "آفرینش هاى",
+            "column_min": 1174,
+            "row_min": 2906,
+            "column_max": 1253,
+            "row_max": 2931,
+            "width": 79,
+            "height": 25
+        },
+        {
+            "id": 91,
+            "content": "٩٢،٤٦٤",
+            "column_min": 1249,
+            "row_min": 2996,
+            "column_max": 1295,
+            "row_max": 3011,
+            "width": 46,
+            "height": 15
+        },
+        {
+            "id": 92,
+            "content": "پلاك ١٩٣٨ طمی",
+            "column_min": 150,
+            "row_min": 3226,
+            "column_max": 252,
+            "row_max": 3246,
+            "width": 102,
+            "height": 20
+        },
+        {
+            "id": 93,
+            "content": "نرسسىدن",
+            "column_min": 279,
+            "row_min": 3230,
+            "column_max": 320,
+            "row_max": 3243,
+            "width": 41,
+            "height": 13
+        },
+        {
+            "id": 94,
+            "content": "خيابان وليعصر ا عج ( تهران",
+            "column_min": 329,
+            "row_min": 3230,
+            "column_max": 491,
+            "row_max": 3248,
+            "width": 162,
+            "height": 18
+        },
+        {
+            "id": 95,
+            "content": " انتشارات بين المللى موسسه فرهنگی , هنری",
+            "column_min": 587,
+            "row_min": 3225,
+            "column_max": 908,
+            "row_max": 3253,
+            "width": 321,
+            "height": 28
+        },
+        {
+            "id": 96,
+            "content": "٥ ٩",
+            "column_min": 162,
+            "row_min": 3253,
+            "column_max": 190,
+            "row_max": 3261,
+            "width": 28,
+            "height": 8
+        },
+        {
+            "id": 97,
+            "content": "اررولا ن",
+            "column_min": 213,
+            "row_min": 3249,
+            "column_max": 240,
+            "row_max": 3262,
+            "width": 27,
+            "height": 13
+        },
+        {
+            "id": 98,
+            "content": "ارتباطات فرهنک",
+            "column_min": 241,
+            "row_min": 3247,
+            "column_max": 340,
+            "row_max": 3268,
+            "width": 99,
+            "height": 21
+        },
+        {
+            "id": 99,
+            "content": "ازمان",
+            "column_min": 340,
+            "row_min": 3252,
+            "column_max": 383,
+            "row_max": 3265,
+            "width": 43,
+            "height": 13
+        },
+        {
+            "id": 100,
+            "content": "معاونت بين الملل",
+            "column_min": 384,
+            "row_min": 3249,
+            "column_max": 488,
+            "row_max": 3268,
+            "width": 104,
+            "height": 19
+        },
+        {
+            "id": 101,
+            "content": "alhocapubogmail com",
+            "column_min": 340,
+            "row_min": 3282,
+            "column_max": 491,
+            "row_max": 3301,
+            "width": 151,
+            "height": 19
+        },
+        {
+            "id": 102,
+            "content": "دف",
+            "column_min": 624,
+            "row_min": 3299,
+            "column_max": 656,
+            "row_max": 3314,
+            "width": 32,
+            "height": 15
+        },
+        {
+            "id": 103,
+            "content": "عنوان يك ناشربين المللى سال ١٣٦٣",
+            "column_min": 668,
+            "row_min": 3296,
+            "column_max": 896,
+            "row_max": 3317,
+            "width": 228,
+            "height": 21
+        },
+        {
+            "id": 104,
+            "content": "٨٩٥٠٠٣   ٢١ ٥",
+            "column_min": 403,
+            "row_min": 3315,
+            "column_max": 488,
+            "row_max": 3328,
+            "width": 85,
+            "height": 13
+        },
+        {
+            "id": 105,
+            "content": "مار",
+            "column_min": 588,
+            "row_min": 3323,
+            "column_max": 615,
+            "row_max": 3336,
+            "width": 27,
+            "height": 13
+        },
+        {
+            "id": 106,
+            "content": "ایران",
+            "column_min": 629,
+            "row_min": 3323,
+            "column_max": 659,
+            "row_max": 3339,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 107,
+            "content": "تمبدری",
+            "column_min": 701,
+            "row_min": 3323,
+            "column_max": 747,
+            "row_max": 3336,
+            "width": 46,
+            "height": 13
+        },
+        {
+            "id": 108,
+            "content": "همكارى هاى بين المللى بين",
+            "column_min": 751,
+            "row_min": 3321,
+            "column_max": 910,
+            "row_max": 3342,
+            "width": 159,
+            "height": 21
+        },
+        {
+            "id": 109,
+            "content": "٦٢ ٥ ٥ ٨٨ ٥ ٨١ ٤",
+            "column_min": 161,
+            "row_min": 3334,
+            "column_max": 229,
+            "row_max": 3347,
+            "width": 68,
+            "height": 13
+        },
+        {
+            "id": 110,
+            "content": "ساير محصولات فرهنكى عرصه کتاب",
+            "column_min": 596,
+            "row_min": 3342,
+            "column_max": 802,
+            "row_max": 3361,
+            "width": 206,
+            "height": 19
+        },
+        {
+            "id": 111,
+            "content": "کشورهای جهان",
+            "column_min": 822,
+            "row_min": 3342,
+            "column_max": 910,
+            "row_max": 3361,
+            "width": 88,
+            "height": 19
+        },
+        {
+            "id": 112,
+            "content": " لللبنان کسک دبالا",
+            "column_min": 162,
+            "row_min": 3377,
+            "column_max": 228,
+            "row_max": 3385,
+            "width": 66,
+            "height": 8
+        },
+        {
+            "id": 113,
+            "content": "نقاط مختلف جهان كسترس داد.",
+            "column_min": 574,
+            "row_min": 3364,
+            "column_max": 755,
+            "row_max": 3383,
+            "width": 181,
+            "height": 19
+        },
+        {
+            "id": 114,
+            "content": "فعالیت خود تاسیس",
+            "column_min": 781,
+            "row_min": 3364,
+            "column_max": 910,
+            "row_max": 3384,
+            "width": 129,
+            "height": 20
+        },
+        {
+            "id": 115,
+            "content": "باشد .",
+            "column_min": 571,
+            "row_min": 3480,
+            "column_max": 604,
+            "row_max": 3496,
+            "width": 33,
+            "height": 16
+        },
+        {
+            "id": 116,
+            "content": "موسسه الهدى",
+            "column_min": 624,
+            "row_min": 3480,
+            "column_max": 706,
+            "row_max": 3499,
+            "width": 82,
+            "height": 19
+        },
+        {
+            "id": 117,
+            "content": "حقوق سايت متعلق تمامی",
+            "column_min": 723,
+            "row_min": 3477,
+            "column_max": 872,
+            "row_max": 3499,
+            "width": 149,
+            "height": 22
+        },
+        {
+            "id": 118,
+            "content": "ژان",
+            "column_min": 180,
+            "row_min": 878,
+            "column_max": 281,
+            "row_max": 965,
+            "width": 101,
+            "height": 87
+        },
+        {
+            "id": 119,
+            "content": "انذلدرا",
+            "column_min": 196,
+            "row_min": 1595,
+            "column_max": 243,
+            "row_max": 1612,
+            "width": 47,
+            "height": 17
+        },
+        {
+            "id": 120,
+            "content": "المدی",
+            "column_min": 445,
+            "row_min": 1925,
+            "column_max": 489,
+            "row_max": 1945,
+            "width": 44,
+            "height": 20
+        },
+        {
+            "id": 121,
+            "content": "٥٤١٨٨٨ ٧٥٤",
+            "column_min": 923,
+            "row_min": 1960,
+            "column_max": 1015,
+            "row_max": 1998,
+            "width": 92,
+            "height": 38
+        },
+        {
+            "id": 122,
+            "content": "منری",
+            "column_min": 1143,
+            "row_min": 2909,
+            "column_max": 1174,
+            "row_max": 2926,
+            "width": 31,
+            "height": 17
+        },
+        {
+            "id": 123,
+            "content": "دو٣",
+            "column_min": 132,
+            "row_min": 3250,
+            "column_max": 161,
+            "row_max": 3268,
+            "width": 29,
+            "height": 18
+        },
+        {
+            "id": 124,
+            "content": "الهدی",
+            "column_min": 861,
+            "row_min": 3250,
+            "column_max": 914,
+            "row_max": 3276,
+            "width": 53,
+            "height": 26
+        },
+        {
+            "id": 125,
+            "content": "کسترس",
+            "column_min": 572,
+            "row_min": 3295,
+            "column_max": 624,
+            "row_max": 3315,
+            "width": 52,
+            "height": 20
+        },
+        {
+            "id": 126,
+            "content": "امبلامر",
+            "column_min": 658,
+            "row_min": 3318,
+            "column_max": 700,
+            "row_max": 3337,
+            "width": 42,
+            "height": 19
+        }
+    ]
+}

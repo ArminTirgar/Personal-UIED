@@ -1,0 +1,2129 @@
+{
+    "img_shape": [
+        2591,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "آبتمام شد",
+            "column_min": 894,
+            "row_min": 11,
+            "column_max": 1176,
+            "row_max": 67,
+            "width": 282,
+            "height": 56
+        },
+        {
+            "id": 1,
+            "content": "ورود به آپارات",
+            "column_min": 33,
+            "row_min": 100,
+            "column_max": 116,
+            "row_max": 120,
+            "width": 83,
+            "height": 20
+        },
+        {
+            "id": 2,
+            "content": "آپارات جستجوی ويدیو",
+            "column_min": 849,
+            "row_min": 100,
+            "column_max": 971,
+            "row_max": 118,
+            "width": 122,
+            "height": 18
+        },
+        {
+            "id": 3,
+            "content": "آپارات",
+            "column_min": 1287,
+            "row_min": 95,
+            "column_max": 1346,
+            "row_max": 123,
+            "width": 59,
+            "height": 28
+        },
+        {
+            "id": 4,
+            "content": "انيميشن كاریکاتور",
+            "column_min": 37,
+            "row_min": 152,
+            "column_max": 136,
+            "row_max": 171,
+            "width": 99,
+            "height": 19
+        },
+        {
+            "id": 5,
+            "content": "ويديوكيم",
+            "column_min": 156,
+            "row_min": 152,
+            "column_max": 209,
+            "row_max": 171,
+            "width": 53,
+            "height": 19
+        },
+        {
+            "id": 6,
+            "content": "فرهنک",
+            "column_min": 227,
+            "row_min": 152,
+            "column_max": 264,
+            "row_max": 169,
+            "width": 37,
+            "height": 17
+        },
+        {
+            "id": 7,
+            "content": "ینت",
+            "column_min": 272,
+            "row_min": 154,
+            "column_max": 300,
+            "row_max": 166,
+            "width": 28,
+            "height": 12
+        },
+        {
+            "id": 8,
+            "content": "اخبار فورى",
+            "column_min": 320,
+            "row_min": 152,
+            "column_max": 375,
+            "row_max": 171,
+            "width": 55,
+            "height": 19
+        },
+        {
+            "id": 9,
+            "content": "سريال ونمايش",
+            "column_min": 395,
+            "row_min": 154,
+            "column_max": 472,
+            "row_max": 171,
+            "width": 77,
+            "height": 17
+        },
+        {
+            "id": 10,
+            "content": "حیوانات",
+            "column_min": 492,
+            "row_min": 152,
+            "column_max": 535,
+            "row_max": 169,
+            "width": 43,
+            "height": 17
+        },
+        {
+            "id": 11,
+            "content": "سک",
+            "column_min": 543,
+            "row_min": 152,
+            "column_max": 567,
+            "row_max": 166,
+            "width": 24,
+            "height": 14
+        },
+        {
+            "id": 12,
+            "content": "موسیقی",
+            "column_min": 588,
+            "row_min": 154,
+            "column_max": 632,
+            "row_max": 171,
+            "width": 44,
+            "height": 17
+        },
+        {
+            "id": 13,
+            "content": "آمتک",
+            "column_min": 640,
+            "row_min": 152,
+            "column_max": 671,
+            "row_max": 166,
+            "width": 31,
+            "height": 14
+        },
+        {
+            "id": 14,
+            "content": "نوشیدن خوردن",
+            "column_min": 689,
+            "row_min": 154,
+            "column_max": 776,
+            "row_max": 171,
+            "width": 87,
+            "height": 17
+        },
+        {
+            "id": 15,
+            "content": "ورزش",
+            "column_min": 796,
+            "row_min": 154,
+            "column_max": 828,
+            "row_max": 171,
+            "width": 32,
+            "height": 17
+        },
+        {
+            "id": 16,
+            "content": "تفریح",
+            "column_min": 876,
+            "row_min": 152,
+            "column_max": 911,
+            "row_max": 172,
+            "width": 35,
+            "height": 20
+        },
+        {
+            "id": 17,
+            "content": "خانواده وتفريح",
+            "column_min": 930,
+            "row_min": 152,
+            "column_max": 1009,
+            "row_max": 171,
+            "width": 79,
+            "height": 19
+        },
+        {
+            "id": 18,
+            "content": "پخش زئده",
+            "column_min": 1055,
+            "row_min": 154,
+            "column_max": 1112,
+            "row_max": 171,
+            "width": 57,
+            "height": 17
+        },
+        {
+            "id": 19,
+            "content": "برای شما",
+            "column_min": 1132,
+            "row_min": 152,
+            "column_max": 1179,
+            "row_max": 171,
+            "width": 47,
+            "height": 19
+        },
+        {
+            "id": 20,
+            "content": "خانه",
+            "column_min": 1363,
+            "row_min": 169,
+            "column_max": 1391,
+            "row_max": 183,
+            "width": 28,
+            "height": 14
+        },
+        {
+            "id": 21,
+            "content": "پخش زئده",
+            "column_min": 1326,
+            "row_min": 219,
+            "column_max": 1391,
+            "row_max": 237,
+            "width": 65,
+            "height": 18
+        },
+        {
+            "id": 22,
+            "content": "ويديوهای دست چين برای شما!",
+            "column_min": 742,
+            "row_min": 233,
+            "column_max": 999,
+            "row_max": 265,
+            "width": 257,
+            "height": 32
+        },
+        {
+            "id": 23,
+            "content": "كائالها  مرور",
+            "column_min": 1315,
+            "row_min": 265,
+            "column_max": 1391,
+            "row_max": 289,
+            "width": 76,
+            "height": 24
+        },
+        {
+            "id": 24,
+            "content": "حساب. از امکانات بیشتری استماد  میکنید. ورژذ",
+            "column_min": 741,
+            "row_min": 280,
+            "column_max": 988,
+            "row_max": 296,
+            "width": 247,
+            "height": 16
+        },
+        {
+            "id": 25,
+            "content": "آپارات حساب",
+            "column_min": 102,
+            "row_min": 287,
+            "column_max": 180,
+            "row_max": 312,
+            "width": 78,
+            "height": 25
+        },
+        {
+            "id": 26,
+            "content": "9ر9د به",
+            "column_min": 179,
+            "row_min": 294,
+            "column_max": 223,
+            "row_max": 310,
+            "width": 44,
+            "height": 16
+        },
+        {
+            "id": 27,
+            "content": "شما نمايش",
+            "column_min": 547,
+            "row_min": 302,
+            "column_max": 606,
+            "row_max": 318,
+            "width": 59,
+            "height": 16
+        },
+        {
+            "id": 28,
+            "content": "ايارات كمك مىكنيد ويديوهايى براساس سليقهتان هوتمنا",
+            "column_min": 620,
+            "row_min": 299,
+            "column_max": 899,
+            "row_max": 318,
+            "width": 279,
+            "height": 19
+        },
+        {
+            "id": 29,
+            "content": "سیمتمم",
+            "column_min": 901,
+            "row_min": 304,
+            "column_max": 938,
+            "row_max": 316,
+            "width": 37,
+            "height": 12
+        },
+        {
+            "id": 30,
+            "content": "مدچنین",
+            "column_min": 954,
+            "row_min": 304,
+            "column_max": 996,
+            "row_max": 318,
+            "width": 42,
+            "height": 14
+        },
+        {
+            "id": 31,
+            "content": "صدا برای",
+            "column_min": 1385,
+            "row_min": 310,
+            "column_max": 1428,
+            "row_max": 324,
+            "width": 43,
+            "height": 14
+        },
+        {
+            "id": 32,
+            "content": "براى دنبال كردن كانالهاء مشاهدن",
+            "column_min": 1268,
+            "row_min": 347,
+            "column_max": 1424,
+            "row_max": 365,
+            "width": 156,
+            "height": 18
+        },
+        {
+            "id": 33,
+            "content": "دلیقه ويديوهای پیشئهادى مطابق",
+            "column_min": 1249,
+            "row_min": 369,
+            "column_max": 1424,
+            "row_max": 385,
+            "width": 175,
+            "height": 16
+        },
+        {
+            "id": 34,
+            "content": "تجربهکاربری بهتر وارد شويد شما",
+            "column_min": 1260,
+            "row_min": 391,
+            "column_max": 1424,
+            "row_max": 407,
+            "width": 164,
+            "height": 16
+        },
+        {
+            "id": 35,
+            "content": "ویژدهای آپارات",
+            "column_min": 1089,
+            "row_min": 394,
+            "column_max": 1190,
+            "row_max": 421,
+            "width": 101,
+            "height": 27
+        },
+        {
+            "id": 36,
+            "content": "ورود به آپارات -",
+            "column_min": 1299,
+            "row_min": 433,
+            "column_max": 1384,
+            "row_max": 457,
+            "width": 85,
+            "height": 24
+        },
+        {
+            "id": 37,
+            "content": "شد آب تمام انیوُدردَیرد حهمآن لارلٌ نهدرآيىدا د همين",
+            "column_min": 1041,
+            "row_min": 456,
+            "column_max": 1175,
+            "row_max": 544,
+            "width": 134,
+            "height": 88
+        },
+        {
+            "id": 38,
+            "content": "تنظیمات",
+            "column_min": 1384,
+            "row_min": 483,
+            "column_max": 1428,
+            "row_max": 500,
+            "width": 44,
+            "height": 17
+        },
+        {
+            "id": 39,
+            "content": "أطرات",
+            "column_min": 119,
+            "row_min": 510,
+            "column_max": 184,
+            "row_max": 538,
+            "width": 65,
+            "height": 28
+        },
+        {
+            "id": 40,
+            "content": "ففال غرجا ?",
+            "column_min": 776,
+            "row_min": 475,
+            "column_max": 877,
+            "row_max": 543,
+            "width": 101,
+            "height": 68
+        },
+        {
+            "id": 41,
+            "content": "حالت شبا",
+            "column_min": 1323,
+            "row_min": 524,
+            "column_max": 1387,
+            "row_max": 541,
+            "width": 64,
+            "height": 17
+        },
+        {
+            "id": 42,
+            "content": "4؟4٧٣3!٤5~40!",
+            "column_min": 793,
+            "row_min": 542,
+            "column_max": 858,
+            "row_max": 548,
+            "width": 65,
+            "height": 6
+        },
+        {
+            "id": 43,
+            "content": "88 آپارات",
+            "column_min": 1086,
+            "row_min": 549,
+            "column_max": 1134,
+            "row_max": 567,
+            "width": 48,
+            "height": 18
+        },
+        {
+            "id": 44,
+            "content": "سرویس ها",
+            "column_min": 1379,
+            "row_min": 565,
+            "column_max": 1428,
+            "row_max": 579,
+            "width": 49,
+            "height": 14
+        },
+        {
+            "id": 45,
+            "content": "١٤٥٨٠٥٠",
+            "column_min": 45,
+            "row_min": 572,
+            "column_max": 82,
+            "row_max": 586,
+            "width": 37,
+            "height": 14
+        },
+        {
+            "id": 46,
+            "content": "٢٤؛٠٣",
+            "column_min": 630,
+            "row_min": 573,
+            "column_max": 658,
+            "row_max": 585,
+            "width": 28,
+            "height": 12
+        },
+        {
+            "id": 47,
+            "content": "آپارات گیم",
+            "column_min": 1331,
+            "row_min": 599,
+            "column_max": 1394,
+            "row_max": 623,
+            "width": 63,
+            "height": 24
+        },
+        {
+            "id": 48,
+            "content": "بقا درطوفان برفى مركباربه مدت ٣ روز",
+            "column_min": 93,
+            "row_min": 611,
+            "column_max": 313,
+            "row_max": 635,
+            "width": 220,
+            "height": 24
+        },
+        {
+            "id": 49,
+            "content": "مرباى تمشك كنارئان محلى",
+            "column_min": 448,
+            "row_min": 616,
+            "column_max": 604,
+            "row_max": 634,
+            "width": 156,
+            "height": 18
+        },
+        {
+            "id": 50,
+            "content": "آهنک جدید محسن چاوشی به نام نفس",
+            "column_min": 669,
+            "row_min": 614,
+            "column_max": 897,
+            "row_max": 635,
+            "width": 228,
+            "height": 21
+        },
+        {
+            "id": 51,
+            "content": "شدا",
+            "column_min": 1114,
+            "row_min": 616,
+            "column_max": 1140,
+            "row_max": 630,
+            "width": 26,
+            "height": 14
+        },
+        {
+            "id": 52,
+            "content": "آب تمام",
+            "column_min": 1140,
+            "row_min": 616,
+            "column_max": 1189,
+            "row_max": 636,
+            "width": 49,
+            "height": 20
+        },
+        {
+            "id": 53,
+            "content": "چالش در طبيعت يخزده",
+            "column_min": 175,
+            "row_min": 640,
+            "column_max": 312,
+            "row_max": 660,
+            "width": 137,
+            "height": 20
+        },
+        {
+            "id": 54,
+            "content": "کيل جان",
+            "column_min": 531,
+            "row_min": 648,
+            "column_max": 573,
+            "row_max": 664,
+            "width": 42,
+            "height": 16
+        },
+        {
+            "id": 55,
+            "content": "محسن چاوشی Mohsen Chavoshi",
+            "column_min": 699,
+            "row_min": 648,
+            "column_max": 867,
+            "row_max": 664,
+            "width": 168,
+            "height": 16
+        },
+        {
+            "id": 56,
+            "content": "68   آپارات",
+            "column_min": 1128,
+            "row_min": 646,
+            "column_max": 1183,
+            "row_max": 666,
+            "width": 55,
+            "height": 20
+        },
+        {
+            "id": 57,
+            "content": "0  آپارات موزیک",
+            "column_min": 1315,
+            "row_min": 647,
+            "column_max": 1420,
+            "row_max": 672,
+            "width": 105,
+            "height": 25
+        },
+        {
+            "id": 58,
+            "content": "وايلد کمج",
+            "column_min": 230,
+            "row_min": 671,
+            "column_max": 282,
+            "row_max": 690,
+            "width": 52,
+            "height": 19
+        },
+        {
+            "id": 59,
+            "content": "١٣ ساعت پیش ١٢٠ بارديد",
+            "column_min": 476,
+            "row_min": 677,
+            "column_max": 602,
+            "row_max": 693,
+            "width": 126,
+            "height": 16
+        },
+        {
+            "id": 60,
+            "content": "روز پیس",
+            "column_min": 772,
+            "row_min": 679,
+            "column_max": 814,
+            "row_max": 693,
+            "width": 42,
+            "height": 14
+        },
+        {
+            "id": 61,
+            "content": "٩ ٦ هرار باردید",
+            "column_min": 826,
+            "row_min": 677,
+            "column_max": 893,
+            "row_max": 693,
+            "width": 67,
+            "height": 16
+        },
+        {
+            "id": 62,
+            "content": "رور پیش ا،٨٨ هرار باردید",
+            "column_min": 1057,
+            "row_min": 677,
+            "column_max": 1187,
+            "row_max": 693,
+            "width": 130,
+            "height": 16
+        },
+        {
+            "id": 63,
+            "content": "ساعت پیش",
+            "column_min": 187,
+            "row_min": 701,
+            "column_max": 243,
+            "row_max": 717,
+            "width": 56,
+            "height": 16
+        },
+        {
+            "id": 64,
+            "content": "٢٣ ١ بارديد",
+            "column_min": 260,
+            "row_min": 701,
+            "column_max": 310,
+            "row_max": 715,
+            "width": 50,
+            "height": 14
+        },
+        {
+            "id": 65,
+            "content": "سریال",
+            "column_min": 1316,
+            "row_min": 703,
+            "column_max": 1353,
+            "row_max": 721,
+            "width": 37,
+            "height": 18
+        },
+        {
+            "id": 66,
+            "content": "فيليمو مدرسه",
+            "column_min": 1310,
+            "row_min": 752,
+            "column_max": 1391,
+            "row_max": 771,
+            "width": 81,
+            "height": 19
+        },
+        {
+            "id": 67,
+            "content": "أطرات",
+            "column_min": 119,
+            "row_min": 797,
+            "column_max": 184,
+            "row_max": 825,
+            "width": 65,
+            "height": 28
+        },
+        {
+            "id": 68,
+            "content": "أرات",
+            "column_min": 412,
+            "row_min": 797,
+            "column_max": 475,
+            "row_max": 823,
+            "width": 63,
+            "height": 26
+        },
+        {
+            "id": 69,
+            "content": "أرات",
+            "column_min": 704,
+            "row_min": 797,
+            "column_max": 767,
+            "row_max": 823,
+            "width": 63,
+            "height": 26
+        },
+        {
+            "id": 70,
+            "content": "أطرات",
+            "column_min": 995,
+            "row_min": 797,
+            "column_max": 1058,
+            "row_max": 825,
+            "width": 63,
+            "height": 28
+        },
+        {
+            "id": 71,
+            "content": "آپارات اسپرت",
+            "column_min": 1317,
+            "row_min": 799,
+            "column_max": 1394,
+            "row_max": 823,
+            "width": 77,
+            "height": 24
+        },
+        {
+            "id": 72,
+            "content": "٣١؛٣١",
+            "column_min": 45,
+            "row_min": 861,
+            "column_max": 77,
+            "row_max": 873,
+            "width": 32,
+            "height": 12
+        },
+        {
+            "id": 73,
+            "content": "٦٧",
+            "column_min": 338,
+            "row_min": 862,
+            "column_max": 360,
+            "row_max": 870,
+            "width": 22,
+            "height": 8
+        },
+        {
+            "id": 74,
+            "content": "،1١٤٤١",
+            "column_min": 629,
+            "row_min": 862,
+            "column_max": 653,
+            "row_max": 870,
+            "width": 24,
+            "height": 8
+        },
+        {
+            "id": 75,
+            "content": " اك٣چ",
+            "column_min": 923,
+            "row_min": 862,
+            "column_max": 947,
+            "row_max": 870,
+            "width": 24,
+            "height": 8
+        },
+        {
+            "id": 76,
+            "content": "اپارات استایل",
+            "column_min": 1314,
+            "row_min": 853,
+            "column_max": 1393,
+            "row_max": 871,
+            "width": 79,
+            "height": 18
+        },
+        {
+            "id": 77,
+            "content": "ماچارتا وکدوبلو - يک روز زندگی با",
+            "column_min": 119,
+            "row_min": 898,
+            "column_max": 313,
+            "row_max": 923,
+            "width": 194,
+            "height": 25
+        },
+        {
+            "id": 78,
+            "content": "در جنکل",
+            "column_min": 411,
+            "row_min": 903,
+            "column_max": 462,
+            "row_max": 919,
+            "width": 51,
+            "height": 16
+        },
+        {
+            "id": 79,
+            "content": "ساخت",
+            "column_min": 507,
+            "row_min": 903,
+            "column_max": 547,
+            "row_max": 917,
+            "width": 40,
+            "height": 14
+        },
+        {
+            "id": 80,
+            "content": "کمپینگ",
+            "column_min": 557,
+            "row_min": 903,
+            "column_max": 604,
+            "row_max": 922,
+            "width": 47,
+            "height": 19
+        },
+        {
+            "id": 81,
+            "content": "قسمت ٩٩: هوش وادكست مجله اكنون",
+            "column_min": 669,
+            "row_min": 903,
+            "column_max": 895,
+            "row_max": 922,
+            "width": 226,
+            "height": 19
+        },
+        {
+            "id": 82,
+            "content": "تهرائگردی / پارک آب و آتش",
+            "column_min": 1035,
+            "row_min": 901,
+            "column_max": 1189,
+            "row_max": 922,
+            "width": 154,
+            "height": 21
+        },
+        {
+            "id": 83,
+            "content": "آپارات کودک",
+            "column_min": 1320,
+            "row_min": 901,
+            "column_max": 1393,
+            "row_max": 919,
+            "width": 73,
+            "height": 18
+        },
+        {
+            "id": 84,
+            "content": "حيوانات مزرعه",
+            "column_min": 227,
+            "row_min": 928,
+            "column_max": 310,
+            "row_max": 946,
+            "width": 83,
+            "height": 18
+        },
+        {
+            "id": 85,
+            "content": "مصنوعى وكرافيك ) همراه با فرهاد فزونى (",
+            "column_min": 659,
+            "row_min": 923,
+            "column_max": 896,
+            "row_max": 947,
+            "width": 237,
+            "height": 24
+        },
+        {
+            "id": 86,
+            "content": "Tehran Images | تهران ايميجز",
+            "column_min": 1017,
+            "row_min": 936,
+            "column_max": 1158,
+            "row_max": 952,
+            "width": 141,
+            "height": 16
+        },
+        {
+            "id": 87,
+            "content": "کمپینک شمالی",
+            "column_min": 505,
+            "row_min": 936,
+            "column_max": 575,
+            "row_max": 952,
+            "width": 70,
+            "height": 16
+        },
+        {
+            "id": 88,
+            "content": "ماچارتا",
+            "column_min": 247,
+            "row_min": 960,
+            "column_max": 282,
+            "row_max": 976,
+            "width": 35,
+            "height": 16
+        },
+        {
+            "id": 89,
+            "content": "رور پیش",
+            "column_min": 496,
+            "row_min": 966,
+            "column_max": 539,
+            "row_max": 980,
+            "width": 43,
+            "height": 14
+        },
+        {
+            "id": 90,
+            "content": "٣٠ ١ بازدبد",
+            "column_min": 551,
+            "row_min": 962,
+            "column_max": 602,
+            "row_max": 982,
+            "width": 51,
+            "height": 20
+        },
+        {
+            "id": 91,
+            "content": "٧٥٨٨٢ ٥",
+            "column_min": 793,
+            "row_min": 961,
+            "column_max": 829,
+            "row_max": 969,
+            "width": 36,
+            "height": 8
+        },
+        {
+            "id": 92,
+            "content": "رور پیش",
+            "column_min": 1083,
+            "row_min": 966,
+            "column_max": 1124,
+            "row_max": 980,
+            "width": 41,
+            "height": 14
+        },
+        {
+            "id": 93,
+            "content": "ثاء باردید",
+            "column_min": 1138,
+            "row_min": 964,
+            "column_max": 1185,
+            "row_max": 978,
+            "width": 47,
+            "height": 14
+        },
+        {
+            "id": 94,
+            "content": "روز پیش",
+            "column_min": 179,
+            "row_min": 988,
+            "column_max": 221,
+            "row_max": 1005,
+            "width": 42,
+            "height": 17
+        },
+        {
+            "id": 95,
+            "content": "٧٥،٥ هزار باردید",
+            "column_min": 233,
+            "row_min": 986,
+            "column_max": 310,
+            "row_max": 1002,
+            "width": 77,
+            "height": 16
+        },
+        {
+            "id": 96,
+            "content": "رور پیش",
+            "column_min": 792,
+            "row_min": 990,
+            "column_max": 834,
+            "row_max": 1005,
+            "width": 42,
+            "height": 15
+        },
+        {
+            "id": 97,
+            "content": "٥٢ باردید",
+            "column_min": 849,
+            "row_min": 986,
+            "column_max": 895,
+            "row_max": 1002,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 98,
+            "content": "دانلود اپلیكیشن آپارات",
+            "column_min": 1264,
+            "row_min": 978,
+            "column_max": 1391,
+            "row_max": 998,
+            "width": 127,
+            "height": 20
+        },
+        {
+            "id": 99,
+            "content": "شد آب تمام ن",
+            "column_min": 1110,
+            "row_min": 1044,
+            "column_max": 1193,
+            "row_max": 1073,
+            "width": 83,
+            "height": 29
+        },
+        {
+            "id": 100,
+            "content": "پشتیبائی",
+            "column_min": 1339,
+            "row_min": 1081,
+            "column_max": 1391,
+            "row_max": 1098,
+            "width": 52,
+            "height": 17
+        },
+        {
+            "id": 101,
+            "content": "وبلاگ آپارات",
+            "column_min": 1318,
+            "row_min": 1128,
+            "column_max": 1391,
+            "row_max": 1148,
+            "width": 73,
+            "height": 20
+        },
+        {
+            "id": 102,
+            "content": "آطرات",
+            "column_min": 119,
+            "row_min": 1159,
+            "column_max": 184,
+            "row_max": 1188,
+            "width": 65,
+            "height": 29
+        },
+        {
+            "id": 103,
+            "content": "اارات",
+            "column_min": 412,
+            "row_min": 1161,
+            "column_max": 475,
+            "row_max": 1188,
+            "width": 63,
+            "height": 27
+        },
+        {
+            "id": 104,
+            "content": "آیارات",
+            "column_min": 704,
+            "row_min": 1161,
+            "column_max": 767,
+            "row_max": 1186,
+            "width": 63,
+            "height": 25
+        },
+        {
+            "id": 105,
+            "content": "أمرات",
+            "column_min": 995,
+            "row_min": 1159,
+            "column_max": 1058,
+            "row_max": 1188,
+            "width": 63,
+            "height": 29
+        },
+        {
+            "id": 106,
+            "content": "آپارات  قوانین",
+            "column_min": 1313,
+            "row_min": 1176,
+            "column_max": 1393,
+            "row_max": 1200,
+            "width": 80,
+            "height": 24
+        },
+        {
+            "id": 107,
+            "content": "٠١٦",
+            "column_min": 631,
+            "row_min": 1226,
+            "column_max": 653,
+            "row_max": 1234,
+            "width": 22,
+            "height": 8
+        },
+        {
+            "id": 108,
+            "content": "درآمدزایی از آپارات ",
+            "column_min": 1283,
+            "row_min": 1226,
+            "column_max": 1393,
+            "row_max": 1251,
+            "width": 110,
+            "height": 25
+        },
+        {
+            "id": 109,
+            "content": "با تكنولوژى, هوشمندائه مصرى كن!",
+            "column_min": 112,
+            "row_min": 1268,
+            "column_max": 312,
+            "row_max": 1286,
+            "width": 200,
+            "height": 18
+        },
+        {
+            "id": 110,
+            "content": "با احتياط حموم کنیم",
+            "column_min": 482,
+            "row_min": 1266,
+            "column_max": 604,
+            "row_max": 1287,
+            "width": 122,
+            "height": 21
+        },
+        {
+            "id": 111,
+            "content": "بحران ) مصرف بهينه آب(",
+            "column_min": 756,
+            "row_min": 1268,
+            "column_max": 895,
+            "row_max": 1286,
+            "width": 139,
+            "height": 18
+        },
+        {
+            "id": 112,
+            "content": "که هدر نردء یه زندکی قطرهای",
+            "column_min": 1009,
+            "row_min": 1265,
+            "column_max": 1170,
+            "row_max": 1286,
+            "width": 161,
+            "height": 21
+        },
+        {
+            "id": 113,
+            "content": "تبلیفات در آپارات",
+            "column_min": 1292,
+            "row_min": 1278,
+            "column_max": 1393,
+            "row_max": 1298,
+            "width": 101,
+            "height": 20
+        },
+        {
+            "id": 114,
+            "content": "فاضلاب استان تهران شرکت آب",
+            "column_min": 136,
+            "row_min": 1300,
+            "column_max": 282,
+            "row_max": 1316,
+            "width": 146,
+            "height": 16
+        },
+        {
+            "id": 115,
+            "content": "WUtorcrisis",
+            "column_min": 517,
+            "row_min": 1300,
+            "column_max": 573,
+            "row_max": 1312,
+            "width": 56,
+            "height": 12
+        },
+        {
+            "id": 116,
+            "content": "وزارت نیرو",
+            "column_min": 818,
+            "row_min": 1300,
+            "column_max": 867,
+            "row_max": 1316,
+            "width": 49,
+            "height": 16
+        },
+        {
+            "id": 117,
+            "content": "دوباردست !",
+            "column_min": 1124,
+            "row_min": 1292,
+            "column_max": 1187,
+            "row_max": 1310,
+            "width": 63,
+            "height": 18
+        },
+        {
+            "id": 118,
+            "content": "رور پیش",
+            "column_min": 203,
+            "row_min": 1328,
+            "column_max": 245,
+            "row_max": 1345,
+            "width": 42,
+            "height": 17
+        },
+        {
+            "id": 119,
+            "content": "٢٦٠ بارديد",
+            "column_min": 260,
+            "row_min": 1326,
+            "column_max": 310,
+            "row_max": 1343,
+            "width": 50,
+            "height": 17
+        },
+        {
+            "id": 120,
+            "content": "سال پیش",
+            "column_min": 466,
+            "row_min": 1328,
+            "column_max": 515,
+            "row_max": 1345,
+            "width": 49,
+            "height": 17
+        },
+        {
+            "id": 121,
+            "content": "٣،٤ هرار بارديد",
+            "column_min": 531,
+            "row_min": 1326,
+            "column_max": 602,
+            "row_max": 1345,
+            "width": 71,
+            "height": 19
+        },
+        {
+            "id": 122,
+            "content": "سال پیش",
+            "column_min": 762,
+            "row_min": 1328,
+            "column_max": 810,
+            "row_max": 1345,
+            "width": 48,
+            "height": 17
+        },
+        {
+            "id": 123,
+            "content": "اءث هرار پاردید",
+            "column_min": 824,
+            "row_min": 1326,
+            "column_max": 895,
+            "row_max": 1343,
+            "width": 71,
+            "height": 17
+        },
+        {
+            "id": 124,
+            "content": "فاضلاب استان تهران شرکت آب",
+            "column_min": 1013,
+            "row_min": 1322,
+            "column_max": 1158,
+            "row_max": 1341,
+            "width": 145,
+            "height": 19
+        },
+        {
+            "id": 125,
+            "content": "22  درباره ما",
+            "column_min": 1343,
+            "row_min": 1328,
+            "column_max": 1422,
+            "row_max": 1349,
+            "width": 79,
+            "height": 21
+        },
+        {
+            "id": 126,
+            "content": "رور پیش",
+            "column_min": 1077,
+            "row_min": 1353,
+            "column_max": 1120,
+            "row_max": 1369,
+            "width": 43,
+            "height": 16
+        },
+        {
+            "id": 127,
+            "content": "ثارا باردید",
+            "column_min": 1134,
+            "row_min": 1353,
+            "column_max": 1185,
+            "row_max": 1367,
+            "width": 51,
+            "height": 14
+        },
+        {
+            "id": 128,
+            "content": "پیشنهاد آپارات",
+            "column_min": 1091,
+            "row_min": 1410,
+            "column_max": 1190,
+            "row_max": 1437,
+            "width": 99,
+            "height": 27
+        },
+        {
+            "id": 129,
+            "content": "أطرات",
+            "column_min": 119,
+            "row_min": 1524,
+            "column_max": 184,
+            "row_max": 1552,
+            "width": 65,
+            "height": 28
+        },
+        {
+            "id": 130,
+            "content": "أطرات",
+            "column_min": 412,
+            "row_min": 1524,
+            "column_max": 475,
+            "row_max": 1552,
+            "width": 63,
+            "height": 28
+        },
+        {
+            "id": 131,
+            "content": "أطرات",
+            "column_min": 704,
+            "row_min": 1524,
+            "column_max": 767,
+            "row_max": 1552,
+            "width": 63,
+            "height": 28
+        },
+        {
+            "id": 132,
+            "content": "أطرات",
+            "column_min": 995,
+            "row_min": 1524,
+            "column_max": 1058,
+            "row_max": 1552,
+            "width": 63,
+            "height": 28
+        },
+        {
+            "id": 133,
+            "content": " ١؛١٤٣١",
+            "column_min": 45,
+            "row_min": 1588,
+            "column_max": 79,
+            "row_max": 1600,
+            "width": 34,
+            "height": 12
+        },
+        {
+            "id": 134,
+            "content": "٥٨٠٣",
+            "column_min": 340,
+            "row_min": 1589,
+            "column_max": 364,
+            "row_max": 1597,
+            "width": 24,
+            "height": 8
+        },
+        {
+            "id": 135,
+            "content": "١٣٤٦",
+            "column_min": 628,
+            "row_min": 1588,
+            "column_max": 656,
+            "row_max": 1600,
+            "width": 28,
+            "height": 12
+        },
+        {
+            "id": 136,
+            "content": "١٧:٣٥",
+            "column_min": 922,
+            "row_min": 1588,
+            "column_max": 950,
+            "row_max": 1600,
+            "width": 28,
+            "height": 12
+        },
+        {
+            "id": 137,
+            "content": "با محمد درويش : آيندهى کمتکو",
+            "column_min": 136,
+            "row_min": 1626,
+            "column_max": 314,
+            "row_max": 1649,
+            "width": 178,
+            "height": 23
+        },
+        {
+            "id": 138,
+            "content": "خاک نخرین به جاش فیکوس دیکه  برای",
+            "column_min": 383,
+            "row_min": 1627,
+            "column_max": 604,
+            "row_max": 1650,
+            "width": 221,
+            "height": 23
+        },
+        {
+            "id": 139,
+            "content": "اموزش پریمیرساخت تیزر قسمت اول",
+            "column_min": 684,
+            "row_min": 1626,
+            "column_max": 898,
+            "row_max": 1652,
+            "width": 214,
+            "height": 26
+        },
+        {
+            "id": 140,
+            "content": "قسمت ١٩:",
+            "column_min": 1013,
+            "row_min": 1630,
+            "column_max": 1075,
+            "row_max": 1644,
+            "width": 62,
+            "height": 14
+        },
+        {
+            "id": 141,
+            "content": "ایدنولوژی سینما",
+            "column_min": 1083,
+            "row_min": 1629,
+            "column_max": 1187,
+            "row_max": 1648,
+            "width": 104,
+            "height": 19
+        },
+        {
+            "id": 142,
+            "content": "محیطریست ایران",
+            "column_min": 211,
+            "row_min": 1654,
+            "column_max": 312,
+            "row_max": 1673,
+            "width": 101,
+            "height": 19
+        },
+        {
+            "id": 143,
+            "content": "هیدروپوئیک کنین / ديكه فيكوس تون ٠.",
+            "column_min": 381,
+            "row_min": 1653,
+            "column_max": 604,
+            "row_max": 1673,
+            "width": 223,
+            "height": 20
+        },
+        {
+            "id": 144,
+            "content": "علیرضا حیدری",
+            "column_min": 802,
+            "row_min": 1662,
+            "column_max": 865,
+            "row_max": 1679,
+            "width": 63,
+            "height": 17
+        },
+        {
+            "id": 145,
+            "content": ")ا( )همراه با اميرحسين بهروزا تموایی",
+            "column_min": 974,
+            "row_min": 1652,
+            "column_max": 1190,
+            "row_max": 1673,
+            "width": 216,
+            "height": 21
+        },
+        {
+            "id": 146,
+            "content": "چرل افتمادى رسانه",
+            "column_min": 191,
+            "row_min": 1684,
+            "column_max": 282,
+            "row_max": 1703,
+            "width": 91,
+            "height": 19
+        },
+        {
+            "id": 147,
+            "content": "کل رویا",
+            "column_min": 539,
+            "row_min": 1687,
+            "column_max": 575,
+            "row_max": 1703,
+            "width": 36,
+            "height": 16
+        },
+        {
+            "id": 148,
+            "content": "رور پیش",
+            "column_min": 792,
+            "row_min": 1693,
+            "column_max": 834,
+            "row_max": 1707,
+            "width": 42,
+            "height": 14
+        },
+        {
+            "id": 149,
+            "content": "٤٥ باؤديد",
+            "column_min": 847,
+            "row_min": 1691,
+            "column_max": 893,
+            "row_max": 1705,
+            "width": 46,
+            "height": 14
+        },
+        {
+            "id": 150,
+            "content": "FilmAra | فيلمآرا",
+            "column_min": 1079,
+            "row_min": 1687,
+            "column_max": 1158,
+            "row_max": 1703,
+            "width": 79,
+            "height": 16
+        },
+        {
+            "id": 151,
+            "content": "رور پیش",
+            "column_min": 201,
+            "row_min": 1717,
+            "column_max": 243,
+            "row_max": 1731,
+            "width": 42,
+            "height": 14
+        },
+        {
+            "id": 152,
+            "content": "٢٨٧ باردید",
+            "column_min": 258,
+            "row_min": 1715,
+            "column_max": 310,
+            "row_max": 1729,
+            "width": 52,
+            "height": 14
+        },
+        {
+            "id": 153,
+            "content": "رورپیش ١١٣ باردید",
+            "column_min": 498,
+            "row_min": 1715,
+            "column_max": 602,
+            "row_max": 1731,
+            "width": 104,
+            "height": 16
+        },
+        {
+            "id": 154,
+            "content": "رور پیش",
+            "column_min": 1075,
+            "row_min": 1717,
+            "column_max": 1118,
+            "row_max": 1731,
+            "width": 43,
+            "height": 14
+        },
+        {
+            "id": 155,
+            "content": "٣٣٩ بارديد",
+            "column_min": 1132,
+            "row_min": 1715,
+            "column_max": 1185,
+            "row_max": 1729,
+            "width": 53,
+            "height": 14
+        },
+        {
+            "id": 156,
+            "content": "جذاب ترین ها",
+            "column_min": 1095,
+            "row_min": 1773,
+            "column_max": 1190,
+            "row_max": 1799,
+            "width": 95,
+            "height": 26
+        },
+        {
+            "id": 157,
+            "content": "أطرات",
+            "column_min": 119,
+            "row_min": 1886,
+            "column_max": 184,
+            "row_max": 1914,
+            "width": 65,
+            "height": 28
+        },
+        {
+            "id": 158,
+            "content": "إرات",
+            "column_min": 412,
+            "row_min": 1888,
+            "column_max": 475,
+            "row_max": 1914,
+            "width": 63,
+            "height": 26
+        },
+        {
+            "id": 159,
+            "content": "إرات",
+            "column_min": 704,
+            "row_min": 1888,
+            "column_max": 767,
+            "row_max": 1914,
+            "width": 63,
+            "height": 26
+        },
+        {
+            "id": 160,
+            "content": "أطرات",
+            "column_min": 995,
+            "row_min": 1886,
+            "column_max": 1058,
+            "row_max": 1914,
+            "width": 63,
+            "height": 28
+        },
+        {
+            "id": 161,
+            "content": "٤٤؛٤٣",
+            "column_min": 45,
+            "row_min": 1950,
+            "column_max": 79,
+            "row_max": 1964,
+            "width": 34,
+            "height": 14
+        },
+        {
+            "id": 162,
+            "content": "043|5:",
+            "column_min": 631,
+            "row_min": 1953,
+            "column_max": 657,
+            "row_max": 1961,
+            "width": 26,
+            "height": 8
+        },
+        {
+            "id": 163,
+            "content": "اكرو رج",
+            "column_min": 923,
+            "row_min": 1953,
+            "column_max": 947,
+            "row_max": 1961,
+            "width": 24,
+            "height": 8
+        },
+        {
+            "id": 164,
+            "content": "تيم ملى فوتبال لباس رونمایی از طراحی |",
+            "column_min": 92,
+            "row_min": 1990,
+            "column_max": 313,
+            "row_max": 2015,
+            "width": 221,
+            "height": 25
+        },
+        {
+            "id": 165,
+            "content": "نماهنگ پرچم حرم | محمدحسین",
+            "column_min": 417,
+            "row_min": 1993,
+            "column_max": 604,
+            "row_max": 2014,
+            "width": 187,
+            "height": 21
+        },
+        {
+            "id": 166,
+            "content": "آيا برروى اهرام ثلاثه جيزه درمصر",
+            "column_min": 707,
+            "row_min": 1992,
+            "column_max": 895,
+            "row_max": 2013,
+            "width": 188,
+            "height": 21
+        },
+        {
+            "id": 167,
+            "content": "١٠ حركت قدرتى براى فوتباليستا",
+            "column_min": 1012,
+            "row_min": 1989,
+            "column_max": 1188,
+            "row_max": 2014,
+            "width": 176,
+            "height": 25
+        },
+        {
+            "id": 168,
+            "content": "ايران برای جام جهانی",
+            "column_min": 191,
+            "row_min": 2017,
+            "column_max": 312,
+            "row_max": 2037,
+            "width": 121,
+            "height": 20
+        },
+        {
+            "id": 169,
+            "content": "حداديان",
+            "column_min": 553,
+            "row_min": 2019,
+            "column_max": 604,
+            "row_max": 2037,
+            "width": 51,
+            "height": 18
+        },
+        {
+            "id": 170,
+            "content": "حبابهاى يلاسما مشاهده شده است؟",
+            "column_min": 683,
+            "row_min": 2017,
+            "column_max": 895,
+            "row_max": 2035,
+            "width": 212,
+            "height": 18
+        },
+        {
+            "id": 171,
+            "content": "مخمدرفدا ناجیکی آموزش فوتبال",
+            "column_min": 1003,
+            "row_min": 2027,
+            "column_max": 1158,
+            "row_max": 2043,
+            "width": 155,
+            "height": 16
+        },
+        {
+            "id": 172,
+            "content": "آموزش فتوشاپ کروه کمیرس",
+            "column_min": 150,
+            "row_min": 2050,
+            "column_max": 282,
+            "row_max": 2070,
+            "width": 132,
+            "height": 20
+        },
+        {
+            "id": 173,
+            "content": "HareenI me٥ia",
+            "column_min": 496,
+            "row_min": 2051,
+            "column_max": 573,
+            "row_max": 2063,
+            "width": 77,
+            "height": 12
+        },
+        {
+            "id": 174,
+            "content": "خلقت",
+            "column_min": 810,
+            "row_min": 2051,
+            "column_max": 839,
+            "row_max": 2063,
+            "width": 29,
+            "height": 12
+        },
+        {
+            "id": 175,
+            "content": "رور پیش",
+            "column_min": 1061,
+            "row_min": 2055,
+            "column_max": 1104,
+            "row_max": 2071,
+            "width": 43,
+            "height": 16
+        },
+        {
+            "id": 176,
+            "content": "ا،٣ هرار باردید",
+            "column_min": 1118,
+            "row_min": 2055,
+            "column_max": 1187,
+            "row_max": 2071,
+            "width": 69,
+            "height": 16
+        },
+        {
+            "id": 177,
+            "content": "١٤ سساعت پیش ا٦ باردید",
+            "column_min": 191,
+            "row_min": 2079,
+            "column_max": 310,
+            "row_max": 2096,
+            "width": 119,
+            "height": 17
+        },
+        {
+            "id": 178,
+            "content": "١٣ ساعت پيش ٩٢ بازدید",
+            "column_min": 480,
+            "row_min": 2077,
+            "column_max": 602,
+            "row_max": 2096,
+            "width": 122,
+            "height": 19
+        },
+        {
+            "id": 179,
+            "content": "رور پیش",
+            "column_min": 778,
+            "row_min": 2081,
+            "column_max": 820,
+            "row_max": 2096,
+            "width": 42,
+            "height": 15
+        },
+        {
+            "id": 180,
+            "content": "هزار باردید",
+            "column_min": 837,
+            "row_min": 2079,
+            "column_max": 887,
+            "row_max": 2094,
+            "width": 50,
+            "height": 15
+        },
+        {
+            "id": 181,
+            "content": "علم و تكنولوژی",
+            "column_min": 1087,
+            "row_min": 2137,
+            "column_max": 1190,
+            "row_max": 2163,
+            "width": 103,
+            "height": 26
+        },
+        {
+            "id": 182,
+            "content": "أطرات",
+            "column_min": 119,
+            "row_min": 2250,
+            "column_max": 184,
+            "row_max": 2279,
+            "width": 65,
+            "height": 29
+        },
+        {
+            "id": 183,
+            "content": "أطرات",
+            "column_min": 412,
+            "row_min": 2250,
+            "column_max": 475,
+            "row_max": 2279,
+            "width": 63,
+            "height": 29
+        },
+        {
+            "id": 184,
+            "content": "أطرات",
+            "column_min": 704,
+            "row_min": 2252,
+            "column_max": 767,
+            "row_max": 2279,
+            "width": 63,
+            "height": 27
+        },
+        {
+            "id": 185,
+            "content": "أرات",
+            "column_min": 995,
+            "row_min": 2250,
+            "column_max": 1058,
+            "row_max": 2279,
+            "width": 63,
+            "height": 29
+        },
+        {
+            "id": 186,
+            "content": "1٨٠، ",
+            "column_min": 46,
+            "row_min": 2315,
+            "column_max": 68,
+            "row_max": 2323,
+            "width": 22,
+            "height": 8
+        },
+        {
+            "id": 187,
+            "content": "،1١،٠",
+            "column_min": 629,
+            "row_min": 2315,
+            "column_max": 653,
+            "row_max": 2323,
+            "width": 24,
+            "height": 8
+        },
+        {
+            "id": 188,
+            "content": "سال ٢٠٢٥ راهنمای خرید پردازنده",
+            "column_min": 116,
+            "row_min": 2357,
+            "column_max": 312,
+            "row_max": 2377,
+            "width": 196,
+            "height": 20
+        },
+        {
+            "id": 189,
+            "content": "حذف پرده سبز در اینشات نفییر",
+            "column_min": 416,
+            "row_min": 2354,
+            "column_max": 604,
+            "row_max": 2378,
+            "width": 188,
+            "height": 24
+        },
+        {
+            "id": 190,
+            "content": "پايان يستيبانى ويندوز ١٠ نزديكه! بايد",
+            "column_min": 689,
+            "row_min": 2355,
+            "column_max": 895,
+            "row_max": 2375,
+            "width": 206,
+            "height": 20
+        },
+        {
+            "id": 191,
+            "content": "باتری گوشیان ! تو  قاتل ) اشتباد",
+            "column_min": 986,
+            "row_min": 2350,
+            "column_max": 1154,
+            "row_max": 2377,
+            "width": 168,
+            "height": 27
+        },
+        {
+            "id": 192,
+            "content": "اين",
+            "column_min": 1164,
+            "row_min": 2359,
+            "column_max": 1189,
+            "row_max": 2375,
+            "width": 25,
+            "height": 16
+        },
+        {
+            "id": 193,
+            "content": "اکزو کیم",
+            "column_min": 241,
+            "row_min": 2389,
+            "column_max": 282,
+            "row_max": 2407,
+            "width": 41,
+            "height": 18
+        },
+        {
+            "id": 194,
+            "content": "كرائد در اینشات",
+            "column_min": 515,
+            "row_min": 2381,
+            "column_max": 604,
+            "row_max": 2399,
+            "width": 89,
+            "height": 18
+        },
+        {
+            "id": 195,
+            "content": "چیکار کنیم ؟",
+            "column_min": 824,
+            "row_min": 2381,
+            "column_max": 895,
+            "row_max": 2399,
+            "width": 71,
+            "height": 18
+        },
+        {
+            "id": 196,
+            "content": "میدی ؟ انجام چندناشو",
+            "column_min": 1055,
+            "row_min": 2380,
+            "column_max": 1187,
+            "row_max": 2399,
+            "width": 132,
+            "height": 19
+        },
+        {
+            "id": 197,
+            "content": "رور پیش",
+            "column_min": 201,
+            "row_min": 2419,
+            "column_max": 243,
+            "row_max": 2434,
+            "width": 42,
+            "height": 15
+        },
+        {
+            "id": 198,
+            "content": "٧٠٦ باردید",
+            "column_min": 260,
+            "row_min": 2417,
+            "column_max": 310,
+            "row_max": 2434,
+            "width": 50,
+            "height": 17
+        },
+        {
+            "id": 199,
+            "content": "myzeblo / زيلو",
+            "column_min": 503,
+            "row_min": 2413,
+            "column_max": 575,
+            "row_max": 2430,
+            "width": 72,
+            "height": 17
+        },
+        {
+            "id": 200,
+            "content": "امیرحسین تکنولوژی",
+            "column_min": 764,
+            "row_min": 2413,
+            "column_max": 868,
+            "row_max": 2431,
+            "width": 104,
+            "height": 18
+        },
+        {
+            "id": 201,
+            "content": "شهر قطعات",
+            "column_min": 1101,
+            "row_min": 2412,
+            "column_max": 1156,
+            "row_max": 2430,
+            "width": 55,
+            "height": 18
+        },
+        {
+            "id": 202,
+            "content": "رور پیس",
+            "column_min": 498,
+            "row_min": 2444,
+            "column_max": 541,
+            "row_max": 2458,
+            "width": 43,
+            "height": 14
+        },
+        {
+            "id": 203,
+            "content": "٠ال باردید",
+            "column_min": 555,
+            "row_min": 2442,
+            "column_max": 602,
+            "row_max": 2458,
+            "width": 47,
+            "height": 16
+        },
+        {
+            "id": 204,
+            "content": "ساعت پیش",
+            "column_min": 772,
+            "row_min": 2442,
+            "column_max": 826,
+            "row_max": 2458,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 205,
+            "content": "١٧٩ بارديد",
+            "column_min": 845,
+            "row_min": 2442,
+            "column_max": 893,
+            "row_max": 2458,
+            "width": 48,
+            "height": 16
+        },
+        {
+            "id": 206,
+            "content": "رور پیش ٩١ باردید",
+            "column_min": 1088,
+            "row_min": 2442,
+            "column_max": 1185,
+            "row_max": 2458,
+            "width": 97,
+            "height": 16
+        },
+        {
+            "id": 207,
+            "content": "فيلم ",
+            "column_min": 1357,
+            "row_min": 696,
+            "column_max": 1394,
+            "row_max": 723,
+            "width": 37,
+            "height": 27
+        },
+        {
+            "id": 208,
+            "content": " يناهكاه",
+            "column_min": 460,
+            "row_min": 898,
+            "column_max": 508,
+            "row_max": 922,
+            "width": 48,
+            "height": 24
+        },
+        {
+            "id": 209,
+            "content": "آکنون ",
+            "column_min": 835,
+            "row_min": 959,
+            "column_max": 867,
+            "row_max": 976,
+            "width": 32,
+            "height": 17
+        },
+        {
+            "id": 210,
+            "content": "٠٠٩٣",
+            "column_min": 44,
+            "row_min": 1222,
+            "column_max": 74,
+            "row_max": 1238,
+            "width": 30,
+            "height": 16
+        },
+        {
+            "id": 211,
+            "content": "ناصر",
+            "column_min": 979,
+            "row_min": 1627,
+            "column_max": 1015,
+            "row_max": 1650,
+            "width": 36,
+            "height": 23
+        }
+    ]
+}

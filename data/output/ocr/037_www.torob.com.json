@@ -1,0 +1,289 @@
+{
+    "img_shape": [
+        720,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "ثبت نام 9رود",
+            "column_min": 57,
+            "row_min": 17,
+            "column_max": 135,
+            "row_max": 33,
+            "width": 78,
+            "height": 16
+        },
+        {
+            "id": 1,
+            "content": "ساير دستهها",
+            "column_min": 313,
+            "row_min": 17,
+            "column_max": 393,
+            "row_max": 33,
+            "width": 80,
+            "height": 16
+        },
+        {
+            "id": 2,
+            "content": "ساير وسايل نقليه خودرو",
+            "column_min": 415,
+            "row_min": 16,
+            "column_max": 569,
+            "row_max": 35,
+            "width": 154,
+            "height": 19
+        },
+        {
+            "id": 3,
+            "content": "تصويرى صوتی",
+            "column_min": 590,
+            "row_min": 16,
+            "column_max": 689,
+            "row_max": 34,
+            "width": 99,
+            "height": 18
+        },
+        {
+            "id": 4,
+            "content": "بهداشت زیبایی",
+            "column_min": 708,
+            "row_min": 14,
+            "column_max": 813,
+            "row_max": 33,
+            "width": 105,
+            "height": 19
+        },
+        {
+            "id": 5,
+            "content": "لوازم خانكى",
+            "column_min": 927,
+            "row_min": 15,
+            "column_max": 997,
+            "row_max": 35,
+            "width": 70,
+            "height": 20
+        },
+        {
+            "id": 6,
+            "content": "مارکت",
+            "column_min": 1017,
+            "row_min": 17,
+            "column_max": 1055,
+            "row_max": 33,
+            "width": 38,
+            "height": 16
+        },
+        {
+            "id": 7,
+            "content": "لپتاپ کامپیوتر  اداری",
+            "column_min": 1112,
+            "row_min": 13,
+            "column_max": 1256,
+            "row_max": 37,
+            "width": 144,
+            "height": 24
+        },
+        {
+            "id": 8,
+            "content": "دیجیتال",
+            "column_min": 1275,
+            "row_min": 17,
+            "column_max": 1325,
+            "row_max": 33,
+            "width": 50,
+            "height": 16
+        },
+        {
+            "id": 9,
+            "content": "موبایل",
+            "column_min": 1371,
+            "row_min": 17,
+            "column_max": 1413,
+            "row_max": 35,
+            "width": 42,
+            "height": 18
+        },
+        {
+            "id": 10,
+            "content": "نام كالا را وارد کنید",
+            "column_min": 782,
+            "row_min": 394,
+            "column_max": 916,
+            "row_max": 419,
+            "width": 134,
+            "height": 25
+        },
+        {
+            "id": 11,
+            "content": "مقايسه قيمت ميليونها محصول بين هزاران فروشكاه",
+            "column_min": 561,
+            "row_min": 452,
+            "column_max": 878,
+            "row_max": 477,
+            "width": 317,
+            "height": 25
+        },
+        {
+            "id": 12,
+            "content": "بلاک ترب",
+            "column_min": 39,
+            "row_min": 691,
+            "column_max": 97,
+            "row_max": 709,
+            "width": 58,
+            "height": 18
+        },
+        {
+            "id": 13,
+            "content": "فرصتهاى شفلى",
+            "column_min": 121,
+            "row_min": 693,
+            "column_max": 223,
+            "row_max": 709,
+            "width": 102,
+            "height": 16
+        },
+        {
+            "id": 14,
+            "content": "پنل فروشگاهها",
+            "column_min": 247,
+            "row_min": 686,
+            "column_max": 340,
+            "row_max": 711,
+            "width": 93,
+            "height": 25
+        },
+        {
+            "id": 15,
+            "content": "ثبت نام فروشكاه",
+            "column_min": 359,
+            "row_min": 691,
+            "column_max": 463,
+            "row_max": 709,
+            "width": 104,
+            "height": 18
+        },
+        {
+            "id": 16,
+            "content": "فروشگاه ها",
+            "column_min": 485,
+            "row_min": 687,
+            "column_max": 554,
+            "row_max": 711,
+            "width": 69,
+            "height": 24
+        },
+        {
+            "id": 17,
+            "content": "لدست",
+            "column_min": 555,
+            "row_min": 693,
+            "column_max": 591,
+            "row_max": 705,
+            "width": 36,
+            "height": 12
+        },
+        {
+            "id": 18,
+            "content": "اپلیکیشن",
+            "column_min": 785,
+            "row_min": 691,
+            "column_max": 845,
+            "row_max": 709,
+            "width": 60,
+            "height": 18
+        },
+        {
+            "id": 19,
+            "content": "پیشنهاد  ویژه",
+            "column_min": 903,
+            "row_min": 690,
+            "column_max": 982,
+            "row_max": 711,
+            "width": 79,
+            "height": 21
+        },
+        {
+            "id": 20,
+            "content": "درباره ترب",
+            "column_min": 1007,
+            "row_min": 693,
+            "column_max": 1069,
+            "row_max": 709,
+            "width": 62,
+            "height": 16
+        },
+        {
+            "id": 21,
+            "content": "پشتیبانی",
+            "column_min": 1095,
+            "row_min": 693,
+            "column_max": 1151,
+            "row_max": 711,
+            "width": 56,
+            "height": 18
+        },
+        {
+            "id": 22,
+            "content": "پیگیری سفارش",
+            "column_min": 1176,
+            "row_min": 688,
+            "column_max": 1272,
+            "row_max": 712,
+            "width": 96,
+            "height": 24
+        },
+        {
+            "id": 23,
+            "content": "راهنماى خريد امن",
+            "column_min": 1293,
+            "row_min": 692,
+            "column_max": 1403,
+            "row_max": 709,
+            "width": 110,
+            "height": 17
+        },
+        {
+            "id": 24,
+            "content": "پوشاک",
+            "column_min": 830,
+            "row_min": 10,
+            "column_max": 877,
+            "row_max": 35,
+            "width": 47,
+            "height": 25
+        },
+        {
+            "id": 25,
+            "content": "كالای",
+            "column_min": 1324,
+            "row_min": 12,
+            "column_max": 1362,
+            "row_max": 34,
+            "width": 38,
+            "height": 22
+        },
+        {
+            "id": 26,
+            "content": "هایپر",
+            "column_min": 1053,
+            "row_min": 13,
+            "column_max": 1094,
+            "row_max": 37,
+            "width": 41,
+            "height": 24
+        },
+        {
+            "id": 27,
+            "content": "نم",
+            "column_min": 844,
+            "row_min": 692,
+            "column_max": 876,
+            "row_max": 705,
+            "width": 32,
+            "height": 13
+        }
+    ]
+}

@@ -1,0 +1,119 @@
+{
+    "img_shape": [
+        2055,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "ثبت آگهی استخدام",
+            "column_min": 34,
+            "row_min": 12,
+            "column_max": 160,
+            "row_max": 36,
+            "width": 126,
+            "height": 24
+        },
+        {
+            "id": 1,
+            "content": "کارپیشه",
+            "column_min": 499,
+            "row_min": 745,
+            "column_max": 768,
+            "row_max": 846,
+            "width": 269,
+            "height": 101
+        },
+        {
+            "id": 2,
+            "content": "موتور جستجوى فرصتهاى شغلى ايران",
+            "column_min": 519,
+            "row_min": 853,
+            "column_max": 919,
+            "row_max": 893,
+            "width": 400,
+            "height": 40
+        },
+        {
+            "id": 3,
+            "content": "كفا؟",
+            "column_min": 679,
+            "row_min": 967,
+            "column_max": 711,
+            "row_max": 981,
+            "width": 32,
+            "height": 14
+        },
+        {
+            "id": 4,
+            "content": "چه کاری ؟",
+            "column_min": 967,
+            "row_min": 967,
+            "column_max": 1025,
+            "row_max": 985,
+            "width": 58,
+            "height": 18
+        },
+        {
+            "id": 5,
+            "content": "اخبار استذ نرم افزار قالب فايل کتاب مقاله نمونه سوال دورهآ موزشی تبادل نظر کارام دیدا آمادا به استخدام",
+            "column_min": 379,
+            "row_min": 1011,
+            "column_max": 1059,
+            "row_max": 1033,
+            "width": 680,
+            "height": 22
+        },
+        {
+            "id": 6,
+            "content": "جستجوى فرصتهاى شفلی",
+            "column_min": 636,
+            "row_min": 1061,
+            "column_max": 801,
+            "row_max": 1083,
+            "width": 165,
+            "height": 22
+        },
+        {
+            "id": 7,
+            "content": "حیر",
+            "column_min": 583,
+            "row_min": 1131,
+            "column_max": 607,
+            "row_max": 1147,
+            "width": 24,
+            "height": 16
+        },
+        {
+            "id": 8,
+            "content": "١٤٧،١٥٣ آگهى استخدام جديد در دو هفته",
+            "column_min": 612,
+            "row_min": 1124,
+            "column_max": 860,
+            "row_max": 1148,
+            "width": 248,
+            "height": 24
+        },
+        {
+            "id": 9,
+            "content": "خدمات بررسى اوليه 9 جذب نيرو جهت استخدام",
+            "column_min": 579,
+            "row_min": 1237,
+            "column_max": 863,
+            "row_max": 1255,
+            "width": 284,
+            "height": 18
+        },
+        {
+            "id": 10,
+            "content": "بخش كارفرمايان",
+            "column_min": 662,
+            "row_min": 1284,
+            "column_max": 778,
+            "row_max": 1308,
+            "width": 116,
+            "height": 24
+        }
+    ]
+}

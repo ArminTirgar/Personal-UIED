@@ -1,0 +1,99 @@
+{
+    "img_shape": [
+        2426,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "NOV 14 2016 - NIRIL PROTOTYPE",
+            "column_min": 427,
+            "row_min": 117,
+            "column_max": 671,
+            "row_max": 137,
+            "width": 244,
+            "height": 20
+        },
+        {
+            "id": 1,
+            "content": "TwittEf",
+            "column_min": 99,
+            "row_min": 325,
+            "column_max": 153,
+            "row_max": 341,
+            "width": 54,
+            "height": 16
+        },
+        {
+            "id": 2,
+            "content": "|1c7./0",
+            "column_min": 99,
+            "row_min": 345,
+            "column_max": 145,
+            "row_max": 361,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 3,
+            "content": "Skogr",
+            "column_min": 96,
+            "row_min": 360,
+            "column_max": 146,
+            "row_max": 384,
+            "width": 50,
+            "height": 24
+        },
+        {
+            "id": 4,
+            "content": "JUN 2 2016 - SWYRM PROTOTYPE",
+            "column_min": 426,
+            "row_min": 740,
+            "column_max": 682,
+            "row_max": 764,
+            "width": 256,
+            "height": 24
+        },
+        {
+            "id": 5,
+            "content": "JUL 25 2015 - DESSENT PROTOTYPE",
+            "column_min": 427,
+            "row_min": 1367,
+            "column_max": 701,
+            "row_max": 1387,
+            "width": 274,
+            "height": 20
+        },
+        {
+            "id": 6,
+            "content": "٧٢ ١٤٦٩",
+            "column_min": 1102,
+            "row_min": 1674,
+            "column_max": 1128,
+            "row_max": 1680,
+            "width": 26,
+            "height": 6
+        },
+        {
+            "id": 7,
+            "content": "TOP",
+            "column_min": 407,
+            "row_min": 2155,
+            "column_max": 443,
+            "row_max": 2173,
+            "width": 36,
+            "height": 18
+        },
+        {
+            "id": 8,
+            "content": "KAEMURA NEVIURE 0 2018 BY-NC SA 4.0",
+            "column_min": 394,
+            "row_min": 2227,
+            "column_max": 599,
+            "row_max": 2269,
+            "width": 205,
+            "height": 42
+        }
+    ]
+}

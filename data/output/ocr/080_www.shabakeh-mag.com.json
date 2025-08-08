@@ -1,0 +1,3679 @@
+{
+    "img_shape": [
+        5520,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "جستجو در مقالات .",
+            "column_min": 352,
+            "row_min": 24,
+            "column_max": 449,
+            "row_max": 39,
+            "width": 97,
+            "height": 15
+        },
+        {
+            "id": 1,
+            "content": "نماس. ٧",
+            "column_min": 594,
+            "row_min": 24,
+            "column_max": 643,
+            "row_max": 39,
+            "width": 49,
+            "height": 15
+        },
+        {
+            "id": 2,
+            "content": "اشتراك محله شبکه",
+            "column_min": 676,
+            "row_min": 24,
+            "column_max": 785,
+            "row_max": 39,
+            "width": 109,
+            "height": 15
+        },
+        {
+            "id": 3,
+            "content": "حصولات",
+            "column_min": 852,
+            "row_min": 24,
+            "column_max": 906,
+            "row_max": 39,
+            "width": 54,
+            "height": 15
+        },
+        {
+            "id": 4,
+            "content": "ترفنل",
+            "column_min": 943,
+            "row_min": 24,
+            "column_max": 975,
+            "row_max": 39,
+            "width": 32,
+            "height": 15
+        },
+        {
+            "id": 5,
+            "content": "تقالات",
+            "column_min": 1008,
+            "row_min": 24,
+            "column_max": 1044,
+            "row_max": 39,
+            "width": 36,
+            "height": 15
+        },
+        {
+            "id": 6,
+            "content": "بررسى تجهيزات شبكه",
+            "column_min": 1077,
+            "row_min": 24,
+            "column_max": 1204,
+            "row_max": 44,
+            "width": 127,
+            "height": 20
+        },
+        {
+            "id": 7,
+            "content": "شبكه",
+            "column_min": 1241,
+            "row_min": 0,
+            "column_max": 1363,
+            "row_max": 65,
+            "width": 122,
+            "height": 65
+        },
+        {
+            "id": 8,
+            "content": "N^ ٤5٥ 0U?",
+            "column_min": 113,
+            "row_min": 117,
+            "column_max": 481,
+            "row_max": 162,
+            "width": 368,
+            "height": 45
+        },
+        {
+            "id": 9,
+            "content": "های نظارتی و دوربین های تحت شبکه ١٩٦٧ ٦٧ ٢٢ ٤٤ ٨١ ٠٣ ٨٨",
+            "column_min": 744,
+            "row_min": 89,
+            "column_max": 1314,
+            "row_max": 193,
+            "width": 570,
+            "height": 104
+        },
+        {
+            "id": 10,
+            "content": "دادهها",
+            "column_min": 240,
+            "row_min": 378,
+            "column_max": 281,
+            "row_max": 393,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 11,
+            "content": "مصورسا",
+            "column_min": 296,
+            "row_min": 378,
+            "column_max": 341,
+            "row_max": 393,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 12,
+            "content": "مان داده",
+            "column_min": 1167,
+            "row_min": 374,
+            "column_max": 1221,
+            "row_max": 393,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 13,
+            "content": "انجام  میشود؟",
+            "column_min": 257,
+            "row_min": 400,
+            "column_max": 341,
+            "row_max": 415,
+            "width": 84,
+            "height": 15
+        },
+        {
+            "id": 14,
+            "content": "چلونه ييادهسازى مىشود؟ `",
+            "column_min": 1180,
+            "row_min": 400,
+            "column_max": 1333,
+            "row_max": 415,
+            "width": 153,
+            "height": 15
+        },
+        {
+            "id": 15,
+            "content": "سال ٢٥٢٥",
+            "column_min": 640,
+            "row_min": 588,
+            "column_max": 739,
+            "row_max": 618,
+            "width": 99,
+            "height": 30
+        },
+        {
+            "id": 16,
+            "content": "ICS/SCADA راهنماى جامع",
+            "column_min": 764,
+            "row_min": 583,
+            "column_max": 1003,
+            "row_max": 624,
+            "width": 239,
+            "height": 41
+        },
+        {
+            "id": 17,
+            "content": "بازمانها نياذمند مذلريت ريسك",
+            "column_min": 1124,
+            "row_min": 620,
+            "column_max": 1307,
+            "row_max": 634,
+            "width": 183,
+            "height": 14
+        },
+        {
+            "id": 18,
+            "content": "DHCP Snooping",
+            "column_min": 804,
+            "row_min": 735,
+            "column_max": 955,
+            "row_max": 761,
+            "width": 151,
+            "height": 26
+        },
+        {
+            "id": 19,
+            "content": "R1 و",
+            "column_min": 102,
+            "row_min": 726,
+            "column_max": 281,
+            "row_max": 807,
+            "width": 179,
+            "height": 81
+        },
+        {
+            "id": 20,
+            "content": "TIXT MIINf",
+            "column_min": 1166,
+            "row_min": 757,
+            "column_max": 1274,
+            "row_max": 786,
+            "width": 108,
+            "height": 29
+        },
+        {
+            "id": 21,
+            "content": "درامنیت سایبری چیست و شامل",
+            "column_min": 83,
+            "row_min": 811,
+            "column_max": 273,
+            "row_max": 840,
+            "width": 190,
+            "height": 29
+        },
+        {
+            "id": 22,
+            "content": "معماری  موتورهای",
+            "column_min": 456,
+            "row_min": 818,
+            "column_max": 557,
+            "row_max": 833,
+            "width": 101,
+            "height": 15
+        },
+        {
+            "id": 23,
+            "content": "دادهها",
+            "column_min": 632,
+            "row_min": 818,
+            "column_max": 669,
+            "row_max": 833,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 24,
+            "content": ", DHCF",
+            "column_min": 917,
+            "row_min": 814,
+            "column_max": 958,
+            "row_max": 833,
+            "width": 41,
+            "height": 19
+        },
+        {
+            "id": 25,
+            "content": "آن نياز داريم 9 جكونه .",
+            "column_min": 1090,
+            "row_min": 814,
+            "column_max": 1212,
+            "row_max": 833,
+            "width": 122,
+            "height": 19
+        },
+        {
+            "id": 26,
+            "content": "نکاوی",
+            "column_min": 1301,
+            "row_min": 818,
+            "column_max": 1342,
+            "row_max": 833,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 27,
+            "content": "مراحلی آست؟",
+            "column_min": 262,
+            "row_min": 839,
+            "column_max": 341,
+            "row_max": 854,
+            "width": 79,
+            "height": 15
+        },
+        {
+            "id": 28,
+            "content": "يهكنند٥ دارد؟",
+            "column_min": 594,
+            "row_min": 839,
+            "column_max": 669,
+            "row_max": 854,
+            "width": 75,
+            "height": 15
+        },
+        {
+            "id": 29,
+            "content": "بپاد سانی کنیم ؟",
+            "column_min": 926,
+            "row_min": 839,
+            "column_max": 1023,
+            "row_max": 854,
+            "width": 97,
+            "height": 15
+        },
+        {
+            "id": 30,
+            "content": "نجام میشود؟ `",
+            "column_min": 1266,
+            "row_min": 839,
+            "column_max": 1350,
+            "row_max": 854,
+            "width": 84,
+            "height": 15
+        },
+        {
+            "id": 31,
+            "content": "s صل كروه خناورى اطلاعات &",
+            "column_min": 79,
+            "row_min": 911,
+            "column_max": 192,
+            "row_max": 975,
+            "width": 113,
+            "height": 64
+        },
+        {
+            "id": 32,
+            "content": "ترفند امنیت",
+            "column_min": 89,
+            "row_min": 1038,
+            "column_max": 151,
+            "row_max": 1057,
+            "width": 62,
+            "height": 19
+        },
+        {
+            "id": 33,
+            "content": "اينترئت اشيا ",
+            "column_min": 175,
+            "row_min": 1038,
+            "column_max": 246,
+            "row_max": 1057,
+            "width": 71,
+            "height": 19
+        },
+        {
+            "id": 34,
+            "content": "حصولات شبکه مقایسه ",
+            "column_min": 1137,
+            "row_min": 1036,
+            "column_max": 1308,
+            "row_max": 1060,
+            "width": 171,
+            "height": 24
+        },
+        {
+            "id": 35,
+            "content": "بررسى |",
+            "column_min": 1322,
+            "row_min": 1042,
+            "column_max": 1372,
+            "row_max": 1061,
+            "width": 50,
+            "height": 19
+        },
+        {
+            "id": 36,
+            "content": "مصنوعی پرکاربرد",
+            "column_min": 80,
+            "row_min": 1090,
+            "column_max": 164,
+            "row_max": 1109,
+            "width": 84,
+            "height": 19
+        },
+        {
+            "id": 37,
+            "content": "7 نوع أشنابى با '",
+            "column_min": 193,
+            "row_min": 1087,
+            "column_max": 274,
+            "row_max": 1111,
+            "width": 81,
+            "height": 24
+        },
+        {
+            "id": 38,
+            "content": "ماهنامه شبكه شماره ٢٨٦",
+            "column_min": 351,
+            "row_min": 1093,
+            "column_max": 558,
+            "row_max": 1118,
+            "width": 207,
+            "height": 25
+        },
+        {
+            "id": 39,
+            "content": "لگوریتمها 9 اطلاعات در",
+            "column_min": 93,
+            "row_min": 1146,
+            "column_max": 152,
+            "row_max": 1183,
+            "width": 59,
+            "height": 37
+        },
+        {
+            "id": 40,
+            "content": "متخصصان دادهکاوی '",
+            "column_min": 168,
+            "row_min": 1142,
+            "column_max": 272,
+            "row_max": 1165,
+            "width": 104,
+            "height": 23
+        },
+        {
+            "id": 41,
+            "content": "استحراج",
+            "column_min": 154,
+            "row_min": 1167,
+            "column_max": 199,
+            "row_max": 1182,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 42,
+            "content": "روش هاي",
+            "column_min": 231,
+            "row_min": 1167,
+            "column_max": 272,
+            "row_max": 1186,
+            "width": 41,
+            "height": 19
+        },
+        {
+            "id": 43,
+            "content": "R&M",
+            "column_min": 372,
+            "row_min": 1152,
+            "column_max": 438,
+            "row_max": 1188,
+            "width": 66,
+            "height": 36
+        },
+        {
+            "id": 44,
+            "content": "شبکو",
+            "column_min": 470,
+            "row_min": 1135,
+            "column_max": 568,
+            "row_max": 1197,
+            "width": 98,
+            "height": 62
+        },
+        {
+            "id": 45,
+            "content": "اختباء دارند؟",
+            "column_min": 210,
+            "row_min": 1184,
+            "column_max": 272,
+            "row_max": 1199,
+            "width": 62,
+            "height": 15
+        },
+        {
+            "id": 46,
+            "content": "مما رور ساذماز 1",
+            "column_min": 447,
+            "row_min": 1210,
+            "column_max": 553,
+            "row_max": 1225,
+            "width": 106,
+            "height": 15
+        },
+        {
+            "id": 47,
+            "content": "ربردهای آن",
+            "column_min": 85,
+            "row_min": 1241,
+            "column_max": 139,
+            "row_max": 1255,
+            "width": 54,
+            "height": 14
+        },
+        {
+            "id": 48,
+            "content": "(Cognitive Systems)",
+            "column_min": 158,
+            "row_min": 1236,
+            "column_max": 272,
+            "row_max": 1255,
+            "width": 114,
+            "height": 19
+        },
+        {
+            "id": 49,
+            "content": "ها در آینده",
+            "column_min": 218,
+            "row_min": 1258,
+            "column_max": 272,
+            "row_max": 1273,
+            "width": 54,
+            "height": 15
+        },
+        {
+            "id": 50,
+            "content": "٥ تاثب کذار",
+            "column_min": 89,
+            "row_min": 1292,
+            "column_max": 139,
+            "row_max": 1307,
+            "width": 50,
+            "height": 15
+        },
+        {
+            "id": 51,
+            "content": "شرکتهای",
+            "column_min": 171,
+            "row_min": 1292,
+            "column_max": 225,
+            "row_max": 1312,
+            "width": 54,
+            "height": 20
+        },
+        {
+            "id": 52,
+            "content": "بر دنياى",
+            "column_min": 231,
+            "row_min": 1314,
+            "column_max": 272,
+            "row_max": 1329,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 53,
+            "content": "مصنوعى",
+            "column_min": 197,
+            "row_min": 1353,
+            "column_max": 242,
+            "row_max": 1368,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 54,
+            "content": "تفاوتشها با يارادايمهاى ١",
+            "column_min": 149,
+            "row_min": 1366,
+            "column_max": 272,
+            "row_max": 1385,
+            "width": 123,
+            "height": 19
+        },
+        {
+            "id": 55,
+            "content": "جیست ؟",
+            "column_min": 227,
+            "row_min": 1387,
+            "column_max": 272,
+            "row_max": 1402,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 56,
+            "content": "R&M",
+            "column_min": 377,
+            "row_min": 1390,
+            "column_max": 437,
+            "row_max": 1420,
+            "width": 60,
+            "height": 30
+        },
+        {
+            "id": 57,
+            "content": "دارد؟",
+            "column_min": 141,
+            "row_min": 1439,
+            "column_max": 169,
+            "row_max": 1458,
+            "width": 28,
+            "height": 19
+        },
+        {
+            "id": 58,
+            "content": "دنيای هوش",
+            "column_min": 210,
+            "row_min": 1439,
+            "column_max": 272,
+            "row_max": 1458,
+            "width": 62,
+            "height": 19
+        },
+        {
+            "id": 59,
+            "content": "پرونده ویژه :",
+            "column_min": 417,
+            "row_min": 1439,
+            "column_max": 501,
+            "row_max": 1458,
+            "width": 84,
+            "height": 19
+        },
+        {
+            "id": 60,
+            "content": "Alcatel Lucent",
+            "column_min": 620,
+            "row_min": 1448,
+            "column_max": 699,
+            "row_max": 1462,
+            "width": 79,
+            "height": 14
+        },
+        {
+            "id": 61,
+            "content": "سانت ال ,",
+            "column_min": 745,
+            "row_min": 1448,
+            "column_max": 781,
+            "row_max": 1462,
+            "width": 36,
+            "height": 14
+        },
+        {
+            "id": 62,
+            "content": "NWR-M920",
+            "column_min": 818,
+            "row_min": 1448,
+            "column_max": 885,
+            "row_max": 1462,
+            "width": 67,
+            "height": 14
+        },
+        {
+            "id": 63,
+            "content": "مودم روتر",
+            "column_min": 908,
+            "row_min": 1448,
+            "column_max": 958,
+            "row_max": 1467,
+            "width": 50,
+            "height": 19
+        },
+        {
+            "id": 64,
+            "content": "A$U؟ سرور ایستاده |  T$700-E9-RS",
+            "column_min": 1008,
+            "row_min": 1443,
+            "column_max": 1145,
+            "row_max": 1480,
+            "width": 137,
+            "height": 37
+        },
+        {
+            "id": 65,
+            "content": "سوئيج LCD KVM تحت .",
+            "column_min": 1219,
+            "row_min": 1448,
+            "column_max": 1342,
+            "row_max": 1462,
+            "width": 123,
+            "height": 14
+        },
+        {
+            "id": 66,
+            "content": "Connect Medium",
+            "column_min": 667,
+            "row_min": 1465,
+            "column_max": 764,
+            "row_max": 1480,
+            "width": 97,
+            "height": 15
+        },
+        {
+            "id": 67,
+            "content": "تربیت ",
+            "column_min": 870,
+            "row_min": 1469,
+            "column_max": 906,
+            "row_max": 1484,
+            "width": 36,
+            "height": 15
+        },
+        {
+            "id": 68,
+            "content": "KL1508AiN پورت مدل",
+            "column_min": 1187,
+            "row_min": 1460,
+            "column_max": 1309,
+            "row_max": 1487,
+            "width": 122,
+            "height": 27
+        },
+        {
+            "id": 69,
+            "content": "ایتن .",
+            "column_min": 1314,
+            "row_min": 1469,
+            "column_max": 1346,
+            "row_max": 1484,
+            "width": 32,
+            "height": 15
+        },
+        {
+            "id": 70,
+            "content": "زمون F جيست 9 جكونه .",
+            "column_min": 149,
+            "row_min": 1478,
+            "column_max": 268,
+            "row_max": 1493,
+            "width": 119,
+            "height": 15
+        },
+        {
+            "id": 71,
+            "content": "معما ری سا زمانی",
+            "column_min": 400,
+            "row_min": 1463,
+            "column_max": 513,
+            "row_max": 1539,
+            "width": 113,
+            "height": 76
+        },
+        {
+            "id": 72,
+            "content": "شاهدن لدشثر",
+            "column_min": 947,
+            "row_min": 1478,
+            "column_max": 1031,
+            "row_max": 1493,
+            "width": 84,
+            "height": 15
+        },
+        {
+            "id": 73,
+            "content": "می شود؟",
+            "column_min": 227,
+            "row_min": 1499,
+            "column_max": 272,
+            "row_max": 1514,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 74,
+            "content": "در رايانش",
+            "column_min": 98,
+            "row_min": 1534,
+            "column_max": 151,
+            "row_max": 1553,
+            "width": 53,
+            "height": 19
+        },
+        {
+            "id": 75,
+            "content": "افزودن به ",
+            "column_min": 438,
+            "row_min": 1555,
+            "column_max": 496,
+            "row_max": 1575,
+            "width": 58,
+            "height": 20
+        },
+        {
+            "id": 76,
+            "content": "مشاهده بيشتر",
+            "column_min": 162,
+            "row_min": 1594,
+            "column_max": 259,
+            "row_max": 1613,
+            "width": 97,
+            "height": 19
+        },
+        {
+            "id": 77,
+            "content": "برفامه نويسى ",
+            "column_min": 365,
+            "row_min": 1603,
+            "column_max": 432,
+            "row_max": 1622,
+            "width": 67,
+            "height": 19
+        },
+        {
+            "id": 78,
+            "content": "تعدفه النترنت `",
+            "column_min": 460,
+            "row_min": 1603,
+            "column_max": 531,
+            "row_max": 1618,
+            "width": 71,
+            "height": 15
+        },
+        {
+            "id": 79,
+            "content": "آخرین",
+            "column_min": 1045,
+            "row_min": 1597,
+            "column_max": 1093,
+            "row_max": 1623,
+            "width": 48,
+            "height": 26
+        },
+        {
+            "id": 80,
+            "content": "تاروپود شبكه راز ما بخواهید",
+            "column_min": 70,
+            "row_min": 1636,
+            "column_max": 239,
+            "row_max": 1667,
+            "width": 169,
+            "height": 31
+        },
+        {
+            "id": 81,
+            "content": "را داتسک",
+            "column_min": 1301,
+            "row_min": 1642,
+            "column_max": 1355,
+            "row_max": 1661,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 82,
+            "content": "= Paذ",
+            "column_min": 844,
+            "row_min": 1762,
+            "column_max": 902,
+            "row_max": 1777,
+            "width": 58,
+            "height": 15
+        },
+        {
+            "id": 83,
+            "content": "ی باند په اختصاصی داتک",
+            "column_min": 1141,
+            "row_min": 1756,
+            "column_max": 1355,
+            "row_max": 1838,
+            "width": 214,
+            "height": 82
+        },
+        {
+            "id": 84,
+            "content": "= d)=[ح",
+            "column_min": 683,
+            "row_min": 1774,
+            "column_max": 748,
+            "row_max": 1800,
+            "width": 65,
+            "height": 26
+        },
+        {
+            "id": 85,
+            "content": "ارتباط ١٧ شرکت لاوان ارتباط",
+            "column_min": 67,
+            "row_min": 1833,
+            "column_max": 320,
+            "row_max": 1979,
+            "width": 253,
+            "height": 146
+        },
+        {
+            "id": 86,
+            "content": "داشته باشيد",
+            "column_min": 572,
+            "row_min": 1922,
+            "column_max": 660,
+            "row_max": 1941,
+            "width": 88,
+            "height": 19
+        },
+        {
+            "id": 87,
+            "content": "بايد در مورد آنها اطلاع",
+            "column_min": 666,
+            "row_min": 1921,
+            "column_max": 842,
+            "row_max": 1946,
+            "width": 176,
+            "height": 25
+        },
+        {
+            "id": 88,
+            "content": "آماری مهم",
+            "column_min": 861,
+            "row_min": 1922,
+            "column_max": 936,
+            "row_max": 1941,
+            "width": 75,
+            "height": 19
+        },
+        {
+            "id": 89,
+            "content": " توزيع",
+            "column_min": 938,
+            "row_min": 1921,
+            "column_max": 989,
+            "row_max": 1951,
+            "width": 51,
+            "height": 30
+        },
+        {
+            "id": 90,
+            "content": "متخصصان هوش مصنوعی بايد",
+            "column_min": 395,
+            "row_min": 1974,
+            "column_max": 574,
+            "row_max": 1989,
+            "width": 179,
+            "height": 15
+        },
+        {
+            "id": 91,
+            "content": "کامیپوتر`",
+            "column_min": 615,
+            "row_min": 1974,
+            "column_max": 665,
+            "row_max": 1989,
+            "width": 50,
+            "height": 15
+        },
+        {
+            "id": 92,
+            "content": "دائشآموزان رشتههاء",
+            "column_min": 779,
+            "row_min": 1974,
+            "column_max": 906,
+            "row_max": 1989,
+            "width": 127,
+            "height": 15
+        },
+        {
+            "id": 93,
+            "content": "دانشجویان",
+            "column_min": 921,
+            "row_min": 1974,
+            "column_max": 984,
+            "row_max": 1993,
+            "width": 63,
+            "height": 19
+        },
+        {
+            "id": 94,
+            "content": "داشته باشئدء يكى ازسرفصلهاى مهم 9 كليدى كه اين كروه آزدائشيژوهان بايد اطلاعات جدی به مباحث ریاضی 9 بهویژه کافی در مورد آن ) داشته باشند تا بتوانند قبولیء٠٠",
+            "column_min": 369,
+            "row_min": 1995,
+            "column_max": 1072,
+            "row_max": 2039,
+            "width": 703,
+            "height": 44
+        },
+        {
+            "id": 95,
+            "content": "؟?1",
+            "column_min": 266,
+            "row_min": 2030,
+            "column_max": 302,
+            "row_max": 2045,
+            "width": 36,
+            "height": 15
+        },
+        {
+            "id": 96,
+            "content": "ARCHER",
+            "column_min": 70,
+            "row_min": 2028,
+            "column_max": 179,
+            "row_max": 2064,
+            "width": 109,
+            "height": 36
+        },
+        {
+            "id": 97,
+            "content": "88790529",
+            "column_min": 76,
+            "row_min": 2073,
+            "column_max": 169,
+            "row_max": 2092,
+            "width": 93,
+            "height": 19
+        },
+        {
+            "id": 98,
+            "content": "-18/04/140",
+            "column_min": 1003,
+            "row_min": 2073,
+            "column_max": 1066,
+            "row_max": 2088,
+            "width": 63,
+            "height": 15
+        },
+        {
+            "id": 99,
+            "content": "شبكه",
+            "column_min": 197,
+            "row_min": 2155,
+            "column_max": 233,
+            "row_max": 2174,
+            "width": 36,
+            "height": 19
+        },
+        {
+            "id": 100,
+            "content": "فالنىک",
+            "column_min": 257,
+            "row_min": 2155,
+            "column_max": 307,
+            "row_max": 2170,
+            "width": 50,
+            "height": 15
+        },
+        {
+            "id": 101,
+            "content": "شىکاه",
+            "column_min": 719,
+            "row_min": 2159,
+            "column_max": 772,
+            "row_max": 2178,
+            "width": 53,
+            "height": 19
+        },
+        {
+            "id": 102,
+            "content": "تاتیری نقش",
+            "column_min": 413,
+            "row_min": 2163,
+            "column_max": 518,
+            "row_max": 2183,
+            "width": 105,
+            "height": 20
+        },
+        {
+            "id": 103,
+            "content": "پلتفرمهای اجتماعی ,",
+            "column_min": 541,
+            "row_min": 2162,
+            "column_max": 692,
+            "row_max": 2188,
+            "width": 151,
+            "height": 26
+        },
+        {
+            "id": 104,
+            "content": "دارند؟ سلامت روان نسل .",
+            "column_min": 580,
+            "row_min": 2188,
+            "column_max": 773,
+            "row_max": 2214,
+            "width": 193,
+            "height": 26
+        },
+        {
+            "id": 105,
+            "content": "اينستاكرام فالنيك آيران اج پى",
+            "column_min": 85,
+            "row_min": 2228,
+            "column_max": 229,
+            "row_max": 2247,
+            "width": 144,
+            "height": 19
+        },
+        {
+            "id": 106,
+            "content": "مشکلات",
+            "column_min": 365,
+            "row_min": 2258,
+            "column_max": 415,
+            "row_max": 2273,
+            "width": 50,
+            "height": 15
+        },
+        {
+            "id": 107,
+            "content": "مککینزی ر نشان م دهل",
+            "column_min": 438,
+            "row_min": 2258,
+            "column_max": 578,
+            "row_max": 2273,
+            "width": 140,
+            "height": 15
+        },
+        {
+            "id": 108,
+            "content": "پژوهش",
+            "column_min": 727,
+            "row_min": 2258,
+            "column_max": 772,
+            "row_max": 2278,
+            "width": 45,
+            "height": 20
+        },
+        {
+            "id": 109,
+            "content": "در طوا سالهاء 1995 تا 2010 متولد",
+            "column_min": 365,
+            "row_min": 2276,
+            "column_max": 583,
+            "row_max": 2295,
+            "width": 218,
+            "height": 19
+        },
+        {
+            "id": 110,
+            "content": "در نساء أد انس",
+            "column_min": 598,
+            "row_min": 2280,
+            "column_max": 699,
+            "row_max": 2295,
+            "width": 101,
+            "height": 15
+        },
+        {
+            "id": 111,
+            "content": "سلامت",
+            "column_min": 732,
+            "row_min": 2280,
+            "column_max": 772,
+            "row_max": 2295,
+            "width": 40,
+            "height": 15
+        },
+        {
+            "id": 112,
+            "content": "جتماعی 9",
+            "column_min": 361,
+            "row_min": 2301,
+            "column_max": 423,
+            "row_max": 2321,
+            "width": 62,
+            "height": 20
+        },
+        {
+            "id": 113,
+            "content": "شیکه هاء ر",
+            "column_min": 430,
+            "row_min": 2301,
+            "column_max": 484,
+            "row_max": 2316,
+            "width": 54,
+            "height": 15
+        },
+        {
+            "id": 114,
+            "content": "مشتر است.",
+            "column_min": 507,
+            "row_min": 2301,
+            "column_max": 578,
+            "row_max": 2316,
+            "width": 71,
+            "height": 15
+        },
+        {
+            "id": 115,
+            "content": "کسل های",
+            "column_min": 607,
+            "row_min": 2301,
+            "column_max": 660,
+            "row_max": 2321,
+            "width": 53,
+            "height": 20
+        },
+        {
+            "id": 116,
+            "content": "شدهاند  (",
+            "column_min": 719,
+            "row_min": 2301,
+            "column_max": 772,
+            "row_max": 2316,
+            "width": 53,
+            "height": 15
+        },
+        {
+            "id": 117,
+            "content": "تحصصى سرور وشبكه",
+            "column_min": 93,
+            "row_min": 2327,
+            "column_max": 199,
+            "row_max": 2342,
+            "width": 106,
+            "height": 15
+        },
+        {
+            "id": 118,
+            "content": "میزئئد یا به کمک آنها  میآیند؟ درپژوهشی که آسیب . انوموتو فناوری به نسل زد توسط",
+            "column_min": 365,
+            "row_min": 2320,
+            "column_max": 772,
+            "row_max": 2366,
+            "width": 407,
+            "height": 46
+        },
+        {
+            "id": 119,
+            "content": "آینده نزديک به آن نياز چرا",
+            "column_min": 407,
+            "row_min": 2408,
+            "column_max": 623,
+            "row_max": 2438,
+            "width": 216,
+            "height": 30
+        },
+        {
+            "id": 120,
+            "content": "علم دادهها چیست",
+            "column_min": 635,
+            "row_min": 2407,
+            "column_max": 772,
+            "row_max": 2431,
+            "width": 137,
+            "height": 24
+        },
+        {
+            "id": 121,
+            "content": "داریم ؟",
+            "column_min": 726,
+            "row_min": 2434,
+            "column_max": 778,
+            "row_max": 2464,
+            "width": 52,
+            "height": 30
+        },
+        {
+            "id": 122,
+            "content": "شاحهای",
+            "column_min": 555,
+            "row_min": 2504,
+            "column_max": 604,
+            "row_max": 2523,
+            "width": 49,
+            "height": 19
+        },
+        {
+            "id": 123,
+            "content": "وبينار شبكه وسرور",
+            "column_min": 134,
+            "row_min": 2519,
+            "column_max": 229,
+            "row_max": 2542,
+            "width": 95,
+            "height": 23
+        },
+        {
+            "id": 124,
+            "content": "انسان تصمیم گیری حداقل دخالت اساس آن عاشينها مىتوائند   دادهها بياموزندء الكوها را شناسایی کنند 9 بر آمده   اين ایده يديد",
+            "column_min": 378,
+            "row_min": 2526,
+            "column_max": 777,
+            "row_max": 2569,
+            "width": 399,
+            "height": 43
+        },
+        {
+            "id": 125,
+            "content": "علوم كامپيوتر و",
+            "column_min": 359,
+            "row_min": 2567,
+            "column_max": 454,
+            "row_max": 2593,
+            "width": 95,
+            "height": 26
+        },
+        {
+            "id": 126,
+            "content": "مبتنی تحصمی , داددهاء  رشتهای",
+            "column_min": 473,
+            "row_min": 2568,
+            "column_max": 656,
+            "row_max": 2590,
+            "width": 183,
+            "height": 22
+        },
+        {
+            "id": 127,
+            "content": "دقيق ترء - به بیان ",
+            "column_min": 680,
+            "row_min": 2567,
+            "column_max": 775,
+            "row_max": 2591,
+            "width": 95,
+            "height": 24
+        },
+        {
+            "id": 128,
+            "content": "آمار است که ء ",
+            "column_min": 689,
+            "row_min": 2590,
+            "column_max": 772,
+            "row_max": 2610,
+            "width": 83,
+            "height": 20
+        },
+        {
+            "id": 129,
+            "content": "کاربرد \" انها شبکههای رادیویی",
+            "column_min": 413,
+            "row_min": 2649,
+            "column_max": 646,
+            "row_max": 2685,
+            "width": 233,
+            "height": 36
+        },
+        {
+            "id": 130,
+            "content": "مىتواند بايانى بر",
+            "column_min": 102,
+            "row_min": 2677,
+            "column_max": 186,
+            "row_max": 2692,
+            "width": 84,
+            "height": 15
+        },
+        {
+            "id": 131,
+            "content": "کوشیها و تبلت",
+            "column_min": 149,
+            "row_min": 2694,
+            "column_max": 229,
+            "row_max": 2709,
+            "width": 80,
+            "height": 15
+        },
+        {
+            "id": 132,
+            "content": "فناؤری شبكه",
+            "column_min": 611,
+            "row_min": 2690,
+            "column_max": 678,
+            "row_max": 2709,
+            "width": 67,
+            "height": 19
+        },
+        {
+            "id": 133,
+            "content": "مستند .",
+            "column_min": 395,
+            "row_min": 2724,
+            "column_max": 436,
+            "row_max": 2739,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 134,
+            "content": "بیسیم",
+            "column_min": 482,
+            "row_min": 2724,
+            "column_max": 522,
+            "row_max": 2743,
+            "width": 40,
+            "height": 19
+        },
+        {
+            "id": 135,
+            "content": "ارتباطات",
+            "column_min": 529,
+            "row_min": 2724,
+            "column_max": 578,
+            "row_max": 2739,
+            "width": 49,
+            "height": 15
+        },
+        {
+            "id": 136,
+            "content": "ستون   فقرات",
+            "column_min": 585,
+            "row_min": 2724,
+            "column_max": 660,
+            "row_max": 2743,
+            "width": 75,
+            "height": 19
+        },
+        {
+            "id": 137,
+            "content": "شبکههای   رادیویی",
+            "column_min": 666,
+            "row_min": 2717,
+            "column_max": 775,
+            "row_max": 2745,
+            "width": 109,
+            "height": 28
+        },
+        {
+            "id": 138,
+            "content": "طریق `",
+            "column_min": 361,
+            "row_min": 2746,
+            "column_max": 397,
+            "row_max": 2761,
+            "width": 36,
+            "height": 15
+        },
+        {
+            "id": 139,
+            "content": "طلاعات  شدء امکان انتقال",
+            "column_min": 413,
+            "row_min": 2746,
+            "column_max": 565,
+            "row_max": 2761,
+            "width": 152,
+            "height": 15
+        },
+        {
+            "id": 140,
+            "content": "وزدهم",
+            "column_min": 594,
+            "row_min": 2746,
+            "column_max": 634,
+            "row_max": 2765,
+            "width": 40,
+            "height": 19
+        },
+        {
+            "id": 141,
+            "content": "ا; اواخر.",
+            "column_min": 663,
+            "row_min": 2746,
+            "column_max": 712,
+            "row_max": 2761,
+            "width": 49,
+            "height": 15
+        },
+        {
+            "id": 142,
+            "content": "فناوری",
+            "column_min": 732,
+            "row_min": 2746,
+            "column_max": 772,
+            "row_max": 2765,
+            "width": 40,
+            "height": 19
+        },
+        {
+            "id": 143,
+            "content": "آمواج الكترومفناطيسى را بدون نيازبه كابل فراهم كردء آزيخش برنامههاى",
+            "column_min": 361,
+            "row_min": 2767,
+            "column_max": 772,
+            "row_max": 2786,
+            "width": 411,
+            "height": 19
+        },
+        {
+            "id": 144,
+            "content": "برتر تجارت و فناورى",
+            "column_min": 89,
+            "row_min": 2784,
+            "column_max": 186,
+            "row_max": 2799,
+            "width": 97,
+            "height": 15
+        },
+        {
+            "id": 145,
+            "content": "شرایط   بحرانی  شبکههای",
+            "column_min": 361,
+            "row_min": 2789,
+            "column_max": 514,
+            "row_max": 2808,
+            "width": 153,
+            "height": 19
+        },
+        {
+            "id": 146,
+            "content": "ارتباطات   اضطراری",
+            "column_min": 533,
+            "row_min": 2789,
+            "column_max": 639,
+            "row_max": 2808,
+            "width": 106,
+            "height": 19
+        },
+        {
+            "id": 147,
+            "content": "ادیویی   سرگرم کننده",
+            "column_min": 658,
+            "row_min": 2789,
+            "column_max": 772,
+            "row_max": 2808,
+            "width": 114,
+            "height": 19
+        },
+        {
+            "id": 148,
+            "content": "در سال .",
+            "column_min": 188,
+            "row_min": 2802,
+            "column_max": 229,
+            "row_max": 2817,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 149,
+            "content": "رادیوبی نقشی",
+            "column_min": 693,
+            "row_min": 2810,
+            "column_max": 777,
+            "row_max": 2830,
+            "width": 84,
+            "height": 20
+        },
+        {
+            "id": 150,
+            "content": "طوفان متاورس زندكى همه ما را برای مميشه تفيير",
+            "column_min": 93,
+            "row_min": 2871,
+            "column_max": 230,
+            "row_max": 2909,
+            "width": 137,
+            "height": 38
+        },
+        {
+            "id": 151,
+            "content": "حرکت است؟",
+            "column_min": 382,
+            "row_min": 2875,
+            "column_max": 479,
+            "row_max": 2894,
+            "width": 97,
+            "height": 19
+        },
+        {
+            "id": 152,
+            "content": "حال",
+            "column_min": 481,
+            "row_min": 2874,
+            "column_max": 519,
+            "row_max": 2904,
+            "width": 38,
+            "height": 30
+        },
+        {
+            "id": 153,
+            "content": "سمت وسویی",
+            "column_min": 538,
+            "row_min": 2879,
+            "column_max": 630,
+            "row_max": 2899,
+            "width": 92,
+            "height": 20
+        },
+        {
+            "id": 154,
+            "content": "کار به",
+            "column_min": 658,
+            "row_min": 2875,
+            "column_max": 699,
+            "row_max": 2894,
+            "width": 41,
+            "height": 19
+        },
+        {
+            "id": 155,
+            "content": "آينده بازار",
+            "column_min": 700,
+            "row_min": 2874,
+            "column_max": 778,
+            "row_max": 2904,
+            "width": 78,
+            "height": 30
+        },
+        {
+            "id": 156,
+            "content": "خواهل",
+            "column_min": 193,
+            "row_min": 2909,
+            "column_max": 225,
+            "row_max": 2924,
+            "width": 32,
+            "height": 15
+        },
+        {
+            "id": 157,
+            "content": "بازار کار ئیز یه",
+            "column_min": 391,
+            "row_min": 2944,
+            "column_max": 471,
+            "row_max": 2959,
+            "width": 80,
+            "height": 15
+        },
+        {
+            "id": 158,
+            "content": "تفيير و تحول",
+            "column_min": 503,
+            "row_min": 2944,
+            "column_max": 583,
+            "row_max": 2963,
+            "width": 80,
+            "height": 19
+        },
+        {
+            "id": 159,
+            "content": "فنا وری[-",
+            "column_min": 624,
+            "row_min": 2944,
+            "column_max": 665,
+            "row_max": 2959,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 160,
+            "content": "مما  رطور",
+            "column_min": 719,
+            "row_min": 2944,
+            "column_max": 772,
+            "row_max": 2959,
+            "width": 53,
+            "height": 15
+        },
+        {
+            "id": 161,
+            "content": "دئیای",
+            "column_min": 106,
+            "row_min": 2970,
+            "column_max": 139,
+            "row_max": 2985,
+            "width": 33,
+            "height": 15
+        },
+        {
+            "id": 162,
+            "content": "موضوع مهمی است که  ",
+            "column_min": 361,
+            "row_min": 2966,
+            "column_max": 496,
+            "row_max": 2985,
+            "width": 135,
+            "height": 19
+        },
+        {
+            "id": 163,
+            "content": "دستخوش تغييراتى مىشود. دورئماى دئياى",
+            "column_min": 516,
+            "row_min": 2966,
+            "column_max": 772,
+            "row_max": 2985,
+            "width": 256,
+            "height": 19
+        },
+        {
+            "id": 164,
+            "content": "امکاء للّی   است؟",
+            "column_min": 106,
+            "row_min": 2987,
+            "column_max": 186,
+            "row_max": 3002,
+            "width": 80,
+            "height": 15
+        },
+        {
+            "id": 165,
+            "content": "شندء",
+            "column_min": 391,
+            "row_min": 2987,
+            "column_max": 419,
+            "row_max": 3002,
+            "width": 28,
+            "height": 15
+        },
+        {
+            "id": 166,
+            "content": "اطلاع",
+            "column_min": 469,
+            "row_min": 2987,
+            "column_max": 501,
+            "row_max": 3006,
+            "width": 32,
+            "height": 19
+        },
+        {
+            "id": 167,
+            "content": "نهتنها مديران عامل 9 سازمانها بايد در مورد `",
+            "column_min": 520,
+            "row_min": 2987,
+            "column_max": 772,
+            "row_max": 3006,
+            "width": 252,
+            "height": 19
+        },
+        {
+            "id": 168,
+            "content": "چگونه؟",
+            "column_min": 188,
+            "row_min": 3004,
+            "column_max": 229,
+            "row_max": 3024,
+            "width": 41,
+            "height": 20
+        },
+        {
+            "id": 169,
+            "content": "اقتصاددانان و دولتها نيز بايد شناحت دقيقى در مورد آن داشته",
+            "column_min": 413,
+            "row_min": 3009,
+            "column_max": 772,
+            "row_max": 3028,
+            "width": 359,
+            "height": 19
+        },
+        {
+            "id": 170,
+            "content": "دانند ءءء",
+            "column_min": 727,
+            "row_min": 3030,
+            "column_max": 772,
+            "row_max": 3045,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 171,
+            "content": "دلاری مجازتاورس ) چند مترزمین  خرید  زمین",
+            "column_min": 85,
+            "row_min": 3069,
+            "column_max": 231,
+            "row_max": 3125,
+            "width": 146,
+            "height": 56
+        },
+        {
+            "id": 172,
+            "content": "راهكارهاى هوشمند سيسكو براى صنعت نفت وكاز",
+            "column_min": 412,
+            "row_min": 3094,
+            "column_max": 773,
+            "row_max": 3124,
+            "width": 361,
+            "height": 30
+        },
+        {
+            "id": 173,
+            "content": "فناوری شبكه",
+            "column_min": 611,
+            "row_min": 3129,
+            "column_max": 678,
+            "row_max": 3149,
+            "width": 67,
+            "height": 20
+        },
+        {
+            "id": 174,
+            "content": "متاورس چیست و چگوئه",
+            "column_min": 106,
+            "row_min": 3164,
+            "column_max": 229,
+            "row_max": 3183,
+            "width": 123,
+            "height": 19
+        },
+        {
+            "id": 175,
+            "content": "پیچیداترین صنایع جهان است که مهم ترین ",
+            "column_min": 365,
+            "row_min": 3164,
+            "column_max": 626,
+            "row_max": 3183,
+            "width": 261,
+            "height": 19
+        },
+        {
+            "id": 176,
+            "content": "صنعت ",
+            "column_min": 732,
+            "row_min": 3164,
+            "column_max": 772,
+            "row_max": 3179,
+            "width": 40,
+            "height": 15
+        },
+        {
+            "id": 177,
+            "content": "زندكى مردم درجهان .",
+            "column_min": 124,
+            "row_min": 3185,
+            "column_max": 229,
+            "row_max": 3200,
+            "width": 105,
+            "height": 15
+        },
+        {
+            "id": 178,
+            "content": "چالش های ",
+            "column_min": 361,
+            "row_min": 3185,
+            "column_max": 427,
+            "row_max": 3205,
+            "width": 66,
+            "height": 20
+        },
+        {
+            "id": 179,
+            "content": "میکند .  اين",
+            "column_min": 490,
+            "row_min": 3185,
+            "column_max": 561,
+            "row_max": 3205,
+            "width": 71,
+            "height": 20
+        },
+        {
+            "id": 180,
+            "content": "قتصاد  جهانی  ",
+            "column_min": 589,
+            "row_min": 3185,
+            "column_max": 673,
+            "row_max": 3205,
+            "width": 84,
+            "height": 20
+        },
+        {
+            "id": 181,
+            "content": "عنلقش كليدى",
+            "column_min": 697,
+            "row_min": 3185,
+            "column_max": 772,
+            "row_max": 3205,
+            "width": 75,
+            "height": 20
+        },
+        {
+            "id": 182,
+            "content": "را متحول خواهد کرد؟",
+            "column_min": 124,
+            "row_min": 3203,
+            "column_max": 229,
+            "row_max": 3222,
+            "width": 105,
+            "height": 19
+        },
+        {
+            "id": 183,
+            "content": "کاهش  ايمن   منابع",
+            "column_min": 361,
+            "row_min": 3207,
+            "column_max": 484,
+            "row_max": 3226,
+            "width": 123,
+            "height": 19
+        },
+        {
+            "id": 184,
+            "content": "ملردت",
+            "column_min": 490,
+            "row_min": 3207,
+            "column_max": 535,
+            "row_max": 3222,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 185,
+            "content": "جمله   بهینهسازی   فرآیندها ",
+            "column_min": 542,
+            "row_min": 3207,
+            "column_max": 699,
+            "row_max": 3226,
+            "width": 157,
+            "height": 19
+        },
+        {
+            "id": 186,
+            "content": "متعددى",
+            "column_min": 723,
+            "row_min": 3207,
+            "column_max": 772,
+            "row_max": 3226,
+            "width": 49,
+            "height": 19
+        },
+        {
+            "id": 187,
+            "content": "عايت  الزامات زيستمحيطى مواجه",
+            "column_min": 490,
+            "row_min": 3229,
+            "column_max": 699,
+            "row_max": 3248,
+            "width": 209,
+            "height": 19
+        },
+        {
+            "id": 188,
+            "content": "مذدنه ان `",
+            "column_min": 719,
+            "row_min": 3229,
+            "column_max": 772,
+            "row_max": 3244,
+            "width": 53,
+            "height": 15
+        },
+        {
+            "id": 189,
+            "content": "و دیجیتال سازی به ء٠٠",
+            "column_min": 542,
+            "row_min": 3250,
+            "column_max": 660,
+            "row_max": 3269,
+            "width": 118,
+            "height": 19
+        },
+        {
+            "id": 190,
+            "content": "فناوری های",
+            "column_min": 710,
+            "row_min": 3250,
+            "column_max": 772,
+            "row_max": 3269,
+            "width": 62,
+            "height": 19
+        },
+        {
+            "id": 191,
+            "content": "مطالب",
+            "column_min": 206,
+            "row_min": 3285,
+            "column_max": 255,
+            "row_max": 3304,
+            "width": 49,
+            "height": 19
+        },
+        {
+            "id": 192,
+            "content": "انواعی دارد 9 چگونه",
+            "column_min": 429,
+            "row_min": 3314,
+            "column_max": 575,
+            "row_max": 3339,
+            "width": 146,
+            "height": 25
+        },
+        {
+            "id": 193,
+            "content": "دادهکاوی",
+            "column_min": 601,
+            "row_min": 3314,
+            "column_max": 670,
+            "row_max": 3339,
+            "width": 69,
+            "height": 25
+        },
+        {
+            "id": 194,
+            "content": "خوشهبندی",
+            "column_min": 691,
+            "row_min": 3312,
+            "column_max": 774,
+            "row_max": 3340,
+            "width": 83,
+            "height": 28
+        },
+        {
+            "id": 195,
+            "content": "يلى نامرئى ميان جهان آئلاين",
+            "column_min": 85,
+            "row_min": 3341,
+            "column_max": 229,
+            "row_max": 3360,
+            "width": 144,
+            "height": 19
+        },
+        {
+            "id": 196,
+            "content": "بیاد0سازی میشود؟",
+            "column_min": 632,
+            "row_min": 3345,
+            "column_max": 772,
+            "row_max": 3364,
+            "width": 140,
+            "height": 19
+        },
+        {
+            "id": 197,
+            "content": "ودنياى حسابدارى : نكاهى به",
+            "column_min": 85,
+            "row_min": 3358,
+            "column_max": 229,
+            "row_max": 3377,
+            "width": 144,
+            "height": 19
+        },
+        {
+            "id": 198,
+            "content": "مجموعهای از داده ها تقسیم بندی",
+            "column_min": 380,
+            "row_min": 3405,
+            "column_max": 567,
+            "row_max": 3433,
+            "width": 187,
+            "height": 28
+        },
+        {
+            "id": 199,
+            "content": "(Clustering) خوشه بندی",
+            "column_min": 632,
+            "row_min": 3407,
+            "column_max": 774,
+            "row_max": 3430,
+            "width": 142,
+            "height": 23
+        },
+        {
+            "id": 200,
+            "content": "عدف اصلی حوشهبندیء دستابندی",
+            "column_min": 361,
+            "row_min": 3431,
+            "column_max": 565,
+            "row_max": 3451,
+            "width": 204,
+            "height": 20
+        },
+        {
+            "id": 201,
+            "content": "همنوع است ",
+            "column_min": 572,
+            "row_min": 3436,
+            "column_max": 652,
+            "row_max": 3451,
+            "width": 80,
+            "height": 15
+        },
+        {
+            "id": 202,
+            "content": "خوشههای  مشابه",
+            "column_min": 671,
+            "row_min": 3431,
+            "column_max": 772,
+            "row_max": 3451,
+            "width": 101,
+            "height": 20
+        },
+        {
+            "id": 203,
+            "content": "كودکان : از تقویت خلاقیت تا",
+            "column_min": 89,
+            "row_min": 3457,
+            "column_max": 229,
+            "row_max": 3476,
+            "width": 140,
+            "height": 19
+        },
+        {
+            "id": 204,
+            "content": "است كه اعضاء هرگروه به يکديكر شباهت بیشترى  دادهها به گرو0های",
+            "column_min": 361,
+            "row_min": 3453,
+            "column_max": 772,
+            "row_max": 3472,
+            "width": 411,
+            "height": 19
+        },
+        {
+            "id": 205,
+            "content": "مسائل پیچیده `",
+            "column_min": 132,
+            "row_min": 3479,
+            "column_max": 208,
+            "row_max": 3494,
+            "width": 76,
+            "height": 15
+        },
+        {
+            "id": 206,
+            "content": "خوشه بئدی,",
+            "column_min": 365,
+            "row_min": 3479,
+            "column_max": 432,
+            "row_max": 3494,
+            "width": 67,
+            "height": 15
+        },
+        {
+            "id": 207,
+            "content": "بكديكر متفاوت   باشئدء",
+            "column_min": 464,
+            "row_min": 3479,
+            "column_max": 604,
+            "row_max": 3494,
+            "width": 140,
+            "height": 15
+        },
+        {
+            "id": 208,
+            "content": "كروهها `",
+            "column_min": 628,
+            "row_min": 3479,
+            "column_max": 673,
+            "row_max": 3494,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 209,
+            "content": "داشته   باشند",
+            "column_min": 697,
+            "row_min": 3474,
+            "column_max": 777,
+            "row_max": 3494,
+            "width": 80,
+            "height": 20
+        },
+        {
+            "id": 210,
+            "content": "الکوریتم هاء ر محتلف براءرءءء ",
+            "column_min": 615,
+            "row_min": 3500,
+            "column_max": 777,
+            "row_max": 3515,
+            "width": 162,
+            "height": 15
+        },
+        {
+            "id": 211,
+            "content": "مدیریت ریسک |",
+            "column_min": 149,
+            "row_min": 3535,
+            "column_max": 229,
+            "row_max": 3554,
+            "width": 80,
+            "height": 19
+        },
+        {
+            "id": 212,
+            "content": "شامل جه سایبری حیست",
+            "column_min": 98,
+            "row_min": 3556,
+            "column_max": 229,
+            "row_max": 3571,
+            "width": 131,
+            "height": 15
+        },
+        {
+            "id": 213,
+            "content": "مراحلی است ؟",
+            "column_min": 158,
+            "row_min": 3574,
+            "column_max": 229,
+            "row_max": 3593,
+            "width": 71,
+            "height": 19
+        },
+        {
+            "id": 214,
+            "content": "نوع هوش مصنوعی پرکاربرد آشنایی با",
+            "column_min": 489,
+            "row_min": 3558,
+            "column_max": 775,
+            "row_max": 3590,
+            "width": 286,
+            "height": 32
+        },
+        {
+            "id": 215,
+            "content": "هوش",
+            "column_min": 740,
+            "row_min": 3599,
+            "column_max": 772,
+            "row_max": 3614,
+            "width": 32,
+            "height": 15
+        },
+        {
+            "id": 216,
+            "content": "حال حاضربا هوش مصنوعى فییرات حال انطباق مستند 9 کرد که جهان صنابع",
+            "column_min": 359,
+            "row_min": 3629,
+            "column_max": 645,
+            "row_max": 3674,
+            "width": 286,
+            "height": 45
+        },
+        {
+            "id": 217,
+            "content": "نمیتوان اين موضوع",
+            "column_min": 654,
+            "row_min": 3630,
+            "column_max": 772,
+            "row_max": 3649,
+            "width": 118,
+            "height": 19
+        },
+        {
+            "id": 218,
+            "content": "DHCP Snooping جيست",
+            "column_min": 98,
+            "row_min": 3643,
+            "column_max": 229,
+            "row_max": 3662,
+            "width": 131,
+            "height": 19
+        },
+        {
+            "id": 219,
+            "content": "بسیاری",
+            "column_min": 663,
+            "row_min": 3651,
+            "column_max": 708,
+            "row_max": 3670,
+            "width": 45,
+            "height": 19
+        },
+        {
+            "id": 220,
+            "content": "چکونه آنرا پیاددسازی کنیم؟",
+            "column_min": 89,
+            "row_min": 3664,
+            "column_max": 229,
+            "row_max": 3683,
+            "width": 140,
+            "height": 19
+        },
+        {
+            "id": 221,
+            "content": "اعمال كلند تا بتوائند  ",
+            "column_min": 361,
+            "row_min": 3673,
+            "column_max": 479,
+            "row_max": 3692,
+            "width": 118,
+            "height": 19
+        },
+        {
+            "id": 222,
+            "content": "مجبور شدهائد تفييراتى در زيرساختهای کليدی",
+            "column_min": 507,
+            "row_min": 3673,
+            "column_max": 772,
+            "row_max": 3692,
+            "width": 265,
+            "height": 19
+        },
+        {
+            "id": 223,
+            "content": "ستفادم كئند",
+            "column_min": 404,
+            "row_min": 3694,
+            "column_max": 475,
+            "row_max": 3709,
+            "width": 71,
+            "height": 15
+        },
+        {
+            "id": 224,
+            "content": "ز مزاياى درخشان هوش مصنوعى در حوزه كارى",
+            "column_min": 507,
+            "row_min": 3699,
+            "column_max": 772,
+            "row_max": 3714,
+            "width": 265,
+            "height": 15
+        },
+        {
+            "id": 225,
+            "content": "مصنوعی [",
+            "column_min": 723,
+            "row_min": 3720,
+            "column_max": 772,
+            "row_max": 3735,
+            "width": 49,
+            "height": 15
+        },
+        {
+            "id": 226,
+            "content": "8 توزيع آمارى مهم",
+            "column_min": 89,
+            "row_min": 3733,
+            "column_max": 182,
+            "row_max": 3752,
+            "width": 93,
+            "height": 19
+        },
+        {
+            "id": 227,
+            "content": "آشنایی",
+            "column_min": 193,
+            "row_min": 3733,
+            "column_max": 229,
+            "row_max": 3748,
+            "width": 36,
+            "height": 15
+        },
+        {
+            "id": 228,
+            "content": "_ مورد آنها اطلاع داشته باشيد كه بايد",
+            "column_min": 93,
+            "row_min": 3750,
+            "column_max": 231,
+            "row_max": 3791,
+            "width": 138,
+            "height": 41
+        },
+        {
+            "id": 229,
+            "content": "جيست 9جرا سازمانها",
+            "column_min": 413,
+            "row_min": 3785,
+            "column_max": 578,
+            "row_max": 3804,
+            "width": 165,
+            "height": 19
+        },
+        {
+            "id": 230,
+            "content": "حاکمیت هويت مدیریت",
+            "column_min": 584,
+            "row_min": 3780,
+            "column_max": 778,
+            "row_max": 3809,
+            "width": 194,
+            "height": 29
+        },
+        {
+            "id": 231,
+            "content": "نیاز دارند؟",
+            "column_min": 696,
+            "row_min": 3810,
+            "column_max": 778,
+            "row_max": 3835,
+            "width": 82,
+            "height": 25
+        },
+        {
+            "id": 232,
+            "content": "چکونه از درخت ;",
+            "column_min": 149,
+            "row_min": 3841,
+            "column_max": 229,
+            "row_max": 3860,
+            "width": 80,
+            "height": 19
+        },
+        {
+            "id": 233,
+            "content": "علم دادهها استفاده كنيم؟",
+            "column_min": 106,
+            "row_min": 3858,
+            "column_max": 229,
+            "row_max": 3877,
+            "width": 123,
+            "height": 19
+        },
+        {
+            "id": 234,
+            "content": "ldentity Governanc",
+            "column_min": 365,
+            "row_min": 3880,
+            "column_max": 496,
+            "row_max": 3895,
+            "width": 131,
+            "height": 15
+        },
+        {
+            "id": 235,
+            "content": "|GA)",
+            "column_min": 568,
+            "row_min": 3875,
+            "column_max": 600,
+            "row_max": 3895,
+            "width": 32,
+            "height": 20
+        },
+        {
+            "id": 236,
+            "content": "هویت حاکمیت ",
+            "column_min": 607,
+            "row_min": 3880,
+            "column_max": 699,
+            "row_max": 3895,
+            "width": 92,
+            "height": 15
+        },
+        {
+            "id": 237,
+            "content": "مدیریت",
+            "column_min": 727,
+            "row_min": 3880,
+            "column_max": 772,
+            "row_max": 3895,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 238,
+            "content": "كه براءء شناسابء کنتدا 9",
+            "column_min": 361,
+            "row_min": 3901,
+            "column_max": 514,
+            "row_max": 3916,
+            "width": 153,
+            "height": 15
+        },
+        {
+            "id": 239,
+            "content": "Administration ( يك چارچوب مديريتى",
+            "column_min": 545,
+            "row_min": 3896,
+            "column_max": 773,
+            "row_max": 3922,
+            "width": 228,
+            "height": 26
+        },
+        {
+            "id": 240,
+            "content": "شامل .",
+            "column_min": 361,
+            "row_min": 3923,
+            "column_max": 397,
+            "row_max": 3938,
+            "width": 36,
+            "height": 15
+        },
+        {
+            "id": 241,
+            "content": "می شود.",
+            "column_min": 438,
+            "row_min": 3923,
+            "column_max": 488,
+            "row_max": 3942,
+            "width": 50,
+            "height": 19
+        },
+        {
+            "id": 242,
+            "content": "ستفاده سا زُمان",
+            "column_min": 494,
+            "row_min": 3923,
+            "column_max": 587,
+            "row_max": 3938,
+            "width": 93,
+            "height": 15
+        },
+        {
+            "id": 243,
+            "content": "=مویت ",
+            "column_min": 654,
+            "row_min": 3923,
+            "column_max": 691,
+            "row_max": 3938,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 244,
+            "content": "محافظت",
+            "column_min": 719,
+            "row_min": 3923,
+            "column_max": 772,
+            "row_max": 3938,
+            "width": 53,
+            "height": 15
+        },
+        {
+            "id": 245,
+            "content": "اطمینا ر'ر",
+            "column_min": 400,
+            "row_min": 3944,
+            "column_max": 449,
+            "row_max": 3959,
+            "width": 49,
+            "height": 15
+        },
+        {
+            "id": 246,
+            "content": "و ابزارهایی است",
+            "column_min": 494,
+            "row_min": 3944,
+            "column_max": 591,
+            "row_max": 3964,
+            "width": 97,
+            "height": 20
+        },
+        {
+            "id": 247,
+            "content": "مجموعهای از رویههاء",
+            "column_min": 654,
+            "row_min": 3944,
+            "column_max": 772,
+            "row_max": 3964,
+            "width": 118,
+            "height": 20
+        },
+        {
+            "id": 248,
+            "content": "به چه صورتى انجام مىشود؟",
+            "column_min": 89,
+            "row_min": 3957,
+            "column_max": 229,
+            "row_max": 3977,
+            "width": 140,
+            "height": 20
+        },
+        {
+            "id": 249,
+            "content": "که افراد مجازبه منابع سازمان ",
+            "column_min": 607,
+            "row_min": 3966,
+            "column_max": 772,
+            "row_max": 3985,
+            "width": 165,
+            "height": 19
+        },
+        {
+            "id": 250,
+            "content": "گسترده )WAN( جيست؟",
+            "column_min": 550,
+            "row_min": 4025,
+            "column_max": 730,
+            "row_max": 4051,
+            "width": 180,
+            "height": 26
+        },
+        {
+            "id": 251,
+            "content": "شىکه",
+            "column_min": 736,
+            "row_min": 4026,
+            "column_max": 772,
+            "row_max": 4046,
+            "width": 36,
+            "height": 20
+        },
+        {
+            "id": 252,
+            "content": "معمارى موتورهاى",
+            "column_min": 141,
+            "row_min": 4048,
+            "column_max": 229,
+            "row_max": 4063,
+            "width": 88,
+            "height": 15
+        },
+        {
+            "id": 253,
+            "content": "توصیه",
+            "column_min": 197,
+            "row_min": 4065,
+            "column_max": 229,
+            "row_max": 4080,
+            "width": 32,
+            "height": 15
+        },
+        {
+            "id": 254,
+            "content": "فناؤری شبكه",
+            "column_min": 611,
+            "row_min": 4065,
+            "column_max": 678,
+            "row_max": 4084,
+            "width": 67,
+            "height": 19
+        },
+        {
+            "id": 255,
+            "content": "فارسى شبكه",
+            "column_min": 365,
+            "row_min": 4095,
+            "column_max": 436,
+            "row_max": 4115,
+            "width": 71,
+            "height": 20
+        },
+        {
+            "id": 256,
+            "content": "Wide urea Network",
+            "column_min": 473,
+            "row_min": 4095,
+            "column_max": 604,
+            "row_max": 4110,
+            "width": 131,
+            "height": 15
+        },
+        {
+            "id": 257,
+            "content": "WAN كسترده",
+            "column_min": 620,
+            "row_min": 4095,
+            "column_max": 703,
+            "row_max": 4115,
+            "width": 83,
+            "height": 20
+        },
+        {
+            "id": 258,
+            "content": "تنکه ",
+            "column_min": 740,
+            "row_min": 4095,
+            "column_max": 772,
+            "row_max": 4110,
+            "width": 32,
+            "height": 15
+        },
+        {
+            "id": 259,
+            "content": "مشاوران .",
+            "column_min": 111,
+            "row_min": 4126,
+            "column_max": 156,
+            "row_max": 4141,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 260,
+            "content": "میشودء مجموعةاء از شبکههای ارتباطی است که دریک",
+            "column_min": 361,
+            "row_min": 4117,
+            "column_max": 686,
+            "row_max": 4136,
+            "width": 325,
+            "height": 19
+        },
+        {
+            "id": 261,
+            "content": "مدیریت ایران ازگردهمایی",
+            "column_min": 98,
+            "row_min": 4143,
+            "column_max": 229,
+            "row_max": 4162,
+            "width": 131,
+            "height": 19
+        },
+        {
+            "id": 262,
+            "content": "كشورهاء يراكئده .",
+            "column_min": 361,
+            "row_min": 4143,
+            "column_max": 458,
+            "row_max": 4158,
+            "width": 97,
+            "height": 15
+        },
+        {
+            "id": 263,
+            "content": "استان یا",
+            "column_min": 486,
+            "row_min": 4143,
+            "column_max": 540,
+            "row_max": 4158,
+            "width": 54,
+            "height": 15
+        },
+        {
+            "id": 264,
+            "content": "کستردمء .",
+            "column_min": 624,
+            "row_min": 4139,
+            "column_max": 673,
+            "row_max": 4158,
+            "width": 49,
+            "height": 19
+        },
+        {
+            "id": 265,
+            "content": "مشاوران نصركشور",
+            "column_min": 137,
+            "row_min": 4164,
+            "column_max": 229,
+            "row_max": 4179,
+            "width": 92,
+            "height": 15
+        },
+        {
+            "id": 266,
+            "content": "شبکه هاء [",
+            "column_min": 365,
+            "row_min": 4164,
+            "column_max": 419,
+            "row_max": 4179,
+            "width": 54,
+            "height": 15
+        },
+        {
+            "id": 267,
+            "content": "الات شبکه اء [ گستردم,",
+            "column_min": 447,
+            "row_min": 4164,
+            "column_max": 578,
+            "row_max": 4179,
+            "width": 131,
+            "height": 15
+        },
+        {
+            "id": 268,
+            "content": "عبارت   سادانر",
+            "column_min": 620,
+            "row_min": 4164,
+            "column_max": 703,
+            "row_max": 4179,
+            "width": 83,
+            "height": 15
+        },
+        {
+            "id": 269,
+            "content": "ثىدداند .",
+            "column_min": 727,
+            "row_min": 4164,
+            "column_max": 772,
+            "row_max": 4179,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 270,
+            "content": "متصا ءءء",
+            "column_min": 628,
+            "row_min": 4186,
+            "column_max": 673,
+            "row_max": 4201,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 271,
+            "content": "کوچک نر را به",
+            "column_min": 697,
+            "row_min": 4186,
+            "column_max": 772,
+            "row_max": 4205,
+            "width": 75,
+            "height": 19
+        },
+        {
+            "id": 272,
+            "content": "ICSISCADA",
+            "column_min": 93,
+            "row_min": 4233,
+            "column_max": 160,
+            "row_max": 4248,
+            "width": 67,
+            "height": 15
+        },
+        {
+            "id": 273,
+            "content": "درسال ٢٠٢٥",
+            "column_min": 162,
+            "row_min": 4251,
+            "column_max": 229,
+            "row_max": 4270,
+            "width": 67,
+            "height": 19
+        },
+        {
+            "id": 274,
+            "content": "برای  الگوریتمها 9 روشهایی",
+            "column_min": 391,
+            "row_min": 4246,
+            "column_max": 601,
+            "row_max": 4276,
+            "width": 210,
+            "height": 30
+        },
+        {
+            "id": 275,
+            "content": "متخصصان دادهكاوى",
+            "column_min": 624,
+            "row_min": 4251,
+            "column_max": 772,
+            "row_max": 4270,
+            "width": 148,
+            "height": 19
+        },
+        {
+            "id": 276,
+            "content": "اختبار دارند؟",
+            "column_min": 533,
+            "row_min": 4277,
+            "column_max": 626,
+            "row_max": 4296,
+            "width": 93,
+            "height": 19
+        },
+        {
+            "id": 277,
+            "content": "استخراج اطلاعات ",
+            "column_min": 644,
+            "row_min": 4276,
+            "column_max": 778,
+            "row_max": 4305,
+            "width": 134,
+            "height": 29
+        },
+        {
+            "id": 278,
+            "content": "تبليفات لينكى",
+            "column_min": 205,
+            "row_min": 4340,
+            "column_max": 308,
+            "row_max": 4366,
+            "width": 103,
+            "height": 26
+        },
+        {
+            "id": 279,
+            "content": "محموعة",
+            "column_min": 365,
+            "row_min": 4346,
+            "column_max": 410,
+            "row_max": 4360,
+            "width": 45,
+            "height": 14
+        },
+        {
+            "id": 280,
+            "content": "استخراج  اطلاعات",
+            "column_min": 469,
+            "row_min": 4346,
+            "column_max": 574,
+            "row_max": 4365,
+            "width": 105,
+            "height": 19
+        },
+        {
+            "id": 281,
+            "content": "(D3t3 Mini٨٥ `",
+            "column_min": 620,
+            "row_min": 4346,
+            "column_max": 712,
+            "row_max": 4360,
+            "width": 92,
+            "height": 14
+        },
+        {
+            "id": 282,
+            "content": "دادهکاوی",
+            "column_min": 719,
+            "row_min": 4346,
+            "column_max": 772,
+            "row_max": 4365,
+            "width": 53,
+            "height": 19
+        },
+        {
+            "id": 283,
+            "content": "تکنیک های ,",
+            "column_min": 361,
+            "row_min": 4367,
+            "column_max": 427,
+            "row_max": 4386,
+            "width": 66,
+            "height": 19
+        },
+        {
+            "id": 284,
+            "content": "استفاده .",
+            "column_min": 443,
+            "row_min": 4367,
+            "column_max": 488,
+            "row_max": 4382,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 285,
+            "content": "ف آبند",
+            "column_min": 529,
+            "row_min": 4367,
+            "column_max": 565,
+            "row_max": 4382,
+            "width": 36,
+            "height": 15
+        },
+        {
+            "id": 286,
+            "content": "پیچیده -",
+            "column_min": 628,
+            "row_min": 4367,
+            "column_max": 673,
+            "row_max": 4386,
+            "width": 45,
+            "height": 19
+        },
+        {
+            "id": 287,
+            "content": "دادههای",
+            "column_min": 723,
+            "row_min": 4367,
+            "column_max": 772,
+            "row_max": 4386,
+            "width": 49,
+            "height": 19
+        },
+        {
+            "id": 288,
+            "content": "RACKIPDUUPS",
+            "column_min": 184,
+            "row_min": 4393,
+            "column_max": 302,
+            "row_max": 4412,
+            "width": 118,
+            "height": 19
+        },
+        {
+            "id": 289,
+            "content": "روابط",
+            "column_min": 382,
+            "row_min": 4389,
+            "column_max": 415,
+            "row_max": 4408,
+            "width": 33,
+            "height": 19
+        },
+        {
+            "id": 290,
+            "content": "شناسايی الکوها .",
+            "column_min": 430,
+            "row_min": 4389,
+            "column_max": 522,
+            "row_max": 4408,
+            "width": 92,
+            "height": 19
+        },
+        {
+            "id": 291,
+            "content": "ماشین",
+            "column_min": 555,
+            "row_min": 4389,
+            "column_max": 596,
+            "row_max": 4408,
+            "width": 41,
+            "height": 19
+        },
+        {
+            "id": 292,
+            "content": "الکوریتم های بادگیری,",
+            "column_min": 596,
+            "row_min": 4385,
+            "column_max": 721,
+            "row_max": 4409,
+            "width": 125,
+            "height": 24
+        },
+        {
+            "id": 293,
+            "content": "آماری",
+            "column_min": 736,
+            "row_min": 4389,
+            "column_max": 772,
+            "row_max": 4408,
+            "width": 36,
+            "height": 19
+        },
+        {
+            "id": 294,
+            "content": "دادهها",
+            "column_min": 417,
+            "row_min": 4410,
+            "column_max": 453,
+            "row_max": 4425,
+            "width": 36,
+            "height": 15
+        },
+        {
+            "id": 295,
+            "content": "هدف از دادهكاوى كشف اطلاعات يئهان",
+            "column_min": 473,
+            "row_min": 4410,
+            "column_max": 695,
+            "row_max": 4429,
+            "width": 222,
+            "height": 19
+        },
+        {
+            "id": 296,
+            "content": "داده ها -",
+            "column_min": 732,
+            "row_min": 4410,
+            "column_max": 772,
+            "row_max": 4425,
+            "width": 40,
+            "height": 15
+        },
+        {
+            "id": 297,
+            "content": "افذار 0000 حبست",
+            "column_min": 158,
+            "row_min": 4419,
+            "column_max": 277,
+            "row_max": 4438,
+            "width": 119,
+            "height": 19
+        },
+        {
+            "id": 298,
+            "content": "مىتواند  براى",
+            "column_min": 697,
+            "row_min": 4432,
+            "column_max": 772,
+            "row_max": 4451,
+            "width": 75,
+            "height": 19
+        },
+        {
+            "id": 299,
+            "content": "يسيو شبكه",
+            "column_min": 231,
+            "row_min": 4445,
+            "column_max": 302,
+            "row_max": 4464,
+            "width": 71,
+            "height": 19
+        },
+        {
+            "id": 300,
+            "content": "مانكت",
+            "column_min": 257,
+            "row_min": 4471,
+            "column_max": 302,
+            "row_max": 4486,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 301,
+            "content": "الٰی کشت",
+            "column_min": 240,
+            "row_min": 4496,
+            "column_max": 302,
+            "row_max": 4516,
+            "width": 62,
+            "height": 20
+        },
+        {
+            "id": 302,
+            "content": "Cognitive) شناخت",
+            "column_min": 413,
+            "row_min": 4496,
+            "column_max": 561,
+            "row_max": 4516,
+            "width": 148,
+            "height": 20
+        },
+        {
+            "id": 303,
+            "content": "آشنايى با مفهوم",
+            "column_min": 657,
+            "row_min": 4495,
+            "column_max": 773,
+            "row_max": 4521,
+            "width": 116,
+            "height": 26
+        },
+        {
+            "id": 304,
+            "content": "در اینده",
+            "column_min": 494,
+            "row_min": 4527,
+            "column_max": 557,
+            "row_max": 4546,
+            "width": 63,
+            "height": 19
+        },
+        {
+            "id": 305,
+            "content": " کاربردهای",
+            "column_min": 601,
+            "row_min": 4521,
+            "column_max": 683,
+            "row_max": 4551,
+            "width": 82,
+            "height": 30
+        },
+        {
+            "id": 306,
+            "content": "( Svstems",
+            "column_min": 693,
+            "row_min": 4522,
+            "column_max": 772,
+            "row_max": 4542,
+            "width": 79,
+            "height": 20
+        },
+        {
+            "id": 307,
+            "content": "فنا وری ها دستهای",
+            "column_min": 378,
+            "row_min": 4588,
+            "column_max": 498,
+            "row_max": 4611,
+            "width": 120,
+            "height": 23
+        },
+        {
+            "id": 308,
+            "content": "Cocnitive   Sustemns )",
+            "column_min": 516,
+            "row_min": 4591,
+            "column_max": 652,
+            "row_max": 4606,
+            "width": 136,
+            "height": 15
+        },
+        {
+            "id": 309,
+            "content": "سبستمهای",
+            "column_min": 706,
+            "row_min": 4596,
+            "column_max": 772,
+            "row_max": 4611,
+            "width": 66,
+            "height": 15
+        },
+        {
+            "id": 310,
+            "content": "ذهن ائسان",
+            "column_min": 365,
+            "row_min": 4613,
+            "column_max": 436,
+            "row_max": 4632,
+            "width": 71,
+            "height": 19
+        },
+        {
+            "id": 311,
+            "content": "از قابلیت های",
+            "column_min": 482,
+            "row_min": 4613,
+            "column_max": 561,
+            "row_max": 4632,
+            "width": 79,
+            "height": 19
+        },
+        {
+            "id": 312,
+            "content": "شاره دارند موشمند سيستم های",
+            "column_min": 585,
+            "row_min": 4613,
+            "column_max": 772,
+            "row_max": 4632,
+            "width": 187,
+            "height": 19
+        },
+        {
+            "id": 313,
+            "content": "یا کنند .",
+            "column_min": 391,
+            "row_min": 4634,
+            "column_max": 436,
+            "row_max": 4654,
+            "width": 45,
+            "height": 20
+        },
+        {
+            "id": 314,
+            "content": "تعامل .",
+            "column_min": 538,
+            "row_min": 4634,
+            "column_max": 578,
+            "row_max": 4654,
+            "width": 40,
+            "height": 20
+        },
+        {
+            "id": 315,
+            "content": "یادگیری , استدلال",
+            "column_min": 629,
+            "row_min": 4631,
+            "column_max": 738,
+            "row_max": 4656,
+            "width": 109,
+            "height": 25
+        },
+        {
+            "id": 316,
+            "content": "Machine ) ماشين",
+            "column_min": 363,
+            "row_min": 4652,
+            "column_max": 467,
+            "row_max": 4677,
+            "width": 104,
+            "height": 25
+        },
+        {
+            "id": 317,
+            "content": "یادگیری",
+            "column_min": 473,
+            "row_min": 4656,
+            "column_max": 518,
+            "row_max": 4675,
+            "width": 45,
+            "height": 19
+        },
+        {
+            "id": 318,
+            "content": "سيستمها با استفاده از هوش مصنوعى .",
+            "column_min": 551,
+            "row_min": 4656,
+            "column_max": 772,
+            "row_max": 4675,
+            "width": 221,
+            "height": 19
+        },
+        {
+            "id": 319,
+            "content": "دازش زبارن٠ءء . ,( Learning",
+            "column_min": 620,
+            "row_min": 4682,
+            "column_max": 772,
+            "row_max": 4697,
+            "width": 152,
+            "height": 15
+        },
+        {
+            "id": 320,
+            "content": "Routeros عرفى سيستمعامل",
+            "column_min": 407,
+            "row_min": 4741,
+            "column_max": 623,
+            "row_max": 4767,
+            "width": 216,
+            "height": 26
+        },
+        {
+            "id": 321,
+            "content": "چیس",
+            "column_min": 658,
+            "row_min": 4747,
+            "column_max": 695,
+            "row_max": 4766,
+            "width": 37,
+            "height": 19
+        },
+        {
+            "id": 322,
+            "content": "میکروتیک",
+            "column_min": 696,
+            "row_min": 4741,
+            "column_max": 778,
+            "row_max": 4771,
+            "width": 82,
+            "height": 30
+        },
+        {
+            "id": 323,
+            "content": ", Intemnet Sharing",
+            "column_min": 891,
+            "row_min": 4747,
+            "column_max": 992,
+            "row_max": 4766,
+            "width": 101,
+            "height": 19
+        },
+        {
+            "id": 324,
+            "content": "فُنا ؤری",
+            "column_min": 637,
+            "row_min": 4777,
+            "column_max": 678,
+            "row_max": 4796,
+            "width": 41,
+            "height": 19
+        },
+        {
+            "id": 325,
+            "content": "مبتنى بر لينوكس",
+            "column_min": 395,
+            "row_min": 4811,
+            "column_max": 492,
+            "row_max": 4831,
+            "width": 97,
+            "height": 20
+        },
+        {
+            "id": 326,
+            "content": "میکروتیک",
+            "column_min": 714,
+            "row_min": 4811,
+            "column_max": 772,
+            "row_max": 4831,
+            "width": 58,
+            "height": 20
+        },
+        {
+            "id": 327,
+            "content": "سيستم .",
+            "column_min": 361,
+            "row_min": 4837,
+            "column_max": 406,
+            "row_max": 4852,
+            "width": 45,
+            "height": 15
+        },
+        {
+            "id": 328,
+            "content": "مدیریت  شبکهها  طراحی",
+            "column_min": 503,
+            "row_min": 4833,
+            "column_max": 643,
+            "row_max": 4852,
+            "width": 140,
+            "height": 19
+        },
+        {
+            "id": 329,
+            "content": "سخت افزارهای",
+            "column_min": 365,
+            "row_min": 4854,
+            "column_max": 449,
+            "row_max": 4874,
+            "width": 84,
+            "height": 20
+        },
+        {
+            "id": 330,
+            "content": "زمانی RouterOS شناحته مىشود",
+            "column_min": 499,
+            "row_min": 4854,
+            "column_max": 703,
+            "row_max": 4874,
+            "width": 204,
+            "height": 20
+        },
+        {
+            "id": 331,
+            "content": "عامل با",
+            "column_min": 727,
+            "row_min": 4854,
+            "column_max": 772,
+            "row_max": 4874,
+            "width": 45,
+            "height": 20
+        },
+        {
+            "id": 332,
+            "content": "کعمولی",
+            "column_min": 365,
+            "row_min": 4880,
+            "column_max": 406,
+            "row_max": 4895,
+            "width": 41,
+            "height": 15
+        },
+        {
+            "id": 333,
+            "content": "ميكروتيك )RoUterBOARD( يا حتى روى كامپيوترهاى , اختصاصی",
+            "column_min": 407,
+            "row_min": 4873,
+            "column_max": 778,
+            "row_max": 4900,
+            "width": 371,
+            "height": 27
+        },
+        {
+            "id": 334,
+            "content": "شودء آنها را به روترهای ",
+            "column_min": 598,
+            "row_min": 4898,
+            "column_max": 738,
+            "row_max": 4917,
+            "width": 140,
+            "height": 19
+        },
+        {
+            "id": 335,
+            "content": "انتما",
+            "column_min": 430,
+            "row_min": 4954,
+            "column_max": 458,
+            "row_max": 4969,
+            "width": 28,
+            "height": 15
+        },
+        {
+            "id": 336,
+            "content": "سايت شبكه",
+            "column_min": 230,
+            "row_min": 5112,
+            "column_max": 308,
+            "row_max": 5138,
+            "width": 78,
+            "height": 26
+        },
+        {
+            "id": 337,
+            "content": "بررسى و مقايسه تجهيزات شبكه",
+            "column_min": 459,
+            "row_min": 5112,
+            "column_max": 661,
+            "row_max": 5138,
+            "width": 202,
+            "height": 26
+        },
+        {
+            "id": 338,
+            "content": "مقالات",
+            "column_min": 1305,
+            "row_min": 5113,
+            "column_max": 1355,
+            "row_max": 5132,
+            "width": 50,
+            "height": 19
+        },
+        {
+            "id": 339,
+            "content": "درباره ما",
+            "column_min": 253,
+            "row_min": 5161,
+            "column_max": 307,
+            "row_max": 5180,
+            "width": 54,
+            "height": 19
+        },
+        {
+            "id": 340,
+            "content": "برنامه نويسى",
+            "column_min": 995,
+            "row_min": 5161,
+            "column_max": 1079,
+            "row_max": 5180,
+            "width": 84,
+            "height": 19
+        },
+        {
+            "id": 341,
+            "content": "شىکه",
+            "column_min": 1271,
+            "row_min": 5161,
+            "column_max": 1307,
+            "row_max": 5176,
+            "width": 36,
+            "height": 15
+        },
+        {
+            "id": 342,
+            "content": "فناوری",
+            "column_min": 1309,
+            "row_min": 5155,
+            "column_max": 1356,
+            "row_max": 5185,
+            "width": 47,
+            "height": 30
+        },
+        {
+            "id": 343,
+            "content": "تماس با ما",
+            "column_min": 236,
+            "row_min": 5204,
+            "column_max": 311,
+            "row_max": 5223,
+            "width": 75,
+            "height": 19
+        },
+        {
+            "id": 344,
+            "content": "موش",
+            "column_min": 1042,
+            "row_min": 5208,
+            "column_max": 1079,
+            "row_max": 5223,
+            "width": 37,
+            "height": 15
+        },
+        {
+            "id": 345,
+            "content": "منیت",
+            "column_min": 1310,
+            "row_min": 5204,
+            "column_max": 1350,
+            "row_max": 5223,
+            "width": 40,
+            "height": 19
+        },
+        {
+            "id": 346,
+            "content": "اشتراک ماهنامه شىکه",
+            "column_min": 171,
+            "row_min": 5247,
+            "column_max": 307,
+            "row_max": 5266,
+            "width": 136,
+            "height": 19
+        },
+        {
+            "id": 347,
+            "content": "يادگيری ماشين ",
+            "column_min": 976,
+            "row_min": 5246,
+            "column_max": 1080,
+            "row_max": 5271,
+            "width": 104,
+            "height": 25
+        },
+        {
+            "id": 348,
+            "content": "ترفند اينترنت 9 واىفاى",
+            "column_min": 1202,
+            "row_min": 5251,
+            "column_max": 1355,
+            "row_max": 5270,
+            "width": 153,
+            "height": 19
+        },
+        {
+            "id": 349,
+            "content": "صفحه کاربری",
+            "column_min": 218,
+            "row_min": 5294,
+            "column_max": 307,
+            "row_max": 5314,
+            "width": 89,
+            "height": 20
+        },
+        {
+            "id": 350,
+            "content": "محصولات",
+            "column_min": 563,
+            "row_min": 5294,
+            "column_max": 626,
+            "row_max": 5314,
+            "width": 63,
+            "height": 20
+        },
+        {
+            "id": 351,
+            "content": "آموزش رايكان برنامه نويسى يايتون",
+            "column_min": 857,
+            "row_min": 5294,
+            "column_max": 1083,
+            "row_max": 5314,
+            "width": 226,
+            "height": 20
+        },
+        {
+            "id": 352,
+            "content": "، ٧tw٥rk+ آموزش رايگان -",
+            "column_min": 1184,
+            "row_min": 5293,
+            "column_max": 1360,
+            "row_max": 5319,
+            "width": 176,
+            "height": 26
+        },
+        {
+            "id": 353,
+            "content": "Windows server 2019 رايگان آموزش",
+            "column_min": 826,
+            "row_min": 5336,
+            "column_max": 1084,
+            "row_max": 5362,
+            "width": 258,
+            "height": 26
+        },
+        {
+            "id": 354,
+            "content": "CEH آموزش رايگان",
+            "column_min": 1222,
+            "row_min": 5336,
+            "column_max": 1356,
+            "row_max": 5366,
+            "width": 134,
+            "height": 30
+        },
+        {
+            "id": 355,
+            "content": "دادهها آم",
+            "column_min": 117,
+            "row_min": 590,
+            "column_max": 174,
+            "row_max": 614,
+            "width": 57,
+            "height": 24
+        },
+        {
+            "id": 356,
+            "content": "کستند؟",
+            "column_min": 1074,
+            "row_min": 613,
+            "column_max": 1123,
+            "row_max": 635,
+            "width": 49,
+            "height": 22
+        },
+        {
+            "id": 357,
+            "content": "Snooping",
+            "column_min": 958,
+            "row_min": 810,
+            "column_max": 1024,
+            "row_max": 837,
+            "width": 66,
+            "height": 27
+        },
+        {
+            "id": 358,
+            "content": "آشنایی",
+            "column_min": 1012,
+            "row_min": 1914,
+            "column_max": 1077,
+            "row_max": 1949,
+            "width": 65,
+            "height": 35
+        },
+        {
+            "id": 359,
+            "content": "متخصصین",
+            "column_min": 138,
+            "row_min": 2420,
+            "column_max": 196,
+            "row_max": 2442,
+            "width": 58,
+            "height": 22
+        },
+        {
+            "id": 360,
+            "content": "آشنایی  راهنمای",
+            "column_min": 655,
+            "row_min": 2651,
+            "column_max": 774,
+            "row_max": 2679,
+            "width": 119,
+            "height": 28
+        },
+        {
+            "id": 361,
+            "content": "باشند 9",
+            "column_min": 358,
+            "row_min": 3005,
+            "column_max": 412,
+            "row_max": 3028,
+            "width": 54,
+            "height": 23
+        },
+        {
+            "id": 362,
+            "content": "گاز یکی",
+            "column_min": 638,
+            "row_min": 3158,
+            "column_max": 692,
+            "row_max": 3184,
+            "width": 54,
+            "height": 26
+        },
+        {
+            "id": 363,
+            "content": "هوشمند",
+            "column_min": 660,
+            "row_min": 3246,
+            "column_max": 710,
+            "row_max": 3271,
+            "width": 50,
+            "height": 25
+        },
+        {
+            "id": 364,
+            "content": "آخرین",
+            "column_min": 254,
+            "row_min": 3281,
+            "column_max": 309,
+            "row_max": 3312,
+            "width": 55,
+            "height": 31
+        },
+        {
+            "id": 365,
+            "content": "می کند .",
+            "column_min": 708,
+            "row_min": 3647,
+            "column_max": 753,
+            "row_max": 3673,
+            "width": 45,
+            "height": 26
+        },
+        {
+            "id": 366,
+            "content": "گسترده .",
+            "column_min": 725,
+            "row_min": 4116,
+            "column_max": 774,
+            "row_max": 4138,
+            "width": 49,
+            "height": 22
+        }
+    ]
+}

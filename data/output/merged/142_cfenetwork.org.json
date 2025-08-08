@@ -1,0 +1,197 @@
+{
+    "compos": [
+        {
+            "id": 0,
+            "class": "Compo",
+            "height": 48,
+            "width": 417,
+            "position": {
+                "column_min": 3,
+                "row_min": 0,
+                "column_max": 420,
+                "row_max": 48
+            }
+        },
+        {
+            "id": 1,
+            "class": "Compo",
+            "height": 60,
+            "width": 55,
+            "position": {
+                "column_min": 3,
+                "row_min": 52,
+                "column_max": 58,
+                "row_max": 112
+            }
+        },
+        {
+            "id": 2,
+            "class": "Compo",
+            "height": 16,
+            "width": 251,
+            "position": {
+                "column_min": 63,
+                "row_min": 52,
+                "column_max": 314,
+                "row_max": 68
+            }
+        },
+        {
+            "id": 3,
+            "class": "Compo",
+            "height": 39,
+            "width": 98,
+            "position": {
+                "column_min": 321,
+                "row_min": 66,
+                "column_max": 419,
+                "row_max": 105
+            }
+        },
+        {
+            "id": 4,
+            "class": "Compo",
+            "height": 15,
+            "width": 100,
+            "position": {
+                "column_min": 320,
+                "row_min": 113,
+                "column_max": 420,
+                "row_max": 128
+            }
+        },
+        {
+            "id": 5,
+            "class": "Compo",
+            "height": 46,
+            "width": 100,
+            "position": {
+                "column_min": 320,
+                "row_min": 147,
+                "column_max": 420,
+                "row_max": 193
+            }
+        },
+        {
+            "id": 6,
+            "class": "Compo",
+            "height": 57,
+            "width": 98,
+            "position": {
+                "column_min": 321,
+                "row_min": 214,
+                "column_max": 419,
+                "row_max": 271
+            }
+        },
+        {
+            "id": 7,
+            "class": "Text",
+            "height": 7,
+            "width": 87,
+            "position": {
+                "column_min": 325,
+                "row_min": 55,
+                "column_max": 412,
+                "row_max": 62
+            },
+            "text_content": "|٤w5 Recently updated info"
+        },
+        {
+            "id": 8,
+            "class": "Text",
+            "height": 8,
+            "width": 228,
+            "position": {
+                "column_min": 69,
+                "row_min": 131,
+                "column_max": 297,
+                "row_max": 139
+            },
+            "text_content": "applications  third to edit quality publications of high impact and significance"
+        },
+        {
+            "id": 9,
+            "class": "Text",
+            "height": 7,
+            "width": 36,
+            "position": {
+                "column_min": 325,
+                "row_min": 130,
+                "column_max": 361,
+                "row_max": 137
+            },
+            "text_content": "عىرک nنوفا"
+        },
+        {
+            "id": 10,
+            "class": "Text",
+            "height": 7,
+            "width": 27,
+            "position": {
+                "column_min": 324,
+                "row_min": 203,
+                "column_max": 351,
+                "row_max": 210
+            },
+            "text_content": "Journals"
+        },
+        {
+            "id": 11,
+            "class": "Text",
+            "height": 11,
+            "width": 99,
+            "position": {
+                "column_min": 68,
+                "row_min": 217,
+                "column_max": 167,
+                "row_max": 228
+            },
+            "text_content": "Organization and Activities"
+        },
+        {
+            "id": 12,
+            "class": "Text",
+            "height": 11,
+            "width": 25,
+            "position": {
+                "column_min": 67,
+                "row_min": 285,
+                "column_max": 92,
+                "row_max": 296
+            },
+            "text_content": "Scope"
+        },
+        {
+            "id": 13,
+            "class": "Text",
+            "height": 7,
+            "width": 209,
+            "position": {
+                "column_min": 12,
+                "row_min": 441,
+                "column_max": 221,
+                "row_max": 448
+            },
+            "text_content": "2021 ECOSTA ECONOMETRICS AND STATISTICS Contact: CEEnetok"
+        },
+        {
+            "id": 14,
+            "class": "Text",
+            "height": 6,
+            "width": 62,
+            "position": {
+                "column_min": 357,
+                "row_min": 442,
+                "column_max": 419,
+                "row_max": 448
+            },
+            "text_content": "June 24, 2022 09:57"
+        }
+    ],
+    "img_shape": [
+        450,
+        800,
+        3
+    ]
+}

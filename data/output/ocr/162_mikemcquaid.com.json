@@ -1,0 +1,4279 @@
+{
+    "img_shape": [
+        8931,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "Mike McQuaid",
+            "column_min": 756,
+            "row_min": 16,
+            "column_max": 1169,
+            "row_max": 73,
+            "width": 413,
+            "height": 57
+        },
+        {
+            "id": 1,
+            "content": "Digital Rights Management Cperating Systes",
+            "column_min": 616,
+            "row_min": 128,
+            "column_max": 1162,
+            "row_max": 212,
+            "width": 546,
+            "height": 84
+        },
+        {
+            "id": 2,
+            "content": "٨0",
+            "column_min": 1170,
+            "row_min": 137,
+            "column_max": 1250,
+            "row_max": 162,
+            "width": 80,
+            "height": 25
+        },
+        {
+            "id": 3,
+            "content": "recalled ma",
+            "column_min": 723,
+            "row_min": 263,
+            "column_max": 839,
+            "row_max": 288,
+            "width": 116,
+            "height": 25
+        },
+        {
+            "id": 4,
+            "content": "millions",
+            "column_min": 870,
+            "row_min": 263,
+            "column_max": 943,
+            "row_max": 288,
+            "width": 73,
+            "height": 25
+        },
+        {
+            "id": 5,
+            "content": "software ' that may",
+            "column_min": 863,
+            "row_min": 291,
+            "column_max": 1048,
+            "row_max": 315,
+            "width": 185,
+            "height": 24
+        },
+        {
+            "id": 6,
+            "content": "mpa",
+            "column_min": 953,
+            "row_min": 318,
+            "column_max": 999,
+            "row_max": 343,
+            "width": 46,
+            "height": 25
+        },
+        {
+            "id": 7,
+            "content": "  attempts to achieve cODv Drotection and discuss",
+            "column_min": 612,
+            "row_min": 346,
+            "column_max": 1104,
+            "row_max": 371,
+            "width": 492,
+            "height": 25
+        },
+        {
+            "id": 8,
+            "content": " future for",
+            "column_min": 1135,
+            "row_min": 346,
+            "column_max": 1236,
+            "row_max": 371,
+            "width": 101,
+            "height": 25
+        },
+        {
+            "id": 9,
+            "content": ": management in operating systems design",
+            "column_min": 744,
+            "row_min": 381,
+            "column_max": 1160,
+            "row_max": 406,
+            "width": 416,
+            "height": 25
+        },
+        {
+            "id": 10,
+            "content": "1 August 2000",
+            "column_min": 637,
+            "row_min": 418,
+            "column_max": 772,
+            "row_max": 459,
+            "width": 135,
+            "height": 41
+        },
+        {
+            "id": 11,
+            "content": "President of Son[",
+            "column_min": 864,
+            "row_min": 431,
+            "column_max": 1033,
+            "row_max": 447,
+            "width": 169,
+            "height": 16
+        },
+        {
+            "id": 12,
+            "content": "Pictures",
+            "column_min": 1037,
+            "row_min": 423,
+            "column_max": 1125,
+            "row_max": 448,
+            "width": 88,
+            "height": 25
+        },
+        {
+            "id": 13,
+            "content": "Entertainmnent",
+            "column_min": 1129,
+            "row_min": 431,
+            "column_max": 1270,
+            "row_max": 447,
+            "width": 141,
+            "height": 16
+        },
+        {
+            "id": 14,
+            "content": "` anno1nc41 t0 +h",
+            "column_min": 613,
+            "row_min": 459,
+            "column_max": 775,
+            "row_max": 475,
+            "width": 162,
+            "height": 16
+        },
+        {
+            "id": 15,
+            "content": "Americas Conference on Information",
+            "column_min": 786,
+            "row_min": 458,
+            "column_max": 1153,
+            "row_max": 483,
+            "width": 367,
+            "height": 25
+        },
+        {
+            "id": 16,
+            "content": "  industry will take whatever steps it",
+            "column_min": 612,
+            "row_min": 486,
+            "column_max": 971,
+            "row_max": 511,
+            "width": 359,
+            "height": 25
+        },
+        {
+            "id": 17,
+            "content": "to protect itself and",
+            "column_min": 1030,
+            "row_min": 486,
+            "column_max": 1230,
+            "row_max": 511,
+            "width": 200,
+            "height": 25
+        },
+        {
+            "id": 18,
+            "content": ". It will not lose that revenu",
+            "column_min": 905,
+            "row_min": 514,
+            "column_max": 1181,
+            "row_max": 539,
+            "width": 276,
+            "height": 25
+        },
+        {
+            "id": 19,
+            "content": " technoloov",
+            "column_min": 737,
+            "row_min": 570,
+            "column_max": 853,
+            "row_max": 595,
+            "width": 116,
+            "height": 25
+        },
+        {
+            "id": 20,
+            "content": "' the individual user",
+            "column_min": 1009,
+            "row_min": 570,
+            "column_max": 1202,
+            "row_max": 595,
+            "width": 193,
+            "height": 25
+        },
+        {
+            "id": 21,
+            "content": "firewall Nauster",
+            "column_min": 618,
+            "row_min": 598,
+            "column_max": 783,
+            "row_max": 622,
+            "width": 165,
+            "height": 24
+        },
+        {
+            "id": 22,
+            "content": "at SOUTCe",
+            "column_min": 787,
+            "row_min": 606,
+            "column_max": 880,
+            "row_max": 621,
+            "width": 93,
+            "height": 15
+        },
+        {
+            "id": 23,
+            "content": "we will block it at vour cable companv",
+            "column_min": 891,
+            "row_min": 598,
+            "column_max": 1278,
+            "row_max": 622,
+            "width": 387,
+            "height": 24
+        },
+        {
+            "id": 24,
+            "content": ", W٦1 5٥c7 1+ 4+ V0111 0110114 6011103",
+            "column_min": 647,
+            "row_min": 633,
+            "column_max": 984,
+            "row_max": 649,
+            "width": 337,
+            "height": 16
+        },
+        {
+            "id": 25,
+            "content": "block it at",
+            "column_min": 1086,
+            "row_min": 625,
+            "column_max": 1195,
+            "row_max": 650,
+            "width": 109,
+            "height": 25
+        },
+        {
+            "id": 26,
+            "content": "; will firewall it at your PC aggressively rsued be there",
+            "column_min": 618,
+            "row_min": 652,
+            "column_max": 971,
+            "row_max": 713,
+            "width": 353,
+            "height": 61
+        },
+        {
+            "id": 27,
+            "content": ". strategies are being",
+            "column_min": 1044,
+            "row_min": 660,
+            "column_max": 1250,
+            "row_max": 685,
+            "width": 206,
+            "height": 25
+        },
+        {
+            "id": 28,
+            "content": "; simply",
+            "column_min": 988,
+            "row_min": 688,
+            "column_max": 1055,
+            "row_max": 713,
+            "width": 67,
+            "height": 25
+        },
+        {
+            "id": 29,
+            "content": ") much at stake",
+            "column_min": 1093,
+            "row_min": 688,
+            "column_max": 1250,
+            "row_max": 713,
+            "width": 157,
+            "height": 25
+        },
+        {
+            "id": 30,
+            "content": "This was ",
+            "column_min": 618,
+            "row_min": 716,
+            "column_max": 713,
+            "row_max": 741,
+            "width": 95,
+            "height": 25
+        },
+        {
+            "id": 31,
+            "content": "many in the techn",
+            "column_min": 912,
+            "row_min": 716,
+            "column_max": 1090,
+            "row_max": 741,
+            "width": 178,
+            "height": 25
+        },
+        {
+            "id": 32,
+            "content": ". predicted the rise of DRMlike technologie",
+            "column_min": 612,
+            "row_min": 744,
+            "column_max": 1027,
+            "row_max": 769,
+            "width": 415,
+            "height": 25
+        },
+        {
+            "id": 33,
+            "content": "  invisible to manv non Internet news sources until fairlv recentlv",
+            "column_min": 612,
+            "row_min": 772,
+            "column_max": 1236,
+            "row_max": 797,
+            "width": 624,
+            "height": 25
+        },
+        {
+            "id": 34,
+            "content": " on the infinite discussion of many Internet forums and newsgroups,",
+            "column_min": 612,
+            "row_min": 807,
+            "column_max": 1271,
+            "row_max": 832,
+            "width": 659,
+            "height": 25
+        },
+        {
+            "id": 35,
+            "content": "ed and pr",
+            "column_min": 856,
+            "row_min": 835,
+            "column_max": 943,
+            "row_max": 860,
+            "width": 87,
+            "height": 25
+        },
+        {
+            "id": 36,
+            "content": "otection has be An foun an0",
+            "column_min": 947,
+            "row_min": 836,
+            "column_max": 1215,
+            "row_max": 852,
+            "width": 268,
+            "height": 16
+        },
+        {
+            "id": 37,
+            "content": "A notable",
+            "column_min": 702,
+            "row_min": 863,
+            "column_max": 804,
+            "row_max": 888,
+            "width": 102,
+            "height": 25
+        },
+        {
+            "id": 38,
+            "content": ", of this",
+            "column_min": 939,
+            "row_min": 863,
+            "column_max": 1006,
+            "row_max": 888,
+            "width": 67,
+            "height": 25
+        },
+        {
+            "id": 39,
+            "content": "-Scrambling",
+            "column_min": 1170,
+            "row_min": 863,
+            "column_max": 1285,
+            "row_max": 888,
+            "width": 115,
+            "height": 25
+        },
+        {
+            "id": 40,
+            "content": "DVDs,",
+            "column_min": 891,
+            "row_min": 891,
+            "column_max": 957,
+            "row_max": 916,
+            "width": 66,
+            "height": 25
+        },
+        {
+            "id": 41,
+            "content": "into manv DVD",
+            "column_min": 723,
+            "row_min": 919,
+            "column_max": 874,
+            "row_max": 943,
+            "width": 151,
+            "height": 24
+        },
+        {
+            "id": 42,
+            "content": ". DVD",
+            "column_min": 1058,
+            "row_min": 919,
+            "column_max": 1111,
+            "row_max": 943,
+            "width": 53,
+            "height": 24
+        },
+        {
+            "id": 43,
+            "content": "How",
+            "column_min": 1184,
+            "row_min": 919,
+            "column_max": 1230,
+            "row_max": 943,
+            "width": 46,
+            "height": 24
+        },
+        {
+            "id": 44,
+            "content": "the alcorithm",
+            "column_min": 702,
+            "row_min": 946,
+            "column_max": 832,
+            "row_max": 971,
+            "width": 130,
+            "height": 25
+        },
+        {
+            "id": 45,
+            "content": ", cracked bv Iohan Iohansen known as",
+            "column_min": 870,
+            "row_min": 946,
+            "column_max": 1243,
+            "row_max": 971,
+            "width": 373,
+            "height": 25
+        },
+        {
+            "id": 46,
+            "content": "\"DVD Ion \"",
+            "column_min": 618,
+            "row_min": 974,
+            "column_max": 727,
+            "row_max": 999,
+            "width": 109,
+            "height": 25
+        },
+        {
+            "id": 47,
+            "content": ". a program",
+            "column_min": 765,
+            "row_min": 981,
+            "column_max": 874,
+            "row_max": 1006,
+            "width": 109,
+            "height": 25
+        },
+        {
+            "id": 48,
+            "content": ". the content",
+            "column_min": 975,
+            "row_min": 982,
+            "column_max": 1096,
+            "row_max": 998,
+            "width": 121,
+            "height": 16
+        },
+        {
+            "id": 49,
+            "content": "DecSS",
+            "column_min": 1170,
+            "row_min": 974,
+            "column_max": 1243,
+            "row_max": 999,
+            "width": 73,
+            "height": 25
+        },
+        {
+            "id": 50,
+            "content": ";siblv bv DL٥ T",
+            "column_min": 871,
+            "row_min": 1010,
+            "column_max": 1012,
+            "row_max": 1026,
+            "width": 141,
+            "height": 16
+        },
+        {
+            "id": 51,
+            "content": "The mos",
+            "column_min": 619,
+            "row_min": 1059,
+            "column_max": 705,
+            "row_max": 1075,
+            "width": 86,
+            "height": 16
+        },
+        {
+            "id": 52,
+            "content": "example of DRM controversy hitting",
+            "column_min": 779,
+            "row_min": 1051,
+            "column_max": 1132,
+            "row_max": 1083,
+            "width": 353,
+            "height": 32
+        },
+        {
+            "id": 53,
+            "content": "news all started when a man named Mark Russinovich  Chief Soft",
+            "column_min": 612,
+            "row_min": 1086,
+            "column_max": 1250,
+            "row_max": 1111,
+            "width": 638,
+            "height": 25
+        },
+        {
+            "id": 54,
+            "content": "Architect",
+            "column_min": 618,
+            "row_min": 1114,
+            "column_max": 713,
+            "row_max": 1139,
+            "width": 95,
+            "height": 25
+        },
+        {
+            "id": 55,
+            "content": " Winternals Soft-",
+            "column_min": 884,
+            "row_min": 1114,
+            "column_max": 1048,
+            "row_max": 1139,
+            "width": 164,
+            "height": 25
+        },
+        {
+            "id": 56,
+            "content": "International",
+            "column_min": 703,
+            "row_min": 1206,
+            "column_max": 831,
+            "row_max": 1222,
+            "width": 128,
+            "height": 16
+        },
+        {
+            "id": 57,
+            "content": "\"A collection of tools that allows a hacker",
+            "column_min": 863,
+            "row_min": 1198,
+            "column_max": 1271,
+            "row_max": 1223,
+            "width": 408,
+            "height": 25
+        },
+        {
+            "id": 58,
+            "content": "to provide a back door into a system",
+            "column_min": 618,
+            "row_min": 1226,
+            "column_max": 985,
+            "row_max": 1257,
+            "width": 367,
+            "height": 31
+        },
+        {
+            "id": 59,
+            "content": "601!4c+ 111017114t1011 011",
+            "column_min": 989,
+            "row_min": 1233,
+            "column_max": 1208,
+            "row_max": 1249,
+            "width": 219,
+            "height": 16
+        },
+        {
+            "id": 60,
+            "content": "٥n +٦٥ n٥tw٥٣٧",
+            "column_min": 703,
+            "row_min": 1261,
+            "column_max": 859,
+            "row_max": 1277,
+            "width": 156,
+            "height": 16
+        },
+        {
+            "id": 61,
+            "content": "mask the fact that the system is",
+            "column_min": 863,
+            "row_min": 1260,
+            "column_max": 1181,
+            "row_max": 1285,
+            "width": 318,
+            "height": 25
+        },
+        {
+            "id": 62,
+            "content": "Mark found files _",
+            "column_min": 912,
+            "row_min": 1288,
+            "column_max": 1076,
+            "row_max": 1313,
+            "width": 164,
+            "height": 25
+        },
+        {
+            "id": 63,
+            "content": "nat had",
+            "column_min": 765,
+            "row_min": 1316,
+            "column_max": 832,
+            "row_max": 1341,
+            "width": 67,
+            "height": 25
+        },
+        {
+            "id": 64,
+            "content": "hidden",
+            "column_min": 891,
+            "row_min": 1316,
+            "column_max": 957,
+            "row_max": 1341,
+            "width": 66,
+            "height": 25
+        },
+        {
+            "id": 65,
+            "content": "he operating system",
+            "column_min": 1002,
+            "row_min": 1316,
+            "column_max": 1195,
+            "row_max": 1341,
+            "width": 193,
+            "height": 25
+        },
+        {
+            "id": 66,
+            "content": "` them",
+            "column_min": 723,
+            "row_min": 1344,
+            "column_max": 783,
+            "row_max": 1369,
+            "width": 60,
+            "height": 25
+        },
+        {
+            "id": 67,
+            "content": "he Windows",
+            "column_min": 1044,
+            "row_min": 1344,
+            "column_max": 1160,
+            "row_max": 1369,
+            "width": 116,
+            "height": 25
+        },
+        {
+            "id": 68,
+            "content": "Mark being a security expert, and him writing security",
+            "column_min": 618,
+            "row_min": 1372,
+            "column_max": 1146,
+            "row_max": 1404,
+            "width": 528,
+            "height": 32
+        },
+        {
+            "id": 69,
+            "content": "`suchl aS",
+            "column_min": 1199,
+            "row_min": 1380,
+            "column_max": 1277,
+            "row_max": 1396,
+            "width": 78,
+            "height": 16
+        },
+        {
+            "id": 70,
+            "content": "the aforementioned RootkitRevealer he was somewhat sururised to",
+            "column_min": 619,
+            "row_min": 1408,
+            "column_max": 1270,
+            "row_max": 1424,
+            "width": 651,
+            "height": 16
+        },
+        {
+            "id": 71,
+            "content": "Traditina11-=",
+            "column_min": 619,
+            "row_min": 1485,
+            "column_max": 740,
+            "row_max": 1501,
+            "width": 121,
+            "height": 16
+        },
+        {
+            "id": 72,
+            "content": "neede +٠",
+            "column_min": 1164,
+            "row_min": 1485,
+            "column_max": 1256,
+            "row_max": 1501,
+            "width": 92,
+            "height": 16
+        },
+        {
+            "id": 73,
+            "content": ". UNIX based",
+            "column_min": 891,
+            "row_min": 1512,
+            "column_max": 1013,
+            "row_max": 1537,
+            "width": 122,
+            "height": 25
+        },
+        {
+            "id": 74,
+            "content": "- Administrat",
+            "column_min": 1121,
+            "row_min": 1512,
+            "column_max": 1243,
+            "row_max": 1537,
+            "width": 122,
+            "height": 25
+        },
+        {
+            "id": 75,
+            "content": "Windows based",
+            "column_min": 612,
+            "row_min": 1539,
+            "column_max": 769,
+            "row_max": 1564,
+            "width": 157,
+            "height": 25
+        },
+        {
+            "id": 76,
+            "content": "executable that installed",
+            "column_min": 905,
+            "row_min": 1539,
+            "column_max": 1146,
+            "row_max": 1564,
+            "width": 241,
+            "height": 25
+        },
+        {
+            "id": 77,
+            "content": "throu",
+            "column_min": 1198,
+            "row_min": 1567,
+            "column_max": 1257,
+            "row_max": 1592,
+            "width": 59,
+            "height": 25
+        },
+        {
+            "id": 78,
+            "content": " securitv holes in software frecentlv holes in PHP applications such as PHP Nuke) allowing the executable to install and run the rootkit file  Virus checkers and running files only from trusted",
+            "column_min": 612,
+            "row_min": 1595,
+            "column_max": 1257,
+            "row_max": 1683,
+            "width": 645,
+            "height": 88
+        },
+        {
+            "id": 79,
+            "content": "1 normally stop the",
+            "column_min": 730,
+            "row_min": 1686,
+            "column_max": 909,
+            "row_max": 1711,
+            "width": 179,
+            "height": 25
+        },
+        {
+            "id": 80,
+            "content": "; metho",
+            "column_min": 953,
+            "row_min": 1686,
+            "column_max": 1020,
+            "row_max": 1711,
+            "width": 67,
+            "height": 25
+        },
+        {
+            "id": 81,
+            "content": "and a good software",
+            "column_min": 1044,
+            "row_min": 1686,
+            "column_max": 1236,
+            "row_max": 1711,
+            "width": 192,
+            "height": 25
+        },
+        {
+            "id": 82,
+            "content": "` with",
+            "column_min": 1121,
+            "row_min": 1714,
+            "column_max": 1174,
+            "row_max": 1739,
+            "width": 53,
+            "height": 25
+        },
+        {
+            "id": 83,
+            "content": "nally prevent",
+            "column_min": 765,
+            "row_min": 1742,
+            "column_max": 888,
+            "row_max": 1767,
+            "width": 123,
+            "height": 25
+        },
+        {
+            "id": 84,
+            "content": "As a Windows",
+            "column_min": 1009,
+            "row_min": 1742,
+            "column_max": 1146,
+            "row_max": 1767,
+            "width": 137,
+            "height": 25
+        },
+        {
+            "id": 85,
+            "content": "` surDrise.",
+            "column_min": 613,
+            "row_min": 1806,
+            "column_max": 705,
+            "row_max": 1822,
+            "width": 92,
+            "height": 16
+        },
+        {
+            "id": 86,
+            "content": "to Drevent",
+            "column_min": 1157,
+            "row_min": 1854,
+            "column_max": 1256,
+            "row_max": 1870,
+            "width": 99,
+            "height": 16
+        },
+        {
+            "id": 87,
+            "content": "  their files being found Using this knowledge  dumped the looking for entries that pointed outside Of the s٥٢٦ic٤ ; Windows kernel , he found a link to one of modification ",
+            "column_min": 612,
+            "row_min": 1871,
+            "column_max": 1292,
+            "row_max": 1990,
+            "width": 680,
+            "height": 119
+        },
+        {
+            "id": 88,
+            "content": "' examin",
+            "column_min": 1163,
+            "row_min": 1993,
+            "column_max": 1236,
+            "row_max": 2018,
+            "width": 73,
+            "height": 25
+        },
+        {
+            "id": 89,
+            "content": ", files  he found",
+            "column_min": 696,
+            "row_min": 2029,
+            "column_max": 845,
+            "row_max": 2045,
+            "width": 149,
+            "height": 16
+        },
+        {
+            "id": 90,
+            "content": " thev had",
+            "column_min": 884,
+            "row_min": 2021,
+            "column_max": 978,
+            "row_max": 2046,
+            "width": 94,
+            "height": 25
+        },
+        {
+            "id": 91,
+            "content": ". bv a comnDanlV",
+            "column_min": 1094,
+            "row_min": 2029,
+            "column_max": 1235,
+            "row_max": 2045,
+            "width": 141,
+            "height": 16
+        },
+        {
+            "id": 92,
+            "content": "Inte٣ne٣",
+            "column_min": 773,
+            "row_min": 2057,
+            "column_max": 859,
+            "row_max": 2073,
+            "width": 86,
+            "height": 16
+        },
+        {
+            "id": 93,
+            "content": "DRM softw",
+            "column_min": 972,
+            "row_min": 2045,
+            "column_max": 1092,
+            "row_max": 2083,
+            "width": 120,
+            "height": 38
+        },
+        {
+            "id": 94,
+            "content": " also found that the",
+            "column_min": 612,
+            "row_min": 2084,
+            "column_max": 797,
+            "row_max": 2109,
+            "width": 185,
+            "height": 25
+        },
+        {
+            "id": 95,
+            "content": "softwar",
+            "column_min": 953,
+            "row_min": 2084,
+            "column_max": 1027,
+            "row_max": 2109,
+            "width": 74,
+            "height": 25
+        },
+        {
+            "id": 96,
+            "content": ", to impl",
+            "column_min": 877,
+            "row_min": 2112,
+            "column_max": 950,
+            "row_max": 2137,
+            "width": 73,
+            "height": 25
+        },
+        {
+            "id": 97,
+            "content": "protection",
+            "column_min": 1065,
+            "row_min": 2112,
+            "column_max": 1167,
+            "row_max": 2137,
+            "width": 102,
+            "height": 25
+        },
+        {
+            "id": 98,
+            "content": "cted CD",
+            "column_min": 1065,
+            "row_min": 2140,
+            "column_max": 1139,
+            "row_max": 2164,
+            "width": 74,
+            "height": 24
+        },
+        {
+            "id": 99,
+            "content": "1 bough",
+            "column_min": 1205,
+            "row_min": 2140,
+            "column_max": 1278,
+            "row_max": 2164,
+            "width": 73,
+            "height": 24
+        },
+        {
+            "id": 100,
+            "content": "enoucn د",
+            "column_min": 661,
+            "row_min": 2175,
+            "column_max": 747,
+            "row_max": 2191,
+            "width": 86,
+            "height": 16
+        },
+        {
+            "id": 101,
+            "content": "when he plaved the media from the bundled plaver on",
+            "column_min": 751,
+            "row_min": 2167,
+            "column_max": 1271,
+            "row_max": 2192,
+            "width": 520,
+            "height": 25
+        },
+        {
+            "id": 102,
+            "content": "the DRM manacers CPU increased",
+            "column_min": 702,
+            "row_min": 2195,
+            "column_max": 1055,
+            "row_max": 2220,
+            "width": 353,
+            "height": 25
+        },
+        {
+            "id": 103,
+            "content": "DRM manacer was",
+            "column_min": 1100,
+            "row_min": 2195,
+            "column_max": 1285,
+            "row_max": 2220,
+            "width": 185,
+            "height": 25
+        },
+        {
+            "id": 104,
+            "content": "` also runnin( 4$",
+            "column_min": 613,
+            "row_min": 2231,
+            "column_max": 768,
+            "row_max": 2247,
+            "width": 155,
+            "height": 16
+        },
+        {
+            "id": 105,
+            "content": "Windows service, with the subtle name of \" Plug and",
+            "column_min": 786,
+            "row_min": 2223,
+            "column_max": 1299,
+            "row_max": 2255,
+            "width": 513,
+            "height": 32
+        },
+        {
+            "id": 106,
+            "content": "Device Manag . This, even at a stretch is a complete lie, with",
+            "column_min": 667,
+            "row_min": 2258,
+            "column_max": 1285,
+            "row_max": 2283,
+            "width": 618,
+            "height": 25
+        },
+        {
+            "id": 107,
+            "content": "the DRM manager having",
+            "column_min": 618,
+            "row_min": 2286,
+            "column_max": 867,
+            "row_max": 2311,
+            "width": 249,
+            "height": 25
+        },
+        {
+            "id": 108,
+            "content": "do with Plug",
+            "column_min": 1100,
+            "row_min": 2286,
+            "column_max": 1223,
+            "row_max": 2311,
+            "width": 123,
+            "height": 25
+        },
+        {
+            "id": 109,
+            "content": "being about",
+            "column_min": 779,
+            "row_min": 2314,
+            "column_max": 902,
+            "row_max": 2339,
+            "width": 123,
+            "height": 25
+        },
+        {
+            "id": 110,
+            "content": "ing dig",
+            "column_min": 974,
+            "row_min": 2314,
+            "column_max": 1041,
+            "row_max": 2339,
+            "width": 67,
+            "height": 25
+        },
+        {
+            "id": 111,
+            "content": ". spotting anything",
+            "column_min": 612,
+            "row_min": 2377,
+            "column_max": 790,
+            "row_max": 2402,
+            "width": 178,
+            "height": 25
+        },
+        {
+            "id": 112,
+            "content": "iI examininc",
+            "column_min": 913,
+            "row_min": 2378,
+            "column_max": 1033,
+            "row_max": 2394,
+            "width": 120,
+            "height": 16
+        },
+        {
+            "id": 113,
+            "content": "Windows Services",
+            "column_min": 1086,
+            "row_min": 2370,
+            "column_max": 1271,
+            "row_max": 2395,
+            "width": 185,
+            "height": 25
+        },
+        {
+            "id": 114,
+            "content": "rootkit  This resulted in him findinc out that the installed DRM د",
+            "column_min": 646,
+            "row_min": 2447,
+            "column_max": 1264,
+            "row_max": 2471,
+            "width": 618,
+            "height": 24
+        },
+        {
+            "id": 115,
+            "content": "had installed themselwes as a flter und٥٣ his CD ROM device",
+            "column_min": 661,
+            "row_min": 2469,
+            "column_max": 1266,
+            "row_max": 2509,
+            "width": 605,
+            "height": 40
+        },
+        {
+            "id": 116,
+            "content": "esulting in his CD drive no",
+            "column_min": 709,
+            "row_min": 2509,
+            "column_max": 964,
+            "row_max": 2534,
+            "width": 255,
+            "height": 25
+        },
+        {
+            "id": 117,
+            "content": " when he",
+            "column_min": 1114,
+            "row_min": 2509,
+            "column_max": 1202,
+            "row_max": 2534,
+            "width": 88,
+            "height": 25
+        },
+        {
+            "id": 118,
+            "content": "them",
+            "column_min": 618,
+            "row_min": 2537,
+            "column_max": 671,
+            "row_max": 2562,
+            "width": 53,
+            "height": 25
+        },
+        {
+            "id": 119,
+            "content": "managed to eventually restore",
+            "column_min": 709,
+            "row_min": 2537,
+            "column_max": 1006,
+            "row_max": 2562,
+            "width": 297,
+            "height": 25
+        },
+        {
+            "id": 120,
+            "content": "important questi",
+            "column_min": 779,
+            "row_min": 2565,
+            "column_max": 943,
+            "row_max": 2590,
+            "width": 164,
+            "height": 25
+        },
+        {
+            "id": 121,
+            "content": " DRM",
+            "column_min": 1121,
+            "row_min": 2565,
+            "column_max": 1188,
+            "row_max": 2590,
+            "width": 67,
+            "height": 25
+        },
+        {
+            "id": 122,
+            "content": "` soltware",
+            "column_min": 613,
+            "row_min": 2601,
+            "column_max": 705,
+            "row_max": 2617,
+            "width": 92,
+            "height": 16
+        },
+        {
+            "id": 123,
+            "content": "opinion of a man",
+            "column_min": 821,
+            "row_min": 2593,
+            "column_max": 985,
+            "row_max": 2618,
+            "width": 164,
+            "height": 25
+        },
+        {
+            "id": 124,
+            "content": ") Microsoft have awarded a",
+            "column_min": 1023,
+            "row_min": 2593,
+            "column_max": 1285,
+            "row_max": 2618,
+            "width": 262,
+            "height": 25
+        },
+        {
+            "id": 125,
+            "content": "\" Microsoft _",
+            "column_min": 625,
+            "row_min": 2621,
+            "column_max": 734,
+            "row_max": 2646,
+            "width": 109,
+            "height": 25
+        },
+        {
+            "id": 126,
+            "content": "Valuable Professional\" certification  shoddilv",
+            "column_min": 786,
+            "row_min": 2621,
+            "column_max": 1223,
+            "row_max": 2646,
+            "width": 437,
+            "height": 25
+        },
+        {
+            "id": 127,
+            "content": "no visible 1",
+            "column_min": 744,
+            "row_min": 2656,
+            "column_max": 846,
+            "row_max": 2681,
+            "width": 102,
+            "height": 25
+        },
+        {
+            "id": 128,
+            "content": "| method",
+            "column_min": 913,
+            "row_min": 2657,
+            "column_max": 998,
+            "row_max": 2673,
+            "width": 85,
+            "height": 16
+        },
+        {
+            "id": 129,
+            "content": "l used CPU time",
+            "column_min": 1037,
+            "row_min": 2649,
+            "column_max": 1195,
+            "row_max": 2674,
+            "width": 158,
+            "height": 25
+        },
+        {
+            "id": 130,
+            "content": "the DRM media",
+            "column_min": 674,
+            "row_min": 2684,
+            "column_max": 832,
+            "row_max": 2709,
+            "width": 158,
+            "height": 25
+        },
+        {
+            "id": 131,
+            "content": "scandal   initiallv",
+            "column_min": 667,
+            "row_min": 2726,
+            "column_max": 825,
+            "row_max": 2751,
+            "width": 158,
+            "height": 25
+        },
+        {
+            "id": 132,
+            "content": "Mark's I",
+            "column_min": 925,
+            "row_min": 2726,
+            "column_max": 1006,
+            "row_max": 2751,
+            "width": 81,
+            "height": 25
+        },
+        {
+            "id": 133,
+            "content": "technical to",
+            "column_min": 1157,
+            "row_min": 2734,
+            "column_max": 1277,
+            "row_max": 2750,
+            "width": 120,
+            "height": 16
+        },
+        {
+            "id": 134,
+            "content": "news,",
+            "column_min": 737,
+            "row_min": 2761,
+            "column_max": 797,
+            "row_max": 2785,
+            "width": 60,
+            "height": 24
+        },
+        {
+            "id": 135,
+            "content": "[ reactions. Spyware and",
+            "column_min": 1030,
+            "row_min": 2761,
+            "column_max": 1264,
+            "row_max": 2785,
+            "width": 234,
+            "height": 24
+        },
+        {
+            "id": 136,
+            "content": "mpanies releas",
+            "column_min": 730,
+            "row_min": 2788,
+            "column_max": 881,
+            "row_max": 2813,
+            "width": 151,
+            "height": 25
+        },
+        {
+            "id": 137,
+            "content": "ld prevent its",
+            "column_min": 1128,
+            "row_min": 2788,
+            "column_max": 1257,
+            "row_max": 2813,
+            "width": 129,
+            "height": 25
+        },
+        {
+            "id": 138,
+            "content": " released a Datch to remove  The fears of",
+            "column_min": 612,
+            "row_min": 2844,
+            "column_max": 1034,
+            "row_max": 2869,
+            "width": 422,
+            "height": 25
+        },
+        {
+            "id": 139,
+            "content": "2 rootkit hidinc new",
+            "column_min": 1058,
+            "row_min": 2844,
+            "column_max": 1250,
+            "row_max": 2869,
+            "width": 192,
+            "height": 25
+        },
+        {
+            "id": 140,
+            "content": "hacks has",
+            "column_min": 731,
+            "row_min": 2880,
+            "column_max": 831,
+            "row_max": 2896,
+            "width": 100,
+            "height": 16
+        },
+        {
+            "id": 141,
+            "content": "been released for World",
+            "column_min": 835,
+            "row_min": 2872,
+            "column_max": 1069,
+            "row_max": 2897,
+            "width": 234,
+            "height": 25
+        },
+        {
+            "id": 142,
+            "content": "Warcraft",
+            "column_min": 1094,
+            "row_min": 2880,
+            "column_max": 1180,
+            "row_max": 2896,
+            "width": 86,
+            "height": 16
+        },
+        {
+            "id": 143,
+            "content": "popular",
+            "column_min": 1205,
+            "row_min": 2879,
+            "column_max": 1285,
+            "row_max": 2904,
+            "width": 80,
+            "height": 25
+        },
+        {
+            "id": 144,
+            "content": "IORPG (massivelv multiplaver on-l",
+            "column_min": 653,
+            "row_min": 2900,
+            "column_max": 985,
+            "row_max": 2925,
+            "width": 332,
+            "height": 25
+        },
+        {
+            "id": 145,
+            "content": "playing game) using",
+            "column_min": 1058,
+            "row_min": 2907,
+            "column_max": 1257,
+            "row_max": 2932,
+            "width": 199,
+            "height": 25
+        },
+        {
+            "id": 146,
+            "content": "rootkit",
+            "column_min": 660,
+            "row_min": 2935,
+            "column_max": 727,
+            "row_max": 2960,
+            "width": 67,
+            "height": 25
+        },
+        {
+            "id": 147,
+            "content": ", avoid detection of the hacks",
+            "column_min": 751,
+            "row_min": 2935,
+            "column_max": 1027,
+            "row_max": 2960,
+            "width": 276,
+            "height": 25
+        },
+        {
+            "id": 148,
+            "content": "Californ",
+            "column_min": 618,
+            "row_min": 2963,
+            "column_max": 699,
+            "row_max": 2988,
+            "width": 81,
+            "height": 25
+        },
+        {
+            "id": 149,
+            "content": "mage",
+            "column_min": 946,
+            "row_min": 2991,
+            "column_max": 1006,
+            "row_max": 3016,
+            "width": 60,
+            "height": 25
+        },
+        {
+            "id": 150,
+            "content": "  throughout",
+            "column_min": 612,
+            "row_min": 3019,
+            "column_max": 727,
+            "row_max": 3044,
+            "width": 115,
+            "height": 25
+        },
+        {
+            "id": 151,
+            "content": ". Italv",
+            "column_min": 905,
+            "row_min": 3019,
+            "column_max": 957,
+            "row_max": 3044,
+            "width": 52,
+            "height": 25
+        },
+        {
+            "id": 152,
+            "content": " over the rootkit  suits pass, could be claimed to violate the Digital ` However removal of the software  before these Millenni1n",
+            "column_min": 612,
+            "row_min": 3044,
+            "column_max": 1292,
+            "row_max": 3106,
+            "width": 680,
+            "height": 62
+        },
+        {
+            "id": 153,
+            "content": "+h٢ ٥ Init٥ ",
+            "column_min": 787,
+            "row_min": 3110,
+            "column_max": 894,
+            "row_max": 3126,
+            "width": 107,
+            "height": 16
+        },
+        {
+            "id": 154,
+            "content": "a resea",
+            "column_min": 1114,
+            "row_min": 3109,
+            "column_max": 1188,
+            "row_max": 3134,
+            "width": 74,
+            "height": 25
+        },
+        {
+            "id": 155,
+            "content": "named \"Muzz",
+            "column_min": 618,
+            "row_min": 3137,
+            "column_max": 755,
+            "row_max": 3162,
+            "width": 137,
+            "height": 25
+        },
+        {
+            "id": 156,
+            "content": "entified code",
+            "column_min": 835,
+            "row_min": 3137,
+            "column_max": 964,
+            "row_max": 3162,
+            "width": 129,
+            "height": 25
+        },
+        {
+            "id": 157,
+            "content": "LAME MP3",
+            "column_min": 1051,
+            "row_min": 3137,
+            "column_max": 1167,
+            "row_max": 3162,
+            "width": 116,
+            "height": 25
+        },
+        {
+            "id": 158,
+            "content": "rootkit code, presumably",
+            "column_min": 716,
+            "row_min": 3165,
+            "column_max": 964,
+            "row_max": 3190,
+            "width": 248,
+            "height": 25
+        },
+        {
+            "id": 159,
+            "content": "prevent",
+            "column_min": 1170,
+            "row_min": 3165,
+            "column_max": 1250,
+            "row_max": 3190,
+            "width": 80,
+            "height": 25
+        },
+        {
+            "id": 160,
+            "content": "encoded  However the LAME software is",
+            "column_min": 877,
+            "row_min": 3193,
+            "column_max": 1278,
+            "row_max": 3218,
+            "width": 401,
+            "height": 25
+        },
+        {
+            "id": 161,
+            "content": "licensed under - the open source LGPL",
+            "column_min": 619,
+            "row_min": 3221,
+            "column_max": 985,
+            "row_max": 3253,
+            "width": 366,
+            "height": 32
+        },
+        {
+            "id": 162,
+            "content": "requires disclosure of",
+            "column_min": 1051,
+            "row_min": 3228,
+            "column_max": 1264,
+            "row_max": 3253,
+            "width": 213,
+            "height": 25
+        },
+        {
+            "id": 163,
+            "content": "the cred being giv",
+            "column_min": 891,
+            "row_min": 3256,
+            "column_max": 1090,
+            "row_max": 3281,
+            "width": 199,
+            "height": 25
+        },
+        {
+            "id": 164,
+            "content": ". holder",
+            "column_min": 612,
+            "row_min": 3284,
+            "column_max": 685,
+            "row_max": 3309,
+            "width": 73,
+            "height": 25
+        },
+        {
+            "id": 165,
+            "content": "\"Muzzy",
+            "column_min": 779,
+            "row_min": 3284,
+            "column_max": 853,
+            "row_max": 3309,
+            "width": 74,
+            "height": 25
+        },
+        {
+            "id": 166,
+            "content": "is certainly copyright infringement",
+            "column_min": 925,
+            "row_min": 3284,
+            "column_max": 1271,
+            "row_max": 3309,
+            "width": 346,
+            "height": 25
+        },
+        {
+            "id": 167,
+            "content": "IS Sony",
+            "column_min": 716,
+            "row_min": 3312,
+            "column_max": 783,
+            "row_max": 3337,
+            "width": 67,
+            "height": 25
+        },
+        {
+            "id": 168,
+            "content": "liable",
+            "column_min": 1065,
+            "row_min": 3312,
+            "column_max": 1125,
+            "row_max": 3337,
+            "width": 60,
+            "height": 25
+        },
+        {
+            "id": 169,
+            "content": "distributing",
+            "column_min": 1156,
+            "row_min": 3312,
+            "column_max": 1278,
+            "row_max": 3337,
+            "width": 122,
+            "height": 25
+        },
+        {
+            "id": 170,
+            "content": "  Sony",
+            "column_min": 612,
+            "row_min": 3388,
+            "column_max": 671,
+            "row_max": 3413,
+            "width": 59,
+            "height": 25
+        },
+        {
+            "id": 171,
+            "content": "finally",
+            "column_min": 737,
+            "row_min": 3416,
+            "column_max": 804,
+            "row_max": 3441,
+            "width": 67,
+            "height": 25
+        },
+        {
+            "id": 172,
+            "content": "however the President",
+            "column_min": 612,
+            "row_min": 3444,
+            "column_max": 846,
+            "row_max": 3469,
+            "width": 234,
+            "height": 25
+        },
+        {
+            "id": 173,
+            "content": "BMGs clobal dicital business division",
+            "column_min": 919,
+            "row_min": 3444,
+            "column_max": 1292,
+            "row_max": 3469,
+            "width": 373,
+            "height": 25
+        },
+        {
+            "id": 174,
+            "content": "on a US oublic",
+            "column_min": 751,
+            "row_min": 3472,
+            "column_max": 895,
+            "row_max": 3497,
+            "width": 144,
+            "height": 25
+        },
+        {
+            "id": 175,
+            "content": "DrouraIn",
+            "column_min": 954,
+            "row_min": 3480,
+            "column_max": 1040,
+            "row_max": 3496,
+            "width": 86,
+            "height": 16
+        },
+        {
+            "id": 176,
+            "content": "\" Most people _ hv should thev care",
+            "column_min": 1065,
+            "row_min": 3470,
+            "column_max": 1264,
+            "row_max": 3525,
+            "width": 199,
+            "height": 55
+        },
+        {
+            "id": 177,
+            "content": "،'+ ٧٨٥٢ ٤٧٩٨",
+            "column_min": 717,
+            "row_min": 3508,
+            "column_max": 845,
+            "row_max": 3524,
+            "width": 128,
+            "height": 16
+        },
+        {
+            "id": 178,
+            "content": "` a rootkit",
+            "column_min": 898,
+            "row_min": 3500,
+            "column_max": 992,
+            "row_max": 3525,
+            "width": 94,
+            "height": 25
+        },
+        {
+            "id": 179,
+            "content": "further claiming ",
+            "column_min": 723,
+            "row_min": 3535,
+            "column_max": 888,
+            "row_max": 3560,
+            "width": 165,
+            "height": 25
+        },
+        {
+            "id": 180,
+            "content": "nent is not malicious and does",
+            "column_min": 967,
+            "row_min": 3535,
+            "column_max": 1271,
+            "row_max": 3560,
+            "width": 304,
+            "height": 25
+        },
+        {
+            "id": 181,
+            "content": "Ihile the",
+            "column_min": 898,
+            "row_min": 3563,
+            "column_max": 978,
+            "row_max": 3588,
+            "width": 80,
+            "height": 25
+        },
+        {
+            "id": 182,
+            "content": "product is",
+            "column_min": 1072,
+            "row_min": 3563,
+            "column_max": 1174,
+            "row_max": 3588,
+            "width": 102,
+            "height": 25
+        },
+        {
+            "id": 183,
+            "content": "it is apparent",
+            "column_min": 919,
+            "row_min": 3591,
+            "column_max": 1048,
+            "row_max": 3616,
+            "width": 129,
+            "height": 25
+        },
+        {
+            "id": 184,
+            "content": "; alreadv been used",
+            "column_min": 814,
+            "row_min": 3619,
+            "column_max": 1006,
+            "row_max": 3644,
+            "width": 192,
+            "height": 25
+        },
+        {
+            "id": 185,
+            "content": "; WOW",
+            "column_min": 1170,
+            "row_min": 3619,
+            "column_max": 1236,
+            "row_max": 3644,
+            "width": 66,
+            "height": 25
+        },
+        {
+            "id": 186,
+            "content": ". hackers _",
+            "column_min": 612,
+            "row_min": 3654,
+            "column_max": 699,
+            "row_max": 3679,
+            "width": 87,
+            "height": 25
+        },
+        {
+            "id": 187,
+            "content": "compromise security In auuition , Sony s removal tool uses",
+            "column_min": 730,
+            "row_min": 3654,
+            "column_max": 1299,
+            "row_max": 3679,
+            "width": 569,
+            "height": 25
+        },
+        {
+            "id": 188,
+            "content": ". ActiveX, meaning it is not usable on alternative browsers such ActiveX frequently finds itself disabled b due to the infestations ٦ir٥٢ ٥٤٥٧",
+            "column_min": 612,
+            "row_min": 3682,
+            "column_max": 1224,
+            "row_max": 3762,
+            "width": 612,
+            "height": 80
+        },
+        {
+            "id": 189,
+            "content": "; programs that frequently accompany",
+            "column_min": 709,
+            "row_min": 3765,
+            "column_max": 1076,
+            "row_max": 3790,
+            "width": 367,
+            "height": 25
+        },
+        {
+            "id": 190,
+            "content": "` been reported",
+            "column_min": 613,
+            "row_min": 3829,
+            "column_max": 754,
+            "row_max": 3845,
+            "width": 141,
+            "height": 16
+        },
+        {
+            "id": 191,
+            "content": ", ActiveX control has 2 methods",
+            "column_min": 953,
+            "row_min": 3821,
+            "column_max": 1257,
+            "row_max": 3846,
+            "width": 304,
+            "height": 25
+        },
+        {
+            "id": 192,
+            "content": "\"RebootMachine-",
+            "column_min": 688,
+            "row_min": 3849,
+            "column_max": 853,
+            "row_max": 3874,
+            "width": 165,
+            "height": 25
+        },
+        {
+            "id": 193,
+            "content": "١t٩٥٥٥4؟٤٧٤«",
+            "column_min": 906,
+            "row_min": 3857,
+            "column_max": 1047,
+            "row_max": 3873,
+            "width": 141,
+            "height": 16
+        },
+        {
+            "id": 194,
+            "content": ", reboor the machi",
+            "column_min": 1009,
+            "row_min": 3884,
+            "column_max": 1188,
+            "row_max": 3909,
+            "width": 179,
+            "height": 25
+        },
+        {
+            "id": 195,
+            "content": "and the",
+            "column_min": 1219,
+            "row_min": 3877,
+            "column_max": 1299,
+            "row_max": 3909,
+            "width": 80,
+            "height": 32
+        },
+        {
+            "id": 196,
+            "content": " latter",
+            "column_min": 612,
+            "row_min": 3912,
+            "column_max": 678,
+            "row_max": 3937,
+            "width": 66,
+            "height": 25
+        },
+        {
+            "id": 197,
+            "content": "hnically",
+            "column_min": 974,
+            "row_min": 3940,
+            "column_max": 1055,
+            "row_max": 3965,
+            "width": 81,
+            "height": 25
+        },
+        {
+            "id": 198,
+            "content": "by any website , simply by",
+            "column_min": 1140,
+            "row_min": 3940,
+            "column_max": 1292,
+            "row_max": 4002,
+            "width": 152,
+            "height": 62
+        },
+        {
+            "id": 199,
+            "content": ". ActiveX API without prompting",
+            "column_min": 744,
+            "row_min": 3968,
+            "column_max": 1062,
+            "row_max": 3993,
+            "width": 318,
+            "height": 25
+        },
+        {
+            "id": 200,
+            "content": ". calling the already installed ActiveX control Additionally even when",
+            "column_min": 612,
+            "row_min": 4002,
+            "column_max": 1285,
+            "row_max": 4027,
+            "width": 673,
+            "height": 25
+        },
+        {
+            "id": 201,
+            "content": " the removal control is run  several scriptable methods are",
+            "column_min": 612,
+            "row_min": 4030,
+            "column_max": 1181,
+            "row_max": 4055,
+            "width": 569,
+            "height": 25
+        },
+        {
+            "id": 202,
+            "content": "behind,",
+            "column_min": 1219,
+            "row_min": 4030,
+            "column_max": 1292,
+            "row_max": 4055,
+            "width": 73,
+            "height": 25
+        },
+        {
+            "id": 203,
+            "content": ". still allowing the ability",
+            "column_min": 612,
+            "row_min": 4058,
+            "column_max": 846,
+            "row_max": 4083,
+            "width": 234,
+            "height": 25
+        },
+        {
+            "id": 204,
+            "content": "11i1~چ11",
+            "column_min": 975,
+            "row_min": 4059,
+            "column_max": 1054,
+            "row_max": 4075,
+            "width": 79,
+            "height": 16
+        },
+        {
+            "id": 205,
+            "content": "remotely using only a",
+            "column_min": 1072,
+            "row_min": 4058,
+            "column_max": 1278,
+            "row_max": 4083,
+            "width": 206,
+            "height": 25
+        },
+        {
+            "id": 206,
+            "content": "Quoting Muzzy \" Considerin anyone",
+            "column_min": 751,
+            "row_min": 4086,
+            "column_max": 1111,
+            "row_max": 4111,
+            "width": 360,
+            "height": 25
+        },
+        {
+            "id": 207,
+            "content": "reboot the",
+            "column_min": 1156,
+            "row_min": 4086,
+            "column_max": 1264,
+            "row_max": 4111,
+            "width": 108,
+            "height": 25
+        },
+        {
+            "id": 208,
+            "content": "wasn t thought about for",
+            "column_min": 1016,
+            "row_min": 4114,
+            "column_max": 1264,
+            "row_max": 4139,
+            "width": 248,
+            "height": 25
+        },
+        {
+            "id": 209,
+            "content": "' durinc",
+            "column_min": 758,
+            "row_min": 4142,
+            "column_max": 832,
+            "row_max": 4167,
+            "width": 74,
+            "height": 25
+        },
+        {
+            "id": 210,
+            "content": "; thing",
+            "column_min": 1023,
+            "row_min": 4142,
+            "column_max": 1083,
+            "row_max": 4167,
+            "width": 60,
+            "height": 25
+        },
+        {
+            "id": 211,
+            "content": "would be",
+            "column_min": 674,
+            "row_min": 4170,
+            "column_max": 762,
+            "row_max": 4195,
+            "width": 88,
+            "height": 25
+        },
+        {
+            "id": 212,
+            "content": "' interested in analv",
+            "column_min": 807,
+            "row_min": 4170,
+            "column_max": 999,
+            "row_max": 4195,
+            "width": 192,
+            "height": 25
+        },
+        {
+            "id": 213,
+            "content": "ethods",
+            "column_min": 1177,
+            "row_min": 4170,
+            "column_max": 1236,
+            "row_max": 4195,
+            "width": 59,
+            "height": 25
+        },
+        {
+            "id": 214,
+            "content": "  as some of them are remotely exploitable",
+            "column_min": 612,
+            "row_min": 4198,
+            "column_max": 1027,
+            "row_max": 4230,
+            "width": 415,
+            "height": 32
+        },
+        {
+            "id": 215,
+            "content": "/ CESICIl RecentlV ٤",
+            "column_min": 1066,
+            "row_min": 4206,
+            "column_max": 1263,
+            "row_max": 4222,
+            "width": 197,
+            "height": 16
+        },
+        {
+            "id": 216,
+            "content": ". Sony",
+            "column_min": 821,
+            "row_min": 4261,
+            "column_max": 881,
+            "row_max": 4286,
+            "width": 60,
+            "height": 25
+        },
+        {
+            "id": 217,
+            "content": "November",
+            "column_min": 1023,
+            "row_min": 4261,
+            "column_max": 1125,
+            "row_max": 4286,
+            "width": 102,
+            "height": 25
+        },
+        {
+            "id": 218,
+            "content": "- will stop producing",
+            "column_min": 660,
+            "row_min": 4289,
+            "column_max": 860,
+            "row_max": 4313,
+            "width": 200,
+            "height": 24
+        },
+        {
+            "id": 219,
+            "content": "using First 4 Internets XCP DRM",
+            "column_min": 898,
+            "row_min": 4289,
+            "column_max": 1230,
+            "row_max": 4313,
+            "width": 332,
+            "height": 24
+        },
+        {
+            "id": 220,
+            "content": "been shipped and . although Sony is initiating a recall, is is likely at the start of 2006 million  technolocV anu",
+            "column_min": 610,
+            "row_min": 4344,
+            "column_max": 1258,
+            "row_max": 4409,
+            "width": 648,
+            "height": 65
+        },
+        {
+            "id": 221,
+            "content": "  there mill still he machines comnromised bv this sustem",
+            "column_min": 613,
+            "row_min": 4408,
+            "column_max": 1166,
+            "row_max": 4424,
+            "width": 553,
+            "height": 16
+        },
+        {
+            "id": 222,
+            "content": "ording to the Ne",
+            "column_min": 653,
+            "row_min": 4435,
+            "column_max": 811,
+            "row_max": 4460,
+            "width": 158,
+            "height": 25
+        },
+        {
+            "id": 223,
+            "content": "Times,",
+            "column_min": 877,
+            "row_min": 4435,
+            "column_max": 950,
+            "row_max": 4460,
+            "width": 73,
+            "height": 25
+        },
+        {
+            "id": 224,
+            "content": "١م ٠١٦١١ ٥٣٥",
+            "column_min": 1010,
+            "row_min": 4436,
+            "column_max": 1103,
+            "row_max": 4452,
+            "width": 93,
+            "height": 16
+        },
+        {
+            "id": 225,
+            "content": "2 Intarn٥t",
+            "column_min": 1164,
+            "row_min": 4436,
+            "column_max": 1263,
+            "row_max": 4452,
+            "width": 99,
+            "height": 16
+        },
+        {
+            "id": 226,
+            "content": "Other",
+            "column_min": 618,
+            "row_min": 4512,
+            "column_max": 678,
+            "row_max": 4537,
+            "width": 60,
+            "height": 25
+        },
+        {
+            "id": 227,
+            "content": "DRM",
+            "column_min": 793,
+            "row_min": 4512,
+            "column_max": 846,
+            "row_max": 4537,
+            "width": 53,
+            "height": 25
+        },
+        {
+            "id": 228,
+            "content": "otecting DVDs will shortly",
+            "column_min": 939,
+            "row_min": 4540,
+            "column_max": 1195,
+            "row_max": 4565,
+            "width": 256,
+            "height": 25
+        },
+        {
+            "id": 229,
+            "content": "1 Oth birthdav Other",
+            "column_min": 674,
+            "row_min": 4568,
+            "column_max": 867,
+            "row_max": 4593,
+            "width": 193,
+            "height": 25
+        },
+        {
+            "id": 230,
+            "content": "able methods are the Apple Fairplav",
+            "column_min": 905,
+            "row_min": 4568,
+            "column_max": 1257,
+            "row_max": 4593,
+            "width": 352,
+            "height": 25
+        },
+        {
+            "id": 231,
+            "content": "used onl their ilunes",
+            "column_min": 675,
+            "row_min": 4604,
+            "column_max": 873,
+            "row_max": 4620,
+            "width": 198,
+            "height": 16
+        },
+        {
+            "id": 232,
+            "content": "3 and the Microsoft NSC format",
+            "column_min": 925,
+            "row_min": 4596,
+            "column_max": 1230,
+            "row_max": 4621,
+            "width": 305,
+            "height": 25
+        },
+        {
+            "id": 233,
+            "content": "encoding, both cracked by DVD Jon and",
+            "column_min": 612,
+            "row_min": 4623,
+            "column_max": 1006,
+            "row_max": 4655,
+            "width": 394,
+            "height": 32
+        },
+        {
+            "id": 234,
+            "content": "[ required a phone",
+            "column_min": 1121,
+            "row_min": 4630,
+            "column_max": 1292,
+            "row_max": 4655,
+            "width": 171,
+            "height": 25
+        },
+        {
+            "id": 235,
+            "content": "to view its video disks.",
+            "column_min": 744,
+            "row_min": 4658,
+            "column_max": 964,
+            "row_max": 4683,
+            "width": 220,
+            "height": 25
+        },
+        {
+            "id": 236,
+            "content": "methods Df content",
+            "column_min": 1030,
+            "row_min": 4658,
+            "column_max": 1216,
+            "row_max": 4683,
+            "width": 186,
+            "height": 25
+        },
+        {
+            "id": 237,
+            "content": "tection",
+            "column_min": 653,
+            "row_min": 4686,
+            "column_max": 720,
+            "row_max": 4711,
+            "width": 67,
+            "height": 25
+        },
+        {
+            "id": 238,
+            "content": "recently",
+            "column_min": 772,
+            "row_min": 4686,
+            "column_max": 853,
+            "row_max": 4711,
+            "width": 81,
+            "height": 25
+        },
+        {
+            "id": 239,
+            "content": "been",
+            "column_min": 905,
+            "row_min": 4686,
+            "column_max": 957,
+            "row_max": 4711,
+            "width": 52,
+            "height": 25
+        },
+        {
+            "id": 240,
+            "content": "Internet",
+            "column_min": 1086,
+            "row_min": 4686,
+            "column_max": 1174,
+            "row_max": 4711,
+            "width": 88,
+            "height": 25
+        },
+        {
+            "id": 241,
+            "content": "ation",
+            "column_min": 1219,
+            "row_min": 4686,
+            "column_max": 1271,
+            "row_max": 4711,
+            "width": 52,
+            "height": 25
+        },
+        {
+            "id": 242,
+            "content": ". Windows XP digita",
+            "column_min": 877,
+            "row_min": 4714,
+            "column_max": 1069,
+            "row_max": 4739,
+            "width": 192,
+            "height": 25
+        },
+        {
+            "id": 243,
+            "content": "rmarking ",
+            "column_min": 1121,
+            "row_min": 4714,
+            "column_max": 1223,
+            "row_max": 4739,
+            "width": 102,
+            "height": 25
+        },
+        {
+            "id": 244,
+            "content": ".Valv",
+            "column_min": 612,
+            "row_min": 4742,
+            "column_max": 664,
+            "row_max": 4767,
+            "width": 52,
+            "height": 25
+        },
+        {
+            "id": 245,
+            "content": "` content Drotection",
+            "column_min": 613,
+            "row_min": 4778,
+            "column_max": 803,
+            "row_max": 4794,
+            "width": 190,
+            "height": 16
+        },
+        {
+            "id": 246,
+            "content": "manv mvself included ",
+            "column_min": 842,
+            "row_min": 4770,
+            "column_max": 1062,
+            "row_max": 4795,
+            "width": 220,
+            "height": 25
+        },
+        {
+            "id": 247,
+            "content": "applaud it as software publishing.",
+            "column_min": 1063,
+            "row_min": 4763,
+            "column_max": 1299,
+            "row_max": 4830,
+            "width": 236,
+            "height": 67
+        },
+        {
+            "id": 248,
+            "content": "ht direction of both content Drotection",
+            "column_min": 688,
+            "row_min": 4798,
+            "column_max": 1055,
+            "row_max": 4823,
+            "width": 367,
+            "height": 25
+        },
+        {
+            "id": 249,
+            "content": "of requirin",
+            "column_min": 765,
+            "row_min": 4833,
+            "column_max": 874,
+            "row_max": 4858,
+            "width": 109,
+            "height": 25
+        },
+        {
+            "id": 250,
+            "content": "adition41",
+            "column_min": 906,
+            "row_min": 4834,
+            "column_max": 991,
+            "row_max": 4850,
+            "width": 85,
+            "height": 16
+        },
+        {
+            "id": 251,
+            "content": "[ then activati",
+            "column_min": 1121,
+            "row_min": 4833,
+            "column_max": 1257,
+            "row_max": 4858,
+            "width": 136,
+            "height": 25
+        },
+        {
+            "id": 252,
+            "content": "requires",
+            "column_min": 618,
+            "row_min": 4861,
+            "column_max": 699,
+            "row_max": 4886,
+            "width": 81,
+            "height": 25
+        },
+        {
+            "id": 253,
+            "content": "download their",
+            "column_min": 765,
+            "row_min": 4861,
+            "column_max": 916,
+            "row_max": 4886,
+            "width": 151,
+            "height": 25
+        },
+        {
+            "id": 254,
+            "content": "' existing pre",
+            "column_min": 800,
+            "row_min": 4889,
+            "column_max": 923,
+            "row_max": 4914,
+            "width": 123,
+            "height": 25
+        },
+        {
+            "id": 255,
+            "content": "products , or",
+            "column_min": 988,
+            "row_min": 4889,
+            "column_max": 1111,
+            "row_max": 4914,
+            "width": 123,
+            "height": 25
+        },
+        {
+            "id": 256,
+            "content": "' products",
+            "column_min": 1149,
+            "row_min": 4889,
+            "column_max": 1243,
+            "row_max": 4914,
+            "width": 94,
+            "height": 25
+        },
+        {
+            "id": 257,
+            "content": "  directlv fr interesting Steam cames off line  as long ` as thev - have been activated on the Internet at least once  The Steam   recuire : an Internet connection - Steam program",
+            "column_min": 612,
+            "row_min": 4917,
+            "column_max": 1286,
+            "row_max": 5006,
+            "width": 674,
+            "height": 89
+        },
+        {
+            "id": 258,
+            "content": ". distribution platform also automatically updates software with",
+            "column_min": 612,
+            "row_min": 5007,
+            "column_max": 1223,
+            "row_max": 5032,
+            "width": 611,
+            "height": 25
+        },
+        {
+            "id": 259,
+            "content": "patches, and creates a directory",
+            "column_min": 612,
+            "row_min": 5035,
+            "column_max": 929,
+            "row_max": 5060,
+            "width": 317,
+            "height": 25
+        },
+        {
+            "id": 260,
+            "content": "0٤ 01-1inم",
+            "column_min": 940,
+            "row_min": 5036,
+            "column_max": 1026,
+            "row_max": 5052,
+            "width": 86,
+            "height": 16
+        },
+        {
+            "id": 261,
+            "content": "playing",
+            "column_min": 1135,
+            "row_min": 5035,
+            "column_max": 1216,
+            "row_max": 5060,
+            "width": 81,
+            "height": 25
+        },
+        {
+            "id": 262,
+            "content": "[ them",
+            "column_min": 772,
+            "row_min": 5063,
+            "column_max": 832,
+            "row_max": 5088,
+            "width": 60,
+            "height": 25
+        },
+        {
+            "id": 263,
+            "content": "ted to",
+            "column_min": 1135,
+            "row_min": 5063,
+            "column_max": 1195,
+            "row_max": 5088,
+            "width": 60,
+            "height": 25
+        },
+        {
+            "id": 264,
+            "content": "; of Half I",
+            "column_min": 849,
+            "row_min": 5119,
+            "column_max": 936,
+            "row_max": 5144,
+            "width": 87,
+            "height": 25
+        },
+        {
+            "id": 265,
+            "content": ", Half Life",
+            "column_min": 1100,
+            "row_min": 5119,
+            "column_max": 1195,
+            "row_max": 5144,
+            "width": 95,
+            "height": 25
+        },
+        {
+            "id": 266,
+            "content": ". proved the platform to be valid and powerful we have seen a release",
+            "column_min": 612,
+            "row_min": 5147,
+            "column_max": 1285,
+            "row_max": 5172,
+            "width": 673,
+            "height": 25
+        },
+        {
+            "id": 267,
+            "content": "such as Pirates ! Rag Doll Kung Fu and Darwinia",
+            "column_min": 822,
+            "row_min": 5175,
+            "column_max": 1292,
+            "row_max": 5207,
+            "width": 470,
+            "height": 32
+        },
+        {
+            "id": 268,
+            "content": "Unfortunatelv bricl",
+            "column_min": 618,
+            "row_min": 5224,
+            "column_max": 811,
+            "row_max": 5248,
+            "width": 193,
+            "height": 24
+        },
+        {
+            "id": 269,
+            "content": ". T٥٢٧ an٤ ٥a٢",
+            "column_min": 1129,
+            "row_min": 5232,
+            "column_max": 1249,
+            "row_max": 5247,
+            "width": 120,
+            "height": 15
+        },
+        {
+            "id": 270,
+            "content": "field of DRM",
+            "column_min": 930,
+            "row_min": 5244,
+            "column_max": 1058,
+            "row_max": 5286,
+            "width": 128,
+            "height": 42
+        },
+        {
+            "id": 271,
+            "content": "mentioned Digital Millennium Copyright Act was",
+            "column_min": 618,
+            "row_min": 5286,
+            "column_max": 1090,
+            "row_max": 5311,
+            "width": 472,
+            "height": 25
+        },
+        {
+            "id": 272,
+            "content": "1998 and",
+            "column_min": 1191,
+            "row_min": 5286,
+            "column_max": 1285,
+            "row_max": 5311,
+            "width": 94,
+            "height": 25
+        },
+        {
+            "id": 273,
+            "content": "- the United States  One",
+            "column_min": 786,
+            "row_min": 5314,
+            "column_max": 1020,
+            "row_max": 5339,
+            "width": 234,
+            "height": 25
+        },
+        {
+            "id": 274,
+            "content": "key pa",
+            "column_min": 1079,
+            "row_min": 5314,
+            "column_max": 1146,
+            "row_max": 5339,
+            "width": 67,
+            "height": 25
+        },
+        {
+            "id": 275,
+            "content": "; of the",
+            "column_min": 1170,
+            "row_min": 5314,
+            "column_max": 1236,
+            "row_max": 5339,
+            "width": 66,
+            "height": 25
+        },
+        {
+            "id": 276,
+            "content": "DMCA",
+            "column_min": 618,
+            "row_min": 5342,
+            "column_max": 685,
+            "row_max": 5367,
+            "width": 67,
+            "height": 25
+        },
+        {
+            "id": 277,
+            "content": "contenE",
+            "column_min": 751,
+            "row_min": 5342,
+            "column_max": 818,
+            "row_max": 5367,
+            "width": 67,
+            "height": 25
+        },
+        {
+            "id": 278,
+            "content": ". which orohibits devices or services that are primarilv desicned to",
+            "column_min": 612,
+            "row_min": 5370,
+            "column_max": 1250,
+            "row_max": 5395,
+            "width": 638,
+            "height": 25
+        },
+        {
+            "id": 279,
+            "content": "circumvent",
+            "column_min": 619,
+            "row_min": 5406,
+            "column_max": 733,
+            "row_max": 5422,
+            "width": 114,
+            "height": 16
+        },
+        {
+            "id": 280,
+            "content": "limited commercially significant purpose",
+            "column_min": 793,
+            "row_min": 5405,
+            "column_max": 1188,
+            "row_max": 5430,
+            "width": 395,
+            "height": 25
+        },
+        {
+            "id": 281,
+            "content": "circumvent",
+            "column_min": 751,
+            "row_min": 5433,
+            "column_max": 860,
+            "row_max": 5458,
+            "width": 109,
+            "height": 25
+        },
+        {
+            "id": 282,
+            "content": ", marketin",
+            "column_min": 920,
+            "row_min": 5434,
+            "column_max": 1019,
+            "row_max": 5450,
+            "width": 99,
+            "height": 16
+        },
+        {
+            "id": 283,
+            "content": "; such",
+            "column_min": 807,
+            "row_min": 5461,
+            "column_max": 867,
+            "row_max": 5486,
+            "width": 60,
+            "height": 25
+        },
+        {
+            "id": 284,
+            "content": "DRM Understandably",
+            "column_min": 891,
+            "row_min": 5461,
+            "column_max": 1104,
+            "row_max": 5486,
+            "width": 213,
+            "height": 25
+        },
+        {
+            "id": 285,
+            "content": "and other",
+            "column_min": 1149,
+            "row_min": 5461,
+            "column_max": 1250,
+            "row_max": 5486,
+            "width": 101,
+            "height": 25
+        },
+        {
+            "id": 286,
+            "content": ". similar legislation",
+            "column_min": 612,
+            "row_min": 5489,
+            "column_max": 790,
+            "row_max": 5514,
+            "width": 178,
+            "height": 25
+        },
+        {
+            "id": 287,
+            "content": "der fire,",
+            "column_min": 1142,
+            "row_min": 5489,
+            "column_max": 1223,
+            "row_max": 5514,
+            "width": 81,
+            "height": 25
+        },
+        {
+            "id": 288,
+            "content": "without charce in Tanuar",
+            "column_min": 716,
+            "row_min": 5544,
+            "column_max": 964,
+            "row_max": 5569,
+            "width": 248,
+            "height": 25
+        },
+        {
+            "id": 289,
+            "content": ", 2003 after arcument",
+            "column_min": 988,
+            "row_min": 5544,
+            "column_max": 1202,
+            "row_max": 5569,
+            "width": 214,
+            "height": 25
+        },
+        {
+            "id": 290,
+            "content": "` defence that",
+            "column_min": 613,
+            "row_min": 5580,
+            "column_max": 740,
+            "row_max": 5596,
+            "width": 127,
+            "height": 16
+        },
+        {
+            "id": 291,
+            "content": ": copy",
+            "column_min": 779,
+            "row_min": 5579,
+            "column_max": 832,
+            "row_max": 5604,
+            "width": 53,
+            "height": 25
+        },
+        {
+            "id": 292,
+            "content": "Drotection he circumvented Was for DVDs he",
+            "column_min": 836,
+            "row_min": 5580,
+            "column_max": 1270,
+            "row_max": 5596,
+            "width": 434,
+            "height": 16
+        },
+        {
+            "id": 293,
+            "content": " already owned and under Norwegian law it is legal",
+            "column_min": 612,
+            "row_min": 5607,
+            "column_max": 1111,
+            "row_max": 5632,
+            "width": 499,
+            "height": 25
+        },
+        {
+            "id": 294,
+            "content": ", Inake nersona",
+            "column_min": 1136,
+            "row_min": 5608,
+            "column_max": 1277,
+            "row_max": 5624,
+            "width": 141,
+            "height": 16
+        },
+        {
+            "id": 295,
+            "content": "ج+ عc 0د",
+            "column_min": 668,
+            "row_min": 5636,
+            "column_max": 754,
+            "row_max": 5652,
+            "width": 86,
+            "height": 16
+        },
+        {
+            "id": 296,
+            "content": "with",
+            "column_min": 758,
+            "row_min": 5712,
+            "column_max": 811,
+            "row_max": 5737,
+            "width": 53,
+            "height": 25
+        },
+        {
+            "id": 297,
+            "content": "Generation",
+            "column_min": 1072,
+            "row_min": 5712,
+            "column_max": 1181,
+            "row_max": 5737,
+            "width": 109,
+            "height": 25
+        },
+        {
+            "id": 298,
+            "content": "Computing",
+            "column_min": 618,
+            "row_min": 5740,
+            "column_max": 727,
+            "row_max": 5765,
+            "width": 109,
+            "height": 25
+        },
+        {
+            "id": 299,
+            "content": "y know as Palladium  This is a",
+            "column_min": 953,
+            "row_min": 5740,
+            "column_max": 1243,
+            "row_max": 5765,
+            "width": 290,
+            "height": 25
+        },
+        {
+            "id": 300,
+            "content": " design",
+            "column_min": 828,
+            "row_min": 5768,
+            "column_max": 902,
+            "row_max": 5793,
+            "width": 74,
+            "height": 25
+        },
+        {
+            "id": 301,
+            "content": "rosoft",
+            "column_min": 988,
+            "row_min": 5768,
+            "column_max": 1048,
+            "row_max": 5793,
+            "width": 60,
+            "height": 25
+        },
+        {
+            "id": 302,
+            "content": "` comuutind on Iuture versions . Dost-vista",
+            "column_min": 613,
+            "row_min": 5804,
+            "column_max": 1012,
+            "row_max": 5820,
+            "width": 399,
+            "height": 16
+        },
+        {
+            "id": 303,
+            "content": "WindoWS oDeratind",
+            "column_min": 1080,
+            "row_min": 5804,
+            "column_max": 1270,
+            "row_max": 5820,
+            "width": 190,
+            "height": 16
+        },
+        {
+            "id": 304,
+            "content": "system  Trusted computing refers to the design of systems or",
+            "column_min": 612,
+            "row_min": 5831,
+            "column_max": 1216,
+            "row_max": 5855,
+            "width": 604,
+            "height": 24
+        },
+        {
+            "id": 305,
+            "content": ". softwar designed to perform the way they \" should\" , potentially",
+            "column_min": 612,
+            "row_min": 5858,
+            "column_max": 1236,
+            "row_max": 5883,
+            "width": 624,
+            "height": 25
+        },
+        {
+            "id": 306,
+            "content": "allowing",
+            "column_min": 618,
+            "row_min": 5886,
+            "column_max": 699,
+            "row_max": 5911,
+            "width": 81,
+            "height": 25
+        },
+        {
+            "id": 307,
+            "content": "software",
+            "column_min": 988,
+            "row_min": 5886,
+            "column_max": 1076,
+            "row_max": 5911,
+            "width": 88,
+            "height": 25
+        },
+        {
+            "id": 308,
+            "content": "by their",
+            "column_min": 1142,
+            "row_min": 5914,
+            "column_max": 1223,
+            "row_max": 5939,
+            "width": 81,
+            "height": 25
+        },
+        {
+            "id": 309,
+            "content": "could ",
+            "column_min": 667,
+            "row_min": 5942,
+            "column_max": 727,
+            "row_max": 5967,
+            "width": 60,
+            "height": 25
+        },
+        {
+            "id": 310,
+            "content": ". software control information thev receive control",
+            "column_min": 612,
+            "row_min": 5970,
+            "column_max": 1111,
+            "row_max": 5995,
+            "width": 499,
+            "height": 25
+        },
+        {
+            "id": 311,
+            "content": "OWI createu",
+            "column_min": 1157,
+            "row_min": 5978,
+            "column_max": 1284,
+            "row_max": 5994,
+            "width": 127,
+            "height": 16
+        },
+        {
+            "id": 312,
+            "content": ". could remove anonvmnitv options",
+            "column_min": 703,
+            "row_min": 6005,
+            "column_max": 1020,
+            "row_max": 6030,
+            "width": 317,
+            "height": 25
+        },
+        {
+            "id": 313,
+            "content": "the Internet",
+            "column_min": 1072,
+            "row_min": 5998,
+            "column_max": 1195,
+            "row_max": 6023,
+            "width": 123,
+            "height": 25
+        },
+        {
+            "id": 314,
+            "content": "which could be designed by AMD or In",
+            "column_min": 618,
+            "row_min": 6061,
+            "column_max": 992,
+            "row_max": 6086,
+            "width": 374,
+            "height": 25
+        },
+        {
+            "id": 315,
+            "content": "both have stated ",
+            "column_min": 1051,
+            "row_min": 6061,
+            "column_max": 1223,
+            "row_max": 6086,
+            "width": 172,
+            "height": 25
+        },
+        {
+            "id": 316,
+            "content": "potentially mal . and DRM ohvsicallv impossible as it would recuire methods encrvtion",
+            "column_min": 612,
+            "row_min": 6145,
+            "column_max": 1223,
+            "row_max": 6197,
+            "width": 611,
+            "height": 52
+        },
+        {
+            "id": 317,
+            "content": " overrides on the hardware -",
+            "column_min": 612,
+            "row_min": 6207,
+            "column_max": 881,
+            "row_max": 6232,
+            "width": 269,
+            "height": 25
+        },
+        {
+            "id": 318,
+            "content": "rath٥٣ +han a software modification ",
+            "column_min": 933,
+            "row_min": 6200,
+            "column_max": 1285,
+            "row_max": 6225,
+            "width": 352,
+            "height": 25
+        },
+        {
+            "id": 319,
+            "content": "n the first version of trusted ",
+            "column_min": 632,
+            "row_min": 6235,
+            "column_max": 909,
+            "row_max": 6260,
+            "width": 277,
+            "height": 25
+        },
+        {
+            "id": 320,
+            "content": " Microsoft, it was",
+            "column_min": 1107,
+            "row_min": 6235,
+            "column_max": 1278,
+            "row_max": 6260,
+            "width": 171,
+            "height": 25
+        },
+        {
+            "id": 321,
+            "content": "delete",
+            "column_min": 723,
+            "row_min": 6263,
+            "column_max": 790,
+            "row_max": 6288,
+            "width": 67,
+            "height": 25
+        },
+        {
+            "id": 322,
+            "content": "upgrade rather",
+            "column_min": 925,
+            "row_min": 6319,
+            "column_max": 1069,
+            "row_max": 6344,
+            "width": 144,
+            "height": 25
+        },
+        {
+            "id": 323,
+            "content": "` olu sortware",
+            "column_min": 613,
+            "row_min": 6355,
+            "column_max": 740,
+            "row_max": 6371,
+            "width": 127,
+            "height": 16
+        },
+        {
+            "id": 324,
+            "content": ". also recuire remote activation secured on",
+            "column_min": 849,
+            "row_min": 6347,
+            "column_max": 1264,
+            "row_max": 6372,
+            "width": 415,
+            "height": 25
+        },
+        {
+            "id": 325,
+            "content": "` hardware level and",
+            "column_min": 613,
+            "row_min": 6383,
+            "column_max": 810,
+            "row_max": 6399,
+            "width": 197,
+            "height": 16
+        },
+        {
+            "id": 326,
+            "content": "operating system requiring said hardware",
+            "column_min": 849,
+            "row_min": 6382,
+            "column_max": 1257,
+            "row_max": 6407,
+            "width": 408,
+            "height": 25
+        },
+        {
+            "id": 327,
+            "content": "rosoft claims",
+            "column_min": 1016,
+            "row_min": 6410,
+            "column_max": 1139,
+            "row_max": 6435,
+            "width": 123,
+            "height": 25
+        },
+        {
+            "id": 328,
+            "content": "trusted",
+            "column_min": 1191,
+            "row_min": 6410,
+            "column_max": 1264,
+            "row_max": 6435,
+            "width": 73,
+            "height": 25
+        },
+        {
+            "id": 329,
+            "content": "won t suddenly",
+            "column_min": 723,
+            "row_min": 6438,
+            "column_max": 874,
+            "row_max": 6463,
+            "width": 151,
+            "height": 25
+        },
+        {
+            "id": 330,
+            "content": ", but the",
+            "column_min": 1149,
+            "row_min": 6438,
+            "column_max": 1230,
+            "row_max": 6463,
+            "width": 81,
+            "height": 25
+        },
+        {
+            "id": 331,
+            "content": "goals are to prevent",
+            "column_min": 667,
+            "row_min": 6465,
+            "column_max": 867,
+            "row_max": 6490,
+            "width": 200,
+            "height": 25
+        },
+        {
+            "id": 332,
+            "content": "chip wil",
+            "column_min": 807,
+            "row_min": 6542,
+            "column_max": 881,
+            "row_max": 6567,
+            "width": 74,
+            "height": 25
+        },
+        {
+            "id": 333,
+            "content": "` anu comnunicates with a feature in the CPU to prevent memory another s . Of IneInorV bridge in the fromn one ; program",
+            "column_min": 613,
+            "row_min": 6570,
+            "column_max": 1295,
+            "row_max": 6635,
+            "width": 682,
+            "height": 65
+        },
+        {
+            "id": 334,
+            "content": "erating system kernel,",
+            "column_min": 646,
+            "row_min": 6633,
+            "column_max": 860,
+            "row_max": 6658,
+            "width": 214,
+            "height": 25
+        },
+        {
+            "id": 335,
+            "content": "Nexus, and individua",
+            "column_min": 995,
+            "row_min": 6633,
+            "column_max": 1202,
+            "row_max": 6658,
+            "width": 207,
+            "height": 25
+        },
+        {
+            "id": 336,
+            "content": "(NCAs ) This will all produce",
+            "column_min": 932,
+            "row_min": 6661,
+            "column_max": 1216,
+            "row_max": 6686,
+            "width": 284,
+            "height": 25
+        },
+        {
+            "id": 337,
+            "content": "security",
+            "column_min": 1030,
+            "row_min": 6689,
+            "column_max": 1111,
+            "row_max": 6714,
+            "width": 81,
+            "height": 25
+        },
+        {
+            "id": 338,
+            "content": "and software vend",
+            "column_min": 905,
+            "row_min": 6717,
+            "column_max": 1083,
+            "row_max": 6742,
+            "width": 178,
+            "height": 25
+        },
+        {
+            "id": 339,
+            "content": "removing",
+            "column_min": 1121,
+            "row_min": 6717,
+            "column_max": 1223,
+            "row_max": 6742,
+            "width": 102,
+            "height": 25
+        },
+        {
+            "id": 340,
+            "content": "  authorisation capabilitie from the users machine  This memory",
+            "column_min": 612,
+            "row_min": 6745,
+            "column_max": 1236,
+            "row_max": 6770,
+            "width": 624,
+            "height": 25
+        },
+        {
+            "id": 341,
+            "content": "protection means that DVD players could prevent their area of",
+            "column_min": 612,
+            "row_min": 6773,
+            "column_max": 1223,
+            "row_max": 6804,
+            "width": 611,
+            "height": 31
+        },
+        {
+            "id": 342,
+            "content": " memory used to actually play the DVD from allowing external access",
+            "column_min": 612,
+            "row_min": 6807,
+            "column_max": 1292,
+            "row_max": 6832,
+            "width": 680,
+            "height": 25
+        },
+        {
+            "id": 343,
+            "content": "pers to obtain th",
+            "column_min": 667,
+            "row_min": 6835,
+            "column_max": 832,
+            "row_max": 6860,
+            "width": 165,
+            "height": 25
+        },
+        {
+            "id": 344,
+            "content": "cont٥nt د",
+            "column_min": 836,
+            "row_min": 6836,
+            "column_max": 922,
+            "row_max": 6852,
+            "width": 86,
+            "height": 16
+        },
+        {
+            "id": 345,
+            "content": "already available . Wind",
+            "column_min": 695,
+            "row_min": 6863,
+            "column_max": 943,
+            "row_max": 6888,
+            "width": 248,
+            "height": 25
+        },
+        {
+            "id": 346,
+            "content": "might",
+            "column_min": 932,
+            "row_min": 6940,
+            "column_max": 992,
+            "row_max": 6965,
+            "width": 60,
+            "height": 25
+        },
+        {
+            "id": 347,
+            "content": "compu",
+            "column_min": 1191,
+            "row_min": 6940,
+            "column_max": 1257,
+            "row_max": 6965,
+            "width": 66,
+            "height": 25
+        },
+        {
+            "id": 348,
+            "content": ". would claimn",
+            "column_min": 710,
+            "row_min": 7004,
+            "column_max": 831,
+            "row_max": 7020,
+            "width": 121,
+            "height": 16
+        },
+        {
+            "id": 349,
+            "content": "- are iust trvind",
+            "column_min": 878,
+            "row_min": 7004,
+            "column_max": 1026,
+            "row_max": 7020,
+            "width": 148,
+            "height": 16
+        },
+        {
+            "id": 350,
+            "content": "to prevent",
+            "column_min": 1030,
+            "row_min": 7003,
+            "column_max": 1132,
+            "row_max": 7028,
+            "width": 102,
+            "height": 25
+        },
+        {
+            "id": 351,
+            "content": "copyrights",
+            "column_min": 1184,
+            "row_min": 7003,
+            "column_max": 1292,
+            "row_max": 7028,
+            "width": 108,
+            "height": 25
+        },
+        {
+            "id": 352,
+            "content": ". being broken \" Trusted computing can be turned off! \" they may say",
+            "column_min": 612,
+            "row_min": 7031,
+            "column_max": 1278,
+            "row_max": 7056,
+            "width": 666,
+            "height": 25
+        },
+        {
+            "id": 353,
+            "content": "as a user of an alternate operating system, trusted",
+            "column_min": 716,
+            "row_min": 7059,
+            "column_max": 1209,
+            "row_max": 7084,
+            "width": 493,
+            "height": 25
+        },
+        {
+            "id": 354,
+            "content": "computing",
+            "column_min": 618,
+            "row_min": 7086,
+            "column_max": 727,
+            "row_max": 7111,
+            "width": 109,
+            "height": 25
+        },
+        {
+            "id": 355,
+            "content": "affect",
+            "column_min": 877,
+            "row_min": 7086,
+            "column_max": 936,
+            "row_max": 7111,
+            "width": 59,
+            "height": 25
+        },
+        {
+            "id": 356,
+            "content": ". Due to",
+            "column_min": 1135,
+            "row_min": 7086,
+            "column_max": 1209,
+            "row_max": 7111,
+            "width": 74,
+            "height": 25
+        },
+        {
+            "id": 357,
+            "content": "potentially",
+            "column_min": 1149,
+            "row_min": 7114,
+            "column_max": 1257,
+            "row_max": 7139,
+            "width": 108,
+            "height": 25
+        },
+        {
+            "id": 358,
+            "content": "` would",
+            "column_min": 807,
+            "row_min": 7142,
+            "column_max": 874,
+            "row_max": 7167,
+            "width": 67,
+            "height": 25
+        },
+        {
+            "id": 359,
+            "content": "; able",
+            "column_min": 898,
+            "row_min": 7142,
+            "column_max": 950,
+            "row_max": 7167,
+            "width": 52,
+            "height": 25
+        },
+        {
+            "id": 360,
+            "content": "itally",
+            "column_min": 1002,
+            "row_min": 7142,
+            "column_max": 1055,
+            "row_max": 7167,
+            "width": 53,
+            "height": 25
+        },
+        {
+            "id": 361,
+            "content": "[ I could be unable to open trusted comuutinc protected",
+            "column_min": 653,
+            "row_min": 7170,
+            "column_max": 1188,
+            "row_max": 7195,
+            "width": 535,
+            "height": 25
+        },
+        {
+            "id": 362,
+            "content": "documents",
+            "column_min": 618,
+            "row_min": 7198,
+            "column_max": 727,
+            "row_max": 7223,
+            "width": 109,
+            "height": 25
+        },
+        {
+            "id": 363,
+            "content": ": studying at a university that protected their course",
+            "column_min": 751,
+            "row_min": 7205,
+            "column_max": 1250,
+            "row_max": 7230,
+            "width": 499,
+            "height": 25
+        },
+        {
+            "id": 364,
+            "content": "this way nis could",
+            "column_min": 737,
+            "row_min": 7233,
+            "column_max": 929,
+            "row_max": 7258,
+            "width": 192,
+            "height": 25
+        },
+        {
+            "id": 365,
+            "content": ". Microsoft operating",
+            "column_min": 1093,
+            "row_min": 7233,
+            "column_max": 1292,
+            "row_max": 7258,
+            "width": 199,
+            "height": 25
+        },
+        {
+            "id": 366,
+            "content": "stem in order to do my work",
+            "column_min": 639,
+            "row_min": 7261,
+            "column_max": 916,
+            "row_max": 7286,
+            "width": 277,
+            "height": 25
+        },
+        {
+            "id": 367,
+            "content": "industry",
+            "column_min": 1072,
+            "row_min": 7261,
+            "column_max": 1160,
+            "row_max": 7286,
+            "width": 88,
+            "height": 25
+        },
+        {
+            "id": 368,
+            "content": "to the",
+            "column_min": 1205,
+            "row_min": 7261,
+            "column_max": 1264,
+            "row_max": 7286,
+            "width": 59,
+            "height": 25
+        },
+        {
+            "id": 369,
+            "content": ". huge",
+            "column_min": 612,
+            "row_min": 7289,
+            "column_max": 671,
+            "row_max": 7314,
+            "width": 59,
+            "height": 25
+        },
+        {
+            "id": 370,
+            "content": "costs behind DRM, could",
+            "column_min": 765,
+            "row_min": 7289,
+            "column_max": 1013,
+            "row_max": 7314,
+            "width": 248,
+            "height": 25
+        },
+        {
+            "id": 371,
+            "content": "smaller  independent",
+            "column_min": 1093,
+            "row_min": 7289,
+            "column_max": 1299,
+            "row_max": 7314,
+            "width": 206,
+            "height": 25
+        },
+        {
+            "id": 372,
+            "content": "die out, unable to afford to protect their media",
+            "column_min": 744,
+            "row_min": 7317,
+            "column_max": 1202,
+            "row_max": 7342,
+            "width": 458,
+            "height": 25
+        },
+        {
+            "id": 373,
+            "content": "  type of protec",
+            "column_min": 612,
+            "row_min": 7345,
+            "column_max": 755,
+            "row_max": 7370,
+            "width": 143,
+            "height": 25
+        },
+        {
+            "id": 374,
+            "content": "undermines tha",
+            "column_min": 793,
+            "row_min": 7345,
+            "column_max": 943,
+            "row_max": 7370,
+            "width": 150,
+            "height": 25
+        },
+        {
+            "id": 375,
+            "content": "other op",
+            "column_min": 1044,
+            "row_min": 7345,
+            "column_max": 1125,
+            "row_max": 7370,
+            "width": 81,
+            "height": 25
+        },
+        {
+            "id": 376,
+            "content": " products  IBM ",
+            "column_min": 610,
+            "row_min": 7369,
+            "column_max": 771,
+            "row_max": 7407,
+            "width": 161,
+            "height": 38
+        },
+        {
+            "id": 377,
+            "content": "llaVe alreauv started WOrK Onl a IUennanced",
+            "column_min": 836,
+            "row_min": 7381,
+            "column_max": 1270,
+            "row_max": 7396,
+            "width": 434,
+            "height": 15
+        },
+        {
+            "id": 378,
+            "content": ". version of Linuy  but this code mnav n٠+  ٥٥ be nronrietv and therefore",
+            "column_min": 613,
+            "row_min": 7408,
+            "column_max": 1298,
+            "row_max": 7424,
+            "width": 685,
+            "height": 16
+        },
+        {
+            "id": 379,
+            "content": "\"Trusted c0 mputing",
+            "column_min": 619,
+            "row_min": 7484,
+            "column_max": 818,
+            "row_max": 7509,
+            "width": 199,
+            "height": 25
+        },
+        {
+            "id": 380,
+            "content": "eceptive",
+            "column_min": 884,
+            "row_min": 7484,
+            "column_max": 964,
+            "row_max": 7509,
+            "width": 80,
+            "height": 25
+        },
+        {
+            "id": 381,
+            "content": "software",
+            "column_min": 1149,
+            "row_min": 7512,
+            "column_max": 1236,
+            "row_max": 7537,
+            "width": 87,
+            "height": 25
+        },
+        {
+            "id": 382,
+            "content": " to the ",
+            "column_min": 612,
+            "row_min": 7540,
+            "column_max": 685,
+            "row_max": 7565,
+            "width": 73,
+            "height": 25
+        },
+        {
+            "id": 383,
+            "content": ". radically different approach",
+            "column_min": 995,
+            "row_min": 7540,
+            "column_max": 1271,
+            "row_max": 7565,
+            "width": 276,
+            "height": 25
+        },
+        {
+            "id": 384,
+            "content": "erating svstem design  all level , everything must be Inanaded anu . authenticated by a third party potentially crippling the system = this authentication suffers from bugs or is not availabl   Inanadement 1 soltware",
+            "column_min": 610,
+            "row_min": 7568,
+            "column_max": 1231,
+            "row_max": 7684,
+            "width": 621,
+            "height": 116
+        },
+        {
+            "id": 385,
+            "content": "dire",
+            "column_min": 674,
+            "row_min": 7687,
+            "column_max": 720,
+            "row_max": 7711,
+            "width": 46,
+            "height": 24
+        },
+        {
+            "id": 386,
+            "content": "el hack",
+            "column_min": 939,
+            "row_min": 7687,
+            "column_max": 1013,
+            "row_max": 7711,
+            "width": 74,
+            "height": 24
+        },
+        {
+            "id": 387,
+            "content": ". people",
+            "column_min": 1205,
+            "row_min": 7687,
+            "column_max": 1278,
+            "row_max": 7711,
+            "width": 73,
+            "height": 24
+        },
+        {
+            "id": 388,
+            "content": "operating",
+            "column_min": 702,
+            "row_min": 7714,
+            "column_max": 804,
+            "row_max": 7739,
+            "width": 102,
+            "height": 25
+        },
+        {
+            "id": 389,
+            "content": "3 Linux",
+            "column_min": 953,
+            "row_min": 7714,
+            "column_max": 1020,
+            "row_max": 7739,
+            "width": 67,
+            "height": 25
+        },
+        {
+            "id": 390,
+            "content": "modifying -",
+            "column_min": 1100,
+            "row_min": 7714,
+            "column_max": 1209,
+            "row_max": 7739,
+            "width": 109,
+            "height": 25
+        },
+        {
+            "id": 391,
+            "content": "of DRM is",
+            "column_min": 723,
+            "row_min": 7791,
+            "column_max": 825,
+            "row_max": 7816,
+            "width": 102,
+            "height": 25
+        },
+        {
+            "id": 392,
+            "content": "avily on",
+            "column_min": 758,
+            "row_min": 7819,
+            "column_max": 832,
+            "row_max": 7844,
+            "width": 74,
+            "height": 25
+        },
+        {
+            "id": 393,
+            "content": "ating syst",
+            "column_min": 1044,
+            "row_min": 7819,
+            "column_max": 1139,
+            "row_max": 7844,
+            "width": 95,
+            "height": 25
+        },
+        {
+            "id": 394,
+            "content": "However",
+            "column_min": 1184,
+            "row_min": 7819,
+            "column_max": 1278,
+            "row_max": 7844,
+            "width": 94,
+            "height": 25
+        },
+        {
+            "id": 395,
+            "content": "Whlo value",
+            "column_min": 731,
+            "row_min": 7855,
+            "column_max": 831,
+            "row_max": 7871,
+            "width": 100,
+            "height": 16
+        },
+        {
+            "id": 396,
+            "content": "freedom of data and fair",
+            "column_min": 835,
+            "row_min": 7847,
+            "column_max": 1076,
+            "row_max": 7872,
+            "width": 241,
+            "height": 25
+        },
+        {
+            "id": 397,
+            "content": ". OI sortware anc",
+            "column_min": 1108,
+            "row_min": 7855,
+            "column_max": 1263,
+            "row_max": 7871,
+            "width": 155,
+            "height": 16
+        },
+        {
+            "id": 398,
+            "content": " media, especially those who",
+            "column_min": 612,
+            "row_min": 7882,
+            "column_max": 888,
+            "row_max": 7907,
+            "width": 276,
+            "height": 25
+        },
+        {
+            "id": 399,
+            "content": "currentlv use",
+            "column_min": 892,
+            "row_min": 7883,
+            "column_max": 1026,
+            "row_max": 7899,
+            "width": 134,
+            "height": 16
+        },
+        {
+            "id": 400,
+            "content": "inux due to these",
+            "column_min": 1037,
+            "row_min": 7882,
+            "column_max": 1209,
+            "row_max": 7907,
+            "width": 172,
+            "height": 25
+        },
+        {
+            "id": 401,
+            "content": "` freadoms , are unlikely to lie",
+            "column_min": 613,
+            "row_min": 7910,
+            "column_max": 888,
+            "row_max": 7935,
+            "width": 275,
+            "height": 25
+        },
+        {
+            "id": 402,
+            "content": "the new measures without",
+            "column_min": 1044,
+            "row_min": 7910,
+            "column_max": 1292,
+            "row_max": 7935,
+            "width": 248,
+            "height": 25
+        },
+        {
+            "id": 403,
+            "content": "a fight  Whether",
+            "column_min": 612,
+            "row_min": 7938,
+            "column_max": 776,
+            "row_max": 7963,
+            "width": 164,
+            "height": 25
+        },
+        {
+            "id": 404,
+            "content": " fought by",
+            "column_min": 891,
+            "row_min": 7938,
+            "column_max": 992,
+            "row_max": 7963,
+            "width": 101,
+            "height": 25
+        },
+        {
+            "id": 405,
+            "content": ";, hacking",
+            "column_min": 1191,
+            "row_min": 7938,
+            "column_max": 1285,
+            "row_max": 7963,
+            "width": 94,
+            "height": 25
+        },
+        {
+            "id": 406,
+            "content": "Microsoft in favour",
+            "column_min": 807,
+            "row_min": 7966,
+            "column_max": 999,
+            "row_max": 7991,
+            "width": 192,
+            "height": 25
+        },
+        {
+            "id": 407,
+            "content": "other operating",
+            "column_min": 1107,
+            "row_min": 7966,
+            "column_max": 1264,
+            "row_max": 7991,
+            "width": 157,
+            "height": 25
+        },
+        {
+            "id": 408,
+            "content": "aking",
+            "column_min": 744,
+            "row_min": 7994,
+            "column_max": 804,
+            "row_max": 8018,
+            "width": 60,
+            "height": 24
+        },
+        {
+            "id": 409,
+            "content": "personallv",
+            "column_min": 716,
+            "row_min": 8021,
+            "column_max": 818,
+            "row_max": 8046,
+            "width": 102,
+            "height": 25
+        },
+        {
+            "id": 410,
+            "content": "not simolv",
+            "column_min": 877,
+            "row_min": 8021,
+            "column_max": 985,
+            "row_max": 8046,
+            "width": 108,
+            "height": 25
+        },
+        {
+            "id": 411,
+            "content": "; the ne٦",
+            "column_min": 1051,
+            "row_min": 8021,
+            "column_max": 1132,
+            "row_max": 8046,
+            "width": 81,
+            "height": 25
+        },
+        {
+            "id": 412,
+            "content": "[ measures",
+            "column_min": 1184,
+            "row_min": 8021,
+            "column_max": 1285,
+            "row_max": 8046,
+            "width": 101,
+            "height": 25
+        },
+        {
+            "id": 413,
+            "content": "upon us, and if I can help others ; through programming for the Linux operating system to obtair . system allows +hese",
+            "column_min": 618,
+            "row_min": 8048,
+            "column_max": 1287,
+            "row_max": 8109,
+            "width": 669,
+            "height": 61
+        },
+        {
+            "id": 414,
+            "content": "Latest Articles",
+            "column_min": 618,
+            "row_min": 8196,
+            "column_max": 839,
+            "row_max": 8228,
+            "width": 221,
+            "height": 32
+        },
+        {
+            "id": 415,
+            "content": "Saving",
+            "column_min": 660,
+            "row_min": 8231,
+            "column_max": 727,
+            "row_max": 8256,
+            "width": 67,
+            "height": 25
+        },
+        {
+            "id": 416,
+            "content": "  Hidden Complexities :ifc technolo ' Software Estimation",
+            "column_min": 653,
+            "row_min": 8256,
+            "column_max": 1097,
+            "row_max": 8311,
+            "width": 444,
+            "height": 55
+        },
+        {
+            "id": 417,
+            "content": "Cpen Source Economics (is not whatyou think)",
+            "column_min": 653,
+            "row_min": 8349,
+            "column_max": 1118,
+            "row_max": 8374,
+            "width": 465,
+            "height": 25
+        },
+        {
+            "id": 418,
+            "content": "What is a Sta",
+            "column_min": 653,
+            "row_min": 8377,
+            "column_max": 790,
+            "row_max": 8402,
+            "width": 137,
+            "height": 25
+        },
+        {
+            "id": 419,
+            "content": "taff Plus or Principal) Engineer?",
+            "column_min": 856,
+            "row_min": 8377,
+            "column_max": 1167,
+            "row_max": 8402,
+            "width": 311,
+            "height": 25
+        },
+        {
+            "id": 420,
+            "content": "Subscribe",
+            "column_min": 695,
+            "row_min": 8503,
+            "column_max": 846,
+            "row_max": 8535,
+            "width": 151,
+            "height": 32
+        },
+        {
+            "id": 421,
+            "content": "notiffied about new",
+            "column_min": 932,
+            "row_min": 8503,
+            "column_max": 1223,
+            "row_max": 8535,
+            "width": 291,
+            "height": 32
+        },
+        {
+            "id": 422,
+            "content": "content",
+            "column_min": 898,
+            "row_min": 8538,
+            "column_max": 1020,
+            "row_max": 8563,
+            "width": 122,
+            "height": 25
+        },
+        {
+            "id": 423,
+            "content": "`Subscribe",
+            "column_min": 905,
+            "row_min": 8635,
+            "column_max": 1006,
+            "row_max": 8660,
+            "width": 101,
+            "height": 25
+        },
+        {
+            "id": 424,
+            "content": "` Tuitter",
+            "column_min": 995,
+            "row_min": 8817,
+            "column_max": 1062,
+            "row_max": 8842,
+            "width": 67,
+            "height": 25
+        },
+        {
+            "id": 425,
+            "content": "Mike MQuaic",
+            "column_min": 695,
+            "row_min": 8866,
+            "column_max": 811,
+            "row_max": 8891,
+            "width": 116,
+            "height": 25
+        },
+        {
+            "id": 426,
+            "content": "CCBYNC SA",
+            "column_min": 674,
+            "row_min": 8894,
+            "column_max": 783,
+            "row_max": 8919,
+            "width": 109,
+            "height": 25
+        }
+    ]
+}

@@ -1,0 +1,919 @@
+{
+    "img_shape": [
+        3425,
+        1440,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "نهاد مردمی",
+            "column_min": 277,
+            "row_min": 63,
+            "column_max": 338,
+            "row_max": 78,
+            "width": 61,
+            "height": 15
+        },
+        {
+            "id": 1,
+            "content": "بانک قش الحسْرسات",
+            "column_min": 1023,
+            "row_min": 75,
+            "column_max": 1323,
+            "row_max": 162,
+            "width": 300,
+            "height": 87
+        },
+        {
+            "id": 2,
+            "content": "افتتاح حساب عضویت",
+            "column_min": 1097,
+            "row_min": 337,
+            "column_max": 1305,
+            "row_max": 368,
+            "width": 208,
+            "height": 31
+        },
+        {
+            "id": 3,
+            "content": "مجازی پیشخوان  رسالت",
+            "column_min": 1093,
+            "row_min": 374,
+            "column_max": 1306,
+            "row_max": 412,
+            "width": 213,
+            "height": 38
+        },
+        {
+            "id": 4,
+            "content": "کیف پول دیجیتال",
+            "column_min": 1143,
+            "row_min": 423,
+            "column_max": 1305,
+            "row_max": 454,
+            "width": 162,
+            "height": 31
+        },
+        {
+            "id": 5,
+            "content": "وام قرض الحسنه",
+            "column_min": 1151,
+            "row_min": 468,
+            "column_max": 1305,
+            "row_max": 497,
+            "width": 154,
+            "height": 29
+        },
+        {
+            "id": 6,
+            "content": "واقض الحسبدون کامِزو",
+            "column_min": 450,
+            "row_min": 474,
+            "column_max": 702,
+            "row_max": 553,
+            "width": 252,
+            "height": 79
+        },
+        {
+            "id": 7,
+            "content": "چک امن دیجیتال ) چکاد (",
+            "column_min": 1084,
+            "row_min": 509,
+            "column_max": 1302,
+            "row_max": 542,
+            "width": 218,
+            "height": 33
+        },
+        {
+            "id": 8,
+            "content": "خدمات بانكدارى ديجيتال",
+            "column_min": 1078,
+            "row_min": 551,
+            "column_max": 1306,
+            "row_max": 587,
+            "width": 228,
+            "height": 36
+        },
+        {
+            "id": 9,
+            "content": "راهنماى بانكدارى ديجيتال",
+            "column_min": 1070,
+            "row_min": 600,
+            "column_max": 1305,
+            "row_max": 632,
+            "width": 235,
+            "height": 32
+        },
+        {
+            "id": 10,
+            "content": "سفته الكترونيك",
+            "column_min": 1151,
+            "row_min": 642,
+            "column_max": 1305,
+            "row_max": 673,
+            "width": 154,
+            "height": 31
+        },
+        {
+            "id": 11,
+            "content": "مرکز امداد مشتريان",
+            "column_min": 1117,
+            "row_min": 685,
+            "column_max": 1306,
+            "row_max": 721,
+            "width": 189,
+            "height": 36
+        },
+        {
+            "id": 12,
+            "content": "بانكدارى اسلامى",
+            "column_min": 1152,
+            "row_min": 731,
+            "column_max": 1305,
+            "row_max": 762,
+            "width": 153,
+            "height": 31
+        },
+        {
+            "id": 13,
+            "content": "مشتریان گرامی",
+            "column_min": 693,
+            "row_min": 1007,
+            "column_max": 860,
+            "row_max": 1046,
+            "width": 167,
+            "height": 39
+        },
+        {
+            "id": 14,
+            "content": "وام هیچکونه شرط",
+            "column_min": 247,
+            "row_min": 1104,
+            "column_max": 362,
+            "row_max": 1122,
+            "width": 115,
+            "height": 18
+        },
+        {
+            "id": 15,
+            "content": "بانک برای اسلام ممدس موازين شرع  پرداخت",
+            "column_min": 360,
+            "row_min": 1098,
+            "column_max": 637,
+            "row_max": 1125,
+            "width": 277,
+            "height": 27
+        },
+        {
+            "id": 16,
+            "content": "بدين معنى كه اين خدماتى   بوده جتماعی رسالت بانكى",
+            "column_min": 860,
+            "row_min": 1102,
+            "column_max": 1200,
+            "row_max": 1122,
+            "width": 340,
+            "height": 20
+        },
+        {
+            "id": 17,
+            "content": "الحسنه",
+            "column_min": 1203,
+            "row_min": 1104,
+            "column_max": 1247,
+            "row_max": 1116,
+            "width": 44,
+            "height": 12
+        },
+        {
+            "id": 18,
+            "content": "بانک قرف",
+            "column_min": 1251,
+            "row_min": 1104,
+            "column_max": 1320,
+            "row_max": 1122,
+            "width": 69,
+            "height": 18
+        },
+        {
+            "id": 19,
+            "content": "هم شرطى را نخواهد يذيرفت ",
+            "column_min": 239,
+            "row_min": 1144,
+            "column_max": 426,
+            "row_max": 1162,
+            "width": 187,
+            "height": 18
+        },
+        {
+            "id": 20,
+            "content": "مشتریان",
+            "column_min": 470,
+            "row_min": 1139,
+            "column_max": 530,
+            "row_max": 1165,
+            "width": 60,
+            "height": 26
+        },
+        {
+            "id": 21,
+            "content": "متقابلاً",
+            "column_min": 547,
+            "row_min": 1138,
+            "column_max": 586,
+            "row_max": 1156,
+            "width": 39,
+            "height": 18
+        },
+        {
+            "id": 22,
+            "content": "٦٦٦",
+            "column_min": 604,
+            "row_min": 1145,
+            "column_max": 647,
+            "row_max": 1153,
+            "width": 43,
+            "height": 8
+        },
+        {
+            "id": 23,
+            "content": "تعهدی",
+            "column_min": 654,
+            "row_min": 1144,
+            "column_max": 696,
+            "row_max": 1162,
+            "width": 42,
+            "height": 18
+        },
+        {
+            "id": 24,
+            "content": "متقابلاً",
+            "column_min": 879,
+            "row_min": 1138,
+            "column_max": 918,
+            "row_max": 1156,
+            "width": 39,
+            "height": 18
+        },
+        {
+            "id": 25,
+            "content": "نمی نمايد",
+            "column_min": 938,
+            "row_min": 1144,
+            "column_max": 999,
+            "row_max": 1162,
+            "width": 61,
+            "height": 18
+        },
+        {
+            "id": 26,
+            "content": "مشتريان سودى",
+            "column_min": 1039,
+            "row_min": 1144,
+            "column_max": 1138,
+            "row_max": 1162,
+            "width": 99,
+            "height": 18
+        },
+        {
+            "id": 27,
+            "content": "تسهیلات پرداختی",
+            "column_min": 1160,
+            "row_min": 1141,
+            "column_max": 1269,
+            "row_max": 1162,
+            "width": 109,
+            "height": 21
+        },
+        {
+            "id": 28,
+            "content": "بانک",
+            "column_min": 1291,
+            "row_min": 1141,
+            "column_max": 1320,
+            "row_max": 1159,
+            "width": 29,
+            "height": 18
+        },
+        {
+            "id": 29,
+            "content": "بانک مى باشد فوابط داخلى",
+            "column_min": 336,
+            "row_min": 1179,
+            "column_max": 498,
+            "row_max": 1199,
+            "width": 162,
+            "height": 20
+        },
+        {
+            "id": 30,
+            "content": "نامه",
+            "column_min": 507,
+            "row_min": 1181,
+            "column_max": 533,
+            "row_max": 1194,
+            "width": 26,
+            "height": 13
+        },
+        {
+            "id": 31,
+            "content": "آئین اساس پرداخت وام بر",
+            "column_min": 534,
+            "row_min": 1179,
+            "column_max": 696,
+            "row_max": 1202,
+            "width": 162,
+            "height": 23
+        },
+        {
+            "id": 32,
+            "content": "نمی دمد",
+            "column_min": 1029,
+            "row_min": 1184,
+            "column_max": 1082,
+            "row_max": 1197,
+            "width": 53,
+            "height": 13
+        },
+        {
+            "id": 33,
+            "content": "سپرده هاى مشتريان نيز سودى تخصيص",
+            "column_min": 1081,
+            "row_min": 1179,
+            "column_max": 1320,
+            "row_max": 1199,
+            "width": 239,
+            "height": 20
+        },
+        {
+            "id": 34,
+            "content": "V^",
+            "column_min": 370,
+            "row_min": 2227,
+            "column_max": 410,
+            "row_max": 2248,
+            "width": 40,
+            "height": 21
+        },
+        {
+            "id": 35,
+            "content": "بانكدارى الكترونيك",
+            "column_min": 245,
+            "row_min": 2482,
+            "column_max": 471,
+            "row_max": 2518,
+            "width": 226,
+            "height": 36
+        },
+        {
+            "id": 36,
+            "content": "محاسبه شبا",
+            "column_min": 947,
+            "row_min": 2486,
+            "column_max": 1081,
+            "row_max": 2516,
+            "width": 134,
+            "height": 30
+        },
+        {
+            "id": 37,
+            "content": "مشاهذة بدشئر",
+            "column_min": 320,
+            "row_min": 2535,
+            "column_max": 397,
+            "row_max": 2548,
+            "width": 77,
+            "height": 13
+        },
+        {
+            "id": 38,
+            "content": "مشاهذة بدشئر",
+            "column_min": 975,
+            "row_min": 2535,
+            "column_max": 1052,
+            "row_max": 2548,
+            "width": 77,
+            "height": 13
+        },
+        {
+            "id": 39,
+            "content": "وكالتى ويژه ثبت نام محصولات ايران خودرو حساب",
+            "column_min": 368,
+            "row_min": 2731,
+            "column_max": 885,
+            "row_max": 2767,
+            "width": 517,
+            "height": 36
+        },
+        {
+            "id": 40,
+            "content": "تعریف",
+            "column_min": 886,
+            "row_min": 2738,
+            "column_max": 957,
+            "row_max": 2766,
+            "width": 71,
+            "height": 28
+        },
+        {
+            "id": 41,
+            "content": "٤ ٥٥",
+            "column_min": 315,
+            "row_min": 2804,
+            "column_max": 345,
+            "row_max": 2812,
+            "width": 30,
+            "height": 8
+        },
+        {
+            "id": 42,
+            "content": "فروش پیش مشتريان بانك قرض الحسنه رسالت مى توانند جهت ثبت نام در طرح جديد",
+            "column_min": 416,
+            "row_min": 2791,
+            "column_max": 957,
+            "row_max": 2816,
+            "width": 541,
+            "height": 25
+        },
+        {
+            "id": 43,
+            "content": "پیشخوان مجازی",
+            "column_min": 375,
+            "row_min": 2815,
+            "column_max": 479,
+            "row_max": 2841,
+            "width": 104,
+            "height": 26
+        },
+        {
+            "id": 44,
+            "content": "سرامانه",
+            "column_min": 477,
+            "row_min": 2819,
+            "column_max": 520,
+            "row_max": 2831,
+            "width": 43,
+            "height": 12
+        },
+        {
+            "id": 45,
+            "content": "خود را از حساب محصولات ايران خودرو درخواست وكالتى نمودن طریق",
+            "column_min": 518,
+            "row_min": 2816,
+            "column_max": 955,
+            "row_max": 2842,
+            "width": 437,
+            "height": 26
+        },
+        {
+            "id": 46,
+            "content": "ايران خودرو",
+            "column_min": 1098,
+            "row_min": 2813,
+            "column_max": 1162,
+            "row_max": 2831,
+            "width": 64,
+            "height": 18
+        },
+        {
+            "id": 47,
+            "content": "ثبت نمايند  صورت غير حضورى",
+            "column_min": 445,
+            "row_min": 2841,
+            "column_max": 633,
+            "row_max": 2864,
+            "width": 188,
+            "height": 23
+        },
+        {
+            "id": 48,
+            "content": "pishkhan rqbankir به آدرس اينترنتى",
+            "column_min": 650,
+            "row_min": 2839,
+            "column_max": 911,
+            "row_max": 2865,
+            "width": 261,
+            "height": 26
+        },
+        {
+            "id": 49,
+            "content": "وکالتی کردن حساب برای شرکت درطرح",
+            "column_min": 1084,
+            "row_min": 2861,
+            "column_max": 1302,
+            "row_max": 2886,
+            "width": 218,
+            "height": 25
+        },
+        {
+            "id": 50,
+            "content": "ثبت نام محصولات ایران خودرو",
+            "column_min": 1106,
+            "row_min": 2891,
+            "column_max": 1280,
+            "row_max": 2912,
+            "width": 174,
+            "height": 21
+        },
+        {
+            "id": 51,
+            "content": "٥ ٥،٥ ٥ / ٢ ٥ ٣ ١",
+            "column_min": 271,
+            "row_min": 2907,
+            "column_max": 346,
+            "row_max": 2920,
+            "width": 75,
+            "height": 13
+        },
+        {
+            "id": 52,
+            "content": "بانك قرض الحسنه رسالت مجمع بركزار مى كنند",
+            "column_min": 674,
+            "row_min": 2904,
+            "column_max": 957,
+            "row_max": 2929,
+            "width": 283,
+            "height": 25
+        },
+        {
+            "id": 53,
+            "content": "١ ٣، ٤ ٥ ، ٤ ٥ ٤ ١",
+            "column_min": 271,
+            "row_min": 2945,
+            "column_max": 343,
+            "row_max": 2957,
+            "width": 72,
+            "height": 12
+        },
+        {
+            "id": 54,
+            "content": "هشدار درباره كلاهبردارىهاى ييامكى وامهاى جعلى",
+            "column_min": 653,
+            "row_min": 2942,
+            "column_max": 955,
+            "row_max": 2968,
+            "width": 302,
+            "height": 26
+        },
+        {
+            "id": 55,
+            "content": "٣٠ ٤ ٥ ٢ ٤ ٥ ٣ ١",
+            "column_min": 271,
+            "row_min": 2982,
+            "column_max": 343,
+            "row_max": 2995,
+            "width": 72,
+            "height": 13
+        },
+        {
+            "id": 56,
+            "content": "فدراسيون تكواندو",
+            "column_min": 560,
+            "row_min": 2985,
+            "column_max": 675,
+            "row_max": 3003,
+            "width": 115,
+            "height": 18
+        },
+        {
+            "id": 57,
+            "content": "دبيرخانه نهاد مردمى",
+            "column_min": 727,
+            "row_min": 2981,
+            "column_max": 852,
+            "row_max": 3005,
+            "width": 125,
+            "height": 24
+        },
+        {
+            "id": 58,
+            "content": "و٢",
+            "column_min": 850,
+            "row_min": 2986,
+            "column_max": 872,
+            "row_max": 2994,
+            "width": 22,
+            "height": 8
+        },
+        {
+            "id": 59,
+            "content": "امضای تفاهم",
+            "column_min": 876,
+            "row_min": 2985,
+            "column_max": 953,
+            "row_max": 3000,
+            "width": 77,
+            "height": 15
+        },
+        {
+            "id": 60,
+            "content": "ارشیو",
+            "column_min": 234,
+            "row_min": 3030,
+            "column_max": 271,
+            "row_max": 3048,
+            "width": 37,
+            "height": 18
+        },
+        {
+            "id": 61,
+            "content": "سریع",
+            "column_min": 764,
+            "row_min": 3135,
+            "column_max": 806,
+            "row_max": 3155,
+            "width": 42,
+            "height": 20
+        },
+        {
+            "id": 62,
+            "content": "دسترسى سريع",
+            "column_min": 939,
+            "row_min": 3131,
+            "column_max": 1048,
+            "row_max": 3156,
+            "width": 109,
+            "height": 25
+        },
+        {
+            "id": 63,
+            "content": "محاسبه شهاب",
+            "column_min": 793,
+            "row_min": 3161,
+            "column_max": 873,
+            "row_max": 3177,
+            "width": 80,
+            "height": 16
+        },
+        {
+            "id": 64,
+            "content": "محاسبه شبا",
+            "column_min": 981,
+            "row_min": 3159,
+            "column_max": 1049,
+            "row_max": 3177,
+            "width": 68,
+            "height": 18
+        },
+        {
+            "id": 65,
+            "content": "٤٧٤٧ ٠٢٦؛",
+            "column_min": 1173,
+            "row_min": 3164,
+            "column_max": 1237,
+            "row_max": 3182,
+            "width": 64,
+            "height": 18
+        },
+        {
+            "id": 66,
+            "content": "تماس , با ما",
+            "column_min": 812,
+            "row_min": 3188,
+            "column_max": 873,
+            "row_max": 3201,
+            "width": 61,
+            "height": 13
+        },
+        {
+            "id": 67,
+            "content": "خودپردازها",
+            "column_min": 981,
+            "row_min": 3188,
+            "column_max": 1049,
+            "row_max": 3206,
+            "width": 68,
+            "height": 18
+        },
+        {
+            "id": 68,
+            "content": "٥،١٢ ٤٨٨٨",
+            "column_min": 571,
+            "row_min": 3196,
+            "column_max": 640,
+            "row_max": 3209,
+            "width": 69,
+            "height": 13
+        },
+        {
+            "id": 69,
+            "content": "٧/٢٤",
+            "column_min": 1229,
+            "row_min": 3204,
+            "column_max": 1266,
+            "row_max": 3222,
+            "width": 37,
+            "height": 18
+        },
+        {
+            "id": 70,
+            "content": "77Y",
+            "column_min": 598,
+            "row_min": 3212,
+            "column_max": 653,
+            "row_max": 3233,
+            "width": 55,
+            "height": 21
+        },
+        {
+            "id": 71,
+            "content": "رسیدگی به شکایات",
+            "column_min": 761,
+            "row_min": 3212,
+            "column_max": 875,
+            "row_max": 3233,
+            "width": 114,
+            "height": 21
+        },
+        {
+            "id": 72,
+            "content": "جر است",
+            "column_min": 956,
+            "row_min": 3215,
+            "column_max": 1001,
+            "row_max": 3227,
+            "width": 45,
+            "height": 12
+        },
+        {
+            "id": 73,
+            "content": "ارتباط",
+            "column_min": 1013,
+            "row_min": 3215,
+            "column_max": 1052,
+            "row_max": 3230,
+            "width": 39,
+            "height": 15
+        },
+        {
+            "id": 74,
+            "content": "بان قش الحسهرسالت",
+            "column_min": 290,
+            "row_min": 3214,
+            "column_max": 504,
+            "row_max": 3271,
+            "width": 214,
+            "height": 57
+        },
+        {
+            "id": 75,
+            "content": "اسلافی",
+            "column_min": 777,
+            "row_min": 3242,
+            "column_max": 819,
+            "row_max": 3257,
+            "width": 42,
+            "height": 15
+        },
+        {
+            "id": 76,
+            "content": "بانکداری |",
+            "column_min": 818,
+            "row_min": 3237,
+            "column_max": 877,
+            "row_max": 3261,
+            "width": 59,
+            "height": 24
+        },
+        {
+            "id": 77,
+            "content": "خدمات بانكدارى ديجيتال",
+            "column_min": 906,
+            "row_min": 3242,
+            "column_max": 1047,
+            "row_max": 3260,
+            "width": 141,
+            "height": 18
+        },
+        {
+            "id": 78,
+            "content": "سامانه ملى انتشار",
+            "column_min": 946,
+            "row_min": 3268,
+            "column_max": 1049,
+            "row_max": 3286,
+            "width": 103,
+            "height": 18
+        },
+        {
+            "id": 79,
+            "content": "اعضا واطلاع رسانى مرکز ارتباط",
+            "column_min": 1114,
+            "row_min": 3268,
+            "column_max": 1298,
+            "row_max": 3286,
+            "width": 184,
+            "height": 18
+        },
+        {
+            "id": 80,
+            "content": "اطلاعات",
+            "column_min": 906,
+            "row_min": 3290,
+            "column_max": 953,
+            "row_max": 3302,
+            "width": 47,
+            "height": 12
+        },
+        {
+            "id": 81,
+            "content": "دسترسى آزاد به",
+            "column_min": 951,
+            "row_min": 3287,
+            "column_max": 1047,
+            "row_max": 3308,
+            "width": 96,
+            "height": 21
+        },
+        {
+            "id": 82,
+            "content": ")امداد مشتریان (",
+            "column_min": 1153,
+            "row_min": 3296,
+            "column_max": 1257,
+            "row_max": 3320,
+            "width": 104,
+            "height": 24
+        },
+        {
+            "id": 83,
+            "content": "ساختمان مركزى: تهران - خيابان آرادى مابين جيحون وآذربايجان جنب متروشادمان - پلاك ٣٥٢",
+            "column_min": 868,
+            "row_min": 3359,
+            "column_max": 1350,
+            "row_max": 3380,
+            "width": 482,
+            "height": 21
+        },
+        {
+            "id": 84,
+            "content": "رسالت",
+            "column_min": 238,
+            "row_min": 60,
+            "column_max": 276,
+            "row_max": 76,
+            "width": 38,
+            "height": 16
+        },
+        {
+            "id": 85,
+            "content": "اساس",
+            "column_min": 637,
+            "row_min": 1101,
+            "column_max": 678,
+            "row_max": 1119,
+            "width": 41,
+            "height": 18
+        },
+        {
+            "id": 86,
+            "content": "كسبا",
+            "column_min": 1000,
+            "row_min": 1139,
+            "column_max": 1037,
+            "row_max": 1160,
+            "width": 37,
+            "height": 21
+        },
+        {
+            "id": 87,
+            "content": "محنرم",
+            "column_min": 428,
+            "row_min": 1140,
+            "column_max": 469,
+            "row_max": 1159,
+            "width": 41,
+            "height": 19
+        },
+        {
+            "id": 88,
+            "content": "رسالت",
+            "column_min": 910,
+            "row_min": 2840,
+            "column_max": 953,
+            "row_max": 2859,
+            "width": 43,
+            "height": 19
+        },
+        {
+            "id": 89,
+            "content": "رسالت",
+            "column_min": 685,
+            "row_min": 2981,
+            "column_max": 726,
+            "row_max": 3000,
+            "width": 41,
+            "height": 19
+        },
+        {
+            "id": 90,
+            "content": "دسترسی",
+            "column_min": 804,
+            "row_min": 3129,
+            "column_max": 876,
+            "row_max": 3153,
+            "width": 72,
+            "height": 24
+        }
+    ]
+}

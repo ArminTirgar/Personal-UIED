@@ -1,0 +1,429 @@
+{
+    "img_shape": [
+        1080,
+        1920,
+        3
+    ],
+    "texts": [
+        {
+            "id": 0,
+            "content": "کما A^E",
+            "column_min": 546,
+            "row_min": 26,
+            "column_max": 729,
+            "row_max": 93,
+            "width": 183,
+            "height": 67
+        },
+        {
+            "id": 1,
+            "content": "H٧I٤",
+            "column_min": 789,
+            "row_min": 55,
+            "column_max": 827,
+            "row_max": 69,
+            "width": 38,
+            "height": 14
+        },
+        {
+            "id": 2,
+            "content": "AbUut U5",
+            "column_min": 861,
+            "row_min": 55,
+            "column_max": 919,
+            "row_max": 69,
+            "width": 58,
+            "height": 14
+        },
+        {
+            "id": 3,
+            "content": "UIlII٤ 5L٧٢٤",
+            "column_min": 953,
+            "row_min": 55,
+            "column_max": 1027,
+            "row_max": 69,
+            "width": 74,
+            "height": 14
+        },
+        {
+            "id": 4,
+            "content": "٤٧٤٢L L٥١٤٢٧٥٢",
+            "column_min": 1061,
+            "row_min": 55,
+            "column_max": 1151,
+            "row_max": 69,
+            "width": 90,
+            "height": 14
+        },
+        {
+            "id": 5,
+            "content": "GaIE5",
+            "column_min": 1185,
+            "row_min": 55,
+            "column_max": 1231,
+            "row_max": 71,
+            "width": 46,
+            "height": 16
+        },
+        {
+            "id": 6,
+            "content": "Virtual | UU٢",
+            "column_min": 1263,
+            "row_min": 55,
+            "column_max": 1335,
+            "row_max": 69,
+            "width": 72,
+            "height": 14
+        },
+        {
+            "id": 7,
+            "content": "Blug",
+            "column_min": 1371,
+            "row_min": 55,
+            "column_max": 1399,
+            "row_max": 71,
+            "width": 28,
+            "height": 16
+        },
+        {
+            "id": 8,
+            "content": "INTERNET CAFE & GAME CENTER",
+            "column_min": 600,
+            "row_min": 107,
+            "column_max": 903,
+            "row_max": 127,
+            "width": 303,
+            "height": 20
+        },
+        {
+            "id": 9,
+            "content": "GAMES WE PLAY",
+            "column_min": 498,
+            "row_min": 214,
+            "column_max": 730,
+            "row_max": 242,
+            "width": 232,
+            "height": 28
+        },
+        {
+            "id": 10,
+            "content": "Kings Bames specializes in",
+            "column_min": 497,
+            "row_min": 259,
+            "column_max": 677,
+            "row_max": 278,
+            "width": 180,
+            "height": 19
+        },
+        {
+            "id": 11,
+            "content": "٨١٨١٥ ٥٨٥ ٥٥٢٥t٧٢٤",
+            "column_min": 549,
+            "row_min": 281,
+            "column_max": 671,
+            "row_max": 295,
+            "width": 122,
+            "height": 14
+        },
+        {
+            "id": 12,
+            "content": "games  Currentty ٥Ur m٥st",
+            "column_min": 499,
+            "row_min": 301,
+            "column_max": 673,
+            "row_max": 317,
+            "width": 174,
+            "height": 16
+        },
+        {
+            "id": 13,
+            "content": "P٥pul٥r titles 5re",
+            "column_min": 499,
+            "row_min": 319,
+            "column_max": 613,
+            "row_max": 337,
+            "width": 114,
+            "height": 18
+        },
+        {
+            "id": 14,
+            "content": "Magic: The Gathering",
+            "column_min": 509,
+            "row_min": 359,
+            "column_max": 655,
+            "row_max": 377,
+            "width": 146,
+            "height": 18
+        },
+        {
+            "id": 15,
+            "content": "٧u-Gi-0h!",
+            "column_min": 509,
+            "row_min": 379,
+            "column_max": 579,
+            "row_max": 393,
+            "width": 70,
+            "height": 14
+        },
+        {
+            "id": 16,
+            "content": "Pokemon",
+            "column_min": 509,
+            "row_min": 397,
+            "column_max": 575,
+            "row_max": 413,
+            "width": 66,
+            "height": 16
+        },
+        {
+            "id": 17,
+            "content": "Cardfightll Vanguard",
+            "column_min": 507,
+            "row_min": 412,
+            "column_max": 648,
+            "row_max": 437,
+            "width": 141,
+            "height": 25
+        },
+        {
+            "id": 18,
+            "content": "HeroClix",
+            "column_min": 509,
+            "row_min": 437,
+            "column_max": 569,
+            "row_max": 453,
+            "width": 60,
+            "height": 16
+        },
+        {
+            "id": 19,
+            "content": "٥ ٧٤r٤ alwags ٥٥٤٨ t٥ trging",
+            "column_min": 499,
+            "row_min": 476,
+            "column_max": 689,
+            "row_max": 495,
+            "width": 190,
+            "height": 19
+        },
+        {
+            "id": 20,
+            "content": "٥٧t ٨٤٧ g٥٨٤٤  ٥٣٤ ٧٥٧",
+            "column_min": 499,
+            "row_min": 495,
+            "column_max": 667,
+            "row_max": 513,
+            "width": 168,
+            "height": 18
+        },
+        {
+            "id": 21,
+            "content": "g٥٤٤١ ٥٨٤g٥٣ ٨٤٣",
+            "column_min": 498,
+            "row_min": 516,
+            "column_max": 615,
+            "row_max": 533,
+            "width": 117,
+            "height": 17
+        },
+        {
+            "id": 22,
+            "content": "٨٥٨ufactur٤r ٥٨٥ wanit t٥",
+            "column_min": 499,
+            "row_min": 535,
+            "column_max": 669,
+            "row_max": 551,
+            "width": 170,
+            "height": 16
+        },
+        {
+            "id": 23,
+            "content": "٢٧٨ ٥٨٥ ١٨ ٥٥٨٤ ٥٤ ٥٤٨٥",
+            "column_min": 499,
+            "row_min": 555,
+            "column_max": 673,
+            "row_max": 571,
+            "width": 174,
+            "height": 16
+        },
+        {
+            "id": 24,
+            "content": "٧٥٧٢ g٤٢٤٤ ٤٤٤١ ٥١٤٥٤٤ ٥٨٤٠ t٥",
+            "column_min": 499,
+            "row_min": 575,
+            "column_max": 693,
+            "row_max": 593,
+            "width": 194,
+            "height": 18
+        },
+        {
+            "id": 25,
+            "content": "c5ll ٥٣ -١٥٧٤ ٥ ٧٧٤ ،٧٤ ،٨٥١ t٥",
+            "column_min": 499,
+            "row_min": 593,
+            "column_max": 691,
+            "row_max": 609,
+            "width": 192,
+            "height": 16
+        },
+        {
+            "id": 26,
+            "content": "٨٤٥r ٥٨٥ ٧٥٧ ٤٢٥٨ help ٧٥٧r",
+            "column_min": 499,
+            "row_min": 613,
+            "column_max": 685,
+            "row_max": 631,
+            "width": 186,
+            "height": 18
+        },
+        {
+            "id": 27,
+            "content": "g٥m٤ j٥i٨ th٤ ab٥v٤ list!",
+            "column_min": 499,
+            "row_min": 633,
+            "column_max": 659,
+            "row_max": 651,
+            "width": 160,
+            "height": 18
+        },
+        {
+            "id": 28,
+            "content": "INFU & LINKS",
+            "column_min": 497,
+            "row_min": 751,
+            "column_max": 623,
+            "row_max": 771,
+            "width": 126,
+            "height": 20
+        },
+        {
+            "id": 29,
+            "content": "DCK LIST5",
+            "column_min": 773,
+            "row_min": 751,
+            "column_max": 883,
+            "row_max": 771,
+            "width": 110,
+            "height": 20
+        },
+        {
+            "id": 30,
+            "content": "YU-Gi-٥h! Regional FA٥",
+            "column_min": 499,
+            "row_min": 799,
+            "column_max": 653,
+            "row_max": 817,
+            "width": 154,
+            "height": 18
+        },
+        {
+            "id": 31,
+            "content": "YU-Gi-٥h! Constructed Deck List",
+            "column_min": 775,
+            "row_min": 799,
+            "column_max": 985,
+            "row_max": 815,
+            "width": 210,
+            "height": 16
+        },
+        {
+            "id": 32,
+            "content": "Magic Drganized Pt٥",
+            "column_min": 499,
+            "row_min": 817,
+            "column_max": 642,
+            "row_max": 838,
+            "width": 143,
+            "height": 21
+        },
+        {
+            "id": 33,
+            "content": "MTG Constructed Deck List",
+            "column_min": 775,
+            "row_min": 819,
+            "column_max": 949,
+            "row_max": 835,
+            "width": 174,
+            "height": 16
+        },
+        {
+            "id": 34,
+            "content": "Cardfightll Vanguard rganized Flag",
+            "column_min": 499,
+            "row_min": 839,
+            "column_max": 731,
+            "row_max": 859,
+            "width": 232,
+            "height": 20
+        },
+        {
+            "id": 35,
+            "content": "Pokem٥n Constructed Deck List",
+            "column_min": 775,
+            "row_min": 841,
+            "column_max": 981,
+            "row_max": 857,
+            "width": 206,
+            "height": 16
+        },
+        {
+            "id": 36,
+            "content": "P٥kem٥ ٥٨rga٨iz٤d Pl٥٧",
+            "column_min": 499,
+            "row_min": 858,
+            "column_max": 660,
+            "row_max": 879,
+            "width": 161,
+            "height": 21
+        },
+        {
+            "id": 37,
+            "content": "Sames 0!!",
+            "column_min": 1317,
+            "row_min": 867,
+            "column_max": 1407,
+            "row_max": 887,
+            "width": 90,
+            "height": 20
+        },
+        {
+            "id": 38,
+            "content": "We encourage you to print out and bring a deck list with you. Alternatively, blank deck list forms",
+            "column_min": 775,
+            "row_min": 877,
+            "column_max": 1151,
+            "row_max": 919,
+            "width": 376,
+            "height": 42
+        },
+        {
+            "id": 39,
+            "content": "Uniting Game Canters",
+            "column_min": 1296,
+            "row_min": 890,
+            "column_max": 1409,
+            "row_max": 907,
+            "width": 113,
+            "height": 17
+        },
+        {
+            "id": 40,
+            "content": "will be available at thie tournament",
+            "column_min": 777,
+            "row_min": 919,
+            "column_max": 1051,
+            "row_max": 935,
+            "width": 274,
+            "height": 16
+        },
+        {
+            "id": 41,
+            "content": "٤٢٥٥i٨٥",
+            "column_min": 496,
+            "row_min": 276,
+            "column_max": 548,
+            "row_max": 299,
+            "width": 52,
+            "height": 23
+        }
+    ]
+}
